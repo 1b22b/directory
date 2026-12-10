@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="NRV Directory">
+  <title>NRV Directory</title>
+  <defs><clipPath id="badge"><circle cx="60" cy="60" r="52"/></clipPath></defs>
+  <circle cx="60" cy="60" r="55" fill="#fbf7ec" stroke="#8a1f12" stroke-width="4"/>
+  <g clip-path="url(#badge)">
+    <circle cx="86" cy="36" r="9" fill="#e7b04a"/>
+    <path d="M0 78 L28 44 L46 64 L70 34 L120 86 L120 120 L0 120 Z" fill="#3d5a3a"/>
+    <path d="M0 90 L34 58 L54 76 L78 50 L120 96 L120 120 L0 120 Z" fill="#5f7f55" opacity=".9"/>
+    <path d="M-4 92 C14 80 26 104 44 92 S72 82 88 94 S110 98 126 88 L126 124 L-4 124 Z" fill="#2f6f9f"/>
+    <path d="M6 100 C20 94 30 108 46 100 S74 94 90 102 S108 104 118 98" fill="none" stroke="#9cc7e4" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="132" y="68" font-family="Garamond12R, Garamond, 'EB Garamond', Georgia, serif" font-size="62" font-weight="700" fill="#1f1b16" letter-spacing="2">NRV</text>
+  <text x="134" y="98" font-family="Garamond12R, Garamond, 'EB Garamond', Georgia, serif" font-size="29" fill="#8a1f12" letter-spacing="7">DIRECTORY</text>
+  <path d="M136 108 C160 100 176 116 200 108 S246 100 270 108 S316 116 340 108 S376 102 396 108" fill="none" stroke="#2f6f9f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M296 20 l4 9 10 1 -7.5 6.5 2.5 9.5 -9 -5.5 -9 5.5 2.5 -9.5 -7.5 -6.5 10 -1 z" fill="#e7b04a" stroke="#8a1f12" stroke-width="1.5" transform="translate(40 -8) scale(.9)"/>
+</svg>

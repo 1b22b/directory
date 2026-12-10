@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NRV Directory | Businesses, artists, and resources in the New River Valley, Virginia</title>
+<meta name="description" content="Find local businesses, artists, parks, and public services in Giles, Pulaski, Montgomery, and Floyd counties and the city of Radford, Virginia. Enter a ZIP code to see the closest.">
+<meta name="robots" content="noindex"><!-- sample data: remove for launch -->
+<link rel="canonical" href="https://nrvdirectory.com/">
+<link rel="stylesheet" href="css/site.css"><link rel="stylesheet" href="css/landing-draft4.css">
+</head>
+<body>
+<div class="sample-bar">Design prototype with invented sample data. None of these listings are real. <a href="pitches.html">See the three listing-page designs</a></div>
+<header class="masthead">
+<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="NRV Directory">
+  <title>NRV Directory</title>
+  <defs><clipPath id="badgeclip"><circle cx="60" cy="60" r="52"/></clipPath></defs>
+  <circle cx="60" cy="60" r="55" fill="#fbf7ec" stroke="#8a1f12" stroke-width="4"/>
+  <g clip-path="url(#badgeclip)">
+    <circle cx="86" cy="36" r="9" fill="#e7b04a"/>
+    <path d="M0 78 L28 44 L46 64 L70 34 L120 86 L120 120 L0 120 Z" fill="#3d5a3a"/>
+    <path d="M0 90 L34 58 L54 76 L78 50 L120 96 L120 120 L0 120 Z" fill="#5f7f55" opacity=".9"/>
+    <path d="M-4 92 C14 80 26 104 44 92 S72 82 88 94 S110 98 126 88 L126 124 L-4 124 Z" fill="#2f6f9f"/>
+    <path d="M6 100 C20 94 30 108 46 100 S74 94 90 102 S108 104 118 98" fill="none" stroke="#9cc7e4" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="132" y="68" font-family="Garamond12R, Garamond, 'EB Garamond', Georgia, serif" font-size="62" font-weight="700" fill="#1f1b16" letter-spacing="2">NRV</text>
+  <text x="134" y="98" font-family="Garamond12R, Garamond, 'EB Garamond', Georgia, serif" font-size="29" fill="#8a1f12" letter-spacing="7">DIRECTORY</text>
+  <path d="M136 108 C160 100 176 116 200 108 S246 100 270 108 S316 116 340 108 S376 102 396 108" fill="none" stroke="#2f6f9f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M296 20 l4 9 10 1 -7.5 6.5 2.5 9.5 -9 -5.5 -9 5.5 2.5 -9.5 -7.5 -6.5 10 -1 z" fill="#e7b04a" stroke="#8a1f12" stroke-width="1.5" transform="translate(40 -8) scale(.9)"/>
+</svg>
+
+<p class="tag">Businesses, artists, and resources in Giles, Pulaski, Montgomery, and Floyd counties and the city of Radford.</p>
+<svg class="wavy" viewBox="0 0 600 14" preserveAspectRatio="none" aria-hidden="true"><path d="M0 7 C40 0 60 14 100 7 S160 0 200 7 S260 14 300 7 S360 0 400 7 S460 14 500 7 S560 0 600 7" fill="none" stroke="#2f6f9f" stroke-width="2.5"/></svg>
+</header>
+<main class="wrap">
+<h2 class="sec">Browse by category</h2>
+<p class="sub">Pick a category to filter the list below.</p>
+<ul class="tiles" id="tiles"></ul>
+
+<h2 class="sec" id="search" style="margin-top:34px">Find what is closest</h2>
+<section class="search" aria-label="Search">
+<div class="controls">
+<label class="field">ZIP code<input class="zip" id="zip" inputmode="numeric" maxlength="5" placeholder="24134" autocomplete="postal-code"></label>
+<button class="btn" id="locate" type="button">Use my location</button>
+<label class="field">Distance<select id="radius"><option value="5">5 miles</option><option value="10">10 miles</option><option value="25" selected>25 miles</option><option value="50">50 miles</option><option value="0">Any distance</option></select></label>
+<label class="field">Category<select id="category"></select></label>
+<label class="field">Name or keyword<input id="q" placeholder="plumber, pottery, camping"></label>
+<button class="btn" id="random" type="button">Random local find</button>
+<button class="btn" id="reset" type="button">Reset</button>
+</div>
+<label class="check"><input type="checkbox" id="online"> Include online listings regardless of distance</label>
+</section>
+<p class="status" id="status" aria-live="polite"></p>
+<ul class="doc-list" id="results"></ul>
+<p class="pitches">Prototype notes: ZIP distances use Census ZIP-area center points, so they are approximate. Sample listing positions are the town ZIP center plus a small offset; real entries would be geocoded once.</p>
+</main>
+<footer class="footband">New River Directory, Draft 3 prototype. Not live. Photos from Wikimedia Commons are credited in <a href="photo-credits.csv">photo-credits.csv</a>.</footer>
+<script src="data/sample-data.js"></script><script src="data/zips.js"></script>
+<script src="js/search.js"></script><script src="js/app.js"></script>
+</body></html>
