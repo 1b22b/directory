@@ -4,11 +4,11 @@ top category,Food & Drink,,"Pulaski County, Virginia",53
 top category,Food & Drink,,"Montgomery County, Virginia",54
 top category,Food & Drink,,"Floyd County, Virginia",18
 top category,Food & Drink,,"City of Radford, Virginia",32
-top category,Shopping & Retail,,"Giles County, Virginia",0
-top category,Shopping & Retail,,"Pulaski County, Virginia",1
-top category,Shopping & Retail,,"Montgomery County, Virginia",2
-top category,Shopping & Retail,,"Floyd County, Virginia",1
-top category,Shopping & Retail,,"City of Radford, Virginia",0
+top category,Shopping & Retail,,"Giles County, Virginia",6
+top category,Shopping & Retail,,"Pulaski County, Virginia",7
+top category,Shopping & Retail,,"Montgomery County, Virginia",17
+top category,Shopping & Retail,,"Floyd County, Virginia",8
+top category,Shopping & Retail,,"City of Radford, Virginia",3
 top category,Auto,,"Giles County, Virginia",9
 top category,Auto,,"Pulaski County, Virginia",0
 top category,Auto,,"Montgomery County, Virginia",17
@@ -124,6 +124,11 @@ subcategory,Shopping & Retail,Specialty stores,"Pulaski County, Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"Montgomery County, Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"Floyd County, Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"City of Radford, Virginia",0
+subcategory,Shopping & Retail,Grocery stores,"Giles County, Virginia",6
+subcategory,Shopping & Retail,Grocery stores,"Pulaski County, Virginia",6
+subcategory,Shopping & Retail,Grocery stores,"Montgomery County, Virginia",15
+subcategory,Shopping & Retail,Grocery stores,"Floyd County, Virginia",7
+subcategory,Shopping & Retail,Grocery stores,"City of Radford, Virginia",3
 subcategory,Auto,Repair & service,"Giles County, Virginia",6
 subcategory,Auto,Repair & service,"Pulaski County, Virginia",0
 subcategory,Auto,Repair & service,"Montgomery County, Virginia",10

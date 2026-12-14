@@ -27,7 +27,8 @@
     "Antiques & thrift",
     "Clothing",
     "Books",
-    "Specialty stores"
+    "Specialty stores",
+    "Grocery stores"
    ]
   },
   {
@@ -3442,9 +3443,11 @@
    "slug": "j-j-grocery",
    "name": "J & J Grocery",
    "categories": [
-    "food"
+    "shopping"
    ],
-   "subcategories": [],
+   "subcategories": [
+    "Grocery stores"
+   ],
    "tags": [],
    "address": "2909 Pulaski Giles Turnpike",
    "town": "Pearisburg",
@@ -3458,12 +3461,12 @@
    "description": "",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Restaurant",
+   "schema_type": "GroceryStore",
    "source": "",
    "source_url": "",
    "date_verified": "",
    "status": "unverified",
-   "note": "Unverified: grocery with a food counter, named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no phone or second source, and it may not fit the restaurant category.",
+   "note": "Unverified: grocery with a food counter, named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); BBB and Manta list it as a grocery, but convenience1.com calls it a convenience store. Sources conflict, so it stays hidden. Moved from Food & Drink to Grocery stores.",
    "lat": 37.2479,
    "lon": -80.7776,
    "web_presence": "directory_only",
@@ -3754,36 +3757,6 @@
    "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) as on Route 460 in Newport; no address seen and not in the 2026 tourism article.",
    "lat": 37.34,
    "lon": -80.4825,
-   "web_presence": "directory_only",
-   "web_presence_note": "Seen only in a list, directory or search result"
-  },
-  {
-   "id": "UNVERIFIED-GF042",
-   "slug": "walker-valley-market",
-   "name": "Walker Valley Market",
-   "categories": [
-    "food"
-   ],
-   "subcategories": [],
-   "tags": [],
-   "address": "",
-   "town": "White Gate",
-   "zip": "",
-   "county": "Giles",
-   "state": "VA",
-   "online_only": false,
-   "phone": "",
-   "website": "",
-   "hours_note": "",
-   "description": "",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Restaurant",
-   "source": "",
-   "source_url": "",
-   "date_verified": "",
-   "status": "unverified",
-   "note": "Unverified: deli and grocery named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no address or phone seen, and it may not fit the restaurant category.",
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
   },
@@ -30447,6 +30420,1544 @@
    "lon": -80.1508,
    "web_presence": "directory_only",
    "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GR001",
+   "slug": "food-lion-pearisburg",
+   "name": "Food Lion (Pearisburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "302 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2571",
+   "website": "https://stores.foodlion.com/va/pearisburg/302-n.-main-st.",
+   "hours_note": "Daily 7 a.m.-11 p.m.",
+   "description": "Food Lion supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food Lion store page",
+   "source_url": "https://stores.foodlion.com/va/pearisburg/302-n.-main-st.",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR002",
+   "slug": "walmart-supercenter-pearisburg",
+   "name": "Walmart Supercenter (Pearisburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket",
+    "supercenter"
+   ],
+   "address": "160 Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1204",
+   "website": "https://www.walmart.com/store/2646-pearisburg-va/",
+   "hours_note": "Daily 6 a.m.-11 p.m.",
+   "description": "Walmart Supercenter supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Walmart store page (search excerpt); Google Maps listing data (via Exa Places); Apple Maps",
+   "source_url": "https://www.walmart.com/store/2646-pearisburg-va/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Supercenter with a grocery department. Some listings give the phone as (540) 921-1204.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR003",
+   "slug": "grants-iga-supermarket-narrows",
+   "name": "Grant's IGA Supermarket (Narrows)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "independent",
+    "IGA"
+   ],
+   "address": "103 MacArthur Ln",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2303",
+   "website": "https://shopatgrants.com",
+   "hours_note": "",
+   "description": "Independent IGA supermarket on MacArthur Lane in Narrows; described by the town as the town's grocery store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Town of Narrows business list; Yellow Pages listing (shopatgrants.com); Google Maps listing data",
+   "source_url": "https://townofnarrows.org/businesses/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Earlier Pearisburg store at 900 Wenonah Ave is closed (MapQuest marks it closed).",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GR004",
+   "slug": "jewells-supermarket",
+   "name": "Jewell's Supermarket",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "independent"
+   ],
+   "address": "210 Federal St",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3815",
+   "website": "",
+   "hours_note": "Daily 7 a.m.-8 p.m.",
+   "description": "Independent supermarket on Federal Street in Rich Creek, also listed as Jewell's IGA.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Yellow Pages; Loc8NearMe; CMac.ws directory; Google Maps listing data",
+   "source_url": "https://www.loc8nearme.com/virginia/rich-creek/jewells-iga/2429276/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No own website found; three directory sources agree.",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GR005",
+   "slug": "corner-market-country-store",
+   "name": "Corner Market Country Store",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "general store",
+    "country store"
+   ],
+   "address": "201 Old Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-7880",
+   "website": "",
+   "hours_note": "Mon-Fri 4:30 a.m.-8 p.m. (per directory)",
+   "description": "Small country store in Rich Creek selling groceries, fresh produce and homemade jams, jellies and breads.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "New River Valley Best directory; Food-us directory; Loc8NearMe; Visit NRV",
+   "source_url": "https://newrivervalleybest.com/business/ChIJz8DNxxZ2TogRPGtVAoQXgdQ",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Has a Facebook page only. Some listings also call it a fuel station; listed here as the local grocery.",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-GR006",
+   "slug": "walker-valley-market",
+   "name": "Walker Valley Market",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "general store",
+    "deli",
+    "local foods"
+   ],
+   "address": "106 Nature Ln",
+   "town": "White Gate",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1381",
+   "website": "http://walkervalleymarket.com/",
+   "hours_note": "Mon-Thu 8:30-5, Fri 8:30-6, Sat 8:30-4, Sun closed",
+   "description": "Country grocery in the Big Walker Valley with a large grocery and staples selection, deli and bakery, local meats and bulk foods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Business website; Giles County tourism article (Feb 2026); Visit NRV",
+   "source_url": "http://walkervalleymarket.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address is Pearisburg, VA 24134; in the White Gate area of Giles County.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GR007",
+   "slug": "kroger-gables-blacksburg",
+   "name": "Kroger (Gables, South Main Street, Blacksburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "1322 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-7004",
+   "website": "https://www.kroger.com/stores/grocery/va/blacksburg/gables/029/00402",
+   "hours_note": "",
+   "description": "Kroger supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Kroger store list and store page (search excerpt); Virginia Tech Hokie Passport merchant list",
+   "source_url": "https://www.kroger.com/stores/grocery/va/blacksburg/gables/029/00402",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR008",
+   "slug": "kroger-university-city-blacksburg",
+   "name": "Kroger (University City, Blacksburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "903 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-3045",
+   "website": "https://www.kroger.com/stores/grocery/va/blacksburg/university-city/029/00210",
+   "hours_note": "",
+   "description": "Kroger supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Kroger store list and store page (search excerpt); local guide (blacksburg.realestate)",
+   "source_url": "https://www.kroger.com/stores/grocery/va/blacksburg/university-city/029/00210",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR009",
+   "slug": "kroger-christiansburg",
+   "name": "Kroger (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "555 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-8710",
+   "website": "https://www.kroger.com/stores/grocery/va/christiansburg/christiansburg/029/00345",
+   "hours_note": "Daily 6 a.m.-11 p.m.",
+   "description": "Kroger supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Kroger store page (search excerpt); Google Maps listing data (via Exa Places); local guide (christiansburg.realestate)",
+   "source_url": "https://www.kroger.com/stores/grocery/va/christiansburg/christiansburg/029/00345",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR010",
+   "slug": "food-lion-north-main-blacksburg",
+   "name": "Food Lion (North Main Street, Blacksburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "1413 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-1445",
+   "website": "https://stores.foodlion.com/va/blacksburg/1413-n.-main-street",
+   "hours_note": "Daily 7 a.m.-midnight",
+   "description": "Food Lion supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food Lion store page",
+   "source_url": "https://stores.foodlion.com/va/blacksburg/1413-n.-main-street",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Store page names it Patrick Henry Centre.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR011",
+   "slug": "food-lion-hethwood-blacksburg",
+   "name": "Food Lion (Hethwood, Blacksburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "801 Hethwood Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-1016",
+   "website": "https://stores.foodlion.com/va/blacksburg/801-hethwood-blvd",
+   "hours_note": "Daily 7 a.m.-midnight",
+   "description": "Food Lion supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food Lion store page",
+   "source_url": "https://stores.foodlion.com/va/blacksburg/801-hethwood-blvd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR012",
+   "slug": "food-lion-north-franklin-christiansburg",
+   "name": "Food Lion (North Franklin Street, Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "1530 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-5235",
+   "website": "https://stores.foodlion.com/va/christiansburg/1530-north-franklin-st.",
+   "hours_note": "Daily 7 a.m.-11 p.m.",
+   "description": "Food Lion supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food Lion store page",
+   "source_url": "https://stores.foodlion.com/va/christiansburg/1530-north-franklin-st.",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR013",
+   "slug": "food-lion-roanoke-street-christiansburg",
+   "name": "Food Lion (Roanoke Street, Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "1530 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-3900",
+   "website": "https://stores.foodlion.com/va/christiansburg/1530-roanoke-st",
+   "hours_note": "Daily 7 a.m.-11 p.m.",
+   "description": "Food Lion supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food Lion store page",
+   "source_url": "https://stores.foodlion.com/va/christiansburg/1530-roanoke-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Store page names it Hills Plaza.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR014",
+   "slug": "aldi-christiansburg",
+   "name": "ALDI (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "2265 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(855) 955-2534",
+   "website": "https://info.aldi.us/stores/l/va/christiansburg/2265-n-franklin-st/f939",
+   "hours_note": "Daily 9 a.m.-8 p.m.",
+   "description": "ALDI supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "ALDI store page; Town of Christiansburg resource directory; Google Maps listing data",
+   "source_url": "https://info.aldi.us/stores/l/va/christiansburg/2265-n-franklin-st/f939",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is ALDI's national number as listed by the town directory.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR015",
+   "slug": "walmart-supercenter-christiansburg",
+   "name": "Walmart Supercenter (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket",
+    "supercenter"
+   ],
+   "address": "2400 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-3705",
+   "website": "https://www.walmart.com/store/1292-christiansburg-va/",
+   "hours_note": "Daily 6 a.m.-11 p.m.",
+   "description": "Walmart Supercenter supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Apple Maps; Locally and BBB listing data; local guide (christiansburg.realestate)",
+   "source_url": "https://www.walmart.com/store/1292-christiansburg-va/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Supercenter with a grocery department.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR016",
+   "slug": "earth-fare-christiansburg",
+   "name": "Earth Fare (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket",
+    "natural foods"
+   ],
+   "address": "2625 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 266-1524",
+   "website": "https://www.earthfare.com/stores/",
+   "hours_note": "",
+   "description": "Earth Fare supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Earth Fare store locator; local guide (christiansburg.realestate); Virginia Tech graduate school living guide",
+   "source_url": "https://www.earthfare.com/stores/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Natural and organic grocery chain.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR017",
+   "slug": "dollar-general-market-christiansburg",
+   "name": "Dollar General Market (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "112 W Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 418-6020",
+   "website": "https://stepintoblacksburg.org/supermarkets/",
+   "hours_note": "Daily 7 a.m.-9 p.m.",
+   "description": "Dollar General Market supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Yellow Pages; Loc8NearMe; Step Into Blacksburg supermarket list; Google Maps listing data",
+   "source_url": "https://stepintoblacksburg.org/supermarkets/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Dollar General's larger grocery-format store.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR018",
+   "slug": "oasis-world-market",
+   "name": "Oasis World Market",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "international",
+    "ethnic",
+    "specialty"
+   ],
+   "address": "1411 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-3950",
+   "website": "https://www.oasiswm.com/",
+   "hours_note": "Sun-Wed 10-7, Thu-Sat 10-8",
+   "description": "International and local specialty grocer on South Main Street in Blacksburg, with food and drink from around the world.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Business website; BBB profile; local guide (blacksburg.realestate)",
+   "source_url": "https://www.oasiswm.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GR019",
+   "slug": "eats-natural-foods",
+   "name": "Eats Natural Foods",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "natural foods",
+    "organic"
+   ],
+   "address": "708 N Main St, Suite A",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-2279",
+   "website": "https://www.eatsnaturalfoods.com/",
+   "hours_note": "Mon-Fri 9-8, Sat-Sun 9-6",
+   "description": "Natural foods store on North Main Street in Blacksburg, operating since 1974, with organic produce, local eggs, breads, bulk foods and more.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Business website; Roanoke Region Food and Farm Trail; local guide (blacksburg.realestate)",
+   "source_url": "https://www.eatsnaturalfoods.com/about",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GR020",
+   "slug": "annie-kays-main-street-market",
+   "name": "Annie Kay's Main Street Market",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "natural foods"
+   ],
+   "address": "1531 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-6870",
+   "website": "https://anniekays.com/index.html",
+   "hours_note": "Mon-Sat 9-6, Sun closed",
+   "description": "Small natural foods market on South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Business website; Step Into Blacksburg supermarket list",
+   "source_url": "https://anniekays.com/index.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GR021",
+   "slug": "hethwood-market",
+   "name": "Hethwood Market",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "independent",
+    "neighborhood market"
+   ],
+   "address": "820 Heather Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-0990",
+   "website": "https://www.hethwoodmarket.com/",
+   "hours_note": "Mon-Fri 7-7, Sat 7-2, Sun closed",
+   "description": "Independent neighborhood market on Heather Drive in the Hethwood area of Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Business website; local guide (blacksburg.realestate)",
+   "source_url": "https://www.hethwoodmarket.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Google data lists it as a caterer; the local guide lists it among Blacksburg grocery stores.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-GR022",
+   "slug": "sandstone-market",
+   "name": "Sandstone Market",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "2930 Radford Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Yelp marks it closed (updated Sep 2026); other directories list it as a convenience store with a deli and car wash. Not listed.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-GR023",
+   "slug": "the-market-of-virginia-tech",
+   "name": "The Market of Virginia Tech",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: student food pantry-style market open to enrolled Virginia Tech students only (801 University City Blvd), so it is not a public grocery.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-GR024",
+   "slug": "food-lion-pulaski",
+   "name": "Food Lion (Pulaski)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "1200 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-3156",
+   "website": "https://stores.foodlion.com/va/pulaski/1200-east-main-street",
+   "hours_note": "Daily 7 a.m.-10 p.m.",
+   "description": "Food Lion supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food Lion store page",
+   "source_url": "https://stores.foodlion.com/va/pulaski/1200-east-main-street",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR025",
+   "slug": "food-city-pulaski",
+   "name": "Food City (Pulaski)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "1201 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-9336",
+   "website": "https://www.foodcity.com/stores/store-details/859/",
+   "hours_note": "Daily 7 a.m.-11 p.m.",
+   "description": "Food City supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food City store page",
+   "source_url": "https://www.foodcity.com/stores/store-details/859/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR026",
+   "slug": "walmart-supercenter-dublin",
+   "name": "Walmart Supercenter (Dublin)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket",
+    "supercenter"
+   ],
+   "address": "5225 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-5385",
+   "website": "https://www.walmart.com/store/1652-dublin-va/shopping-services",
+   "hours_note": "Daily 6 a.m.-11 p.m.",
+   "description": "Walmart Supercenter supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Walmart store page; Apple Maps; MyStore411",
+   "source_url": "https://www.walmart.com/store/1652-dublin-va/shopping-services",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Supercenter with a grocery department.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR027",
+   "slug": "kroger-fairlawn",
+   "name": "Kroger (Fairlawn)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "7480 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-0311",
+   "website": "https://www.kroger.com/stores/grocery/va/fairlawn/fairlawn/029/00215",
+   "hours_note": "Daily 6 a.m.-11 p.m.",
+   "description": "Kroger supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Kroger store page and pickup page (search excerpt); BBB listing data",
+   "source_url": "https://www.kroger.com/stores/grocery/va/fairlawn/fairlawn/029/00215",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Fairlawn is in Pulaski County although the mailing address and some directories say Radford.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR028",
+   "slug": "walmart-supercenter-fairlawn",
+   "name": "Walmart Supercenter (Fairlawn)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket",
+    "supercenter"
+   ],
+   "address": "7373 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3378",
+   "website": "https://www.walmart.com/store/2762-fairlawn-va/",
+   "hours_note": "",
+   "description": "Walmart Supercenter supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Walmart store page (via search); BBB listing data; Google Maps listing data",
+   "source_url": "https://www.walmart.com/store/2762-fairlawn-va/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Supercenter with a grocery department. Fairlawn is in Pulaski County although some directories give the city as Radford. Phone from BBB and other directories.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR029",
+   "slug": "draper-mercantile-marketplace",
+   "name": "Draper Mercantile Marketplace",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "local foods",
+    "general store"
+   ],
+   "address": "3054 Greenbriar Rd",
+   "town": "Draper",
+   "zip": "24324",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-5659",
+   "website": "https://draperisfordreamers.com/",
+   "hours_note": "",
+   "description": "Market inside the historic Draper Mercantile selling local and regional foods, seasonal local produce and grass-fed local meats.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Draper Village website (The Market page); LocalHarvest; Visit Southwest Virginia",
+   "source_url": "https://draperisfordreamers.com/shop/the-market/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Draper Mercantile is already listed as a restaurant/cafe; this is a separate entry for its market.",
+   "lat": 36.9741,
+   "lon": -80.7765,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-GR030",
+   "slug": "maria-bonita-tienda-mexicana",
+   "name": "Maria Bonita Tienda Mexicana",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "5243 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Mexican grocery at 5243 Alexander Rd listed on map directories, but the Virginia SCC record for the LLC shows it dissolved; no current confirmation.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-GR031",
+   "slug": "food-lion-tyler-avenue-radford",
+   "name": "Food Lion (Tyler Avenue, Radford)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "1200 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-9725",
+   "website": "https://stores.foodlion.com/va/radford/1200-tyler-ave.",
+   "hours_note": "Daily 7 a.m.-midnight",
+   "description": "Food Lion supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food Lion store page",
+   "source_url": "https://stores.foodlion.com/va/radford/1200-tyler-ave.",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR032",
+   "slug": "food-city-radford",
+   "name": "Food City (Radford)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "1701 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-3376",
+   "website": "https://www.foodcity.com/stores/store-details/858",
+   "hours_note": "Daily 6 a.m.-11 p.m.",
+   "description": "Food City supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food City store page; BBB listing data",
+   "source_url": "https://www.foodcity.com/stores/store-details/858",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR033",
+   "slug": "happy-stop-grocery",
+   "name": "Happy Stop Grocery",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "independent"
+   ],
+   "address": "125 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-0049",
+   "website": "",
+   "hours_note": "Daily 8 a.m.-midnight",
+   "description": "Independent grocery on East Main Street in Radford, open daily until midnight.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "BBB profile; Loc8NearMe; AllPages; D&B directory",
+   "source_url": "https://www.bbb.org/us/va/radford/category/grocery-store",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; four directory sources agree. AllPages classifies it as a supermarket rather than a convenience store.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-GR034",
+   "slug": "food-lion-peppers-ferry-boulevard-fairlawn-radford",
+   "name": "Food Lion (Peppers Ferry Boulevard, Fairlawn/Radford)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "7327 Peppers Ferry Blvd",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: older directories list a Food Lion at 7327 Peppers Ferry Blvd, but Food Lion's own Radford store list shows only 1200 Tyler Ave. Probably closed or a different format.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "REAL-GR035",
+   "slug": "food-lion-floyd",
+   "name": "Food Lion (Floyd)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "supermarket"
+   ],
+   "address": "350 W Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3600",
+   "website": "https://stores.foodlion.com/va/floyd/350-west-main-street",
+   "hours_note": "Daily 7 a.m.-11 p.m.",
+   "description": "Food Lion supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Food Lion store page",
+   "source_url": "https://stores.foodlion.com/va/floyd/350-west-main-street",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page or chain-store listing"
+  },
+  {
+   "id": "REAL-GR036",
+   "slug": "slaughters-supermarket",
+   "name": "Slaughters' Supermarket",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "independent",
+    "local produce"
+   ],
+   "address": "536 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2908",
+   "website": "",
+   "hours_note": "Mon-Sat 6-7, Sun 7-6",
+   "description": "Family-owned supermarket on Floyd Highway South with a full line of groceries, meat, dairy and produce, including produce grown by Floyd County farmers.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "A Guide to Floyd Food (SustainFloyd); Google Maps listing data; Loc8NearMe",
+   "source_url": "https://floydfoodguide.org/slaughters-supermarket-2/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GR037",
+   "slug": "harvest-moon-food-store",
+   "name": "Harvest Moon Food Store",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "natural foods",
+    "local foods",
+    "co-op roots"
+   ],
+   "address": "227 N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4366",
+   "website": "https://www.harvestmoonstore.com/",
+   "hours_note": "Mon-Sat 9-6:30, Sun 12-6",
+   "description": "Natural foods store on North Locust Street in Floyd, grown from co-op roots, with local produce, meats, cheeses, bulk foods, bread and supplements.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "A Guide to Floyd Food (SustainFloyd, updated May 2026); store website (search excerpt); Facebook page",
+   "source_url": "https://floydfoodguide.org/harvest-moon-food-store/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Same address as the former Parkway Grille restaurant (reported closed). Own site did not load from the box.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Own site did not load from the box on 2026-12-14; details from a search excerpt and directories"
+  },
+  {
+   "id": "REAL-GR038",
+   "slug": "smiths-grocery-hardware",
+   "name": "Smith's Grocery & Hardware",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "general store",
+    "hardware"
+   ],
+   "address": "8470 Floyd Hwy N",
+   "town": "Copper Hill",
+   "zip": "24079",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 929-4479",
+   "website": "",
+   "hours_note": "Mon-Fri 6-7, Sat 6-6, Sun closed",
+   "description": "Country grocery and hardware store on Floyd Highway North in Copper Hill with local produce, meats, groceries, honey and made-to-order food.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe",
+   "source_url": "https://www.loc8nearme.com/virginia/copper-hill/smith-grocery/2428616/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "A Hunt Brothers Pizza counter inside was reported but not confirmed.",
+   "lat": 37.0534,
+   "lon": -80.1508,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GR039",
+   "slug": "country-store-of-check",
+   "name": "Country Store of Check",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "general store",
+    "local produce"
+   ],
+   "address": "6604 Floyd Hwy N",
+   "town": "Check",
+   "zip": "24072",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 651-8110",
+   "website": "",
+   "hours_note": "",
+   "description": "Country store on Floyd Highway North in Check selling groceries and locally grown fruits and vegetables, with a small deli, gas and hardware.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "A Guide to Floyd Food (SustainFloyd); Floyd County visitor guide; Yellow Pages",
+   "source_url": "https://floydfoodguide.org/country-store-of-check/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Sells gas as well; listed because it is the local grocery in Check.",
+   "lat": 37.042,
+   "lon": -80.2424,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GR040",
+   "slug": "midway-grocery",
+   "name": "Midway Grocery",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "general store",
+    "deli"
+   ],
+   "address": "2600 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4520",
+   "website": "",
+   "hours_note": "Mon-Sat 6-8:30, Sun 8-8",
+   "description": "Country grocery and deli on Floyd Highway South, in business for over 50 years.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Manta; U-Haul article (2023)",
+   "source_url": "https://www.loc8nearme.com/virginia/floyd/midway-grocery-and-oil-co/2312289/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Also sells fuel and is a U-Haul dealer; listed because map data and directories classify it as a grocery.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GR041",
+   "slug": "willis-village-mart",
+   "name": "Willis Village Mart",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "grocery",
+    "general store",
+    "country store"
+   ],
+   "address": "5602 Floyd Hwy S, Suite 1",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-7241",
+   "website": "",
+   "hours_note": "Mon-Sat 5 a.m.-10 p.m., Sun 7 a.m.-10 p.m.",
+   "description": "Country store in Willis selling groceries, fresh meats, Boar's Head deli, local produce and honey, with gas and a custom meat-processing service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Visit Floyd (Floyd County tourism)",
+   "source_url": "https://visitfloydva.com/business/willis-village-mart-inc/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data calls it a convenience store and it sells gas; listed as the local grocery for Willis. Second source limited.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-GR042",
+   "slug": "blue-mountain-organics",
+   "name": "Blue Mountain Organics",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "1011 Floyd Hwy N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: organic nut, flour and grain company at 1011 Floyd Hwy N; map data calls it an organic grocery, but its site describes wholesale and distribution. Not listed as a grocery.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
