@@ -61,6 +61,7 @@ data.listings.forEach(l=>{ if(!sitemap.includes('/listing/'+l.slug+'.html')) thr
 // 10. real data: Giles and Montgomery auto listings
 const real=data.listings.filter(l=>l.status==='real');
 ok(real.length>=26&&real.every(l=>(l.county==='Giles'||l.county==='Montgomery'||l.county==='Pulaski'||l.county==='Radford')&&l.state==='VA'),real.length+' real listings, all in Giles, Montgomery, Pulaski, or Radford, VA');
+ok(new Set(data.listings.map(l=>l.id)).size===data.listings.length&&new Set(data.listings.map(l=>l.slug)).size===data.listings.length,'listing ids and slugs are unique');
 ok(real.every(l=>l.source_url&&/^https?:\/\//.test(l.source_url)&&l.date_verified&&l.source),'every real listing has a source, source URL, and verified date');
 ok(!data.listings.some(l=>l.status==='sample'&&(l.categories.includes('auto')||l.categories[0]==='food')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto listings remain in Giles or Montgomery');
 ok(!data.listings.some(l=>l.status==='sample'&&l.categories[0]==='food'&&['Giles','Montgomery','Pulaski','Radford'].includes(l.county)),'no sample food listings remain in Giles, Montgomery, Pulaski, or Radford');
