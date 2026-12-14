@@ -888,78 +888,6 @@
    "source_url": ""
   },
   {
-   "id": "SAMPLE-0029",
-   "slug": "sample-community-theater",
-   "name": "Sample Community Theater",
-   "categories": [
-    "arts"
-   ],
-   "subcategories": [
-    "Theaters & venues"
-   ],
-   "tags": [
-    "plays",
-    "musicals",
-    "youth theater"
-   ],
-   "address": "303 Sample Street",
-   "town": "Christiansburg",
-   "zip": "24073",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.1387,
-   "lon": -80.4111,
-   "online_only": false,
-   "phone": "(540) 555-0129",
-   "website": "https://example.com/sample-community-theater",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a community theater company. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "PerformingArtsTheater",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
-   "id": "SAMPLE-0030",
-   "slug": "sample-county-public-library",
-   "name": "Sample County Public Library",
-   "categories": [
-    "arts",
-    "community"
-   ],
-   "subcategories": [
-    "Libraries",
-    "Youth & family"
-   ],
-   "tags": [
-    "books",
-    "computers",
-    "story time"
-   ],
-   "address": "310 Sample Street",
-   "town": "Pearisburg",
-   "zip": "24134",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.2679,
-   "lon": -80.7736,
-   "online_only": false,
-   "phone": "(540) 555-0130",
-   "website": "https://example.com/sample-county-public-library",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a public library branch. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Library",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0033",
    "slug": "sample-riverside-cabins",
    "name": "Sample Riverside Cabins",
@@ -13716,6 +13644,959 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "note": "Phone is the City of Radford main line listed on the page; the market's own contact is an email address.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-CR001",
+   "slug": "giles-county-museum-giles-county-historical-society",
+   "name": "Giles County Museum (Giles County Historical Society)",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "history",
+    "historical society",
+    "museum"
+   ],
+   "address": "208 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1050",
+   "website": "https://www.gilescountyvirginiahistory.com/",
+   "hours_note": "Friday and Saturday 1-5 p.m.",
+   "description": "Museum complex on North Main Street run by the Giles County Historical Society, with a display building, a barn of agricultural equipment and historic vehicles, and the 1829 Andrew Johnston House.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Giles County Historical Society website; Visit NRV listing (phone)",
+   "source_url": "https://www.gilescountyvirginiahistory.com/museum",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone from the Visit NRV listing for the Historical Society. The Johnston House is part of the same complex.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-CR002",
+   "slug": "pearisburg-public-library",
+   "name": "Pearisburg Public Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "209 Fort Branch Rd",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2556",
+   "website": "https://pearisburglibrary.org/",
+   "hours_note": "",
+   "description": "Town public library in Pearisburg, with a mobile library that visits Glen Lyn and Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Pearisburg Public Library website; Library of Virginia directory",
+   "source_url": "https://pearisburglibrary.org/venue/pearisburg-library/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-CR003",
+   "slug": "iris-brammer-public-library",
+   "name": "Iris Brammer Public Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "109 Mary St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2884",
+   "website": "https://irisbrammerlibrary.org/",
+   "hours_note": "Monday-Friday 9-5, closed noon-1",
+   "description": "Town of Narrows public library, open weekdays.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Iris Brammer Public Library website; Library of Virginia directory",
+   "source_url": "https://irisbrammerlibrary.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-CR004",
+   "slug": "pembroke-public-library",
+   "name": "Pembroke Public Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [],
+   "address": "107 Cascade Dr",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "",
+   "source_url": "https://exa.ai/library/place/rwd85s4w2lp",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only a place-directory listing found (107 Cascade Dr; described as one of the smallest libraries in Virginia). No library or county page opened. Hours unknown.",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "UNVERIFIED-CR005",
+   "slug": "rich-creek-public-library",
+   "name": "Rich Creek Public Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the Giles tourism page says the Rich Creek Community Center houses the Town Office and Public Library; no library page, address or hours found.",
+   "lat": 37.4015,
+   "lon": -80.8236
+  },
+  {
+   "id": "REAL-CR006",
+   "slug": "montgomery-museum-of-art-history",
+   "name": "Montgomery Museum of Art & History",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "art",
+    "history",
+    "free admission"
+   ],
+   "address": "4 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-5644",
+   "website": "https://www.montgomerymuseum.org/",
+   "hours_note": "Tuesday-Friday 10:30 a.m.-4:30 p.m.; Saturday 1-4 p.m.; closed Sunday and Monday",
+   "description": "Free museum collecting and showing the history of Montgomery County and the region, with art exhibits by regional artists.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Museum website; Montgomery County Regional Tourism Office",
+   "source_url": "https://www.montgomerymuseum.org/plan-your-visit",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-CR007",
+   "slug": "historic-smithfield",
+   "name": "Historic Smithfield",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "history",
+    "historic house"
+   ],
+   "address": "1000 Merry Oak Way",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 231-3947",
+   "website": "https://www.historicsmithfield.org/",
+   "hours_note": "",
+   "description": "Historic William Preston plantation house museum in Blacksburg with house tours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Historic Smithfield website (contact page)",
+   "source_url": "https://www.historicsmithfield.org/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address from the museum's own site. The Montgomery Museum's local-museums page lists 1000 Smithfield Plantation Rd, an older address for the same site.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-CR008",
+   "slug": "alexander-black-house-cultural-center",
+   "name": "Alexander Black House & Cultural Center",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "history",
+    "cultural center"
+   ],
+   "address": "204 Draper Rd SW",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://blacksburgmuseum.org/",
+   "hours_note": "Tuesday-Saturday 10 a.m.-4 p.m.",
+   "description": "Restored 19th-century house in downtown Blacksburg, run by the Blacksburg Museum & Cultural Foundation, with exhibits on two floors.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Blacksburg Museum & Cultural Foundation website; Montgomery Museum local museums list",
+   "source_url": "https://blacksburgmuseum.org/alexander-black-house/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-CR009",
+   "slug": "wonder-universe-childrens-museum",
+   "name": "Wonder Universe Children's Museum",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "children",
+    "family"
+   ],
+   "address": "782 New River Rd Ste 812",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://wonderuniverse.org/",
+   "hours_note": "",
+   "description": "Children's museum inside the New River Valley Mall in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Museum website; Montgomery Museum local museums list",
+   "source_url": "https://wonderuniverse.org/visit",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-CR010",
+   "slug": "christiansburg-institute-museum-archives-cima",
+   "name": "Christiansburg Institute Museum & Archives (CIMA)",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "African American history",
+    "archives"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.christiansburginstitute.com/",
+   "hours_note": "",
+   "description": "Museum and archive honoring the Christiansburg Industrial Institute, the first secondary school in Southwest Virginia for formerly enslaved people, and preserving regional African American history.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Christiansburg Institute website",
+   "source_url": "https://www.christiansburginstitute.com/the-museum-archives",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address and hours not captured from the site this session.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-CR011",
+   "slug": "virginia-tech-museum-of-geosciences",
+   "name": "Virginia Tech Museum of Geosciences",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "geology",
+    "university museum"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24061",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://museum.geos.vt.edu/",
+   "hours_note": "",
+   "description": "Virginia Tech Department of Geosciences museum, developed from collections beginning in 1968.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Museum website",
+   "source_url": "https://museum.geos.vt.edu/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address and hours not captured from the site this session.",
+   "lat": 37.2258,
+   "lon": -80.4262
+  },
+  {
+   "id": "REAL-CR012",
+   "slug": "moss-arts-center-virginia-tech-center-for-the-arts",
+   "name": "Moss Arts Center (Virginia Tech Center for the Arts)",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Theaters & venues",
+    "Cultural centers & festivals"
+   ],
+   "tags": [
+    "performing arts",
+    "galleries"
+   ],
+   "address": "190 Alumni Mall",
+   "town": "Blacksburg",
+   "zip": "24061",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 231-5300",
+   "website": "https://artscenter.vt.edu/",
+   "hours_note": "Box office Tuesday-Friday 10-5, Saturday 10-4 (per center site)",
+   "description": "Virginia Tech arts center hosting exhibitions, performances, workshops and lectures, with galleries and a black box theater called The Cube.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsTheater",
+   "source": "Virginia Tech Center for the Arts website; Montgomery County Regional Tourism Office",
+   "source_url": "https://artscenter.vt.edu/visit.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2258,
+   "lon": -80.4262
+  },
+  {
+   "id": "REAL-CR013",
+   "slug": "the-lyric-theatre-blacksburg",
+   "name": "The Lyric Theatre (Blacksburg)",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Theaters & venues"
+   ],
+   "tags": [
+    "movies",
+    "concerts",
+    "historic"
+   ],
+   "address": "135 College Ave",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-0604",
+   "website": "",
+   "hours_note": "",
+   "description": "Historic downtown Blacksburg theater, opened in 1930, showing movies and hosting concerts and performances.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MovieTheater",
+   "source": "Montgomery County Regional Tourism Office; Visit NRV listing",
+   "source_url": "https://gotomontva.com/blogposts/iconic-montgomery-county-art-and-culture-hotspots/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-CR014",
+   "slug": "blacksburg-library",
+   "name": "Blacksburg Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "200 Miller St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-8246",
+   "website": "https://www.mfrl.org/",
+   "hours_note": "",
+   "description": "Branch of the Montgomery-Floyd Regional Library in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Montgomery-Floyd Regional Library website",
+   "source_url": "https://www.mfrl.org/hours.php?branch=b",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-CR015",
+   "slug": "christiansburg-library",
+   "name": "Christiansburg Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "125 Sheltman St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6965",
+   "website": "https://www.mfrl.org/",
+   "hours_note": "",
+   "description": "Branch of the Montgomery-Floyd Regional Library in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Montgomery-Floyd Regional Library website",
+   "source_url": "https://www.mfrl.org/hours.php?branch=c",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-CR016",
+   "slug": "meadowbrook-public-library",
+   "name": "Meadowbrook Public Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "267 Alleghany Spring Rd",
+   "town": "Shawsville",
+   "zip": "24162",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 268-1964",
+   "website": "https://www.mfrl.org/",
+   "hours_note": "",
+   "description": "Branch of the Montgomery-Floyd Regional Library in Shawsville.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Montgomery-Floyd Regional Library website",
+   "source_url": "https://mfrl.org/hours.php?branch=m",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1294,
+   "lon": -80.2497
+  },
+  {
+   "id": "UNVERIFIED-CR017",
+   "slug": "historic-cambria-depot-and-scale-cabinetmaker-museum",
+   "name": "Historic Cambria Depot and Scale Cabinetmaker Museum",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [],
+   "address": "630 Depot St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "",
+   "source_url": "https://www.montgomerymuseum.org/mont-co-places/local-museums",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed only on the Montgomery Museum's local-museums page (630 Depot St NE). No own site or hours found.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-CR018",
+   "slug": "st-luke-and-odd-fellows-hall",
+   "name": "St. Luke and Odd Fellows Hall",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [],
+   "address": "203 Gilbert St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "",
+   "source_url": "https://www.montgomerymuseum.org/mont-co-places/local-museums",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed on the Montgomery Museum's local-museums page and as a Blacksburg Museum & Cultural Foundation site (Alexander Black House page), but no visit details were opened.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-CR019",
+   "slug": "raymond-f-ratcliffe-memorial-transportation-museum",
+   "name": "Raymond F. Ratcliffe Memorial Transportation Museum",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "railroad",
+    "transportation history"
+   ],
+   "address": "51 Commerce St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-2307",
+   "website": "https://www.theratcliffemuseum.org/",
+   "hours_note": "Tue 11-5; Fri-Sat 11-5; Sun 1-5; closed Mon, Wed, Thu",
+   "description": "Museum of artifacts on the transportation history of Pulaski and the surrounding region.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Museum website; Pulaski County Tourism",
+   "source_url": "https://www.theratcliffemuseum.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-CR020",
+   "slug": "wilderness-road-regional-museum",
+   "name": "Wilderness Road Regional Museum",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "history",
+    "Wilderness Road",
+    "Newbern"
+   ],
+   "address": "5240 Wilderness Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4835",
+   "website": "https://www.wildernessroadregionalmuseum.com/",
+   "hours_note": "Wednesday-Saturday 10:30 a.m.-4:30 p.m. (museum site); Visit SWVA says Tuesday-Saturday",
+   "description": "Museum in Newbern interpreting the history of the Wilderness Road and the Hance-Alexander family, run by the New River Historical Society since 1980.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Museum website (contact page); Visit Southwest Virginia",
+   "source_url": "https://www.wildernessroadregionalmuseum.com/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Hours conflict: museum site says Wednesday-Saturday; Visit SWVA says Tuesday-Saturday. Museum site used.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-CR021",
+   "slug": "historic-pulaski-county-courthouse-museum",
+   "name": "Historic Pulaski County Courthouse & Museum",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "courthouse",
+    "history"
+   ],
+   "address": "52 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Pulaski County courthouse built in 1896 and rebuilt after a 1989 fire, with a museum.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Pulaski County Tourism, Culture & Events page",
+   "source_url": "https://www.visitpulaskiva.org/culture-events",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone on the tourism page is the same number as the Wilderness Road Regional Museum, so it is not listed here.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-CR022",
+   "slug": "pulaski-theatre",
+   "name": "Pulaski Theatre",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Theaters & venues"
+   ],
+   "tags": [
+    "theater",
+    "music"
+   ],
+   "address": "14 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-9555",
+   "website": "",
+   "hours_note": "",
+   "description": "Nonprofit downtown theater, about a hundred years old, hosting movies, plays and concerts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MovieTheater",
+   "source": "Pulaski County Tourism, Culture & Events page",
+   "source_url": "https://www.visitpulaskiva.org/culture-events",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-CR023",
+   "slug": "fine-arts-center-for-the-new-river-valley",
+   "name": "Fine Arts Center for the New River Valley",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Visual artists & galleries",
+    "Cultural centers & festivals"
+   ],
+   "tags": [
+    "arts center",
+    "gallery"
+   ],
+   "address": "21 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Nonprofit community arts organization on Main Street in Pulaski, in its 47th year per the town's visitor page.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ArtGallery",
+   "source": "Town of Pulaski visitor page",
+   "source_url": "https://pulaskitown.org/departments/visit.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone and hours not captured.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-CR024",
+   "slug": "pulaski-county-library-system-pulaski-library",
+   "name": "Pulaski County Library System - Pulaski Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "60 W Third St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-7770",
+   "website": "https://www.pclibs.org/",
+   "hours_note": "",
+   "description": "Main library of the Pulaski County Library System in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Pulaski County Library System website; Library of Virginia directory",
+   "source_url": "https://www.pclibs.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-CR025",
+   "slug": "pulaski-county-library-system-dublin-library",
+   "name": "Pulaski County Library System - Dublin Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "300 Giles Ave",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.pclibs.org/",
+   "hours_note": "",
+   "description": "Charles and Ona B. Free Memorial Library, the Dublin branch of the Pulaski County Library System.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Pulaski County Library System website; 211 Virginia resource listing",
+   "source_url": "https://www.pclibs.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone conflict between sources ((540) 643-0111 vs (540) 674-2856), so no phone listed.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-CR026",
+   "slug": "glencoe-mansion-museum-gallery",
+   "name": "Glencoe Mansion Museum & Gallery",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "history",
+    "art gallery",
+    "historic house"
+   ],
+   "address": "600 Unruh Dr",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-5031",
+   "website": "https://www.glencoemansion.org/",
+   "hours_note": "Tuesday-Saturday 10-4, Sunday 1-4 (city page); museum site lists Wednesday-Saturday 10-4, Sunday 1-4",
+   "description": "City-run 19th-century Victorian house museum on the New River with history exhibits on Radford and the region and an art gallery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "City of Radford official site; Glencoe Mansion website",
+   "source_url": "https://www.radfordva.gov/499/Glencoe-Museum",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Hours differ slightly between the city page and the museum site; confirm before visiting.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-CR027",
+   "slug": "radford-university-art-museum",
+   "name": "Radford University Art Museum",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "art museum",
+    "university"
+   ],
+   "address": "",
+   "town": "Radford",
+   "zip": "24142",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 831-5754",
+   "website": "https://www.radford.edu/visual-performing-arts/art-museum/index.html",
+   "hours_note": "",
+   "description": "University art museum with year-round exhibitions by students, faculty and regional artists, free and open to the public.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Radford University website",
+   "source_url": "https://www.radford.edu/visual-performing-arts/art-museum/index.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Campus street address not stated on the page; call to confirm hours.",
+   "lat": 37.1382,
+   "lon": -80.5508
+  },
+  {
+   "id": "REAL-CR028",
+   "slug": "radford-public-library",
+   "name": "Radford Public Library",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "30 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3621",
+   "website": "https://www.radfordva.gov/2397/Library",
+   "hours_note": "Mon-Thu 9-8, Fri 12-5, Sat 11-4, closed Sunday",
+   "description": "City public library in downtown Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "City of Radford official site; Library of Virginia directory",
+   "source_url": "https://www.radfordva.gov/918/Contact-Us",
+   "date_verified": "2026-12-14",
+   "status": "real",
    "lat": 37.1072,
    "lon": -80.5619
   }
