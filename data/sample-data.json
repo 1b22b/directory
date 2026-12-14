@@ -255,43 +255,6 @@
    "web_presence_note": "Sample data (invented)"
   },
   {
-   "id": "SAMPLE-0012",
-   "slug": "sample-bakery",
-   "name": "Sample Bakery",
-   "categories": [
-    "food"
-   ],
-   "subcategories": [
-    "Bakeries"
-   ],
-   "tags": [
-    "bread",
-    "pies",
-    "wedding cakes"
-   ],
-   "address": "184 Sample Street",
-   "town": "Floyd",
-   "zip": "24091",
-   "county": "Floyd",
-   "state": "VA",
-   "lat": 36.9158,
-   "lon": -80.3053,
-   "online_only": false,
-   "phone": "(540) 555-0112",
-   "website": "https://example.com/sample-bakery",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a bakery selling bread, pies, and custom cakes. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Bakery",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
    "id": "SAMPLE-0014",
    "slug": "sample-books-gifts",
    "name": "Sample Books & Gifts",
@@ -26233,6 +26196,1412 @@
    "lon": -80.5619,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-FLF001",
+   "slug": "blue-ridge-diner",
+   "name": "Blue Ridge Diner",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "diner",
+    "breakfast",
+    "lunch"
+   ],
+   "address": "113 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3463",
+   "website": "https://www.blueridgedinerfloyd.com/",
+   "hours_note": "",
+   "description": "Breakfast-and-lunch diner on East Main Street in downtown Floyd; breakfast served all day, dine-in and take-out.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Visit Floyd (Floyd County tourism); A Guide to Floyd Food (SustainFloyd)",
+   "source_url": "https://www.blueridgedinerfloyd.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF002",
+   "slug": "dogtown-roadhouse",
+   "name": "Dogtown Roadhouse",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "pizza",
+    "craft beer",
+    "live music"
+   ],
+   "address": "302 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-6836",
+   "website": "https://dogtownroadhouse.com/",
+   "hours_note": "",
+   "description": "Wood-fired pizza, appetizers and salads with rotating craft beer taps and live music in downtown Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Blue Ridge Parkway member page; Visit Floyd (Floyd County tourism)",
+   "source_url": "https://www.dogtownfloyd.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF003",
+   "slug": "el-charro-mexican-grill-floyd",
+   "name": "El Charro Mexican Grill (Floyd)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican"
+   ],
+   "address": "302 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-5303",
+   "website": "https://elcharromexicangrill2.toast.site/",
+   "hours_note": "",
+   "description": "Mexican restaurant on South Locust Street in Floyd serving lunch and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurant online-ordering site; Visit Floyd (Floyd County tourism); Facebook page",
+   "source_url": "https://elcharromexicangrill2.toast.site/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Located below Dogtown Roadhouse at the same street address; site is the restaurant's Toast ordering page.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF004",
+   "slug": "camino-viejo-mexican-grill-2",
+   "name": "Camino Viejo Mexican Grill #2",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "Mexican"
+   ],
+   "address": "113 Parkview Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2208",
+   "website": "https://www.caminoviejo2.com/",
+   "hours_note": "",
+   "description": "Mexican restaurant in northeast Floyd with indoor and outdoor seating and a bar area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; A Guide to Floyd Food (SustainFloyd)",
+   "source_url": "https://www.caminoviejo2.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF005",
+   "slug": "djs-drive-in",
+   "name": "DJ's Drive In",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "drive-in",
+    "curb service",
+    "burgers"
+   ],
+   "address": "701 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3663",
+   "website": "https://www.djsdrivein.com/",
+   "hours_note": "",
+   "description": "Curb-service drive-in on East Main Street serving classic American food made to order; in business for over 60 years.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Visit Floyd (Floyd County tourism)",
+   "source_url": "https://www.djsdrivein.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF006",
+   "slug": "caseys-pizza-house-floyd",
+   "name": "Casey's Pizza House (Floyd)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "subs"
+   ],
+   "address": "801 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-7499",
+   "website": "https://www.caseyspizzahouse.com/",
+   "hours_note": "",
+   "description": "Pizza, subs, wings and pasta, with take-out and delivery, on East Main Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Casey's Pizza House location page; A Guide to Floyd Food (SustainFloyd)",
+   "source_url": "https://www.caseyspizzahouse.com/locationinfo",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Regional pizza chain; page is the company's location page"
+  },
+  {
+   "id": "REAL-FLF007",
+   "slug": "dinos-restaurant",
+   "name": "Dino's Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Greek",
+    "American",
+    "catering"
+   ],
+   "address": "4943 Floyd Hwy S",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-2419",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned Greek and American restaurant on Floyd Highway South in Willis; Asian dishes on Wednesdays; catering offered.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "A Guide to Floyd Food (SustainFloyd); SinglePlatform menu page; Restaurantji",
+   "source_url": "https://floydfoodguide.org/dinos-restaurant/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; confirmed by three directory sources.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-FLF008",
+   "slug": "outerspace",
+   "name": "OuterSpace",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "barbecue",
+    "smoothies",
+    "outdoor seating",
+    "live music"
+   ],
+   "address": "364 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2857",
+   "website": "https://outerspacefloyd.com/",
+   "hours_note": "Seasonal: closed for the winter, reopening April 2027",
+   "description": "Outdoor eatery with barbecue, bowls, smoothies and live music in a converted barn on South Locust Street. Home of the Bootleg BBQ kitchen.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; A Guide to Floyd Food (SustainFloyd)",
+   "source_url": "https://outerspacefloyd.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Own site returned 403 to the fetch tool; details come from search-result excerpts of the site.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Own site returned 403 to the fetch tool on 2026-12-14; not confirmed loading"
+  },
+  {
+   "id": "REAL-FLF009",
+   "slug": "pantoufles-bistro",
+   "name": "Pantoufle's Bistro",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "bistro",
+    "brunch",
+    "reservations"
+   ],
+   "address": "109 E Main St, Suite B",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 695-0224",
+   "website": "https://www.cocoamiachocolates.com/pantoufles-bistro",
+   "hours_note": "Thu-Fri 11-2 lunch, 4-8 dinner; Sat brunch 9-2, dinner 4-8; Sun brunch 10-2",
+   "description": "Bistro serving lunch, dinner and weekend brunch in downtown Floyd, with an outdoor courtyard and local music; opened 2024 as an expansion of Cocoa Mia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website (Cocoa Mia of Floyd)",
+   "source_url": "https://www.cocoamiachocolates.com/pantoufles-bistro",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF010",
+   "slug": "wildwood-farms-general-store",
+   "name": "Wildwood Farms General Store",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "general store",
+    "kitchen",
+    "live music"
+   ],
+   "address": "2380 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-5155",
+   "website": "https://www.wildwoodfarmsdaylilies.com/",
+   "hours_note": "",
+   "description": "Daylily farm with a general store and kitchen on Floyd Highway South; live music on Saturday nights and monthly cruise-ins.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Visit Floyd (Floyd County tourism)",
+   "source_url": "https://www.wildwoodfarmsdaylilies.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF011",
+   "slug": "floyd-country-store",
+   "name": "The Floyd Country Store (Cafe & Soda Fountain)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "cafe",
+    "soda fountain",
+    "live music",
+    "old-time music"
+   ],
+   "address": "206 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4563",
+   "website": "https://www.floydcountrystore.com/",
+   "hours_note": "Friday Night Jamboree 6:30 p.m. weekly",
+   "description": "Downtown Floyd landmark with a cafe, an old-fashioned soda fountain and weekly Friday Night Jamboree old-time music and dance.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Visit Floyd (Floyd County tourism)",
+   "source_url": "https://www.floydcountrystore.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF012",
+   "slug": "red-rooster-coffee-roaster-cafe",
+   "name": "Red Rooster Coffee Roaster & Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee roaster",
+    "cafe"
+   ],
+   "address": "823 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-7338",
+   "website": "https://www.redroostercoffee.com/",
+   "hours_note": "Mon-Fri 7-5, Sat 8-3, Sun closed",
+   "description": "Coffee roaster and cafe on East Main Street, roasting in small batches since 2010; breakfast sandwiches and baked goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Business website; Blue Ridge Parkway member page",
+   "source_url": "https://www.redroostercoffee.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF013",
+   "slug": "cocoa-mia",
+   "name": "Cocoa Mia",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Bakeries"
+   ],
+   "tags": [
+    "chocolate",
+    "hot chocolate",
+    "baked goods"
+   ],
+   "address": "109 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 695-0224",
+   "website": "https://www.cocoamiachocolates.com/",
+   "hours_note": "Mon, Wed, Thu 11-4 (hours vary; check site)",
+   "description": "Family-owned chocolate shop with hand-crafted confections, baked goods, coffee and hot chocolate on East Main Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Business website; Blue Ridge Parkway member page",
+   "source_url": "https://www.cocoamiachocolates.com/find-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF014",
+   "slug": "the-bread-basket",
+   "name": "The Bread Basket",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries",
+    "Restaurants"
+   ],
+   "tags": [
+    "bakery",
+    "deli",
+    "bulk foods"
+   ],
+   "address": "2167 Webbs Mill Rd N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-5382",
+   "website": "https://www.breadbasketva.com/",
+   "hours_note": "Mon 9-5; Tue, Thu, Fri 9-6; Wed, Sat per site",
+   "description": "Bakery, deli and bulk food store on Webbs Mill Road (Route 8) baking bread, pies, cakes and sandwiches since 1998.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Business website; BBB profile",
+   "source_url": "https://www.breadbasketva.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF015",
+   "slug": "grateful-bread",
+   "name": "Grateful Bread",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "bakery",
+    "sourdough"
+   ],
+   "address": "109 Old Hensley Rd",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 558-9395",
+   "website": "",
+   "hours_note": "Fri 10-6, Sat 10-4 (Yelp); confirm before visiting",
+   "description": "Artisan bakery in Floyd selling sourdough and other breads, cinnamon rolls, bagels and pretzels; open Friday and Saturday.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "A Guide to Floyd Food (SustainFloyd); Yelp; Eat The Way (2026)",
+   "source_url": "https://floydfoodguide.org/grateful-bread/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No own website found. Hours differ between sources (Yelp vs. other directory pages).",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-FLF016",
+   "slug": "buffalo-mountain-brewery-mcdaniels-tavern",
+   "name": "Buffalo Mountain Brewery & McDaniel's Tavern",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries",
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "brewery",
+    "craft beer",
+    "live music"
+   ],
+   "address": "332 Webbs Mill Rd N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2491",
+   "website": "http://www.buffalomountainbrewery.com/",
+   "hours_note": "",
+   "description": "Craft brewery and tavern on Webbs Mill Road with house beers, dinner specials, food trucks and live music.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Brewery",
+   "source": "Business website; Visit Floyd (Floyd County tourism)",
+   "source_url": "http://www.buffalomountainbrewery.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF017",
+   "slug": "chateau-morrisette-winery-restaurant",
+   "name": "Chateau Morrisette Winery & Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries",
+    "Restaurants"
+   ],
+   "tags": [
+    "winery",
+    "tasting room",
+    "restaurant",
+    "Blue Ridge Parkway"
+   ],
+   "address": "291 Winery Rd SW (winery); restaurant at 287 Winery Rd SW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 593-2865",
+   "website": "https://www.thedogs.com/",
+   "hours_note": "",
+   "description": "Winery near the Blue Ridge Parkway with tastings and tours, plus a full-service restaurant next door; free Sunday live music in season.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Winery",
+   "source": "Business website; Visit Floyd (Floyd County tourism); Visit Southwest Virginia",
+   "source_url": "https://www.thedogs.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Winery at 291 Winery Rd SW and restaurant at 287 Winery Rd SW, ZIP 24091.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLF018",
+   "slug": "villa-appalaccia-winery",
+   "name": "Villa Appalaccia Winery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries"
+   ],
+   "tags": [
+    "winery",
+    "tasting room"
+   ],
+   "address": "752 Rock Castle Gorge Rd",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 593-3100",
+   "website": "https://www.villaappalaccia.com/",
+   "hours_note": "",
+   "description": "Small winery off the Blue Ridge Parkway between mileposts 170 and 171 making Italian-style wines.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Winery",
+   "source": "Business website; Virginia Wine",
+   "source_url": "https://www.villaappalaccia.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-FLF019",
+   "slug": "american-pie-restaurant",
+   "name": "American Pie Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "1041 Floyd Hwy N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: A Guide to Floyd Food lists it at 1041 Floyd Hwy N (540-745-2501), but Restaurantji (updated Oct 2026) marks it closed. Not listed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLF020",
+   "slug": "parkway-grille",
+   "name": "Parkway Grille",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "227 N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: widely listed at 227 N Locust St (540-745-4770), but several 2026 directory pages mark it permanently closed. Not listed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLF021",
+   "slug": "geraldis-of-floyd",
+   "name": "Geraldi's of Floyd",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "110B N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: owner posted on Facebook (Sep 2025) that the restaurant closed, and the Floyd Times (Aug 2026) reports it has not reopened. Not listed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLF022",
+   "slug": "hunt-brothers-pizza-floyd",
+   "name": "Hunt Brothers Pizza (Floyd)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2380 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears to be a counter inside Wildwood Farms General Store; Restaurantji marks the listing closed. A second Hunt Brothers counter at Smith's Grocery & Hardware (8470 Floyd Hwy N, Copper Hill) was not confirmed. Not listed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLF023",
+   "slug": "the-soup-shop-floyd",
+   "name": "The Soup Shop (Floyd)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed on Visit Floyd (floydsoup.com; owner phone only); no street address or current hours found and the site did not load. Not listed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Own site did not load from the box; not confirmed"
+  },
+  {
+   "id": "REAL-FLA001",
+   "slug": "floyd-chrysler-dodge-jeep-ram",
+   "name": "Floyd Chrysler Dodge Jeep Ram",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers",
+    "Repair & service"
+   ],
+   "tags": [
+    "new cars",
+    "used cars",
+    "service",
+    "parts"
+   ],
+   "address": "178 Parkway Ln S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 934-3529",
+   "website": "https://www.floydcdjr.com/",
+   "hours_note": "Mon-Fri 9-7, Sat 9-5, Sun closed",
+   "description": "Family-owned Chrysler, Dodge, Jeep and Ram dealership on Parkway Lane South with sales, service and parts; part of the Aschenbach Auto Group.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Business website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.floydcdjr.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Dealer group location page (Aschenbach Auto Group)"
+  },
+  {
+   "id": "REAL-FLA002",
+   "slug": "autoville-inc",
+   "name": "Autoville Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers",
+    "Repair & service"
+   ],
+   "tags": [
+    "used cars",
+    "service"
+   ],
+   "address": "610 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4736",
+   "website": "https://www.autovilleinc.com/",
+   "hours_note": "",
+   "description": "Used car dealer on East Main Street with an on-site service department.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Business website",
+   "source_url": "https://www.autovilleinc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Own site returned 403 to the fetch tool; details are from search-result excerpts of the site.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Own site returned 403 to the fetch tool on 2026-12-14; not confirmed loading"
+  },
+  {
+   "id": "REAL-FLA003",
+   "slug": "napa-auto-parts-floyd",
+   "name": "NAPA Auto Parts - Floyd Auto Parts LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "NAPA"
+   ],
+   "address": "238 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3865",
+   "website": "",
+   "hours_note": "Mon-Fri 7:30-5:30, Sat 8-2, Sun closed",
+   "description": "NAPA auto parts store on Floyd Highway South.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "NAPA store locator page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.napaonline.com/en/VA/Floyd/store/28553",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate NAPA store page"
+  },
+  {
+   "id": "REAL-FLA004",
+   "slug": "floyd-tire",
+   "name": "Floyd Tire",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires"
+   ],
+   "address": "463 W Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4424",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Tire shop on West Main Street offering tire sales and repair.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe directory",
+   "source_url": "https://www.loc8nearme.com/virginia/floyd/floyd-tire/4304165/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; two directory sources agree on address, phone and hours.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-FLA005",
+   "slug": "nichols-brothers-exhaust-llc",
+   "name": "Nichols Brothers Exhaust LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "exhaust",
+    "mufflers"
+   ],
+   "address": "145 Parkview Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4611",
+   "website": "http://nichols-llc.keeq.io/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Exhaust and muffler shop on Parkview Road NE.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); business website",
+   "source_url": "http://nichols-llc.keeq.io/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Website is a keeq.io-hosted page; not fetched, listed from search data.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Site hosted on a keeq.io subdomain; not fetched"
+  },
+  {
+   "id": "REAL-FLA006",
+   "slug": "bells-towing",
+   "name": "Bell's Towing",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "rollback",
+    "wrecker"
+   ],
+   "address": "5054 Floyd Hwy S",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3364",
+   "website": "https://www.bells-towing.com/",
+   "hours_note": "24 hours",
+   "description": "24-hour towing with rollback and wrecker service on Floyd Highway South in Willis.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://www.bells-towing.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site did not load from the box; details from a search-result excerpt of the site.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "unknown",
+   "web_presence_note": "Site did not load from the box on 2026-12-14; details from a search excerpt"
+  },
+  {
+   "id": "REAL-FLA007",
+   "slug": "marshalls-automotive-service",
+   "name": "Marshall's Automotive Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [
+    "repair",
+    "tires"
+   ],
+   "address": "",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-5050",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto repair and tire service in the Willis area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Yelp; BBB profile; Manta",
+   "source_url": "https://www.yelp.com/biz/marshalls-automotive-service-willis-2",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Directories give conflicting street addresses (4278 Indian Valley Rd; 128 Marshall Ln NW; 4444 Indian Valley Rd), so only town and ZIP are shown. Phone is consistent across all three.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-FLA008",
+   "slug": "d-d-auto-repair-llc",
+   "name": "D&D Auto Repair, LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "2634 Bethlehem Church Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears on Google Maps listing data and Facebook (540-745-4451) but no second independent source was confirmed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-FLA009",
+   "slug": "main-street-mechanics-inc",
+   "name": "Main Street Mechanics Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "610 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only one directory source; shares the address of Autoville Inc.'s service department, so it may be the same shop.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLA010",
+   "slug": "alum-ridge-auto-repair-inc",
+   "name": "Alum Ridge Auto Repair Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "4616 Alum Ridge Rd NW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: BBB profile (540-763-3415) lists a Riner mailing area while another source places it near Floyd; ZIP and county not settled.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLA011",
+   "slug": "whitlocks-garage",
+   "name": "Whitlocks Garage",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "1013 Huckleberry Ridge Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on a hub.biz directory page (540-745-3585).",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLA012",
+   "slug": "agnews-used-cars-body-shop",
+   "name": "Agnew's Used Cars & Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directories give two different addresses on Barberry Rd SE (375 vs 461) for 540-745-4779.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLA013",
+   "slug": "spencers-body-shop",
+   "name": "Spencer's Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "1276 Franklin Pike SE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only one directory page found (540-745-5880).",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLA014",
+   "slug": "bernies-collision-repair",
+   "name": "Bernie's Collision Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "784 Laurel Branch Rd NW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only one directory page found (540-745-3874).",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-FLM001",
+   "slug": "floyd-farmers-market",
+   "name": "Floyd Farmers Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "saturday",
+    "year-round"
+   ],
+   "address": "203 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-7333",
+   "website": "https://floydfarmersmarket.org/",
+   "hours_note": "Saturdays 9 a.m.-1 p.m. April-November; 10 a.m.-1 p.m. December-March",
+   "description": "Producer-only farmers market under the Community Market Pavilion in downtown Floyd; Saturdays year-round with vegetables, meats, eggs, baked goods and crafts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Business website; Visit Floyd (Floyd County tourism); Exa Places",
+   "source_url": "https://floydfarmersmarket.org/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone as listed on Visit Floyd (SustainFloyd); the market's own contact page shows a different phone number.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLS001",
+   "slug": "the-station-floyd-artisan-center",
+   "name": "The Station (Floyd artisan center)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "artisan shops",
+    "galleries"
+   ],
+   "address": "203 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://thefloydstation.com/",
+   "hours_note": "",
+   "description": "Artisan center in downtown Floyd with a collection of shops, galleries and services, the community market pavilion and residential space.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Business website",
+   "source_url": "https://thefloydstation.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Floyd has no enclosed mall or conventional strip center; this multi-tenant retail building is the closest match.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
   }
  ]
 }
