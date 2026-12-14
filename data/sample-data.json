@@ -58,6 +58,7 @@
     "HVAC",
     "Carpentry & remodeling",
     "Landscaping",
+    "Tree service",
     "Pest control"
    ]
   },
@@ -17456,13 +17457,16 @@
     "home"
    ],
    "subcategories": [
-    "Landscaping"
+    "Landscaping",
+    "Tree service"
    ],
    "tags": [
     "landscaping",
     "concrete",
     "hardscaping",
-    "sod"
+    "sod",
+    "tree service",
+    "tree removal"
    ],
    "address": "4615 Lee Hwy",
    "town": "Dublin",
@@ -17740,6 +17744,284 @@
    "note": "Unverified: Town of Narrows licensed-business list only ((540) 235-0330, PO Box 11); no other source.",
    "lat": 37.3059,
    "lon": -80.866
+  },
+  {
+   "id": "REAL-TR001",
+   "slug": "valley-tree-inc",
+   "name": "Valley Tree, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [
+    "tree removal",
+    "stump grinding",
+    "arborist"
+   ],
+   "address": "750 Den Hill Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-0788",
+   "website": "https://valleytree.com/",
+   "hours_note": "Monday-Thursday 8 a.m.-4 p.m., Friday 8 a.m.-2 p.m.; emergency (540) 553-1499",
+   "description": "Full-service tree and stump removal, pruning and arborist care, with offices in Christiansburg and Roanoke and 24-hour emergency service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://valleytree.com/about/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Christiansburg office listed. Hours as shown on the Christiansburg office page. Second location in the Roanoke Valley.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-TR002",
+   "slug": "wellspring-tree-care",
+   "name": "Wellspring Tree Care",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [
+    "tree removal",
+    "trimming",
+    "stump grinding",
+    "arborist"
+   ],
+   "address": "1175 Cambria St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-5099",
+   "website": "https://wellspringtreecare.com/",
+   "hours_note": "",
+   "description": "Tree removal, trimming, stump grinding and emergency tree care, led by an ISA Certified Arborist, serving the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://wellspringtreecare.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site gives 1175 Cambria St NE, Christiansburg, and elsewhere describes the company as based in Riner; the street address may be a mailing address. Also has a Pulaski service page; listed for Montgomery only.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-TR003",
+   "slug": "blue-ridge-tree-specialists",
+   "name": "Blue Ridge Tree Specialists",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [
+    "tree removal",
+    "emergency service"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-1458",
+   "website": "https://blueridgetreespecialists.com/",
+   "hours_note": "Monday-Saturday 7 a.m.-6 p.m.; 24/7 emergency service",
+   "description": "Tree removal and tree care in Blacksburg, Christiansburg and Radford, with 24/7 emergency service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://blueridgetreespecialists.com/services/tree-removal",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: the site gives 'Blacksburg, VA 24060' and no street address.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-TR004",
+   "slug": "nrv-tree-pro-llc",
+   "name": "NRV Tree Pro, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [
+    "tree removal",
+    "trimming",
+    "land clearing"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://nrvtreepro.com/",
+   "hours_note": "",
+   "description": "Family-owned tree removal, trimming and land clearing in Narrows, Pearisburg and nearby areas.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://nrvtreepro.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only (home or service-area based; site says its base is in Narrows). No phone could be read from the fetched page.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-TR005",
+   "slug": "emergency-tree-va",
+   "name": "Emergency Tree VA",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [
+    "tree removal",
+    "storm cleanup"
+   ],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 392-1514",
+   "website": "https://emergencytreeva.com/",
+   "hours_note": "",
+   "description": "Tree removal, pruning and storm cleanup in Pearisburg and across the region.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website; BBB profile; business directories",
+   "source_url": "https://emergencytreeva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: directories show 317 Chestnut St, Pearisburg, which may be a home; BBB shows town and ZIP only.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-TR006",
+   "slug": "chainsaw-monkey-tree-service",
+   "name": "Chainsaw Monkey Tree Service",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [
+    "tree removal",
+    "stump grinding"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 733-4739",
+   "website": "https://www.chainsawmonkeytreeservice.com/",
+   "hours_note": "Monday-Saturday 8 a.m.-5 p.m.",
+   "description": "Tree removal and stump grinding in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://www.chainsawmonkeytreeservice.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: site lists 'Pulaski, VA' with no street address. Phone has a 276 area code.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-TR007",
+   "slug": "w-a-z-tree-services",
+   "name": "W.A.Z. Tree Services",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.wazuptrees.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own site (phone (540) 200-5203) covers Radford, Christiansburg, Blacksburg, Fairlawn, Pulaski and Dublin with pages for Radford, but no base location or address is shown.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-TR008",
+   "slug": "greenway-tree-care-llc",
+   "name": "Greenway Tree Care LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.greenwaytreecare.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own site, phone (540) 420-4590, covers the New River Valley, Floyd County and Roanoke Valley; no base location found (Blacksburg is a placeholder).",
+   "lat": 37.2605,
+   "lon": -80.4167
   }
  ]
 }
