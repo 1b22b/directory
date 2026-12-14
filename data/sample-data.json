@@ -28774,6 +28774,405 @@
    "lon": -80.3213,
    "web_presence": "directory_only",
    "web_presence_note": "Known from the county chamber and tourism listings; the guild's own site did not load from the box"
+  },
+  {
+   "id": "REAL-FLG001",
+   "slug": "skyline-national-bank-floyd",
+   "name": "Skyline National Bank (Floyd)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "212 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4191",
+   "website": "",
+   "hours_note": "Lobby Mon-Thu 9-5 (see site for Friday)",
+   "description": "Skyline National Bank branch at 212 E Main St, Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.skylinenationalbank.bank/locations-and-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Former Bank of Floyd branch in FDIC records. An older Chamber guide lists 101 Jacksonville Circle; the bank's own page and FDIC show 212 E Main St.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-FLG002",
+   "slug": "skyline-national-bank-willis",
+   "name": "Skyline National Bank (Willis)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "5598-B Floyd Hwy S",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4191",
+   "website": "",
+   "hours_note": "",
+   "description": "Skyline National Bank branch at 5598-B Floyd Hwy S, Willis.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.skylinenationalbank.bank/locations-and-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. FDIC lists this as a limited-service drive-thru facility.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-FLG003",
+   "slug": "carter-bank-trust-floyd",
+   "name": "Carter Bank & Trust (Floyd)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "213 N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 208-1609",
+   "website": "",
+   "hours_note": "",
+   "description": "Carter Bank & Trust branch at 213 N Locust St, Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.carterbank.com/locations/floyd-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Carter's page lists (540) 208-1609; FDIC-based directories and the Chamber list (540) 745-2011. Some older directories still show the building as Blue Ridge Bank.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-FLG004",
+   "slug": "atlantic-union-bank-floyd",
+   "name": "Atlantic Union Bank (Floyd)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "680 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-8870",
+   "website": "",
+   "hours_note": "",
+   "description": "Atlantic Union Bank branch at 680 E Main St, Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.atlanticunionbank.com/va/floyd/680-e-main-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Listed by the Chamber as Union Bank and Trust.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-FLQ001",
+   "slug": "thompson-griffin-pc",
+   "name": "Thompson & Griffin, PC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax",
+    "Tax preparation"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "bookkeeping"
+   ],
+   "address": "671 Floyd Hwy N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2512",
+   "website": "",
+   "hours_note": "",
+   "description": "CPA practice on Floyd Highway North (William Griffin, partner) offering tax preparation, planning, bookkeeping and accounting; in business since 1999.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "BBB profile; AllPages business directory; TaxBuzz CPA directory",
+   "source_url": "https://www.bbb.org/us/va/floyd/profile/accountant/thompson-griffin-pc-0613-90017132",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; confirmed by three directory sources.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-FLQ002",
+   "slug": "lynn-carden-cpa",
+   "name": "Lynn Carden, CPA",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in the IRS PTIN preparer extract (Preparer Index) with no address or phone.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-FLX001",
+   "slug": "vickies-tax-service-llc",
+   "name": "Vickie's Tax Service LLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "enrolled agent"
+   ],
+   "address": "116 W Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2066",
+   "website": "https://vickiestaxservicellc.com/",
+   "hours_note": "",
+   "description": "Tax preparation and related services by Enrolled Agent Vickie Spangler on West Main Street, Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website; LinkedIn profile",
+   "source_url": "https://vickiestaxservicellc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLX002",
+   "slug": "tees-tax-resolution-bookkeeping-svc",
+   "name": "Tee's Tax Resolution & Bookkeeping Svc.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation",
+    "Accounting & tax"
+   ],
+   "tags": [
+    "tax preparation",
+    "tax resolution",
+    "bookkeeping",
+    "enrolled agent"
+   ],
+   "address": "3414 Webbs Mill Rd N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 505-4200",
+   "website": "https://teestaxes.com/",
+   "hours_note": "",
+   "description": "Enrolled Agent Terena Meador's practice for personal and business tax preparation, payroll taxes, bookkeeping and IRS or state tax resolution.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website; Yellow Pages listing",
+   "source_url": "https://teestaxes.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLY001",
+   "slug": "the-schroeder-law-firm-p-c",
+   "name": "The Schroeder Law Firm, P.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "real estate",
+    "business law",
+    "estate planning"
+   ],
+   "address": "304 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4435",
+   "website": "https://schroeder-law.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Floyd law firm for real estate and loan closings, business law, and estate and trust matters, in the historic Burwell House.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://schroeder-law.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "A directory also lists Profitt & Schroeder, Attorneys at the same address.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLY002",
+   "slug": "shortt-murrell-p-c",
+   "name": "Shortt & Murrell, P.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "general practice"
+   ],
+   "address": "108 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3131",
+   "website": "https://floyd-law.com/",
+   "hours_note": "",
+   "description": "General-practice law firm in the Old Floyd Press Building in downtown Floyd, successor to James W. Shortt & Associates (formed 2021 as Shortt & Murrell).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://floyd-law.com/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-FLY003",
+   "slug": "robert-c-boswell-attorney",
+   "name": "Robert C. Boswell, Attorney",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [],
+   "address": "109 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: single law-firm directory listing; the address is shared with other downtown businesses.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
