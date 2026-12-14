@@ -1,5 +1,5 @@
 {
- "_note": "SAMPLE DATA. Every listing is invented for design testing. Replace this file with real entries later.",
+ "_note": "Mixed data. Listings with status 'sample' are invented for design testing; listings with status 'real' come from the source named in 'source' / 'source_url', checked on 'date_verified'. Real auto listings for Giles and Montgomery counties were added Dec 14, 2026.",
  "categories": [
   {
    "id": "food",
@@ -205,7 +205,8 @@
    "schema_type": "Plumber",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0002",
@@ -239,7 +240,8 @@
    "schema_type": "RoofingContractor",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0003",
@@ -273,7 +275,8 @@
    "schema_type": "Electrician",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0004",
@@ -307,41 +310,8 @@
    "schema_type": "HVACBusiness",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
-  },
-  {
-   "id": "SAMPLE-0005",
-   "slug": "sample-auto-repair",
-   "name": "Sample Auto Repair",
-   "categories": [
-    "auto"
-   ],
-   "subcategories": [
-    "Repair & service"
-   ],
-   "tags": [
-    "oil change",
-    "brakes",
-    "inspection"
-   ],
-   "address": "135 Sample Street",
-   "town": "Narrows",
-   "zip": "24124",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.3219,
-   "lon": -80.882,
-   "online_only": false,
-   "phone": "(540) 555-0105",
-   "website": "https://example.com/sample-auto-repair",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a general auto repair garage with state inspections. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "AutoRepair",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0006",
@@ -375,40 +345,8 @@
    "schema_type": "TireShop",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
-  },
-  {
-   "id": "SAMPLE-0007",
-   "slug": "sample-motors-used-cars",
-   "name": "Sample Motors Used Cars",
-   "categories": [
-    "auto"
-   ],
-   "subcategories": [
-    "Dealers"
-   ],
-   "tags": [
-    "used cars",
-    "trade-ins"
-   ],
-   "address": "149 Sample Street",
-   "town": "Christiansburg",
-   "zip": "24073",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.1387,
-   "lon": -80.4111,
-   "online_only": false,
-   "phone": "(540) 555-0107",
-   "website": "https://example.com/sample-motors-used-cars",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a small used-car lot. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "AutoDealer",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0008",
@@ -441,7 +379,8 @@
    "schema_type": "AutoWash",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0009",
@@ -475,7 +414,8 @@
    "schema_type": "CafeOrCoffeeShop",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0010",
@@ -509,7 +449,8 @@
    "schema_type": "Restaurant",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0011",
@@ -545,7 +486,8 @@
    "schema_type": "Brewery",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0012",
@@ -579,7 +521,8 @@
    "schema_type": "Bakery",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0013",
@@ -613,7 +556,8 @@
    "schema_type": "FoodEstablishment",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0014",
@@ -648,7 +592,8 @@
    "schema_type": "BookStore",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0015",
@@ -682,7 +627,8 @@
    "schema_type": "Store",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0016",
@@ -719,7 +665,8 @@
    "schema_type": "SportingGoodsStore",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0017",
@@ -753,7 +700,8 @@
    "schema_type": "InsuranceAgency",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0018",
@@ -787,7 +735,8 @@
    "schema_type": "AccountingService",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0019",
@@ -821,7 +770,8 @@
    "schema_type": "ProfessionalService",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0020",
@@ -855,7 +805,8 @@
    "schema_type": "Dentist",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0021",
@@ -889,7 +840,8 @@
    "schema_type": "HealthClub",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0022",
@@ -923,7 +875,8 @@
    "schema_type": "Pharmacy",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0023",
@@ -957,7 +910,8 @@
    "schema_type": "LocalBusiness",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0024",
@@ -991,7 +945,8 @@
    "schema_type": "LocalBusiness",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0025",
@@ -1027,7 +982,8 @@
    "schema_type": "LocalBusiness",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0026",
@@ -1066,7 +1022,8 @@
    "schema_type": "ArtGallery",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0027",
@@ -1101,7 +1058,8 @@
    "schema_type": "MusicGroup",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0028",
@@ -1137,7 +1095,8 @@
    "schema_type": "Organization",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0029",
@@ -1171,7 +1130,8 @@
    "schema_type": "PerformingArtsTheater",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0030",
@@ -1207,7 +1167,8 @@
    "schema_type": "Library",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0031",
@@ -1242,7 +1203,8 @@
    "schema_type": "Park",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0032",
@@ -1278,7 +1240,8 @@
    "schema_type": "Park",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0033",
@@ -1312,7 +1275,8 @@
    "schema_type": "LodgingBusiness",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0034",
@@ -1346,7 +1310,8 @@
    "schema_type": "BedAndBreakfast",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0035",
@@ -1380,7 +1345,8 @@
    "schema_type": "GovernmentOffice",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0036",
@@ -1414,7 +1380,8 @@
    "schema_type": "Courthouse",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0037",
@@ -1448,7 +1415,8 @@
    "schema_type": "PostOffice",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0038",
@@ -1483,7 +1451,8 @@
    "schema_type": "Organization",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0039",
@@ -1517,7 +1486,8 @@
    "schema_type": "LocalBusiness",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0040",
@@ -1551,7 +1521,8 @@
    "schema_type": "School",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0041",
@@ -1585,7 +1556,8 @@
    "schema_type": "Restaurant",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0042",
@@ -1619,7 +1591,8 @@
    "schema_type": "AutoRepair",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0043",
@@ -1653,7 +1626,8 @@
    "schema_type": "MedicalClinic",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0044",
@@ -1687,7 +1661,8 @@
    "schema_type": "PerformingArtsTheater",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0045",
@@ -1722,7 +1697,8 @@
    "schema_type": "LocalBusiness",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0046",
@@ -1756,7 +1732,8 @@
    "schema_type": "HardwareStore",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0047",
@@ -1790,7 +1767,8 @@
    "schema_type": "BedAndBreakfast",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
   },
   {
    "id": "SAMPLE-0048",
@@ -1826,7 +1804,946 @@
    "schema_type": "Library",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
-   "status": "sample"
+   "status": "sample",
+   "source_url": ""
+  },
+  {
+   "id": "REAL-0001",
+   "slug": "expert-auto-repair-calibration",
+   "name": "Expert Auto Repair & Calibration",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [
+    "state inspection",
+    "diagnostics",
+    "tire sales",
+    "alignment",
+    "ADAS calibration",
+    "diesel"
+   ],
+   "address": "796 N. Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "online_only": false,
+   "phone": "(540) 921-1531",
+   "website": "https://expertautorepairandcalibration.com/",
+   "hours_note": "Monday-Friday 8 AM to 5 PM",
+   "description": "Auto repair shop on North Main Street in Pearisburg. Services include state inspection, diagnostics, tire sales and alignment, routine maintenance, and ADAS calibration, for gas and diesel vehicles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://expertautorepairandcalibration.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0002",
+   "slug": "lees-body-shop",
+   "name": "Lee's Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body",
+    "24-hour towing",
+    "auto glass",
+    "paintless dent repair"
+   ],
+   "address": "796 N. Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "online_only": false,
+   "phone": "(540) 921-3559",
+   "website": "https://leesbodyshopinc.com/",
+   "hours_note": "Monday-Friday 9 AM to 5 PM, closed for lunch 12-1; towing available 24/7",
+   "description": "Auto body and collision repair shop on North Main Street in Pearisburg, with 24-hour towing, automotive glass replacement, and paintless dent repair.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Business website; Giles County Chamber of Commerce member list",
+   "source_url": "https://leesbodyshopinc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0003",
+   "slug": "johns-auto-service-inc",
+   "name": "John's Auto Service, Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "1327 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "online_only": false,
+   "phone": "(540) 921-2187",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto service business on Wenonah Avenue in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "U.S. DOT FMCSA carrier registration (USDOT 669660); D&B business directory",
+   "source_url": "https://ai.fmcsa.dot.gov/SMS/Carrier/669660/CarrierRegistration.aspx",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0004",
+   "slug": "napa-auto-parts-pearisburg-wilson-brothers",
+   "name": "NAPA Auto Parts - Pearisburg (Wilson Brothers)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "batteries",
+    "filters"
+   ],
+   "address": "610 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "online_only": false,
+   "phone": "(540) 921-2604",
+   "website": "https://www.napaonline.com/en/va/pearisburg/store/22210",
+   "hours_note": "Monday-Friday 7:30 AM-5:30 PM, Saturday 8 AM-12 PM, Sunday closed",
+   "description": "NAPA auto parts store on Wenonah Avenue in Pearisburg, listed by the Giles County Chamber of Commerce as Wilson Brothers NAPA.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "NAPA store page; Giles County Chamber of Commerce member list",
+   "source_url": "https://www.napaonline.com/en/va/pearisburg/store/22210",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0005",
+   "slug": "precision-car-wash",
+   "name": "Precision Car Wash",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "touch-free wash",
+    "automated wash bays"
+   ],
+   "address": "201 Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "online_only": false,
+   "phone": "(540) 922-8017",
+   "website": "https://www.pearisburgcarwash.com/",
+   "hours_note": "",
+   "description": "Car wash on Kinter Way in Pearisburg with a touch-free automated wash bay.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Business website; Giles County Chamber of Commerce member list",
+   "source_url": "https://www.pearisburgcarwash.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0006",
+   "slug": "auto-specialty-care",
+   "name": "Auto Specialty Care",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing"
+   ],
+   "tags": [
+    "auto detailing",
+    "auto glass",
+    "24-hour towing",
+    "paintless dent repair",
+    "headlight restoration",
+    "propane refill"
+   ],
+   "address": "2701 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "online_only": false,
+   "phone": "(540) 726-2002",
+   "website": "https://autospecialtycare.com/",
+   "hours_note": "Monday-Friday 8 AM to 5 PM; towing available 24/7",
+   "description": "Auto care business on Virginia Avenue in Narrows offering car detailing, auto glass replacement, paintless dent repair, headlight restoration, 24-hour towing, and propane refills.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website; Town of Narrows business list",
+   "source_url": "https://autospecialtycare.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0007",
+   "slug": "narrows-quicklube-carwash",
+   "name": "Narrows Quicklube & Carwash",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Car washes"
+   ],
+   "tags": [
+    "oil change",
+    "car wash"
+   ],
+   "address": "2721 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "online_only": false,
+   "phone": "(540) 726-8181",
+   "website": "",
+   "hours_note": "",
+   "description": "Quick lube and car wash on Virginia Avenue in Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Town of Narrows business list",
+   "source_url": "https://townofnarrows.org/businesses/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0008",
+   "slug": "neighborhood-automotive",
+   "name": "Neighborhood Automotive",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "pre-owned",
+    "financing",
+    "trailers"
+   ],
+   "address": "1599 Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "online_only": false,
+   "phone": "(540) 921-7669",
+   "website": "https://neighborhoodautomotivepearisburg.com/",
+   "hours_note": "",
+   "description": "Independent used car dealer on Virginia Avenue in Rich Creek, formerly Newberry Ford, Inc.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Business website",
+   "source_url": "https://neighborhoodautomotivepearisburg.com/aboutus",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0009",
+   "slug": "rich-creek-tire-auto",
+   "name": "Rich Creek Tire & Auto",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "auto repair"
+   ],
+   "address": "1561 Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "online_only": false,
+   "phone": "(540) 235-2929",
+   "website": "",
+   "hours_note": "",
+   "description": "Tire and auto shop on Virginia Avenue in Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Roadtrippers listing (Yelp data)",
+   "source_url": "https://maps.roadtrippers.com/us/rich-creek-va/services/rich-creek-tire-auto-rich-creek-va--0",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0010",
+   "slug": "south-main-auto-service",
+   "name": "South Main Auto Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [
+    "tires",
+    "brakes",
+    "alignment",
+    "oil change",
+    "transmission"
+   ],
+   "address": "1810 S Main Street",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 953-2009",
+   "website": "https://www.southmainauto.com/",
+   "hours_note": "",
+   "description": "Independently owned tire and auto repair shop on South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://www.southmainauto.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0011",
+   "slug": "blacksburg-auto-repair",
+   "name": "Blacksburg Auto Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Auto parts"
+   ],
+   "tags": [
+    "oil change",
+    "brakes",
+    "diagnostics",
+    "tires",
+    "alignment",
+    "auto parts"
+   ],
+   "address": "606 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 552-2441",
+   "website": "https://www.blacksburgautorepair.com/",
+   "hours_note": "Monday-Friday 8 AM-5 PM, Saturday and Sunday closed",
+   "description": "Auto repair shop on North Main Street in Blacksburg. The same address is home to Blacksburg Auto Parts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website; Blacksburg Auto site",
+   "source_url": "https://www.blacksburgautorepair.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0012",
+   "slug": "campus-automotive",
+   "name": "Campus Automotive",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing"
+   ],
+   "tags": [
+    "auto repair",
+    "towing",
+    "tires",
+    "transmission",
+    "alignment"
+   ],
+   "address": "1208 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 951-7398",
+   "website": "https://campusauto.co/blacksburg/",
+   "hours_note": "Monday-Friday 7 AM to 5:30 PM, closed weekends; towing 24/7",
+   "description": "Auto repair shop on North Main Street in Blacksburg that also offers towing and roadside assistance.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://campusauto.co/blacksburg/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0013",
+   "slug": "auto-repair-specialists-inc",
+   "name": "Auto Repair Specialists Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing",
+    "Dealers"
+   ],
+   "tags": [
+    "auto repair",
+    "maintenance",
+    "tires",
+    "brakes",
+    "24-hour towing",
+    "auto sales"
+   ],
+   "address": "1120 N. Main Street",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 552-3345",
+   "website": "https://autorepairspecialistsva.com/",
+   "hours_note": "",
+   "description": "Auto repair and sales business on North Main Street in Blacksburg that also provides 24-hour towing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://autorepairspecialistsva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0014",
+   "slug": "collision-plus-inc-blacksburg",
+   "name": "Collision Plus Inc. (Blacksburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body",
+    "auto painting"
+   ],
+   "address": "330 Ferguson Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 953-3910",
+   "website": "https://www.collisionplusva.com/",
+   "hours_note": "Monday-Thursday 8 AM-5 PM, Friday 8 AM-12 PM",
+   "description": "Collision repair shop on Ferguson Drive in Blacksburg, with a second location in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Business website",
+   "source_url": "https://www.collisionplusva.com/request-an-appointment",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0015",
+   "slug": "collision-plus-inc-christiansburg",
+   "name": "Collision Plus Inc. (Christiansburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body",
+    "auto painting"
+   ],
+   "address": "300 Industrial Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 382-8745",
+   "website": "https://www.collisionplusva.com/",
+   "hours_note": "Monday-Thursday 8 AM-5 PM, Friday 8 AM-12 PM",
+   "description": "Collision repair shop on Industrial Drive in Christiansburg, the second location of Collision Plus.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Business website",
+   "source_url": "https://www.collisionplusva.com/request-an-appointment",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0016",
+   "slug": "advance-auto-parts-blacksburg",
+   "name": "Advance Auto Parts (Blacksburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "batteries"
+   ],
+   "address": "800 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 552-8888",
+   "website": "https://stores.advanceautoparts.com/va/blacksburg",
+   "hours_note": "",
+   "description": "Advance Auto Parts store (store #2170) on North Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Advance Auto Parts store locator",
+   "source_url": "https://stores.advanceautoparts.com/va/blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0017",
+   "slug": "all-call-towing",
+   "name": "All Call Towing",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "roadside service",
+    "24/7"
+   ],
+   "address": "1995 S. Main St., Ste 902",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 443-9952",
+   "website": "https://allcalltow.com/",
+   "hours_note": "Available 24/7",
+   "description": "Family-owned towing and roadside service company based in Blacksburg, available 24 hours a day.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://allcalltow.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0018",
+   "slug": "modern-automotive",
+   "name": "Modern Automotive",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [
+    "state inspection",
+    "brakes",
+    "alignment",
+    "tires",
+    "diagnostics",
+    "oil change"
+   ],
+   "address": "406 Cambria St NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 384-9255",
+   "website": "https://mymodernautomotive.com/",
+   "hours_note": "Monday-Thursday 8 AM-6 PM, Friday 8 AM-5:30 PM",
+   "description": "Locally owned auto repair shop on Cambria Street in Christiansburg offering state inspections, brakes, alignments, tires, and diagnostics.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://mymodernautomotive.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0019",
+   "slug": "the-mechanic-llc",
+   "name": "The Mechanic LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "1230 Roanoke Street",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 391-0880",
+   "website": "https://www.themechanicllc.com/",
+   "hours_note": "Monday-Friday 7 AM-7 PM, Saturday 7 AM-5 PM, Sunday 8 AM-4 PM",
+   "description": "Auto repair shop on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://www.themechanicllc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0020",
+   "slug": "m-m-tire-auto-service",
+   "name": "M&M Tire & Auto Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "state inspection",
+    "auto repair"
+   ],
+   "address": "3395 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 552-5727",
+   "website": "https://www.mmtire.com/",
+   "hours_note": "",
+   "description": "Family-owned tire and auto service shop on North Franklin Street in Christiansburg, offering state vehicle inspections.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Business website",
+   "source_url": "https://www.mmtire.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0021",
+   "slug": "prices-body-shop-inc",
+   "name": "Price's Body Shop, Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto body",
+    "collision repair"
+   ],
+   "address": "2592 Ellett Road",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 382-7300",
+   "website": "https://www.gottrust.org/price_s_body_shop_inc",
+   "hours_note": "Estimates Monday-Friday 8 AM-5 PM, closed Saturday and Sunday",
+   "description": "Family-owned auto body shop on Ellett Road in Christiansburg, in business since 1976.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Business website (BBB/gottrust page); Yellow Pages listing",
+   "source_url": "https://www.gottrust.org/price_s_body_shop_inc",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0022",
+   "slug": "shelor-motor-mile",
+   "name": "Shelor Motor Mile",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "new cars",
+    "used cars",
+    "service",
+    "parts"
+   ],
+   "address": "2260 Roanoke St Suite 1",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 381-8417",
+   "website": "https://www.shelor.com/",
+   "hours_note": "",
+   "description": "Car dealership on Roanoke Street in Christiansburg selling new and pre-owned vehicles, with service and parts departments.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Business website",
+   "source_url": "https://www.shelor.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0023",
+   "slug": "shelor-chevrolet",
+   "name": "Shelor Chevrolet",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "Chevrolet",
+    "new cars",
+    "used cars",
+    "service",
+    "parts"
+   ],
+   "address": "2265 Roanoke Street",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 251-7615",
+   "website": "https://www.shelorchevy.com/",
+   "hours_note": "",
+   "description": "Chevrolet dealership on Roanoke Street in Christiansburg, with service and parts departments.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Business website",
+   "source_url": "https://www.shelorchevy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0024",
+   "slug": "shelor-toyota",
+   "name": "Shelor Toyota",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "Toyota",
+    "new cars",
+    "used cars",
+    "service",
+    "parts"
+   ],
+   "address": "2230 Roanoke Street",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 381-8417",
+   "website": "https://www.shelortoyota.com/",
+   "hours_note": "",
+   "description": "Toyota dealership on Roanoke Street in Christiansburg, with service and parts departments.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Business website",
+   "source_url": "https://www.shelortoyota.com/contact.htm",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0025",
+   "slug": "advance-auto-parts-christiansburg",
+   "name": "Advance Auto Parts (Christiansburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "batteries"
+   ],
+   "address": "2170 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 382-1111",
+   "website": "https://stores.advanceautoparts.com/va/christiansburg/2170-roanoke-st",
+   "hours_note": "",
+   "description": "Advance Auto Parts store (store #2090) on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Advance Auto Parts store page",
+   "source_url": "https://stores.advanceautoparts.com/va/christiansburg/2170-roanoke-st",
+   "date_verified": "2026-12-14",
+   "status": "real"
+  },
+  {
+   "id": "REAL-0026",
+   "slug": "oreilly-auto-parts-christiansburg",
+   "name": "O'Reilly Auto Parts (Christiansburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "batteries"
+   ],
+   "address": "1275 Roanoke Street",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 382-0108",
+   "website": "https://locations.oreillyauto.com/en-us/va/christiansburg/autoparts-2332.html",
+   "hours_note": "",
+   "description": "O'Reilly Auto Parts store (#2332) on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "O'Reilly store page",
+   "source_url": "https://locations.oreillyauto.com/en-us/va/christiansburg/autoparts-2332.html",
+   "date_verified": "2026-12-14",
+   "status": "real"
   }
  ]
 }

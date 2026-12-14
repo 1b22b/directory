@@ -3,7 +3,7 @@
 Needs tools/2025_Gaz_zcta_national.txt (Census ZCTA gazetteer, not in git). Brian does not need this once real data exists.
 Pages are built separately by tools/build_pages.py.
 Uses only the standard library; Pillow is optional (thumbnails)."""
-import json, os, re, html, zipfile, io
+import json, os, re, html, zipfile, io, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://nrvdirectory.com"   # placeholder canonical host (not registered yet)
 FEATURED = "sample-riverside-pottery-gallery"
@@ -158,6 +158,11 @@ def make_thumbs():
             im.resize((w,h)).save(os.path.join(ROOT,"images","thumbs",f.replace(".jpg","-320.jpg")),quality=80)
 
 def main():
+    cur = os.path.join(ROOT,"data","sample-data.json")
+    if os.path.exists(cur) and '"status": "real"' in open(cur,encoding="utf-8").read() and "--force" not in sys.argv:
+        print("data/sample-data.json now contains real listings. Running this would replace them with sample data.")
+        print("Nothing was changed. Use --force only if you really want to reset to sample data.")
+        return
     zips=load_zips(); data=build_data(zips)
     os.makedirs(os.path.join(ROOT,"data"),exist_ok=True)
     json.dump(data,open(os.path.join(ROOT,"data","sample-data.json"),"w"),indent=1)
