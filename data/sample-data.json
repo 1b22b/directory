@@ -22255,6 +22255,914 @@
    "lon": -80.5619,
    "web_presence": "chain",
    "web_presence_note": "Corporate office page on hrblock.com"
+  },
+  {
+   "id": "REAL-LW001",
+   "slug": "buckland-law-firm-p-l-l-c",
+   "name": "Buckland Law Firm, P.L.L.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "101 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-0190",
+   "website": "https://bucklandlaw.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Law firm in the historic National Bank building in Pearisburg serving businesses and individuals in Giles County, the New River Valley and Southwest Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.bucklandlaw.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 359, Pearisburg.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW002",
+   "slug": "ballard-law-llc",
+   "name": "Ballard Law LLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm",
+    "personal injury",
+    "criminal defense",
+    "family law"
+   ],
+   "address": "1409 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 931-0497",
+   "website": "https://www.jsballardlaw.com/",
+   "hours_note": "",
+   "description": "Attorney Jason S. Ballard's practice in Pearisburg: personal injury, family law and criminal defense in Virginia and West Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.jsballardlaw.com/pearisburg-personal-injury-law-office/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW003",
+   "slug": "acw-law-plc",
+   "name": "ACW Law, PLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "116 Tazewell St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 358-0757",
+   "website": "https://www.acwlawplc.com/",
+   "hours_note": "",
+   "description": "Law office in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.acwlawplc.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Own site's page title still reads 'Your Site Title' and gives no practice-area detail beyond the contact page.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW004",
+   "slug": "warren-scheid-p-c",
+   "name": "Warren & Scheid, P.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "225 Main St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2357",
+   "website": "https://warrenscheid.com/",
+   "hours_note": "",
+   "description": "General practice firm in Narrows representing clients in state and federal courts, with over 70 years in the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website; Giles County Chamber of Commerce member list",
+   "source_url": "https://warrenscheid.com/new-river-valley/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW005",
+   "slug": "sands-anderson-christiansburg",
+   "name": "Sands Anderson PC (Christiansburg office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "150 Peppers Ferry Rd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 260-9011",
+   "website": "https://www.sandsanderson.com/",
+   "hours_note": "",
+   "description": "Christiansburg office of a Virginia law firm serving clients in the New River Valley, Floyd and Carroll counties and beyond.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.sandsanderson.com/contact/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Multi-office firm; this is its Christiansburg office.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site, office page on a multi-office firm's site"
+  },
+  {
+   "id": "REAL-LW006",
+   "slug": "stone-kellerman-p-c",
+   "name": "Stone & Kellerman, P.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "304 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-9082",
+   "website": "https://www.stoneandkellerman.com/",
+   "hours_note": "",
+   "description": "General practice firm two blocks from the Montgomery County Courthouse, serving the New River Valley and the Virginia Tech and Radford University communities.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.stoneandkellerman.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW007",
+   "slug": "phillips-law-plc",
+   "name": "Phillips Law, PLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "104 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-6431",
+   "website": "https://www.phillipslawplc.com/",
+   "hours_note": "",
+   "description": "General practice law firm in Christiansburg owned and operated by attorney Bruce T. Phillips.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.phillipslawplc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW008",
+   "slug": "thomas-thomas-law-pllc",
+   "name": "Thomas & Thomas Law, PLLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "21 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 613-8616",
+   "website": "https://jbtlaw.com/",
+   "hours_note": "",
+   "description": "Law firm in Christiansburg handling workers' compensation and Social Security disability claims.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://jbtlaw.com/contact-christiansburg-virginia-attorneys/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW009",
+   "slug": "mmc3-law",
+   "name": "MMC3 Law",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "107-B N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-3444",
+   "website": "https://www.mmc3law.com/",
+   "hours_note": "",
+   "description": "Christiansburg law practice handling business litigation and consulting, among other areas.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.mmc3law.com/practice-areas",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW010",
+   "slug": "the-creekmore-law-firm-pc",
+   "name": "The Creekmore Law Firm PC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "318 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 443-9350",
+   "website": "",
+   "hours_note": "",
+   "description": "Blacksburg law firm.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Montgomery County Chamber of Commerce member page; BBB business profile",
+   "source_url": "https://www.bbb.org/us/va/blacksburg/profile/business-law-attorney/creekmore-law-firm-pc-0613-90025765",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "BBB profile shows a website, but the creekmorelawfirm.com address tried did not load; no working site recorded. Confirmed by two independent directory pages.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Chamber and BBB list a website but its address was not found; none recorded"
+  },
+  {
+   "id": "REAL-LW011",
+   "slug": "spicer-olin-associates-p-c",
+   "name": "Spicer, Olin & Associates, P.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "504 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 315-8799",
+   "website": "https://www.spicerlawfirm.com/",
+   "hours_note": "",
+   "description": "Full-service Blacksburg law firm (attorneys John N. Spicer and Kristopher R. Olin), serving clients for over 30 years.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.spicerlawfirm.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW012",
+   "slug": "brinckman-brinckman-p-c",
+   "name": "Brinckman & Brinckman, P.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "714 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-3570",
+   "website": "https://www.brinckmanlaw.com/",
+   "hours_note": "",
+   "description": "Blacksburg law firm with over 50 years of combined legal experience, serving the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website; place-data library (Exa)",
+   "source_url": "https://www.brinckmanlaw.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Own site shows only a P.O. Box 14 mailing address; the street address comes from a place-data directory.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW013",
+   "slug": "the-robertson-law-firm-pllc",
+   "name": "The Robertson Law Firm, PLLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm",
+    "criminal defense"
+   ],
+   "address": "2000 Kraft Dr, Suite 1203",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 739-7316",
+   "website": "https://www.therobertsonlawfirm.com/",
+   "hours_note": "",
+   "description": "Blacksburg firm handling criminal defense and civil matters.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.therobertsonlawfirm.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW014",
+   "slug": "the-mack-law-firm",
+   "name": "The Mack Law Firm",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm",
+    "estate planning"
+   ],
+   "address": "2200 Kraft Dr, Suite 2300",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 443-9255",
+   "website": "https://www.bmacklawfirm.com/",
+   "hours_note": "",
+   "description": "Blacksburg law firm offering estate planning and other legal services.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.bmacklawfirm.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW015",
+   "slug": "cowanperry-pc",
+   "name": "CowanPerry, PC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "2270 Kraft Dr, Suite 1400",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 443-2850",
+   "website": "https://www.cowanperry.com/",
+   "hours_note": "",
+   "description": "Law firm advising and representing businesses in Southwest Virginia, with offices in Blacksburg and Roanoke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website; Montgomery County Chamber of Commerce member page",
+   "source_url": "https://www.cowanperry.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Second office in Roanoke.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW016",
+   "slug": "patrick-k-moore-blacksburg",
+   "name": "Patrick K. Moore, PC (Blacksburg office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "1100 S Main St, Suite A",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-1100",
+   "website": "https://www.patrickmoorelaw.com/",
+   "hours_note": "",
+   "description": "Blacksburg office of Patrick K. Moore, PC.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.patrickmoorelaw.com/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Firm's main office is in Radford (listed separately).",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW017",
+   "slug": "warburton-law-offices",
+   "name": "Warburton Law Offices",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm",
+    "trial attorney"
+   ],
+   "address": "80 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-8970",
+   "website": "https://warburtonlaw.wordpress.com/",
+   "hours_note": "",
+   "description": "Trial practice in all Virginia courts, led by attorney Roy David Warburton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website; Justia lawyer directory",
+   "source_url": "https://warburtonlaw.wordpress.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW018",
+   "slug": "gilmer-sadler-ingram-sutherland-hutton-l-l-p",
+   "name": "Gilmer, Sadler, Ingram, Sutherland & Hutton, L.L.P.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "65 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-1360",
+   "website": "http://www.gsish.com/",
+   "hours_note": "",
+   "description": "General practice law firm in the Midtown Professional Building in Pulaski, including personal injury and Social Security work.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website; FindLaw and LawyerDB directory pages",
+   "source_url": "https://lawyers.findlaw.com/virginia/pulaski/2392084_1/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 878, Pulaski. Own site address checked via directory pages.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW019",
+   "slug": "barbour-simpkins-llp",
+   "name": "Barbour & Simpkins, LLP",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "500 Newbern Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-8556",
+   "website": "https://www.barbour-simpkinslaw.net/",
+   "hours_note": "",
+   "description": "Dublin law firm (attorney Michael J. Barbour) handling criminal defense, personal injury and general practice.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Super Lawyers profile; AllBiz and NACDL directory pages",
+   "source_url": "https://profiles.superlawyers.com/virginia/dublin/lawfirm/barbour-and-simpkins-llp/b531f1ae-91c0-4b05-ac34-96cba5fddfb1.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 1055, Dublin (shown as 24301 on one profile). The firm's site address did not load when tried.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "broken",
+   "web_presence_note": "Site address from directories did not load (connection failed) on 2026-12-14"
+  },
+  {
+   "id": "REAL-LW020",
+   "slug": "ajs-law-fairlawn",
+   "name": "AJS Law (Fairlawn office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "7472 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4440",
+   "website": "https://ajslawvirginia.com/",
+   "hours_note": "Mon-Fri 8:30-5:30",
+   "description": "Fairlawn office of AJS Law, which also has a Wytheville office.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://ajslawvirginia.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site calls this its Radford office (Radford, VA 24141); the 7400 block of Lee Highway is placed in Fairlawn, Pulaski County, but the county line for this address was not checked.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-LW021",
+   "slug": "marc-a-leblanc-attorney-at-law",
+   "name": "Marc A. LeBlanc, Attorney at Law",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "",
+   "source_url": "https://www.morelaw.com/lawyers/32147/marc-leblanc/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: solo practitioner listed at 21 Third St NW, P.O. Box 1527, Pulaski on MoreLaw and a ratings site. No firm website or second independent source checked.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in lawyer directories"
+  },
+  {
+   "id": "REAL-LW022",
+   "slug": "patrick-k-moore-radford",
+   "name": "Patrick K. Moore, PC (Radford office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "520 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-1590",
+   "website": "https://www.patrickmoorelaw.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Radford law office of Patrick K. Moore, PC.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.patrickmoorelaw.com/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Second office in Blacksburg (listed separately).",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW023",
+   "slug": "ryan-l-pry-p-c",
+   "name": "Ryan L. Pry, P.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "701B W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2233",
+   "website": "https://prylawoffice.com/",
+   "hours_note": "",
+   "description": "Radford attorney serving the New River Valley, Roanoke Valley and Southwest Virginia since 2007, including estate administration and probate.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://prylawoffice.com/radford/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW024",
+   "slug": "bw-law-plc-radford",
+   "name": "BW Law PLC (Radford office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "215 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-9411",
+   "website": "https://bwlawplc.com/",
+   "hours_note": "",
+   "description": "Radford office of BW Law PLC (estate planning, business, family law and more) serving Southwest Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://bwlawplc.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 3697, Radford, VA 24143.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW025",
+   "slug": "turk-turk-p-c",
+   "name": "Turk & Turk, P.C.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "1007 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.turkturkpc.com/",
+   "hours_note": "",
+   "description": "Radford law firm serving the New River Valley, with attorney James C. Turk Jr.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Business website",
+   "source_url": "https://www.turkturkpc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone not recorded on the pages checked.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-LW026",
+   "slug": "law-office-of-gregory-kallen",
+   "name": "Law Office of Gregory Kallen",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "law firm"
+   ],
+   "address": "325 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 523-4034",
+   "website": "",
+   "hours_note": "",
+   "description": "Radford attorney practice handling personal injury, auto accident and other matters.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Two independent directory pages (ThatCarHitMe legal directory; Cylex)",
+   "source_url": "https://www.cylex.us.com/company/kallen--gregory--attorney-at-law-17902061.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The directory's website (virginialawyeronline.com) shows 'site not found'; the (276) phone is as listed by the directory. Not confirmed with the office.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "broken",
+   "web_presence_note": "Listed website returned 'site not found' on 2026-12-14"
   }
  ]
 }
