@@ -18699,40 +18699,6 @@
    "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
-   "id": "UNVERIFIED-TR008",
-   "slug": "greenway-tree-care-llc",
-   "name": "Greenway Tree Care LLC",
-   "categories": [
-    "home"
-   ],
-   "subcategories": [
-    "Tree service"
-   ],
-   "tags": [],
-   "address": "",
-   "town": "Blacksburg",
-   "zip": "24060",
-   "county": "Montgomery",
-   "state": "VA",
-   "online_only": false,
-   "phone": "",
-   "website": "",
-   "hours_note": "",
-   "description": "",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "HomeAndConstructionBusiness",
-   "source": "",
-   "source_url": "https://www.greenwaytreecare.com/",
-   "date_verified": "",
-   "status": "unverified",
-   "note": "Unverified: own site, phone (540) 420-4590, covers the New River Valley, Floyd County and Roanoke Valley; no base location found (Blacksburg is a placeholder).",
-   "lat": 37.2605,
-   "lon": -80.4167,
-   "web_presence": "own_site",
-   "web_presence_note": "Own site seen but not recorded as a website"
-  },
-  {
    "id": "REAL-AC001",
    "slug": "patton-associates-cpas",
    "name": "Patton & Associates, CPAs",
@@ -27602,6 +27568,585 @@
    "lat": 36.9198,
    "lon": -80.3213,
    "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH001",
+   "slug": "floyd-plumbing",
+   "name": "Floyd Plumbing",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "water heaters",
+    "drains"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-6893",
+   "website": "https://www.floydvaplumbing.com/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Licensed and insured plumber serving Floyd and the New River Valley: repairs, water heaters, drains, sewer lines, remodel and new-construction plumbing and inspections.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "Business website",
+   "source_url": "https://www.floydvaplumbing.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Service-area business; no street address published.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH002",
+   "slug": "omnibuild-mechanical",
+   "name": "Omnibuild Mechanical",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing",
+    "Electrical"
+   ],
+   "tags": [
+    "plumbing",
+    "electrical",
+    "Generac",
+    "generators"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2599",
+   "website": "https://www.omnibuildconstruction.com/omnibuild-mechanical",
+   "hours_note": "",
+   "description": "Plumbing and electrical service arm of Omnibuild Construction, also installing and servicing Generac generators and LiftMaster openers.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://www.omnibuildconstruction.com/omnibuild-mechanical",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Company says it has served the New River Valley from Floyd County for over a decade; no street address published on the page.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH003",
+   "slug": "pearce-heating-air-llc",
+   "name": "Pearce Heating & Air LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "Daikin",
+    "heat pumps"
+   ],
+   "address": "436 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4912",
+   "website": "https://www.pearceheatandair.com/",
+   "hours_note": "",
+   "description": "Family-owned HVAC company (Daikin dealer) with 25-plus years of experience; installation, repair and service across Floyd and neighboring counties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Business website",
+   "source_url": "https://www.pearceheatandair.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Emergency line (540) 392-8847; mailing address is P.O. Box 144, Floyd.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH004",
+   "slug": "smith-heating-and-air-inc",
+   "name": "Smith Heating and Air Inc",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "furnace",
+    "Trane",
+    "Mitsubishi"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2797",
+   "website": "https://www.smithheatingandair.net/",
+   "hours_note": "",
+   "description": "HVAC contractor serving the Floyd area: installation, repair and maintenance; Trane, Mitsubishi and Rheem dealer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Business website",
+   "source_url": "https://www.smithheatingandair.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH005",
+   "slug": "wolfer-heating-and-cooling-llc",
+   "name": "Wolfer Heating and Cooling LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "mini-splits"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 285-0206",
+   "website": "https://www.wolferheatcool.com/",
+   "hours_note": "",
+   "description": "Residential heating and cooling contractor serving Floyd and surrounding counties since 2016, specializing in Fujitsu mini-splits.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Business website",
+   "source_url": "https://www.wolferheatcool.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH006",
+   "slug": "commonwealth-exteriors",
+   "name": "Commonwealth Exteriors",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "commercial roofing",
+    "gutters"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 808-2288",
+   "website": "https://commonwealthexteriors.com/",
+   "hours_note": "",
+   "description": "Roofing and exterior finishes company based in Floyd County, mainly commercial roofing (TPO, EPDM, PVC, modified bitumen) plus residential roofing, gutters and metal wall cladding.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Business website",
+   "source_url": "https://commonwealthexteriors.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address is P.O. Box 85, Floyd; no street address published.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH007",
+   "slug": "ocampo-lawn-care-landscaping",
+   "name": "Ocampo Lawn Care & Landscaping",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [
+    "lawn care",
+    "landscaping",
+    "hardscape"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-7310",
+   "website": "https://ocampolawncare.com/",
+   "hours_note": "",
+   "description": "Landscaping, gardening and design (lawn care, planting, hardscapes, retaining walls, water features) serving Floyd, Roanoke and the New River Valley since 2002.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://ocampolawncare.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Second phone (540) 651-4699. No street address published.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH008",
+   "slug": "pebble-brook-landscaping",
+   "name": "Pebble Brook Landscaping",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [
+    "landscaping",
+    "lawn care",
+    "hardscape"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-1350",
+   "website": "https://www.pebblebrooklandscaping.com/",
+   "hours_note": "",
+   "description": "Landscaping and lawn care company with 20-plus years of experience: waterscapes, hardscapes, planting, lawn care, design and installation.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Search-result excerpt of business website; CMac.ws directory",
+   "source_url": "https://www.pebblebrooklandscaping.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Directory pages give a different phone (540-745-6226) and a Morning Dew Ln address; the site's phone is shown and only town and ZIP are listed. Own site did not load from the box.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Own site did not load from the box on 2026-12-14; details from a search excerpt"
+  },
+  {
+   "id": "REAL-FLH009",
+   "slug": "beegle-landscaping-lawn-care-llc",
+   "name": "Beegle Landscaping & Lawn Care, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [
+    "landscaping",
+    "lawn care"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-6507",
+   "website": "",
+   "hours_note": "",
+   "description": "Landscape and lawn maintenance contractor serving Floyd County and nearby counties; Virginia-licensed landscape service contractor.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Floyd County Chamber of Commerce relocation page; BuildZoom (Virginia license data); AllPages",
+   "source_url": "https://floydchamber.org/relocation-information/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based business; only town and ZIP shown. Directories list a Deerfield Ln NE address in the Poff area of Floyd.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-FLH010",
+   "slug": "greenway-tree-care-llc",
+   "name": "Greenway Tree Care LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [
+    "tree removal",
+    "pruning",
+    "arborist"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 420-4590",
+   "website": "https://www.greenwaytreecare.com/",
+   "hours_note": "",
+   "description": "Tree removal, pruning and arborist services run by ISA Certified Arborist Andrew Pauly; free estimates.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website; Virginia SCC registration; MapQuest",
+   "source_url": "https://www.greenwaytreecare.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based; SCC registered office is on Sowers Rd NE, Floyd; only town and ZIP shown.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLH011",
+   "slug": "we-r-vets-home-services",
+   "name": "We R Vets Home Services",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [
+    "handyman",
+    "veteran-owned",
+    "maintenance"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 302-5015",
+   "website": "https://wervets.com/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Veteran-owned handyman and home-upkeep service (repairs, flooring, electric horse fencing, maintenance plans) for Floyd and the New River and Roanoke valleys.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://wervets.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Service-area business; no street address published.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-FLH012",
+   "slug": "county-electric-llc",
+   "name": "County Electric LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [],
+   "address": "688 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on Virginia license-board data via BuildZoom (electrical license); no site, phone or second source found.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLH013",
+   "slug": "thompson-tree-care-llc",
+   "name": "Thompson Tree Care LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: site thompsontcva.com (540-315-7356) did not load from the box and no town or address is shown in search excerpts.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Own site did not load from the box; not confirmed"
+  },
+  {
+   "id": "UNVERIFIED-FLH014",
+   "slug": "hylton-land-management",
+   "name": "Hylton Land Management",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Tree service"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: forestry, land-clearing and tree work (540-392-0250); site shows customer reviews from Floyd and Check but no base location. Not listed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-FLH015",
+   "slug": "j-hawk-handyman-services-llc",
+   "name": "J Hawk Handyman Services LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "1150 Woods Gap Rd SE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: single directory source.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLH016",
+   "slug": "kincaids-renovation-and-repair",
+   "name": "Kincaids Renovation and Repair",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "577 Sams Rd SE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: single BBB listing (540-250-7560), not BBB accredited.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }

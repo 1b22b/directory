@@ -17,7 +17,7 @@ top category,Auto,,"City of Radford, Virginia",0
 top category,"Home, Building & Trades",,"Giles County, Virginia",11
 top category,"Home, Building & Trades",,"Pulaski County, Virginia",6
 top category,"Home, Building & Trades",,"Montgomery County, Virginia",28
-top category,"Home, Building & Trades",,"Floyd County, Virginia",0
+top category,"Home, Building & Trades",,"Floyd County, Virginia",11
 top category,"Home, Building & Trades",,"City of Radford, Virginia",3
 top category,Professional & Financial Services,,"Giles County, Virginia",14
 top category,Professional & Financial Services,,"Pulaski County, Virginia",19
@@ -162,27 +162,27 @@ subcategory,Auto,Gas stations,"City of Radford, Virginia",0
 subcategory,"Home, Building & Trades",Plumbing,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Plumbing,"Pulaski County, Virginia",0
 subcategory,"Home, Building & Trades",Plumbing,"Montgomery County, Virginia",6
-subcategory,"Home, Building & Trades",Plumbing,"Floyd County, Virginia",0
+subcategory,"Home, Building & Trades",Plumbing,"Floyd County, Virginia",2
 subcategory,"Home, Building & Trades",Plumbing,"City of Radford, Virginia",0
 subcategory,"Home, Building & Trades",Handyman,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",Handyman,"Pulaski County, Virginia",0
 subcategory,"Home, Building & Trades",Handyman,"Montgomery County, Virginia",2
-subcategory,"Home, Building & Trades",Handyman,"Floyd County, Virginia",0
+subcategory,"Home, Building & Trades",Handyman,"Floyd County, Virginia",1
 subcategory,"Home, Building & Trades",Handyman,"City of Radford, Virginia",0
 subcategory,"Home, Building & Trades",Roofing,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Roofing,"Pulaski County, Virginia",2
 subcategory,"Home, Building & Trades",Roofing,"Montgomery County, Virginia",3
-subcategory,"Home, Building & Trades",Roofing,"Floyd County, Virginia",0
+subcategory,"Home, Building & Trades",Roofing,"Floyd County, Virginia",1
 subcategory,"Home, Building & Trades",Roofing,"City of Radford, Virginia",2
 subcategory,"Home, Building & Trades",Electrical,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",Electrical,"Pulaski County, Virginia",2
 subcategory,"Home, Building & Trades",Electrical,"Montgomery County, Virginia",7
-subcategory,"Home, Building & Trades",Electrical,"Floyd County, Virginia",0
+subcategory,"Home, Building & Trades",Electrical,"Floyd County, Virginia",1
 subcategory,"Home, Building & Trades",Electrical,"City of Radford, Virginia",0
 subcategory,"Home, Building & Trades",HVAC,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",HVAC,"Pulaski County, Virginia",2
 subcategory,"Home, Building & Trades",HVAC,"Montgomery County, Virginia",5
-subcategory,"Home, Building & Trades",HVAC,"Floyd County, Virginia",0
+subcategory,"Home, Building & Trades",HVAC,"Floyd County, Virginia",3
 subcategory,"Home, Building & Trades",HVAC,"City of Radford, Virginia",1
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Giles County, Virginia",0
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Pulaski County, Virginia",0
@@ -192,12 +192,12 @@ subcategory,"Home, Building & Trades",Carpentry & remodeling,"City of Radford, V
 subcategory,"Home, Building & Trades",Landscaping,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Landscaping,"Pulaski County, Virginia",1
 subcategory,"Home, Building & Trades",Landscaping,"Montgomery County, Virginia",2
-subcategory,"Home, Building & Trades",Landscaping,"Floyd County, Virginia",0
+subcategory,"Home, Building & Trades",Landscaping,"Floyd County, Virginia",3
 subcategory,"Home, Building & Trades",Landscaping,"City of Radford, Virginia",0
 subcategory,"Home, Building & Trades",Tree service,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Tree service,"Pulaski County, Virginia",2
 subcategory,"Home, Building & Trades",Tree service,"Montgomery County, Virginia",3
-subcategory,"Home, Building & Trades",Tree service,"Floyd County, Virginia",0
+subcategory,"Home, Building & Trades",Tree service,"Floyd County, Virginia",1
 subcategory,"Home, Building & Trades",Tree service,"City of Radford, Virginia",0
 subcategory,"Home, Building & Trades",Pest control,"Giles County, Virginia",0
 subcategory,"Home, Building & Trades",Pest control,"Pulaski County, Virginia",0
