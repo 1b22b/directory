@@ -17235,7 +17235,7 @@
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "HVACBusiness",
-   "source": "Virginia DPOR license lookup (license 2705009308, Narrows); Town of Narrows business list; BBB profile",
+   "source": "Virginia DPOR license lookup (license 2705009308, Class B, HVAC, Gas Fitting, Plumbing, Electrical, expires 2028-04-30); Town of Narrows business list; BBB profile",
    "source_url": "https://townofnarrows.org/businesses/",
    "date_verified": "2026-12-14",
    "status": "real",
@@ -17306,6 +17306,440 @@
    "note": "Unverified: own site has a Pulaski County service page and phone (540) 953-1513 but no street address; base location not found, so county assignment is uncertain. No DPOR match by name. Town/ZIP set to Pulaski only as a placeholder.",
    "lat": 37.065,
    "lon": -80.8183
+  },
+  {
+   "id": "REAL-LS001",
+   "slug": "jeremys-landscaping-llc",
+   "name": "Jeremy's Landscaping, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [
+    "landscaping",
+    "lawn care"
+   ],
+   "address": "770 Tower Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 357-4986",
+   "website": "https://jeremyslandscapingllc.com/",
+   "hours_note": "",
+   "description": "Landscape maintenance and lawn care for homes and businesses in Blacksburg and Christiansburg: yard cleanup, weed control, plant care.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://jeremyslandscapingllc.com/landscaping/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address as shown on the site; it may also be the owner's residence (not confirmed). No DPOR record found by name search on 2026-12-14; landscaping generally does not require a contractor license.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-LS002",
+   "slug": "wemow-inc",
+   "name": "Wemow Inc",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [
+    "landscaping",
+    "lawn care",
+    "hardscaping"
+   ],
+   "address": "300 Eakin St SE",
+   "town": "Blacksburg",
+   "zip": "24063",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-8925",
+   "website": "https://wemowinc.com/",
+   "hours_note": "",
+   "description": "Full-service landscape company serving Blacksburg, Christiansburg and Radford for more than 30 years: lawn care, landscaping and hardscaping.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website; Virginia DPOR license lookup (license 2705038089)",
+   "source_url": "https://wemowinc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705038089 (Wemow Inc, 300 Eakin St SE, Blacksburg 24063) seen 2026-12-14; the site gives only the city and ZIP."
+  },
+  {
+   "id": "REAL-LS003",
+   "slug": "precision-landscaping",
+   "name": "Precision Landscaping",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [
+    "landscaping",
+    "lawn care",
+    "hardscaping",
+    "snow removal"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(304) 308-7121",
+   "website": "https://myprecisionlandscaping.com/",
+   "hours_note": "",
+   "description": "Lawn care, landscaping, hardscape, snow and leaf removal in Narrows and nearby areas.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://myprecisionlandscaping.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: the 144 Unity Rd address on the site may be a home. Phone has a West Virginia area code (304). Not the same business as Precision Landscaping, LLC (Radford area).",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-LS004",
+   "slug": "lucas-lawn-care",
+   "name": "Lucas Lawn Care",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [
+    "lawn care",
+    "landscaping"
+   ],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 998-0270",
+   "website": "",
+   "hours_note": "",
+   "description": "Lawn care and related outdoor services in Pearisburg and the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://lucas-lawn-care.ueniweb.com/about-us/we-provide-various-services-in-the-nrv-and-surrounding-areas--4734465",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only (home-based). Site shows 'Pearisburg, Virginia, 24162'; ZIP 24134 is Pearisburg's, so the site's ZIP is probably a typo. Services list not fully confirmed.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-LS005",
+   "slug": "abb-landscaping-llc",
+   "name": "ABB Landscaping LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [
+    "landscaping",
+    "concrete",
+    "hardscaping",
+    "sod"
+   ],
+   "address": "4615 Lee Hwy",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-9491",
+   "website": "https://www.abblandscaping.com/",
+   "hours_note": "",
+   "description": "Landscaping, concrete, hardscaping, sod installation and tree services along Lee Highway in Dublin, serving Roanoke and the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website; Better Business Bureau profile",
+   "source_url": "https://www.abblandscaping.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "BBB (not accredited) confirms address and phone. Site also lists tree services.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "UNVERIFIED-LS006",
+   "slug": "kaylor-lawns-and-landscaping",
+   "name": "Kaylor Lawns and Landscaping",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.kaylorlawnsandlandscaping.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own site (lawn care, landscaping, snow and leaf removal, tree service in Christiansburg and Blacksburg) but the fetched page had no address or phone, and no base town was confirmed.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-LS007",
+   "slug": "horizon-lawn-care-landscape",
+   "name": "Horizon Lawn Care & Landscape",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://hlcnow.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own site, phone 540-641-2035, serves Blacksburg, Christiansburg, Radford and Pulaski, but the page did not load text and no base location was confirmed. Town/ZIP (Blacksburg) is a placeholder, not a confirmed base.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "UNVERIFIED-LS008",
+   "slug": "yates-lawn-landscaping",
+   "name": "Yates Lawn & Landscaping",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://yateslawnva.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own site says 'Serving Fairlawn & Radford, VA' with a 276 area-code phone (276-730-4080) and no address; base location not confirmed.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-LS009",
+   "slug": "precision-landscaping-llc",
+   "name": "Precision Landscaping, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.precisionlandscapingllcva.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own site (phone (540) 808-9480) says the owner is a Radford native and serves Radford, Christiansburg, Blacksburg, Pulaski, Claytor Lake and Riner, but no business address or base town is shown.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-LS010",
+   "slug": "reeders-acres-landscape-maintenance-llc",
+   "name": "Reeder's Acres Landscape Maintenance, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.angi.com/companylist/us/va/pulaski/reeders-acres-landscape-maintenance-llc-reviews-65876598.htm",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Angi listing only (4.9 stars, 7 reviews); no own site or second source.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-LS011",
+   "slug": "m-perdue-llc",
+   "name": "M. Perdue LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://snowlawn.net/va/pearisburg/MxPerdue",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: SnowLawn directory listing only ((540) 599-3574); no own site or second source.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-LS012",
+   "slug": "chriss-lawn-care-service",
+   "name": "Chris's Lawn Care & Service",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://townofnarrows.org/businesses/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Town of Narrows licensed-business list only ((540) 599-2241); likely home-based, address withheld.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-LS013",
+   "slug": "grays-lawn-care",
+   "name": "Gray's Lawn Care",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://townofnarrows.org/businesses/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Town of Narrows licensed-business list only ((540) 235-0330, PO Box 11); no other source.",
+   "lat": 37.3059,
+   "lon": -80.866
   }
  ]
 }
