@@ -2744,6 +2744,177 @@
    "source_url": "https://locations.oreillyauto.com/en-us/va/christiansburg/autoparts-2332.html",
    "date_verified": "2026-12-14",
    "status": "real"
+  },
+  {
+   "id": "UNVERIFIED-rogers-body-shop",
+   "slug": "rogers-body-shop",
+   "name": "Roger's Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Pearisburg",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: listed on the Giles County Chamber of Commerce member list (https://gileschamber.net/members/), but its website rogersbodyshop.com now shows a domain-for-sale page, so it may be closed.",
+   "zip": "24134",
+   "address": "208 Curve Road",
+   "phone": "(540) 921-2524"
+  },
+  {
+   "id": "UNVERIFIED-narrows-auto-repair",
+   "slug": "narrows-auto-repair",
+   "name": "Narrows Auto Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Narrows",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: seen only on the Town of Narrows business list (https://townofnarrows.org/businesses/), which may be out of date; no second source checked.",
+   "address": "725 Main St.",
+   "phone": "(540) 599-5779"
+  },
+  {
+   "id": "UNVERIFIED-stables-garage",
+   "slug": "stables-garage",
+   "name": "Stables Garage",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Narrows",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: seen only on the Town of Narrows business list (https://townofnarrows.org/businesses/), which may be out of date; no second source checked.",
+   "address": "319 Poplar St.",
+   "phone": "(540) 726-2197"
+  },
+  {
+   "id": "UNVERIFIED-larrys-repair",
+   "slug": "larrys-repair",
+   "name": "Larry's Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Narrows",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: seen only on the Town of Narrows business list (https://townofnarrows.org/businesses/), which may be out of date; no second source checked. The list does not say what kind of repair it does.",
+   "address": "303 Poplar St.",
+   "phone": "(540) 726-7527"
+  },
+  {
+   "id": "UNVERIFIED-hometown-auto-mart",
+   "slug": "hometown-auto-mart",
+   "name": "Hometown Auto Mart",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Narrows",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: details seen only in a search-result snippet of its website (https://www.hometownautomartva.com/); the site itself did not load when fetched.",
+   "zip": "24124",
+   "address": "2733 VIRGINIA AVE",
+   "phone": "(540) 579-5385",
+   "website": "https://www.hometownautomartva.com/"
+  },
+  {
+   "id": "UNVERIFIED-prices-service-center",
+   "slug": "prices-service-center",
+   "name": "Price's Service Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Blacksburg",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: details seen in search-result snippets (CARFAX page https://www.carfax.com/Reviews-Prices-Service-Center-Blacksburg-VA_DEDUU669NA and others); the CARFAX page was blocked when fetched.",
+   "zip": "24060",
+   "address": "1107 N Main St",
+   "phone": "(540) 552-5041"
+  },
+  {
+   "id": "UNVERIFIED-autozone-christiansburg",
+   "slug": "autozone-christiansburg",
+   "name": "AutoZone (Christiansburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Christiansburg",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: details seen only in a search-result snippet of the AutoZone store page (https://www.autozone.com/locations/va/christiansburg/1100-roanoke-st.html); that page was blocked when fetched.",
+   "zip": "24073",
+   "address": "1100 Roanoke St",
+   "phone": "(540) 382-8678"
+  },
+  {
+   "id": "UNVERIFIED-southern-team-nissan-of-new-river-valley",
+   "slug": "southern-team-nissan-of-new-river-valley",
+   "name": "Southern Team Nissan of New River Valley",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Christiansburg",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: details seen only in a search-result snippet of its contact page (https://www.southernteamnissanofnewrivervalley.com/contact-us/); that page returned 403 when fetched.",
+   "zip": "24073",
+   "address": "2130 N. Franklin Street",
+   "phone": "(540) 382-2903",
+   "website": "https://www.southernteamnissanofnewrivervalley.com/contact-us/"
+  },
+  {
+   "id": "UNVERIFIED-bibb-auto-repair-diesel",
+   "slug": "bibb-auto-repair-diesel",
+   "name": "Bibb Auto Repair & Diesel",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "town": "Christiansburg",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "status": "unverified",
+   "note": "Unverified: details seen only in a search-result listing of local places; its website (https://www.bibbautorepair.com/) did not load when fetched.",
+   "zip": "24073",
+   "address": "1990 Palmer St NW",
+   "phone": "(540) 240-3117",
+   "website": "https://www.bibbautorepair.com/"
   }
  ]
 }

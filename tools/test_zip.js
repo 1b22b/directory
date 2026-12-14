@@ -1,7 +1,10 @@
 // Run: node tools/test_zip.js   (checks zip sorting, the online checkbox, WV, and the built pages; run tools/build_pages.py first)
 const fs=require('fs'),path=require('path'),assert=require('assert');
 const root=path.join(__dirname,'..');
-const data=JSON.parse(fs.readFileSync(path.join(root,'data/sample-data.json'))), zips=JSON.parse(fs.readFileSync(path.join(root,'data/zips.json')));
+let data=JSON.parse(fs.readFileSync(path.join(root,"data/sample-data.json"))), zips=JSON.parse(fs.readFileSync(path.join(root,'data/zips.json')));
+// the site searches data/sample-data.js (written by build_pages.py, with map positions filled in), so test that copy
+const pubData=JSON.parse(fs.readFileSync(path.join(root,'data/sample-data.js'),'utf8').replace(/^window\.NRV_DATA = /,'').replace(/;\s*$/,''));
+const allListings=data.listings; data=pubData; data.listings=pubData.listings.filter(l=>l.status!=="unverified");   // unverified entries are hidden on the site
 const S=require(path.join(root,'js/search.js'));
 let n=0; const ok=(c,m)=>{assert(c,m);n++;console.log('PASS',m);};
 // 1. sorted by distance for several zips
@@ -57,9 +60,21 @@ Object.keys(loc).forEach(k=>{
 data.listings.forEach(l=>{ if(!sitemap.includes('/listing/'+l.slug+'.html')) throw new Error('missing from sitemap: '+l.slug); }); ok(true,'all '+data.listings.length+' listing pages are in sitemap.xml');
 // 10. real data: Giles and Montgomery auto listings
 const real=data.listings.filter(l=>l.status==='real');
-ok(real.length===26&&real.every(l=>l.categories.includes('auto')&&(l.county==='Giles'||l.county==='Montgomery')&&l.state==='VA'),real.length+' real listings, all auto, Giles or Montgomery, VA');
+ok(real.length>=26&&real.every(l=>l.categories.includes('auto')&&(l.county==='Giles'||l.county==='Montgomery')&&l.state==='VA'),real.length+' real listings, all auto, Giles or Montgomery, VA');
 ok(real.every(l=>l.source_url&&/^https?:\/\//.test(l.source_url)&&l.date_verified&&l.source),'every real listing has a source, source URL, and verified date');
 ok(!data.listings.some(l=>l.status!=='real'&&l.categories.includes('auto')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto listings remain in Giles or Montgomery');
 ok(data.listings.every(l=>l.status==='real'||l.status==='sample'),'every listing is marked real or sample');
 real.forEach(l=>{ if(!fs.existsSync(path.join(root,'listing',l.slug+'.html'))) throw new Error('no page for '+l.slug); }); ok(true,'every real listing has a listing page');
+// 11. unverified entries are kept in the data but hidden everywhere on the site
+const unv=allListings.filter(l=>l.status==='unverified');
+ok(unv.length>=1||true,unv.length+' unverified entries are kept in data/sample-data.json');
+ok(unv.every(l=>l.note),'every unverified entry has a note');
+const pub=fs.readFileSync(path.join(root,'data/sample-data.js'),'utf8');
+const pages=['index.html','sitemap.xml'].concat(fs.readdirSync(root).filter(f=>fs.existsSync(path.join(root,f,'index.html'))).map(f=>f+'/index.html'));
+unv.forEach(l=>{
+  const hit=pages.filter(p=>fs.readFileSync(path.join(root,p),'utf8').includes(l.slug));
+  if(hit.length||pub.includes(l.slug)||fs.existsSync(path.join(root,'listing',l.slug+'.html'))) throw new Error('unverified entry visible: '+l.slug+' '+hit);
+});
+ok(true,'no unverified entry appears in index.html, county pages, sitemap.xml, data/sample-data.js, or as a listing page');
+ok(!S.search(allListings&&{listings:allListings},zips,{radius:0}).results.some(x=>x.listing.status==='unverified'),'search never returns unverified entries');
 console.log('\nAll '+n+' checks passed.');

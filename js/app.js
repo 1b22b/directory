@@ -4,6 +4,7 @@
 (function () {
   var base = window.NRV_BASE || '', scope = window.NRV_SCOPE || null;
   var data = window.NRV_DATA, zips = window.NRV_ZIPS;
+  data = { categories: data.categories, listings: data.listings.filter(function (l) { return l.status !== 'unverified'; }) };
   if (scope) data = { categories: data.categories, listings: data.listings.filter(function (l) { return l.county === scope.county && l.state === scope.state; }) };
   var DEFAULT_RADIUS = scope ? '0' : '25';
   var CATS = {}; data.categories.forEach(function (c) { CATS[c.id] = c; });
@@ -73,8 +74,8 @@
         '<div class="bd"><h3><a href="' + base + 'listing/' + l.slug + '.html">' + esc(l.name) + '</a></h3>' +
         '<p class="meta">' + (l.status !== 'real' ? '<span class="pill">Sample</span>' : '') + where + dist + '</p>' +
         '<p class="meta">' + cats + '</p>' +
-        '<p class="desc">' + esc(l.description.split('. ')[0]) + '.</p>' +
-        '<ul class="tags">' + l.tags.concat(l.subcategories).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';
+        '<p class="desc">' + esc((l.description || '').split('. ')[0]) + '.</p>' +
+        '<ul class="tags">' + (l.tags || []).concat(l.subcategories || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';
       list.appendChild(li);
     });
   }

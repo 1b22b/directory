@@ -24,6 +24,7 @@
     var words = (opts.q || '').toLowerCase().split(/\s+/).filter(Boolean);
     var outside = 0;
     data.listings.forEach(function (l) {
+      if (l.status === 'unverified') return;   // hidden until Brian marks it real
       if (opts.category && l.categories.indexOf(opts.category) < 0) return;
       if (words.length) { var h = haystack(l); for (var i = 0; i < words.length; i++) if (h.indexOf(words[i]) < 0) return; }
       var d = origin ? haversine(origin.lat, origin.lon, l.lat, l.lon) : null;

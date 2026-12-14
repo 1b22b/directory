@@ -34,3 +34,20 @@ Tests: `node tools/test_zip.js` (distance sorting, online checkbox, West Virgini
 
 Before launch: replace the sample data, set `NOINDEX = False` in `tools/build_pages.py`, rebuild, and geocode real addresses.
 Data-gathering rule: searches skip photos and only fill the spreadsheet; Brian adds photos later.
+
+## Unverified listings (hidden)
+
+`data/sample-data.json` also holds entries with `"status": "unverified"`: businesses that were seen somewhere but not confirmed.
+They are kept so Brian can investigate them later. Each has a `note` saying why it is unverified and where it was seen.
+
+Unverified entries are never shown: `tools/build_pages.py` leaves them out of every page, the tile counts, the listing pages, and `sitemap.xml`,
+and writes `data/sample-data.js` (the copy the browser loads) without them. `js/app.js` and `js/search.js` also skip any unverified entry.
+
+To publish one after checking it:
+
+1. In `data/sample-data.json`, change its `"status"` to `"real"`. Add or correct any fields you confirmed (address, phone, website, hours, description, source, source_url, date_verified).
+2. Run `python3 tools/build_pages.py`, then `node tools/test_zip.js`.
+3. Commit and push.
+
+Missing fields are filled with safe defaults when the page is built (placeholder image, no description), and a missing map position
+comes from the ZIP center point, or from a ZIP named for the town if the entry has no ZIP.

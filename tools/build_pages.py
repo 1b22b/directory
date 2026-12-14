@@ -323,17 +323,18 @@ def facts_dl(l):
         rows.append(("Website", '<a href="%s" rel="nofollow noopener">%s</a>' % (esc(l["website"]), esc(l["website"].replace("https://", "")))))
     if l.get("hours_note"):
         rows.append(("Hours", esc(l["hours_note"])))
-    rows.append(("Last verified", esc(l["date_verified"]) + ("" if is_real(l) else " (sample)")))
+    if l.get("date_verified"):
+        rows.append(("Last verified", esc(l["date_verified"]) + ("" if is_real(l) else " (sample)")))
     if is_real(l) and l.get("source_url"):
         rows.append(("Source", '%s (<a href="%s" rel="nofollow noopener">source page</a>)' % (esc(l["source"]), esc(l["source_url"]))))
-    else:
+    elif l.get("source"):
         rows.append(("Source", esc(l["source"])))
     return '<dl class="facts">' + "".join("<dt>%s</dt><dd>%s</dd>" % (k, v) for k, v in rows) + "</dl>"
 
 
 def listing_page(l):
     cname = CAT[l["categories"][0]]["name"]
-    sub = l["subcategories"][0]
+    sub = l["subcategories"][0] if l["subcategories"] else CAT[l["categories"][0]]["name"]
     loc = loc_for(l)
     where = "online, serving the New River Valley" if l["online_only"] else "%s, %s" % (l["town"], loc["full"] if loc else county_label(l))
     desc = "%s: %s listing in %s.%s" % (l["name"], sub.lower(), where, " Sample data for design testing." if not is_real(l) else "")
@@ -399,9 +400,30 @@ def main():
     CAT.clear()
     for c in data["categories"]:
         CAT[c["id"]] = c
-    listings = sorted(data["listings"], key=lambda l: l["name"].lower())
+    # status "unverified" = kept in the data for Brian to check later, never shown on the site.
+    # Change its status to "real" and rebuild to publish it.
+    hidden = [l for l in data["listings"] if l.get("status") == "unverified"]
+    listings = sorted([l for l in data["listings"] if l.get("status") != "unverified"], key=lambda l: l["name"].lower())
+    zips = {}
+    zp = os.path.join(ROOT, "data", "zips.json")
+    if os.path.exists(zp):
+        with open(zp, encoding="utf-8") as f:
+            zips = json.load(f)
     for l in listings:
         l.setdefault("state", "VA")
+        # defaults so an entry promoted from "unverified" builds even if some fields are still missing
+        for k, v in (("subcategories", []), ("tags", []), ("photos", []), ("description", ""), ("photo", PLACEHOLDER_THUMB),
+                     ("schema_type", "LocalBusiness"), ("online_only", False), ("address", ""), ("phone", ""), ("website", ""),
+                     ("hours_note", ""), ("source", ""), ("source_url", ""), ("date_verified", "")):
+            l.setdefault(k, v if not isinstance(v, list) else list(v))
+        if ("lat" not in l or "lon" not in l) and l.get("zip") in zips:   # fall back to the ZIP center point
+            l["lat"], l["lon"] = zips[l["zip"]]["lat"], zips[l["zip"]]["lon"]
+        if "lat" not in l or "lon" not in l:   # no usable ZIP: use the center of a ZIP named for the town
+            for zc in sorted(zips):
+                if zips[zc].get("town") and zips[zc]["town"] == l.get("town"):
+                    l["lat"], l["lon"] = zips[zc]["lat"], zips[zc]["lon"]
+                    l.setdefault("zip", zc)
+                    break
 
     write("index.html", landing_page(listings))
     urls = [DOMAIN + "/"]
@@ -417,7 +439,19 @@ def main():
           + "".join("  <url><loc>%s</loc></url>\n" % u for u in urls) + "</urlset>\n")
     write("robots.txt", "# Prototype with sample data: pages carry noindex. For launch, set NOINDEX = False in tools/build_pages.py and keep the line below.\n"
           "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % DOMAIN)
-    print("Built index.html, %d county pages, %d listing pages, sitemap.xml (%d URLs)." % (len(LOCALITIES), len(listings), len(urls)))
+    # the browser copy of the data leaves out unverified entries; data/sample-data.json keeps them
+    public = dict(data)
+    public["listings"] = [l for l in data["listings"] if l.get("status") != "unverified"]
+    write("data/sample-data.js", "window.NRV_DATA = " + json.dumps(public) + ";\n")
+    # remove listing pages left over from entries that are now unverified or deleted
+    keep = set(l["slug"] + ".html" for l in listings) | set(["pitch-a.html", "pitch-b.html", "pitch-c.html"])
+    ldir = os.path.join(ROOT, "listing")
+    for fn in sorted(os.listdir(ldir)):
+        if fn.endswith(".html") and fn not in keep:
+            os.remove(os.path.join(ldir, fn))
+            print("removed stale listing/%s" % fn)
+    print("Built index.html, %d county pages, %d listing pages, sitemap.xml (%d URLs). Hidden unverified entries: %d."
+          % (len(LOCALITIES), len(listings), len(urls), len(hidden)))
 
 
 if __name__ == "__main__":
