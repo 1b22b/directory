@@ -100,8 +100,17 @@ def write(rel, text):
 
 
 def county_label(l):
+    if l["county"] == "Radford":
+        return "City of Radford, " + l.get("state", "VA")
     c = "City of Radford" if l["county"] == "Radford" else l["county"] + " County"
     return "%s, %s" % (c, l.get("state", "VA"))
+
+
+def place(l):
+    """'Pearisburg, Giles County, VA'; for the city of Radford just 'Radford, VA'."""
+    if l["county"] == "Radford" and l["town"] == "Radford":
+        return "Radford, " + l.get("state", "VA")
+    return "%s, %s" % (l["town"], county_label(l))
 
 
 def is_sample(listings):
@@ -149,7 +158,7 @@ def doc_li(l, base, sample):
     if l["online_only"]:
         where = '<span class="pill online">Online</span><span>Serves the area; based in %s</span>' % esc(l["town"])
     else:
-        where = '<span>%s, %s</span>' % (esc(l["town"]), esc(county_label(l)))
+        where = '<span>%s</span>' % esc(place(l))
     thumb = l["photo"] if l["photo"].startswith("img/") else "images/thumbs/%s-320.jpg" % l["photo"]
     tags = "".join("<li>%s</li>" % esc(t) for t in l["tags"] + l["subcategories"])
     return ('<li class="doc" style="--c:%s" id="%s"><a class="th" href="%slisting/%s.html" tabindex="-1" aria-hidden="true"><img src="%s%s" alt="" loading="lazy"></a>'

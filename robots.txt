@@ -1,4 +1,4 @@
-# Prototype with sample data: pages carry noindex. For launch, remove noindex and keep the line below.
+# Prototype with sample data: pages carry noindex. For launch, set NOINDEX = False in tools/build_pages.py and keep the line below.
 User-agent: *
 Allow: /
 Sitemap: https://nrvdirectory.com/sitemap.xml

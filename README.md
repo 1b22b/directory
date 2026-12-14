@@ -1,18 +1,36 @@
-# NRV Directory: Draft 4 design prototype (sample data only)
+# NRV Directory: design prototype (sample data only)
 
-Open `index.html` in a browser (double-click works; no server needed). Nothing here is live and every listing is invented.
+Nothing here is live and every listing is invented. Not on GitHub Pages, no domain attached.
 
-- `index.html` landing page: logo, 12 category tiles, ZIP/category/online search, results list
-- `listing/<slug>.html` one page per sample listing, built with design B (gallery and sidebar), the template Brian chose
-- `listing/pitch-a.html`, `pitch-b.html`, `pitch-c.html` the three Draft 3 design pitches, kept for reference; `pitches.html` links them
-- `img/placeholder-nrv-business.{svg,png,webp}` the 3:2 "NRV Business" placeholder for listings without a photo (1200x800)
-- `img/placeholder-nrv-business-thumb.{svg,png,webp}` square version for the landing-page list thumbnails (320x320)
-- `data/sample-data.json` the 40 sample listings and 12 categories. Each listing has `photos` (empty for now = show the placeholder) and `photo` (landing thumbnail)
-- `data/listing-spreadsheet-template.{xlsx,csv}` the spreadsheet for gathering real listing data later (with a "columns" sheet)
-- `data/zips.json` NRV ZIP centroids (Census 2025 ZCTA gazetteer, public domain); `data/*.js` copies so the page works from disk
-- `photo-credits.csv` author, source link, and license for the Wikimedia Commons photos used as landing-page backgrounds and in the pitch pages
-- `js/search.js` haversine + filtering (tested by `node tools/test_zip.js`)
-- `tools/build.py` regenerates data, listing pages, sitemap, and thumbnails (`python3 tools/build.py`)
+## Preview locally
 
-Rule for data gathering: searches skip photos and only fill the spreadsheet. Brian adds photos later.
-Before launch: replace the sample data, remove the `noindex` meta tags and the sample banner, and geocode real addresses.
+    git pull
+    python3 -m http.server        # then open http://localhost:8000/
+
+(Serving over http matters for the county pages, which use folder links like `giles/`.)
+
+## Rebuild the pages
+
+    python3 tools/build_pages.py
+
+Standard library only; works on Python 3.6 and newer. It reads `data/sample-data.json` and writes `index.html`, one page per county
+(`giles/`, `pulaski/`, `montgomery/`, `floyd/`, `radford/` (City of Radford), `mercer-wv/`, `monroe-wv/`), every `listing/<slug>.html`,
+`sitemap.xml`, and `robots.txt`. Each county page pre-renders that county's listings and its category tiles into the HTML so search engines
+can read them; `js/app.js` adds the live ZIP/keyword search on top. SEO titles and meta descriptions per county are in the `LOCALITIES` list
+at the top of the script. Re-run it after every data edit.
+
+Tests: `node tools/test_zip.js` (distance sorting, online checkbox, West Virginia, built pages, sitemap).
+
+## Files
+
+- `data/sample-data.json` 48 sample listings (Giles 13, Montgomery 12, Pulaski 8, Radford 4, Mercer WV 4, Monroe WV 4, Floyd 3) and the 12 categories. Each listing has a `state` (VA or WV), `photos` (empty = show the placeholder) and `photo` (list thumbnail)
+- `data/zips.json` ZIP centroids for the region, including Mercer and Monroe counties, WV (Census 2025 ZCTA gazetteer, public domain); `data/*.js` copies so pages also work from disk
+- `data/listing-spreadsheet-template.{xlsx,csv}` the spreadsheet for gathering real listing data
+- `img/placeholder-nrv-business.{svg,png,webp}` 3:2 "NRV Business" placeholder (1200x800); `...-thumb.*` the 528x368 version for list thumbnails (same shape as the 132x92 thumbnail slot, so nothing is letterboxed)
+- `js/search.js` haversine and filtering; `js/app.js` page behaviour (county pages set `window.NRV_SCOPE`)
+- `tools/make_sample_data.py` dev tool that regenerates the sample data (needs the Census gazetteer text file, which is not in git). Not needed once real data exists
+- `listing/pitch-a|b|c.html`, `pitches.html` the three Draft 3 design pitches, kept for reference (static, not rebuilt)
+- `photo-credits.csv` credits for the Wikimedia Commons photos
+
+Before launch: replace the sample data, set `NOINDEX = False` in `tools/build_pages.py`, rebuild, and geocode real addresses.
+Data-gathering rule: searches skip photos and only fill the spreadsheet; Brian adds photos later.

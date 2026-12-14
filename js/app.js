@@ -1,6 +1,12 @@
-/* NRV Directory landing page. Plain JavaScript, no libraries. */
+/* NRV Directory landing and county pages. Plain JavaScript, no libraries.
+   Pages are pre-rendered by tools/build_pages.py; this script adds the live search on top.
+   County pages set window.NRV_SCOPE = {county, state} so only that county's listings are searched. */
 (function () {
+  var base = window.NRV_BASE || '', scope = window.NRV_SCOPE || null;
   var data = window.NRV_DATA, zips = window.NRV_ZIPS;
+  if (scope) data = { categories: data.categories, listings: data.listings.filter(function (l) { return l.county === scope.county && l.state === scope.state; }) };
+  var DEFAULT_RADIUS = scope ? '0' : '25';
+  var sampleWord = data.listings.length && data.listings.every(function (l) { return l.status === 'sample'; }) ? 'sample listing' : 'listing';
   var CATS = {}; data.categories.forEach(function (c) { CATS[c.id] = c; });
   var $ = function (id) { return document.getElementById(id); };
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
@@ -10,17 +16,15 @@
     return '<span class="cat-dot" style="background:' + c.color + '"><svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + c.icon + '</svg></span>';
   }
   var state = { category: '', geo: null };
-  function thumbSrc(l) { return l.photo.indexOf('img/') === 0 ? l.photo : 'images/thumbs/' + l.photo + '-320.jpg'; }
+  function thumbSrc(l) { return base + (l.photo.indexOf('img/') === 0 ? l.photo : 'images/thumbs/' + l.photo + '-320.jpg'); }
+  function countyLabel(l) { return (l.county === 'Radford' ? 'City of Radford' : l.county + ' County') + ', ' + (l.state || 'VA'); }
 
-  /* ---- category tiles ---- */
-  var counts = {}; data.listings.forEach(function (l) { l.categories.forEach(function (c) { counts[c] = (counts[c] || 0) + 1; }); });
+  /* ---- category tiles (pre-rendered in the HTML; bind clicks) ---- */
   var tiles = $('tiles');
-  data.categories.forEach(function (c) {
-    var li = el('li'); var b = el('button', 'tile');
-    b.type = 'button'; b.style.setProperty('--c', c.color); b.setAttribute('data-cat', c.id); b.setAttribute('aria-pressed', 'false');
-    b.innerHTML = iconHtml(c.id, 26) + '<span><b>' + esc(c.name) + '</b><small>' + (counts[c.id] || 0) + ' sample listing' + (counts[c.id] === 1 ? '' : 's') + '</small></span>';
-    b.addEventListener('click', function () { setCategory(state.category === c.id ? '' : c.id, true); });
-    li.appendChild(b); tiles.appendChild(li);
+  Array.prototype.forEach.call(tiles.querySelectorAll('.tile'), function (b) {
+    if (b.disabled) return;
+    var id = b.getAttribute('data-cat');
+    b.addEventListener('click', function () { setCategory(state.category === id ? '' : id, true); });
   });
   var sel = $('category');
   sel.appendChild(new Option('All categories', ''));
@@ -49,14 +53,14 @@
     var res = NRVSearch.search(data, zips, r.opts);
     if (res.error === 'unknown-zip') {
       status.className = 'status warn';
-      status.textContent = 'ZIP ' + r.zipTyped + ' is not in this prototype\u2019s New River Valley table. Showing all listings by name.';
+      status.textContent = 'ZIP ' + r.zipTyped + ' is not in this prototype\u2019s New River Valley table. Showing listings by name.';
       var o2 = {}; for (var k in r.opts) o2[k] = r.opts[k]; delete o2.zip; res = NRVSearch.search(data, zips, o2);
     } else if (res.origin) {
       var rad = r.opts.radius ? ' within ' + r.opts.radius + ' miles of ' : ', nearest first, from ';
       status.textContent = res.results.length + ' listing' + (res.results.length === 1 ? '' : 's') + rad + res.origin.label + (r.opts.radius ? ', nearest first.' : '.') +
         (res.outside ? ' ' + res.outside + ' online listing' + (res.outside === 1 ? '' : 's') + ' shown regardless of distance.' : '');
     } else if (!(r.zipTyped.length > 0 && r.zipTyped.length < 5)) {
-      status.textContent = res.results.length + ' listing' + (res.results.length === 1 ? '' : 's') + ', sorted by name. Enter a ZIP code to sort by distance.';
+      status.textContent = res.results.length + ' ' + sampleWord + (res.results.length === 1 ? '' : 's') + ', sorted by name. Enter a ZIP code to sort by distance.';
     }
     lastResult = res.results; list.innerHTML = '';
     if (!res.results.length) { list.appendChild(el('li', 'empty', 'No listings match. Try a larger distance or fewer keywords.')); return; }
@@ -64,11 +68,11 @@
       var l = x.listing, c = CATS[l.categories[0]];
       var li = el('li', 'doc'); li.style.setProperty('--c', c.color); li.id = l.slug;
       var cats = l.categories.map(function (id) { return iconHtml(id, 12) + '<span>' + esc(CATS[id].name) + '</span>'; }).join(' ');
-      var where = l.online_only ? '<span class="pill online">Online</span><span>Serves the area; based in ' + esc(l.town) + '</span>' : '<span>' + esc(l.town) + ', ' + esc(l.county) + (l.county === 'Radford' ? '' : ' County') + '</span>';
+      var where = l.online_only ? '<span class="pill online">Online</span><span>Serves the area; based in ' + esc(l.town) + '</span>' : '<span>' + esc(l.county === 'Radford' && l.town === 'Radford' ? 'Radford, ' + (l.state || 'VA') : l.town + ', ' + countyLabel(l)) + '</span>';
       var dist = x.distance != null ? '<span class="dist">' + miles(x.distance) + (x.beyond ? ' (shown regardless of distance)' : '') + '</span>' : '';
-      li.innerHTML = '<a class="th" href="listing/' + l.slug + '.html" tabindex="-1" aria-hidden="true"><img src="' + thumbSrc(l) + '" alt="" loading="lazy"></a>' +
-        '<div class="bd"><h3><a href="listing/' + l.slug + '.html">' + esc(l.name) + '</a></h3>' +
-        '<p class="meta"><span class="pill">Sample</span>' + where + dist + '</p>' +
+      li.innerHTML = '<a class="th" href="' + base + 'listing/' + l.slug + '.html" tabindex="-1" aria-hidden="true"><img src="' + thumbSrc(l) + '" alt="" loading="lazy"></a>' +
+        '<div class="bd"><h3><a href="' + base + 'listing/' + l.slug + '.html">' + esc(l.name) + '</a></h3>' +
+        '<p class="meta">' + (l.status === 'sample' ? '<span class="pill">Sample</span>' : '') + where + dist + '</p>' +
         '<p class="meta">' + cats + '</p>' +
         '<p class="desc">' + esc(l.description.split('. ')[0]) + '.</p>' +
         '<ul class="tags">' + l.tags.concat(l.subcategories).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';
@@ -77,6 +81,7 @@
   }
 
   ['zip', 'q'].forEach(function (id) { $(id).addEventListener('input', function () { if (id === 'zip') state.geo = null; render(); }); });
+  $('hero-search').addEventListener('submit', function (e) { e.preventDefault(); render(); $('search').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   $('radius').addEventListener('change', render); $('online').addEventListener('change', render);
   $('locate').addEventListener('click', function () {
     var s = $('status');
@@ -90,7 +95,7 @@
     var x = lastResult[Math.floor(Math.random() * lastResult.length)].listing, node = $(x.slug);
     if (node) { node.scrollIntoView({ behavior: 'smooth', block: 'center' }); node.style.outline = '3px solid #8a1f12'; setTimeout(function () { node.style.outline = ''; }, 2500); }
   });
-  $('reset').addEventListener('click', function () { $('zip').value = ''; $('q').value = ''; $('radius').value = '25'; $('online').checked = false; state.geo = null; setCategory('', false); });
+  $('reset').addEventListener('click', function () { $('zip').value = ''; $('q').value = ''; $('radius').value = DEFAULT_RADIUS; $('online').checked = false; state.geo = null; setCategory('', false); });
 
   /* ---- start-up: allow ?zip=24134&category=arts&q=pottery&radius=10&online=1 ---- */
   var qs = {}; (location.search || '').replace(/^\?/, '').split('&').forEach(function (p) { if (p) { var kv = p.split('='); qs[kv[0]] = decodeURIComponent((kv[1] || '').replace(/\+/g, ' ')); } });

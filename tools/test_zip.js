@@ -1,4 +1,4 @@
-// Run: node tools/test_zip.js   (checks zip sorting and the online checkbox)
+// Run: node tools/test_zip.js   (checks zip sorting, the online checkbox, WV, and the built pages; run tools/build_pages.py first)
 const fs=require('fs'),path=require('path'),assert=require('assert');
 const root=path.join(__dirname,'..');
 const data=JSON.parse(fs.readFileSync(path.join(root,'data/sample-data.json'))), zips=JSON.parse(fs.readFileSync(path.join(root,'data/zips.json')));
@@ -36,4 +36,23 @@ ok(!on.results.some(x=>!x.listing.online_only&&x.beyond),'checkbox never adds no
 ok(S.search(data,zips,{radius:0,q:'kayak'}).results.some(x=>x.listing.name==='Sample Outfitters'),'tag keyword "kayak" finds the outfitter');
 ok(S.search(data,zips,{zip:'99999',radius:0}).error==='unknown-zip','unknown ZIP reports an error');
 const nz=S.search(data,zips,{radius:0}).results.map(x=>x.listing.name); ok(JSON.stringify(nz)===JSON.stringify(nz.slice().sort()),'no ZIP: sorted by name');
+// 8. West Virginia (Mercer, Monroe) and the state field
+ok(data.listings.every(l=>l.state==='VA'||l.state==='WV'),'every listing has a state (VA or WV)');
+ok(data.listings.every(l=>(l.county==='Mercer'||l.county==='Monroe')===(l.state==='WV')),'Mercer and Monroe listings are WV, all others VA');
+['24701','24740','24712','24983','24963','24951'].forEach(z=>ok(zips[z]&&zips[z].state==='WV','ZIP '+z+' ('+zips[z].town+') has a centroid and state WV'));
+ok(S.search(data,zips,{zip:'24701',radius:0}).results[0].listing.town==='Bluefield','24701 (Bluefield, WV) ranks a Bluefield listing first');
+ok(S.search(data,zips,{zip:'24983',radius:0}).results[0].listing.town==='Union','24983 (Union, WV) ranks a Union listing first');
+const dwv=S.haversine(zips['24701'].lat,zips['24701'].lon,zips['24134'].lat,zips['24134'].lon);
+ok(dwv>20&&dwv<30,'haversine Bluefield ZIP to Pearisburg ZIP = '+dwv.toFixed(1)+' mi (expected about 24)');
+// 9. built pages: every county page lists only its own county's listings; sitemap covers all pages
+const loc={giles:['Giles','VA'],pulaski:['Pulaski','VA'],montgomery:['Montgomery','VA'],floyd:['Floyd','VA'],radford:['Radford','VA'],'mercer-wv':['Mercer','WV'],'monroe-wv':['Monroe','WV']};
+const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+Object.keys(loc).forEach(k=>{
+  const page=fs.readFileSync(path.join(root,k,'index.html'),'utf8');
+  const mine=data.listings.filter(l=>l.county===loc[k][0]&&l.state===loc[k][1]);
+  ok(mine.length>0&&mine.every(l=>page.includes('id="'+l.slug+'"'))&&(page.match(/<li class="doc"/g)||[]).length===mine.length,k+' page pre-renders exactly its '+mine.length+' listings');
+  ok(/<title>[^<]+<\/title>/.test(page)&&/<meta name="description" content="[^"]{40,}">/.test(page),k+' page has an SEO title and meta description');
+  ok(sitemap.includes('/'+k+'/</loc>'),k+' is in sitemap.xml');
+});
+data.listings.forEach(l=>{ if(!sitemap.includes('/listing/'+l.slug+'.html')) throw new Error('missing from sitemap: '+l.slug); }); ok(true,'all '+data.listings.length+' listing pages are in sitemap.xml');
 console.log('\nAll '+n+' checks passed.');
