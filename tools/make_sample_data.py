@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
-"""Builds data files, listing pages, thumbnails and sitemap for the NRV Directory prototype.
-Run from anywhere:  python3 tools/build.py
+"""Dev tool: regenerates the SAMPLE DATA (data/*.json, data/*.js) and image thumbnails.
+Needs tools/2025_Gaz_zcta_national.txt (Census ZCTA gazetteer, not in git). Brian does not need this once real data exists.
+Pages are built separately by tools/build_pages.py.
 Uses only the standard library; Pillow is optional (thumbnails)."""
 import json, os, re, html, zipfile, io
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://nrvdirectory.com"   # placeholder canonical host (not registered yet)
 FEATURED = "sample-riverside-pottery-gallery"
+TEMPLATE = "B"   # Brian chose design B (Dec 9)
+PLACEHOLDER = "img/placeholder-nrv-business.svg"
+PLACEHOLDER_THUMB = "img/placeholder-nrv-business-thumb.svg"
+PLACEHOLDER_ALT = "NRV Business: no photo yet"
+GALLERY_DEMO = ["pulaski-main","trail-morning","floyd-corn-crib","blacksburg-main","floyd-hills"]  # only for the pitch-b reference page
 
 CATS = [
  ("food","Food & Drink","#b5532a",'<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/>',
@@ -41,7 +47,12 @@ TOWNS = {  # town: (zip, county)
  "Pulaski":("24301","Pulaski"),"Dublin":("24084","Pulaski"),
  "Blacksburg":("24060","Montgomery"),"Christiansburg":("24073","Montgomery"),
  "Radford":("24141","Radford"),"Floyd":("24091","Floyd"),
+ "Bluefield":("24701","Mercer"),"Princeton":("24740","Mercer"),"Athens":("24712","Mercer"),
+ "Union":("24983","Monroe"),"Peterstown":("24963","Monroe"),"Lindside":("24951","Monroe"),
 }
+WV_COUNTIES = ("Mercer","Monroe")   # West Virginia; everything else is Virginia
+def state_of(county): return "WV" if county in WV_COUNTIES else "VA"
+def zip_state(z): return "WV" if (z[:3] in ("247","248","249") or z[:2]=="25") else "VA"
 # name, categories, subcategory per category, tags, town, online, schema type, blurb
 L = [
 ("Sample Plumbing Co.",["home"],["Plumbing"],["plumber","water heater","emergency repair"],"Pearisburg",0,"Plumber","Placeholder for a plumbing company: repairs, water heaters, and new installs."),
@@ -84,6 +95,14 @@ L = [
 ("Sample Food Pantry",["community"],["Food pantries","Nonprofits"],["groceries","volunteer","donations"],"Christiansburg",0,"Organization","Placeholder for a nonprofit food pantry."),
 ("Sample Senior Center",["community"],["Senior services"],["meals","activities","transportation"],"Narrows",0,"LocalBusiness","Placeholder for a senior center."),
 ("Sample Community College Annex",["community"],["Schools & colleges"],["classes","workforce training","GED"],"Dublin",0,"School","Placeholder for a community college satellite location."),
+("Sample Downtown Diner",["food"],["Restaurants"],["breakfast","lunch","takeout"],"Princeton",0,"Restaurant","Placeholder for a downtown diner serving breakfast and lunch."),
+("Sample Auto Glass & Repair",["auto"],["Repair & service"],["windshields","brakes","inspection"],"Bluefield",0,"AutoRepair","Placeholder for an auto glass and repair shop."),
+("Sample Community Health Clinic",["health"],["Clinics & doctors"],["primary care","walk-ins","sliding scale"],"Bluefield",0,"MedicalClinic","Placeholder for a community health clinic."),
+("Sample Campus Arts Series",["arts"],["Theaters & venues"],["concerts","plays","gallery"],"Athens",0,"PerformingArtsTheater","Placeholder for a campus performing arts series open to the public."),
+("Sample Farm Stand & Creamery",["farms"],["Farm stands","Meat & dairy"],["milk","cheese","eggs"],"Union",0,"LocalBusiness","Placeholder for a farm stand with a small creamery."),
+("Sample Hardware & Feed",["shopping"],["Specialty stores"],["hardware","animal feed","garden"],"Union",0,"HardwareStore","Placeholder for a hardware and feed store."),
+("Sample Springs B&B",["lodging"],["Bed & breakfasts"],["breakfast","quiet","weekends"],"Lindside",0,"BedAndBreakfast","Placeholder for a country bed and breakfast."),
+("Sample Town Library",["arts","community"],["Libraries","Youth & family"],["books","story time","computers"],"Peterstown",0,"Library","Placeholder for a small town library."),
 ]
 PHOTO_BY_TOWN = {"Pearisburg":"pearisburg-wenonah","Narrows":"hero-new-river-trail","Pembroke":"trail-morning","Rich Creek":"floyd-hills",
  "Ripplemead":"trail-morning","Pulaski":"pulaski-main","Dublin":"claytor-lake","Blacksburg":"blacksburg-main","Christiansburg":"blacksburg-main",
@@ -92,7 +111,7 @@ PHOTO_ALT = {"pearisburg-wenonah":"U.S. Route 460 Business in Pearisburg","hero-
  "floyd-hills":"Rolling hills in Floyd County","pulaski-main":"Main Street in Pulaski","claytor-lake":"Claytor Lake State Park","blacksburg-main":"Main Street in Blacksburg",
  "radford-ingleside":"Ingleside, a historic house in Radford","floyd-corn-crib":"A corn crib in Floyd County"}
 ZIPNAMES = {"24134":"Pearisburg","24124":"Narrows","24136":"Pembroke","24147":"Rich Creek","24150":"Ripplemead","24301":"Pulaski","24084":"Dublin",
- "24060":"Blacksburg","24061":"Blacksburg","24073":"Christiansburg","24141":"Radford","24142":"Radford","24091":"Floyd"}
+ "24060":"Blacksburg","24061":"Blacksburg","24073":"Christiansburg","24141":"Radford","24142":"Radford","24091":"Floyd","24701":"Bluefield","24740":"Princeton","24712":"Athens","24983":"Union","24963":"Peterstown","24951":"Lindside"}
 
 def slugify(s): return re.sub(r"[^a-z0-9]+","-",s.lower()).strip("-")
 def esc(s): return html.escape(str(s), quote=True)
@@ -104,8 +123,8 @@ def load_zips():
         if i==0: continue
         f=[x.strip() for x in l.rstrip("\n").split("|")]
         z,lat,lon=f[0],float(f[-2]),float(f[-1])
-        if z.startswith("24") and 36.75<=lat<=37.55 and -81.15<=lon<=-80.1:
-            out[z]={"lat":round(lat,4),"lon":round(lon,4),"town":ZIPNAMES.get(z,"")}
+        if z[:2] in ("24","25") and 36.75<=lat<=37.6 and -81.5<=lon<=-80.1:
+            out[z]={"lat":round(lat,4),"lon":round(lon,4),"town":ZIPNAMES.get(z,""),"state":zip_state(z)}
     return out
 
 def build_data(zips):
@@ -115,128 +134,18 @@ def build_data(zips):
         z=zips[zipc]
         jx=((n*37)%11-5)*0.004; jy=((n*53)%11-5)*0.004   # sample jitter; real entries are geocoded
         slug=slugify(name)
-        photo=PHOTO_BY_TOWN[town]
-        if "farms" in cats: photo="floyd-corn-crib" if town=="Floyd" else photo
+        photos=[]   # no real photos yet: the placeholder is shown
         l={"id":"SAMPLE-%04d"%n,"slug":slug,"name":name,"categories":cats,"subcategories":subs,"tags":tags,
-           "address":("" if online else "%d Sample Street"%(100+n*7)),"town":town,"zip":zipc,"county":county,
+           "address":("" if online else "%d Sample Street"%(100+n*7)),"town":town,"zip":zipc,"county":county,"state":state_of(county),
            "lat":round(z["lat"]+jx,5),"lon":round(z["lon"]+jy,5),"online_only":bool(online),
            "phone":"(540) 555-%04d"%(100+n),"website":"https://example.com/"+slug,
            "hours_note":("Online; replies within a few days" if online else "Sample hours: Mon-Fri 9-5, Sat 9-1"),
            "description":blurb+" Every detail on this page is invented to test the layout.",
-           "photo":photo,"schema_type":stype,"source":"Invented sample data","date_verified":"2026-12-09","status":"sample"}
+           "photos":photos,"photo":PLACEHOLDER_THUMB,"schema_type":stype,"source":"Invented sample data","date_verified":"2026-12-09","status":"sample"}
         listings.append(l)
     cats=[{"id":c[0],"name":c[1],"color":c[2],"icon":c[3],"subcategories":c[4]} for c in CATS]
     return {"_note":"SAMPLE DATA. Every listing is invented for design testing. Replace this file with real entries later.",
             "categories":cats,"listings":listings}
-
-# ---------- listing pages ----------
-LOGO_SMALL = '<a class="mini-logo" href="../index.html" aria-label="NRV Directory home"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fbf7ec" stroke="#8a1f12" stroke-width="2"/><path d="M4 27l7-10 5 6 6-9 14 13" fill="none" stroke="#3d5a3a" stroke-width="2.4" stroke-linejoin="round"/><path d="M4 31c5-3 8 3 13 0s8-3 13 0 5 0 6-1" fill="none" stroke="#2f6f9f" stroke-width="2.2" stroke-linecap="round"/></svg><span>NRV Directory</span></a>'
-
-def jsonld(l, abs_img):
-    t = l["schema_type"]
-    d = {"@context":"https://schema.org","@type":t,"name":l["name"],"description":l["description"],
-         "url":"%s/listing/%s.html"%(DOMAIN,l["slug"]),"image":abs_img}
-    if l["online_only"]:
-        d["areaServed"]={"@type":"AdministrativeArea","name":"New River Valley, Virginia"}
-        d["address"]={"@type":"PostalAddress","addressLocality":l["town"],"addressRegion":"VA","addressCountry":"US"}
-        d["sameAs"]=[l["website"]]
-    else:
-        d["address"]={"@type":"PostalAddress","streetAddress":l["address"],"addressLocality":l["town"],"addressRegion":"VA","postalCode":l["zip"],"addressCountry":"US"}
-        d["geo"]={"@type":"GeoCoordinates","latitude":l["lat"],"longitude":l["lon"]}
-        d["telephone"]=l["phone"]
-        d["sameAs"]=[l["website"]]
-    return d
-
-def breadcrumb(l):
-    c=CAT[l["categories"][0]]
-    return {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"NRV Directory","item":DOMAIN+"/"},
-      {"@type":"ListItem","position":2,"name":c[1],"item":DOMAIN+"/?category="+c[0]},
-      {"@type":"ListItem","position":3,"name":l["name"]}]}
-
-def icon(cid, size=22):
-    c=CAT[cid]
-    return '<span class="cat-dot" style="background:%s"><svg viewBox="0 0 24 24" width="%d" height="%d" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg></span>'%(c[2],size,size,c[3])
-
-def facts_dl(l):
-    rows=[]
-    if l["online_only"]:
-        rows.append(("Where","Online. Serves the New River Valley (based in %s, %s County)"%(l["town"],l["county"])))
-    else:
-        rows.append(("Address","%s, %s, VA %s"%(l["address"],l["town"],l["zip"])))
-        rows.append(("County",l["county"]+(" (city)" if l["county"]=="Radford" else " County")))
-    rows.append(("Phone",l["phone"]))
-    rows.append(("Website",'<a href="%s" rel="nofollow noopener">%s</a>'%(esc(l["website"]),esc(l["website"].replace("https://","")))))
-    rows.append(("Hours",esc(l["hours_note"])))
-    rows.append(("Last verified",esc(l["date_verified"])+" (sample)"))
-    rows.append(("Source",esc(l["source"])))
-    return '<dl class="facts">'+"".join('<dt>%s</dt><dd>%s</dd>'%(k,v if k=="Website" else esc(v) if k not in("Hours","Last verified","Source") else v) for k,v in rows)+'</dl>'
-
-def cat_badges(l):
-    return "".join('<a class="badge" href="../index.html?category=%s">%s %s</a>'%(cid,icon(cid,14),esc(CAT[cid][1])) for cid in l["categories"])
-
-def tag_list(l):
-    return '<ul class="tags">'+"".join('<li>%s</li>'%esc(t) for t in l["tags"]+l["subcategories"])+'</ul>'
-
-GALLERY = [("pulaski-main","Placeholder photo: a downtown storefront"),("trail-morning","Placeholder photo: a trail by the river"),
-           ("floyd-corn-crib","Placeholder photo: a rustic building"),("blacksburg-main","Placeholder photo: a main street"),("floyd-hills","Placeholder photo: rolling hills")]
-
-def render(l, variant, title_suffix=""):
-    name=l["name"]; sub=l["subcategories"][0]
-    cname=CAT[l["categories"][0]][1]
-    where = "online, serving the New River Valley" if l["online_only"] else "%s, %s County, Virginia"%(l["town"],l["county"])
-    desc = "%s: %s listing in %s. Sample data for design testing."%(name,sub.lower(),where)
-    abs_img = "%s/images/%s.jpg"%(DOMAIN,l["photo"])
-    ld = json.dumps(jsonld(l,abs_img),indent=2)
-    bc = json.dumps(breadcrumb(l),indent=2)
-    slug = l["slug"] if not title_suffix else "pitch-"+variant.lower()
-    head = '''<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>%(title)s</title>
-<meta name="description" content="%(desc)s">
-<meta name="robots" content="noindex"><!-- sample data: remove this line for real listings -->
-<link rel="canonical" href="%(domain)s/listing/%(slug)s.html">
-<meta property="og:type" content="website"><meta property="og:title" content="%(title)s">
-<meta property="og:description" content="%(desc)s"><meta property="og:image" content="%(img)s">
-<link rel="stylesheet" href="../css/site.css"><link rel="stylesheet" href="../css/listing.css">
-<script type="application/ld+json">%(ld)s</script>
-<script type="application/ld+json">%(bc)s</script>
-</head>''' % dict(title=esc("%s | %s in %s, VA | NRV Directory"%(name,sub,l["town"] if not l["online_only"] else "the NRV")),desc=esc(desc),domain=DOMAIN,slug=slug,img=abs_img,ld=ld,bc=bc)
-    top = '<body class="listing v%s"><div class="sample-bar">Sample listing for design testing. Not a real business.%s</div><header class="topbar">%s<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <a href="../index.html?category=%s">%s</a> &rsaquo; <span>%s</span></nav></header>'%(variant,
-          (' <span class="pitch-tag">Design %s</span> <a href="../pitches.html">All three designs</a>'%variant) if title_suffix else "",LOGO_SMALL,l["categories"][0],esc(cname),esc(name))
-    foot = '<footer class="foot">Prototype. Photos from Wikimedia Commons are credited in <a href="../photo-credits.csv">photo-credits.csv</a>. The photos on this page are stand-ins, not photos of the business.</footer></body></html>'
-    if variant=="A":
-        body = '''<section class="hero" style="background-image:url(../images/%(p)s.jpg)" role="img" aria-label="Placeholder photo: a downtown storefront"><div class="hero-shade"></div>
-<div class="hero-text"><p class="eyebrow">%(sub)s</p><h1>%(name)s</h1><p class="where">%(where)s</p></div></section>
-<main class="wrap"><article class="paper">
-<div class="badges">%(badges)s</div>
-<p class="lede">%(d)s</p>
-%(facts)s
-<h2>Also listed as</h2>%(tags)s
-</article></main>''' % dict(p="pulaski-main" if title_suffix else l["photo"],sub=esc(sub),name=esc(name),where=esc(where),badges=cat_badges(l),d=esc(l["description"]),facts=facts_dl(l),tags=tag_list(l))
-    elif variant=="B":
-        thumbs="".join('<button type="button" class="g-thumb%s" data-src="../images/%s.jpg" data-alt="%s"><img src="../images/%s-640.jpg" alt="%s" loading="lazy"></button>'%(" on" if i==0 else "",p,esc(a),p,esc(a)) for i,(p,a) in enumerate(GALLERY))
-        body = '''<main class="wrap b-grid"><article class="paper">
-<p class="eyebrow">%(sub)s</p><h1>%(name)s</h1><div class="badges">%(badges)s</div>
-<figure class="g-main"><img id="gmain" src="../images/%(p0)s.jpg" alt="%(a0)s"><figcaption id="gcap">%(a0)s</figcaption></figure>
-<div class="g-thumbs">%(thumbs)s</div>
-<h2>About</h2><p class="lede">%(d)s</p><h2>Also listed as</h2>%(tags)s
-</article>
-<aside class="side paper"><h2>Details</h2>%(facts)s<p class="side-note">Photos are stand-ins. Owners could supply their own.</p></aside></main>
-<script>(function(){var m=document.getElementById('gmain'),c=document.getElementById('gcap');var bs=document.querySelectorAll('.g-thumb');
-for(var i=0;i<bs.length;i++){bs[i].addEventListener('click',function(){for(var j=0;j<bs.length;j++)bs[j].classList.remove('on');this.classList.add('on');m.src=this.getAttribute('data-src');m.alt=this.getAttribute('data-alt');c.textContent=this.getAttribute('data-alt');});}})();</script>''' % dict(sub=esc(sub),name=esc(name),badges=cat_badges(l),p0=GALLERY[0][0],a0=esc(GALLERY[0][1]),thumbs=thumbs,d=esc(l["description"]),tags=tag_list(l),facts=facts_dl(l))
-    else:
-        strip="".join('<li><img src="../images/%s-640.jpg" alt="%s" loading="lazy"></li>'%(p,esc(a)) for p,a in GALLERY[:4])
-        body = '''<main class="wrap narrow"><article class="paper compact">
-<div class="c-head"><div><p class="eyebrow">%(sub)s</p><h1>%(name)s</h1><p class="where">%(where)s</p></div></div>
-<ul class="strip">%(strip)s</ul>
-<div class="badges">%(badges)s</div>
-<p class="lede">%(d)s</p>
-%(facts)s
-%(tags)s
-</article></main>''' % dict(sub=esc(sub),name=esc(name),where=esc(where),strip=strip,badges=cat_badges(l),d=esc(l["description"]),facts=facts_dl(l),tags=tag_list(l))
-    return head+top+body+foot
 
 def make_thumbs():
     try:
@@ -253,18 +162,10 @@ def main():
     os.makedirs(os.path.join(ROOT,"data"),exist_ok=True)
     json.dump(data,open(os.path.join(ROOT,"data","sample-data.json"),"w"),indent=1)
     json.dump(zips,open(os.path.join(ROOT,"data","zips.json"),"w"),indent=0)
-    # .js copies so index.html also works when opened from disk (file:// blocks fetch)
+    # .js copies so the pages also work when opened from disk (file:// blocks fetch)
     open(os.path.join(ROOT,"data","sample-data.js"),"w").write("window.NRV_DATA = "+json.dumps(data)+";\n")
     open(os.path.join(ROOT,"data","zips.js"),"w").write("window.NRV_ZIPS = "+json.dumps(zips)+";\n")
-    os.makedirs(os.path.join(ROOT,"listing"),exist_ok=True)
-    feat=[x for x in data["listings"] if x["slug"]==FEATURED][0]
-    for l in data["listings"]:
-        open(os.path.join(ROOT,"listing",l["slug"]+".html"),"w").write(render(l,"A"))
-    for v in "ABC":
-        open(os.path.join(ROOT,"listing","pitch-%s.html"%v.lower()),"w").write(render(feat,v,"pitch"))
-    urls=[DOMAIN+"/"]+["%s/listing/%s.html"%(DOMAIN,l["slug"]) for l in data["listings"]]
-    open(os.path.join(ROOT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join("  <url><loc>%s</loc></url>\n"%u for u in urls)+"</urlset>\n")
-    open(os.path.join(ROOT,"robots.txt"),"w").write("# Prototype with sample data: pages carry noindex. For launch, remove noindex and keep the line below.\nUser-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n"%DOMAIN)
     make_thumbs()
     print("listings:",len(data["listings"]),"zips:",len(zips))
+    print("Now run: python3 tools/build_pages.py")
 if __name__=="__main__": main()
