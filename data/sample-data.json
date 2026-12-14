@@ -15818,6 +15818,377 @@
    "note": "Unverified: booking page lists facials and waxing in Christiansburg; no address or second source seen.",
    "lat": 37.1347,
    "lon": -80.4231
+  },
+  {
+   "id": "REAL-NS001",
+   "slug": "omg-my-nails",
+   "name": "OMG My Nails",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "360 Arbor Dr, Suite B",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 308-9389",
+   "website": "https://www.omgmynailssalon.com/",
+   "hours_note": "Monday-Thursday 10 a.m.-7:30 p.m., Friday-Saturday 9 a.m.-7:30 p.m., Sunday 11 a.m.-5:30 p.m.",
+   "description": "Nail salon offering manicures, pedicures, nail enhancements, waxing and head spa; walk-ins and appointments.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Business website",
+   "source_url": "https://www.omgmynailssalon.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site's contact block shows a typo'd +1 (504) number once; (540) 308-9389 appears everywhere else.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-NS002",
+   "slug": "elegant-nails",
+   "name": "Elegant Nails",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "2755 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-5196",
+   "website": "https://elegantnailsva.com/",
+   "hours_note": "",
+   "description": "Nail salon offering manicures, spa pedicures and nail enhancements.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Business website",
+   "source_url": "https://elegantnailsva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-NS003",
+   "slug": "nail-envy",
+   "name": "Nail Envy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "60 Spradlin Farm Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2000",
+   "website": "https://bestnailsalonva.com/",
+   "hours_note": "",
+   "description": "Nail salon offering manicures, pedicures, nail enhancements and waxing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Business website",
+   "source_url": "https://bestnailsalonva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-NS004",
+   "slug": "nail-bar-blacksburg",
+   "name": "Nail Bar Blacksburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "892 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 315-7228",
+   "website": "https://nailbarblacksburg.com/",
+   "hours_note": "Monday-Thursday 10 a.m.-7 p.m., Friday-Saturday 9 a.m.-7 p.m., Sunday 11 a.m.-5 p.m.",
+   "description": "Nail salon on Prices Fork Road offering manicures and pedicures.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Business website",
+   "source_url": "https://nailbarblacksburg.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-NS005",
+   "slug": "top-shelf-nail-service",
+   "name": "Top Shelf Nail Service",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "5251 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1340",
+   "website": "",
+   "hours_note": "",
+   "description": "Nail salon in Dublin offering manicures, pedicures and fill-ins.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Better Business Bureau profile; Yelp; local business directories",
+   "source_url": "https://www.bbb.org/us/va/dublin/profile/nail-salon/top-shelf-nail-service-0613-90008427",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address and phone agree across BBB, Yelp and directories; only a Facebook page, no website. Hours not confirmed.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-NS006",
+   "slug": "golden-nails",
+   "name": "Golden Nails",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "209 Valley St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Nail salon offering acrylic nails, manicures, pedicures and spa pedicures.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Fresha booking listing; local business directories",
+   "source_url": "https://www.fresha.com/lvp/golden-nails-salon-memorial-drive-pulaski-RrgryZ",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address agrees across three sources. Phone left blank: one directory gives (540) 994-9575, another (540) 577-3329. No own website found.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-NS007",
+   "slug": "tulip-nails",
+   "name": "Tulip Nails",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "1200 Tyler Ave, Suite F",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-6123",
+   "website": "",
+   "hours_note": "",
+   "description": "Nail salon offering manicures, pedicures, gel and acrylic nails and waxing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Yelp; Yahoo Local; Fresha; local business directories",
+   "source_url": "https://www.yelp.com/biz/tulip-nails-radford",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address and phone agree across directories; no own website found. Hours differ between listings so none given.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-NS008",
+   "slug": "giles-nail-salon-pearisburg",
+   "name": "Giles Nail Salon (510 Wenonah Ave)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "510 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "",
+   "source_url": "https://www.2findlocal.com/c/n1t20614c8184-nail-salons-pearisburg-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only business-directory listings. One directory calls it 'Giles Nail Salon' and another 'Classic Images' ((540) 921-2494) at the same address, so name and current status are unclear.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-NS009",
+   "slug": "a-nails-waxing",
+   "name": "A Nails & Waxing",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "",
+   "source_url": "https://anailsandwaxing.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: search result shows a Blacksburg nail salon site, but the page text fetched had no address, phone or hours.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "UNVERIFIED-NS010",
+   "slug": "nailsssbyren",
+   "name": "Nailsssbyren",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "",
+   "source_url": "https://booksy.com/en-us/1916569_nailsssbyren_nail-salon_38589_radford",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Booksy page only; the listed address (217 Mona Dr) looks residential, so it is withheld pending confirmation of a commercial location.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-NS011",
+   "slug": "majestic-phoenix",
+   "name": "Majestic Phoenix",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails"
+   ],
+   "address": "",
+   "town": "Parrott",
+   "zip": "24132",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "",
+   "source_url": "https://majesticphoenix.glossgenius.com/about",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: individual nail technician's booking page (Parrott, VA); no address or second source. Likely home-based.",
+   "lat": 37.2038,
+   "lon": -80.6592
   }
  ]
 }
