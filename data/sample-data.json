@@ -51,6 +51,7 @@
    "icon": "<path d=\"M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6\"/>",
    "subcategories": [
     "Plumbing",
+    "Handyman",
     "Roofing",
     "Electrical",
     "HVAC",
@@ -173,41 +174,6 @@
   }
  ],
  "listings": [
-  {
-   "id": "SAMPLE-0001",
-   "slug": "sample-plumbing-co",
-   "name": "Sample Plumbing Co.",
-   "categories": [
-    "home"
-   ],
-   "subcategories": [
-    "Plumbing"
-   ],
-   "tags": [
-    "plumber",
-    "water heater",
-    "emergency repair"
-   ],
-   "address": "107 Sample Street",
-   "town": "Pearisburg",
-   "zip": "24134",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.2439,
-   "lon": -80.7616,
-   "online_only": false,
-   "phone": "(540) 555-0101",
-   "website": "https://example.com/sample-plumbing-co",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a plumbing company: repairs, water heaters, and new installs. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Plumber",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
   {
    "id": "SAMPLE-0002",
    "slug": "sample-roofing-siding",
@@ -10975,6 +10941,370 @@
    "note": "Unverified: chain location listed only on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); Fairlawn is in Pulaski County though the mailing address says Radford. Left hidden because an earlier unverified entry or single source applies.",
    "lat": 37.1072,
    "lon": -80.5619
+  },
+  {
+   "id": "REAL-GH001",
+   "slug": "taylor-plumbing-services-llc",
+   "name": "Taylor Plumbing Services LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "drain cleaning",
+    "emergency service"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 599-7266",
+   "website": "https://www.taylorplumbingva.com/",
+   "hours_note": "",
+   "description": "Plumbing company in Narrows offering repairs, new installs, drain cleaning and camera inspections, with 24-hour emergency calls.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "Business website; Virginia DPOR license lookup (license 2705185062, Class C, Plumbing, expires 2028-10-31); BBB profile",
+   "source_url": "https://www.taylorplumbingva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the listed address on Wolf Creek Rd/Hwy in Narrows could not be confirmed as a commercial building and sources disagree on the road name. DPOR license 2705185062 seen 2026-12-14. BBB lists service area Giles, Bland, Craig, Montgomery, Pulaski and Radford.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-GH002",
+   "slug": "joe-fix-it-handy-service-llc",
+   "name": "Joe Fix-It Handy Service LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [
+    "handyman",
+    "home repair",
+    "remodeling"
+   ],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-7021",
+   "website": "",
+   "hours_note": "",
+   "description": "Handyman and home repair business in Pearisburg doing small repairs and remodel work such as porches, bathrooms and window units.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Virginia DPOR license lookup (license 2705184220, Class C, Home Improvement, expires 2028-07-31); BBB profile; BestProsInTown",
+   "source_url": "https://www.bestprosintown.com/va/pearisburg/joe-fix-it-handy-service-llc-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the address on file, 603 Hale St, looks like a private residence (it is also the registered office of a separate LLC). DPOR license 2705184220 seen 2026-12-14. No business website found.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GH003",
+   "slug": "fleeman-plumbing-mechanical-contractor",
+   "name": "Fleeman Plumbing & Mechanical Contractor",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "drain cleaning",
+    "commercial"
+   ],
+   "address": "201 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3542",
+   "website": "",
+   "hours_note": "",
+   "description": "Plumbing and mechanical contractor on North Main Street in Pearisburg serving homes and businesses, including drain cleaning and camera inspection.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "BuildZoom (state license data, updated Jul 2026); BBB profile (Fleeman Plumbing, Inc.); Local Contractors directory",
+   "source_url": "https://www.buildzoom.com/contractor/fleeman-plumbing-and-mechanical-contractor",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Own website (fleemanplumbing.com) did not load, so verified by 3 third-party sources. Address is a Main Street location, not an obvious residence. Phone conflict: BBB lists (540) 921-3182; other sources list (540) 921-3542, used here. DPOR name search was not available (reCAPTCHA gate appeared), so no license number recorded.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-GH004",
+   "slug": "nelsons-electrical-and-plumbing-services",
+   "name": "Nelson's Electrical and Plumbing Services",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "",
+   "source_url": "https://www.buildzoom.com/contractor/nelsons-electrical-and-plumbing-services",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: DPOR shows license 2705003398 (John S Nelson, sole proprietor, Plumbing/Electrical/HVAC/Gas Fitting, 884 Woof Creek Hwy, Narrows, expires 2027-07-31) but no independent source confirms it is operating there. Other directories list 'Nelson's Electrical & Plumbing' at 144 Main St with a 276-688-4420 (Bland) phone and some place it in Bland. Needs a check.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-GH005",
+   "slug": "stewarts-plumbing-water-treatment",
+   "name": "Stewart's Plumbing & Water Treatment",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-4360",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "",
+   "source_url": "https://www.dandb.com/businessdirectory/stewartsplumbingwatertreatment-pearisburg-va-26461005.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only automated business directories (D&B, HelloSays, Local Contractors), 701 Gale Rd, owner David Stewart, founded 1989. BuildZoom shows David D Stewart with no active license on file. Status unknown.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-GH006",
+   "slug": "bill-riddle-plumbing",
+   "name": "Bill Riddle Plumbing",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-7366",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "",
+   "source_url": "http://townofnarrows.weebly.com/local-businesses.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: on an older Town of Narrows licensed-business directory with phone 540-921-7366; not on the current townofnarrows.org list. Aggregator sites give 100 Hopkins St and phone 540-726-3712 (conflict). No DPOR or other confirmation.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-GH007",
+   "slug": "four-seasons-handyman",
+   "name": "Four Seasons Handyman",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 722-0143",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://townofnarrows.org/businesses/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed on the Town of Narrows business page (owner Marvin Kirk Jr, Southview Ave). The Virginia entity 'Four Seasons Handyman Service LLC' is shown as dissolved/inactive, so it may be closed. Street address withheld as a likely residence.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-GH008",
+   "slug": "quality-handyman",
+   "name": "Quality Handyman",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 235-6410",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://townofnarrows.org/businesses/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only the Town of Narrows business page (owner Jerry Conley, Poplar St). No second source found. Street address withheld as a likely residence.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-GH009",
+   "slug": "d-b-general-services",
+   "name": "D & B General Services",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2523",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.home8.org/VA/Narrows/General-Services-Kirk-Beverly/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: single directory listing (PO Box 104, Narrows; Beverly Kirk; handyman, plumbing, remodeling; founded 2004). Not licensed as far as found.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-GH010",
+   "slug": "gary-downes-handyman",
+   "name": "Gary Downes Handyman",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.angi.com/companylist/us/va/pearisburg/gary-downes-handyman-reviews-61057965.htm",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Angi profile only ('New to Angi', not Angi Approved). Street address withheld as a likely residence.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-GH011",
+   "slug": "a-ts-handyman-home-improvement",
+   "name": "A T's Handyman & Home Improvement",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Ripplemead",
+   "zip": "24150",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://dporweb.dpor.virginia.gov/LicenseLookup/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: DPOR license 2705106189 (William A Tickle, Home Improvement, Class C, expires 2028-05-31) is the only source seen; no phone or independent listing found. Street address withheld as a likely residence.",
+   "lat": 37.401,
+   "lon": -80.5983
   }
  ]
 }
