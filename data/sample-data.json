@@ -555,43 +555,6 @@
    "web_presence_note": "Sample data (invented)"
   },
   {
-   "id": "SAMPLE-0023",
-   "slug": "sample-hilltop-farm-stand",
-   "name": "Sample Hilltop Farm Stand",
-   "categories": [
-    "farms"
-   ],
-   "subcategories": [
-    "Farm stands"
-   ],
-   "tags": [
-    "vegetables",
-    "eggs",
-    "seasonal"
-   ],
-   "address": "261 Sample Street",
-   "town": "Floyd",
-   "zip": "24091",
-   "county": "Floyd",
-   "state": "VA",
-   "lat": 36.9158,
-   "lon": -80.3053,
-   "online_only": false,
-   "phone": "(540) 555-0123",
-   "website": "https://example.com/sample-hilltop-farm-stand",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a roadside farm stand. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "LocalBusiness",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
    "id": "SAMPLE-0025",
    "slug": "sample-orchard-cider",
    "name": "Sample Orchard & Cider",
@@ -29173,6 +29136,1317 @@
    "lon": -80.3213,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-FLW001",
+   "slug": "calvary-baptist-church-floyd",
+   "name": "Calvary Baptist Church (Floyd)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Baptist",
+    "food pantry"
+   ],
+   "address": "1400 Floyd Hwy N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3744",
+   "website": "https://www.cbcfloyd.com/",
+   "hours_note": "Sun 9:45 & 11 a.m.; Wed 6:30 p.m. (per Floyd Times)",
+   "description": "Baptist church on Floyd Highway North; hosts the Friends & Food pantry on third Thursdays.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.cbcfloyd.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW002",
+   "slug": "faith-baptist-church-check",
+   "name": "Faith Baptist Church (Check)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Baptist"
+   ],
+   "address": "5956 Floyd Hwy N",
+   "town": "Check",
+   "zip": "24072",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 651-6522",
+   "website": "https://www.fbccheck.com/",
+   "hours_note": "Sun 9:45, 11 a.m. & 5 p.m.; Wed 7 p.m. (per Floyd Times)",
+   "description": "Baptist church in Check on Floyd Highway North.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.fbccheck.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.042,
+   "lon": -80.2424,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW003",
+   "slug": "floyd-baptist-church",
+   "name": "Floyd Baptist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Baptist"
+   ],
+   "address": "510 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2677",
+   "website": "https://www.floydbaptist.com/",
+   "hours_note": "Sun 9:45 & 11 a.m.; Wed 6:30 p.m. (per Floyd Times)",
+   "description": "Baptist church on East Main Street in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.floydbaptist.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW004",
+   "slug": "floyd-church-of-god",
+   "name": "Floyd Church of God",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Church of God"
+   ],
+   "address": "122 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-5683",
+   "website": "https://floydvacog.wixsite.com/floydcog",
+   "hours_note": "Sun 11 a.m.; Wed 6 p.m. (per Floyd Times)",
+   "description": "Church of God congregation on Floyd Highway South.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://floydvacog.wixsite.com/floydcog",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW005",
+   "slug": "floyd-united-methodist-church",
+   "name": "Floyd United Methodist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "United Methodist"
+   ],
+   "address": "417 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4121",
+   "website": "https://www.floydumc.com/",
+   "hours_note": "Sun 10 a.m. (per Floyd Times)",
+   "description": "United Methodist church on East Main Street in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.floydumc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW006",
+   "slug": "grace-baptist-church-floyd",
+   "name": "Grace Baptist Church (Floyd)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Baptist"
+   ],
+   "address": "241 Gallimore Ln",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2410",
+   "website": "https://www.gracebaptistfloyd.org/",
+   "hours_note": "Sun 9, 10 a.m. & 6 p.m.; Wed 6:15 & 6:30 p.m. (per Floyd Times)",
+   "description": "Baptist church on Gallimore Lane in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.gracebaptistfloyd.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW007",
+   "slug": "harvestwood-covenant-church",
+   "name": "Harvestwood Covenant Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Covenant"
+   ],
+   "address": "2391 Franklin Pike SE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.harvestwood.org/",
+   "hours_note": "Sun 11 a.m.; Wed 7 p.m. (per Floyd Times)",
+   "description": "Covenant church on Franklin Pike SE.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.harvestwood.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Church site returned a bot-check page (403) to the fetch; details come from the Floyd Times directory.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Own site returned a 403 bot-check page to the fetch on 2026-12-14; not confirmed loading"
+  },
+  {
+   "id": "REAL-FLW008",
+   "slug": "indian-valley-church-of-god",
+   "name": "Indian Valley Church of God",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Church of God"
+   ],
+   "address": "2223 Macks Mountain Rd",
+   "town": "Indian Valley",
+   "zip": "24105",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-4249",
+   "website": "https://www.indianvalleychurchofgod.org/",
+   "hours_note": "Sun 10, 11 a.m. & 6 p.m.; Thu 7 p.m. (per Floyd Times)",
+   "description": "Church of God congregation in Indian Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.indianvalleychurchofgod.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9116,
+   "lon": -80.6037,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW009",
+   "slug": "little-river-baptist-church",
+   "name": "Little River Baptist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Baptist"
+   ],
+   "address": "2449 Floyd Hwy",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3263",
+   "website": "https://www.facebook.com/lrbcfloco",
+   "hours_note": "Sun 10 & 11 a.m.; Wed 7 p.m. (per Floyd Times)",
+   "description": "Baptist church on Floyd Highway.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.facebook.com/lrbcfloco",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Only a Facebook page was found; confirmed by the Floyd Times directory.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "REAL-FLW010",
+   "slug": "new-harvest-ministries",
+   "name": "New Harvest Ministries",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "food pantry"
+   ],
+   "address": "6236 Floyd Hwy S",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-4900",
+   "website": "https://www.newharvestmin.org/",
+   "hours_note": "Sun 10:30 a.m.; Wed 7 p.m. (per Floyd Times)",
+   "description": "Church on Floyd Highway South in Willis; the Floyd Times directory lists a food pantry.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.newharvestmin.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW011",
+   "slug": "new-haven-baptist-church-floyd",
+   "name": "New Haven Baptist Church (Floyd)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Baptist"
+   ],
+   "address": "1277 New Haven Rd SE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2856",
+   "website": "https://www.newhavenbaptistchurchva.org/",
+   "hours_note": "Sun 9:55, 11 a.m. & 6 p.m.; Wed 7 p.m. (per Floyd Times)",
+   "description": "Baptist church on New Haven Road SE.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.newhavenbaptistchurchva.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW012",
+   "slug": "presbyterian-church-of-floyd",
+   "name": "Presbyterian Church of Floyd",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Presbyterian"
+   ],
+   "address": "169 Newtown Rd",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2546",
+   "website": "https://www.pcfloyd.org/",
+   "hours_note": "Sun 10 & 11 a.m. (per Floyd Times)",
+   "description": "Presbyterian church on Newtown Road in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.pcfloyd.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW013",
+   "slug": "red-oak-grove-church-of-the-brethren",
+   "name": "Red Oak Grove Church of the Brethren",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Church of the Brethren"
+   ],
+   "address": "775 Red Oak Grove Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.rogcob.com/",
+   "hours_note": "Sun 11 a.m.; Wed 7 p.m. (per Floyd Times)",
+   "description": "Church of the Brethren congregation on Red Oak Grove Road NE.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.rogcob.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW014",
+   "slug": "sojourn-church-of-floyd",
+   "name": "Sojourn Church of Floyd",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "721 Baker St (Floyd County High School)",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.sojournfloyd.com/",
+   "hours_note": "Sun 10 a.m. (per Floyd Times)",
+   "description": "Church that meets Sunday mornings at Floyd County High School, with groups during the week.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.sojournfloyd.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Meeting location, not a church building.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW015",
+   "slug": "topeco-church-of-the-brethren",
+   "name": "Topeco Church of the Brethren",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Church of the Brethren"
+   ],
+   "address": "3460 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-7339",
+   "website": "https://www.topecocob.org/wp/",
+   "hours_note": "Sun 10 & 11 a.m.; Wed 6:30 p.m. (per Floyd Times)",
+   "description": "Church of the Brethren congregation on Floyd Highway South.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.topecocob.org/wp/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW016",
+   "slug": "zion-lutheran-church-floyd",
+   "name": "Zion Lutheran Church (Floyd)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Lutheran"
+   ],
+   "address": "635 Needmore Ln",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2096",
+   "website": "https://floydlutherans.weebly.com/",
+   "hours_note": "Sun 9:30 a.m. (10 a.m. from Jan 25, 2027 per Floyd Times)",
+   "description": "Lutheran church on Needmore Lane in Floyd, part of the Floyd-Willis Lutheran Parish.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://floydlutherans.weebly.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW017",
+   "slug": "all-saints-roman-catholic-church-floyd",
+   "name": "All Saints Roman Catholic Church (Floyd)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Catholic"
+   ],
+   "address": "598 Needmore Ln NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 763-6000",
+   "website": "https://www.allsaintsfloydva.com/",
+   "hours_note": "Mass Sat 5 p.m. vigil; Wed 6 p.m. (per church site)",
+   "description": "Roman Catholic church on Needmore Lane NE in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Floyd Times Floyd County Church Directory (Jan 2026)",
+   "source_url": "https://www.allsaintsfloydva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLW018",
+   "slug": "floyd-church-of-the-nazarene",
+   "name": "Floyd Church of the Nazarene",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church",
+    "Nazarene"
+   ],
+   "address": "104 Penn Ave NW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4657",
+   "website": "",
+   "hours_note": "Sun 10 & 11 a.m. (per Floyd Times)",
+   "description": "Church of the Nazarene congregation on Penn Avenue NW.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Floyd Times Floyd County Church Directory (Jan 2026); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; confirmed by two directory sources.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-FLW019",
+   "slug": "bethesda-house-of-mercy",
+   "name": "Bethesda House of Mercy",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "209 Howard St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed only in the Floyd Times church directory (Facebook page); second source not confirmed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-FLW020",
+   "slug": "copper-hill-church-of-the-brethren",
+   "name": "Copper Hill Church of the Brethren",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "8838 Floyd Hwy N",
+   "town": "Copper Hill",
+   "zip": "24079",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed in the Floyd Times church directory and a Brethren yearbook; no site or second current source confirmed.",
+   "lat": 37.0534,
+   "lon": -80.1508,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLW021",
+   "slug": "falling-branch-church",
+   "name": "Falling Branch Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "1260 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only the Floyd Times church directory.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-FLW022",
+   "slug": "havens-chapel-united-methodist-church",
+   "name": "Havens Chapel United Methodist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "3375 Daniels Run Rd",
+   "town": "Check",
+   "zip": "24072",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only the Floyd Times directory and a Facebook page.",
+   "lat": 37.042,
+   "lon": -80.2424,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-FLW023",
+   "slug": "mt-zion-christian-church",
+   "name": "Mt. Zion Christian Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "115 Scales Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only the Floyd Times directory and a Facebook page.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-FLW024",
+   "slug": "stonewall-house-of-prayer",
+   "name": "Stonewall House of Prayer",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "134 Stonewall Rd",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only the Floyd Times directory and a Facebook page.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-FLW025",
+   "slug": "willis-full-gospel-church",
+   "name": "Willis Full Gospel Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "165 Burkes Fork Rd",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only the Floyd Times directory and a Facebook page.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-FLW026",
+   "slug": "wills-ridge-mennonite-church",
+   "name": "Wills Ridge Mennonite Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "152 Wills Ridge Rd NW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.floydtimes.com/church-directory/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only the Floyd Times church directory.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-FLV001",
+   "slug": "floyd-county-administration",
+   "name": "Floyd County Administration",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "202 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-9300",
+   "website": "https://www.floydcova.gov/",
+   "hours_note": "",
+   "description": "County administration building housing the county administrator and the Board of Supervisors; mailing address P.O. Box 218.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Floyd County government website (contact page)",
+   "source_url": "https://www.floydcova.gov/contact-8",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 218, Floyd.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLV002",
+   "slug": "town-of-floyd",
+   "name": "Town of Floyd",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "203 E Oxford St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2565",
+   "website": "https://townoffloyd.org/",
+   "hours_note": "Mon-Fri 8:30 a.m.-4:30 p.m.",
+   "description": "Town hall and administrative offices of the Town of Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Floyd contact page",
+   "source_url": "https://townoffloyd.org/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 27, Floyd. The Floyd Visitor Center and Chamber of Commerce use the same street address.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLV003",
+   "slug": "floyd-county-sheriffs-office",
+   "name": "Floyd County Sheriff's Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "100 E Main St, Room 206",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-9334",
+   "website": "https://www.floydcova.gov/sheriff",
+   "hours_note": "",
+   "description": "Sheriff's office and primary law enforcement agency for Floyd County, in the county courthouse building.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Floyd County government sheriff page; Virginia Sheriffs' Association directory",
+   "source_url": "https://www.floydcova.gov/sheriff",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Anonymous tip line (540) 745-9395.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLV004",
+   "slug": "floyd-county-circuit-court-clerk",
+   "name": "Floyd County Circuit Court Clerk",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Courts & clerks"
+   ],
+   "tags": [],
+   "address": "100 E Main St, Room 200",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-9330",
+   "website": "https://www.floydcova.gov/circuit-court",
+   "hours_note": "Mon-Fri 8 a.m.-4:30 p.m.",
+   "description": "Clerk of the Floyd County Circuit Court in the county courthouse; land records, wills, marriage licenses and court filings.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Courthouse",
+   "source": "Floyd County government circuit court page; Virginia courts records site",
+   "source_url": "https://www.floydcova.gov/circuit-court",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLV005",
+   "slug": "floyd-county-department-of-social-services",
+   "name": "Floyd County Department of Social Services",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Social services"
+   ],
+   "tags": [],
+   "address": "120 W Oxford St, Building A-2",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-9316",
+   "website": "https://www.floydcova.gov/social-services",
+   "hours_note": "",
+   "description": "Local department of social services handling SNAP, Medicaid, TANF and related programs for Floyd County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Floyd County government social services page; VirginiaNavigator listing",
+   "source_url": "https://www.floydcova.gov/social-services",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 314, Floyd.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLV006",
+   "slug": "floyd-county-health-department",
+   "name": "Floyd County Health Department",
+   "categories": [
+    "health",
+    "gov"
+   ],
+   "subcategories": [
+    "Clinics & doctors",
+    "Health departments"
+   ],
+   "tags": [],
+   "address": "123 Parkview Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2142",
+   "website": "https://www.vdh.virginia.gov/new-river/locations/",
+   "hours_note": "",
+   "description": "Local health department for Floyd County, part of the New River Health District; shares a parking area with the Floyd Fitness Center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia Department of Health, New River Health District locations page; Floyd County government health department page",
+   "source_url": "https://www.vdh.virginia.gov/new-river/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLV007",
+   "slug": "jessie-peterman-memorial-library",
+   "name": "Jessie Peterman Memorial Library",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [],
+   "address": "321 W Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2947",
+   "website": "https://www.mfrl.org/",
+   "hours_note": "Sun 1-5 p.m.; see library site for weekday hours",
+   "description": "Floyd's branch of the Montgomery-Floyd Regional Library.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Montgomery-Floyd Regional Library branch hours page; Visit Floyd; 211 Virginia",
+   "source_url": "https://www.mfrl.org/hours.php?branch=f",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 69, Floyd.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLV008",
+   "slug": "floyd-post-office",
+   "name": "Floyd Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "819 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4456",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30-5, Sat 8:30-12",
+   "description": "U.S. Post Office on East Main Street in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directories (PostalLocations, PostOfficeHours, HoursPostOffice); Floyd County Chamber relocation page",
+   "source_url": "https://www.postallocations.com/va/floyd/floyd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "USPS site not checked directly.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-FLV009",
+   "slug": "willis-post-office",
+   "name": "Willis Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "5600 Floyd Hwy S",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-7940",
+   "website": "",
+   "hours_note": "",
+   "description": "U.S. Post Office on Floyd Highway South in Willis.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directories (HoursPostOffice; Exa Places); Floyd County Chamber relocation page",
+   "source_url": "https://www.hourspostoffice.com/town/willis-virginia/usps-post-office-willis-36offlozrr8xrpnz",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "USPS site not checked directly.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-FLV010",
+   "slug": "check-post-office",
+   "name": "Check Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "168 Meadow Run Rd SE",
+   "town": "Check",
+   "zip": "24072",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 651-4523",
+   "website": "",
+   "hours_note": "Mon-Fri 8-12, Sat 8-11:45 (one directory; others differ)",
+   "description": "U.S. Post Office on Meadow Run Road SE in Check.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directories (PostOfficeHours.net; PostOfficeFinder; US County Offices); Floyd County Chamber relocation page",
+   "source_url": "https://postofficefinder.org/va/floyd/check/24072/check/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "USPS site not checked directly; hours differ between directories.",
+   "lat": 37.042,
+   "lon": -80.2424,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-FLV011",
+   "slug": "indian-valley-post-office",
+   "name": "Indian Valley Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "321 Indian Valley Post Office Rd NW",
+   "town": "Indian Valley",
+   "zip": "24105",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-4464",
+   "website": "",
+   "hours_note": "Mon-Fri 11-1, Sat 12-2 (one directory)",
+   "description": "U.S. Post Office in Indian Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directories (Mapdoor; US County Offices; PostalLocations); Floyd County Chamber relocation page",
+   "source_url": "https://www.uscountyoffices.com/indian-valley-va-post-office/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "USPS site not checked directly.",
+   "lat": 36.9116,
+   "lon": -80.6037,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-FLV012",
+   "slug": "copper-hill-post-office",
+   "name": "Copper Hill Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "8480 Floyd Hwy N",
+   "town": "Copper Hill",
+   "zip": "24079",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 929-4731",
+   "website": "",
+   "hours_note": "Mon-Fri 7:45-11 & 1-3:45, Sat 7-11 (one directory)",
+   "description": "U.S. Post Office on Floyd Highway North in Copper Hill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directories (PostOfficeFinder; US Post Office Hours; PostalLocations)",
+   "source_url": "https://postofficefinder.org/va/floyd/copper-hill/24079/copper-hill/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "USPS site not checked directly. The Chamber guide lists post offices in Floyd, Willis, Check and Indian Valley; Copper Hill has its own ZIP and office.",
+   "lat": 37.0534,
+   "lon": -80.1508,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   }
  ]
 }
