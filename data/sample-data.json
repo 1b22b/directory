@@ -19582,6 +19582,1782 @@
    "lon": -80.5619,
    "web_presence": "directory_only",
    "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-BK001",
+   "slug": "truist-bank-pearisburg",
+   "name": "Truist Bank (Pearisburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "800 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3011",
+   "website": "",
+   "hours_note": "",
+   "description": "Truist Bank branch at 800 Wenonah Ave, Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.truist.com/branch/va/pearisburg/24134/800-wenonah-ave",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK002",
+   "slug": "the-national-bank-of-blacksburg-pearisburg",
+   "name": "The National Bank of Blacksburg (Pearisburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "201 S Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1324",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 201 S Main St, Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/pearisburg-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. FDIC lists the address as 201 Main Street.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK003",
+   "slug": "the-national-bank-of-blacksburg-rich-creek",
+   "name": "The National Bank of Blacksburg (Rich Creek)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "370 Old Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-7850",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 370 Old Virginia Ave, Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/rich-creek-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. FDIC lists the address as 370 Virginia Ave.",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK004",
+   "slug": "the-national-bank-of-blacksburg-pembroke",
+   "name": "The National Bank of Blacksburg (Pembroke)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "611 Snidow St",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-2265",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 611 Snidow St, Pembroke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/pembroke-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK005",
+   "slug": "the-first-national-bank-of-peterstown-narrows",
+   "name": "The First National Bank of Peterstown (Narrows)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "110 Old Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 358-2505",
+   "website": "",
+   "hours_note": "Lobby Mon, Tue, Thu, Fri 9-5; Wed 9-12",
+   "description": "The First National Bank of Peterstown branch at 110 Old Virginia Ave, Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.fnbpeterstown.com/narrows-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK006",
+   "slug": "truist-bank-blacksburg",
+   "name": "Truist Bank (Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "902 Prices Fork Rd, Suite 110",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 808-1200",
+   "website": "",
+   "hours_note": "",
+   "description": "Truist Bank branch at 902 Prices Fork Rd, Suite 110, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.truist.com/branch/va/blacksburg/24060/902-prices-fork-rd-ste-110",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK007",
+   "slug": "truist-bank-christiansburg",
+   "name": "Truist Bank (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "15 Spradlin Farm Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-8143",
+   "website": "",
+   "hours_note": "",
+   "description": "Truist Bank branch at 15 Spradlin Farm Dr, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.truist.com/branch/va/christiansburg/24073/15-spradlin-farm-dr",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK008",
+   "slug": "wells-fargo-bank-university-mall-branch-blacksburg",
+   "name": "Wells Fargo Bank (University Mall branch, Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "920 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-7100",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "Wells Fargo Bank branch at 920 University City Blvd, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.wellsfargo.com/va/blacksburg/920-university-city-blvd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK009",
+   "slug": "wells-fargo-bank-market-place-branch-christiansburg",
+   "name": "Wells Fargo Bank (Market Place branch, Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "2325 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0545",
+   "website": "",
+   "hours_note": "",
+   "description": "Wells Fargo Bank branch at 2325 N Franklin St, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.wellsfargo.com/va/christiansburg/2325-n-franklin-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK010",
+   "slug": "the-national-bank-of-blacksburg-north-main-blacksburg",
+   "name": "The National Bank of Blacksburg (North Main, Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "901 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-6220",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 901 N Main St, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/north-main-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. FDIC lists the address as 900 N Main St.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK011",
+   "slug": "the-national-bank-of-blacksburg-hethwood-blacksburg",
+   "name": "The National Bank of Blacksburg (Hethwood, Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "900 Hethwood Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-6204",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 900 Hethwood Blvd, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/hethwood-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK012",
+   "slug": "the-national-bank-of-blacksburg-south-main-blacksburg",
+   "name": "The National Bank of Blacksburg (South Main, Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "3600 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-6246",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 3600 S Main St, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/south-main-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK013",
+   "slug": "the-national-bank-of-blacksburg-hubbard-street-blacksburg",
+   "name": "The National Bank of Blacksburg (Hubbard Street, Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "101 Hubbard St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-6360",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 101 Hubbard St, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/hubbard-street-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK014",
+   "slug": "the-national-bank-of-blacksburg-main-office-blacksburg",
+   "name": "The National Bank of Blacksburg (Main Office, Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "100 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-6205",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 100 S Main St, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/main-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Headquarters of the bank.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK015",
+   "slug": "the-national-bank-of-blacksburg-market-place-christiansburg",
+   "name": "The National Bank of Blacksburg (Market Place, Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "120 Peppers Ferry Rd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2324",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 120 Peppers Ferry Rd NE, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/market-place-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK016",
+   "slug": "the-national-bank-of-blacksburg-downtown-christiansburg",
+   "name": "The National Bank of Blacksburg (Downtown Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "46 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-9490",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 46 N Franklin St, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/downtown-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK017",
+   "slug": "atlantic-union-bank-riner",
+   "name": "Atlantic Union Bank (Riner)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "4055 Riner Rd",
+   "town": "Riner",
+   "zip": "24149",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6060",
+   "website": "",
+   "hours_note": "",
+   "description": "Atlantic Union Bank branch at 4055 Riner Rd, Riner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.atlanticunionbank.com/va/riner/4055-riner-rd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.0186,
+   "lon": -80.4336,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK018",
+   "slug": "atlantic-union-bank-blacksburg-north",
+   "name": "Atlantic Union Bank (Blacksburg North)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "601 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-0180",
+   "website": "",
+   "hours_note": "",
+   "description": "Atlantic Union Bank branch at 601 N Main St, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.atlanticunionbank.com/va/blacksburg/601-n-main-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK019",
+   "slug": "atlantic-union-bank-christiansburg-n-franklin-st",
+   "name": "Atlantic Union Bank (Christiansburg, N Franklin St)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "50 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6052",
+   "website": "",
+   "hours_note": "",
+   "description": "Atlantic Union Bank branch at 50 N Franklin St, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.atlanticunionbank.com/va/christiansburg/50-n-franklin-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK020",
+   "slug": "atlantic-union-bank-christiansburg-arbor-drive",
+   "name": "Atlantic Union Bank (Christiansburg, Arbor Drive)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "105 Arbor Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6088",
+   "website": "",
+   "hours_note": "",
+   "description": "Atlantic Union Bank branch at 105 Arbor Dr, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.atlanticunionbank.com/va/christiansburg/105-arbor-dr",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK021",
+   "slug": "carter-bank-trust-christiansburg",
+   "name": "Carter Bank & Trust (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "200 College St NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-0281",
+   "website": "",
+   "hours_note": "",
+   "description": "Carter Bank & Trust branch at 200 College St NW, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.carterbank.com/locations/christiansburg-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK022",
+   "slug": "carter-bank-trust-blacksburg",
+   "name": "Carter Bank & Trust (Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "105 King St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-2153",
+   "website": "",
+   "hours_note": "",
+   "description": "Carter Bank & Trust branch at 105 King St, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.carterbank.com/locations/blacksburg-branch-atm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK023",
+   "slug": "carter-bank-trust-market-place-christiansburg",
+   "name": "Carter Bank & Trust (Market Place, Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "370 Arbor Dr NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-6440",
+   "website": "",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Carter Bank & Trust branch at 370 Arbor Dr NE, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.carterbank.com/locations/market-place-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK024",
+   "slug": "first-community-bank-blacksburg",
+   "name": "First Community Bank (Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "1900 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-7170",
+   "website": "",
+   "hours_note": "",
+   "description": "First Community Bank branch at 1900 S Main St, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.firstcommunitybank.com/locations/virginia-locations/blacksburg-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK025",
+   "slug": "first-community-bank-christiansburg",
+   "name": "First Community Bank (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "109 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0065",
+   "website": "",
+   "hours_note": "",
+   "description": "First Community Bank branch at 109 Roanoke St, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.firstcommunitybank.com/locations/virginia-locations/christiansburg-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK026",
+   "slug": "first-citizens-bank-christiansburg",
+   "name": "First Citizens Bank (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "250 Peppers Ferry Rd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-7840",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "First Citizens Bank branch at 250 Peppers Ferry Rd NE, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.firstcitizens.com/va/christiansburg/250-peppers-ferry-rd-ne",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. FDIC lists the address as 250 Peppers Fry Rd NW.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK027",
+   "slug": "skyline-national-bank-christiansburg",
+   "name": "Skyline National Bank (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "2681 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Skyline National Bank branch at 2681 Market St NE, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.skylinenationalbank.bank/locations-and-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Phone not recorded.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK028",
+   "slug": "skyline-national-bank-blacksburg",
+   "name": "Skyline National Bank (Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "1206 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 750-8800",
+   "website": "",
+   "hours_note": "",
+   "description": "Skyline National Bank branch at 1206 S Main St, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.skylinenationalbank.bank/locations-and-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Phone from a third-party branch directory.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK029",
+   "slug": "first-bank-trust-company-christiansburg",
+   "name": "First Bank & Trust Company (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "150 Peppers Ferry Rd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 260-9060",
+   "website": "",
+   "hours_note": "Lobby Mon-Thu 8:30-5",
+   "description": "First Bank & Trust Company branch at 150 Peppers Ferry Rd NE, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.firstbank.com/locations/christiansburg-virginia/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK030",
+   "slug": "first-bank-trust-company-blacksburg",
+   "name": "First Bank & Trust Company (Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "2695 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-1656",
+   "website": "",
+   "hours_note": "Lobby Mon-Thu 8:30-5",
+   "description": "First Bank & Trust Company branch at 2695 Prices Fork Rd, Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.firstbank.com/locations/blacksburg-virginia/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK031",
+   "slug": "burke-herbert-bank-trust-christiansburg",
+   "name": "Burke & Herbert Bank & Trust (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "100 Akers Farm Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 260-3040",
+   "website": "",
+   "hours_note": "Lobby and drive-up Mon-Fri 9-5",
+   "description": "Burke & Herbert Bank & Trust branch at 100 Akers Farm Rd, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.burkeandherbertbank.com/location/100-akers-farm-road-christiansburg-va-24073/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK032",
+   "slug": "locus-bank-christiansburg",
+   "name": "Locus Bank (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "110 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 260-3126",
+   "website": "",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Locus Bank branch at 110 Peppers Ferry Rd NW, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own contact page; Montgomery County Chamber of Commerce member page; FDIC BankFind branch record",
+   "source_url": "https://locusimpact.org/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Phone from the chamber member page.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK033",
+   "slug": "woodforest-national-bank-walmart-branch-christiansburg",
+   "name": "Woodforest National Bank (Walmart branch, Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "2400 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-6299",
+   "website": "",
+   "hours_note": "Mon-Fri 10-6, Sat 10-4",
+   "description": "Woodforest National Bank branch at 2400 N Franklin St, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "FDIC BankFind branch record; two independent branch directories (BankSpot, Waze/Google listing)",
+   "source_url": "https://www.banks411.com/branch/0947-christiansburg-virginia-walmart",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Branch inside the Walmart. Bank's own page not checked; sources are FDIC plus third-party directories.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK034",
+   "slug": "atlantic-union-bank-dublin",
+   "name": "Atlantic Union Bank (Dublin)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "2 Town Center Dr",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4951",
+   "website": "",
+   "hours_note": "",
+   "description": "Atlantic Union Bank branch at 2 Town Center Dr, Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.atlanticunionbank.com/va/dublin/2-town-center-dr",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK035",
+   "slug": "the-national-bank-of-blacksburg-dublin",
+   "name": "The National Bank of Blacksburg (Dublin)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "348 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-8851",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 348 Broad St, Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/dublin-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. FDIC lists the branch as U.S. Route 11, Dublin.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK036",
+   "slug": "first-community-bank-pulaski",
+   "name": "First Community Bank (Pulaski)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "1001 Bob White Blvd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-9301",
+   "website": "",
+   "hours_note": "",
+   "description": "First Community Bank branch at 1001 Bob White Blvd, Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.firstcommunitybank.com/locations/virginia-locations/pulaski-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK037",
+   "slug": "truist-bank-pulaski-east",
+   "name": "Truist Bank (Pulaski East)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "1105 Bob White Blvd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-2442",
+   "website": "",
+   "hours_note": "",
+   "description": "Truist Bank branch at 1105 Bob White Blvd, Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.truist.com/branch/va/pulaski/24301/1105-bob-white-blvd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK038",
+   "slug": "the-national-bank-of-blacksburg-downtown-pulaski",
+   "name": "The National Bank of Blacksburg (Downtown Pulaski)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "250 N Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-2100",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 250 N Washington Ave, Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/downtown-pulaski-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK039",
+   "slug": "the-national-bank-of-blacksburg-memorial-drive-pulaski",
+   "name": "The National Bank of Blacksburg (Memorial Drive, Pulaski)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "900 Memorial Dr",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-0832",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5",
+   "description": "The National Bank of Blacksburg branch at 900 Memorial Dr, Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/memorial-drive-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK040",
+   "slug": "carter-bank-trust-pulaski",
+   "name": "Carter Bank & Trust (Pulaski)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "998 Memorial Dr",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-9617",
+   "website": "",
+   "hours_note": "",
+   "description": "Carter Bank & Trust branch at 998 Memorial Dr, Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.carterbank.com/locations/pulaski-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK041",
+   "slug": "skyline-national-bank-fairlawn",
+   "name": "Skyline National Bank (Fairlawn)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "7349 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-1680",
+   "website": "",
+   "hours_note": "",
+   "description": "Skyline National Bank branch at 7349 Peppers Ferry Blvd, Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.skylinenationalbank.bank/locations-and-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Phone from a third-party branch directory. Fairlawn is in Pulaski County; the bank gives the town as Fairlawn (FDIC: Radford).",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK042",
+   "slug": "first-bank-trust-company-fairlawn",
+   "name": "First Bank & Trust Company (Fairlawn)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "7305 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-3793",
+   "website": "",
+   "hours_note": "Lobby Mon-Thu 8:30-5",
+   "description": "First Bank & Trust Company branch at 7305 Peppers Ferry Blvd, Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.firstbank.com/locations/fairlawn-virginia/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Fairlawn is in Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK043",
+   "slug": "truist-bank-radford",
+   "name": "Truist Bank (Radford)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "1201 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-5401",
+   "website": "",
+   "hours_note": "",
+   "description": "Truist Bank branch at 1201 E Main St, Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.truist.com/branch/va/radford/24141/1201-e-main-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK044",
+   "slug": "atlantic-union-bank-radford",
+   "name": "Atlantic Union Bank (Radford)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "50 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-1102",
+   "website": "",
+   "hours_note": "",
+   "description": "Atlantic Union Bank branch at 50 W Main St, Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://locations.atlanticunionbank.com/va/radford/50-w-main-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK045",
+   "slug": "carter-bank-trust-radford",
+   "name": "Carter Bank & Trust (Radford)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "1900 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-0818",
+   "website": "",
+   "hours_note": "",
+   "description": "Carter Bank & Trust branch at 1900 E Main St, Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.carterbank.com/locations/radford-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK046",
+   "slug": "the-national-bank-of-blacksburg-radford",
+   "name": "The National Bank of Blacksburg (Radford)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "2001 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-9307",
+   "website": "",
+   "hours_note": "Lobby Mon-Wed 9-5, Thu-Fri 9-5:30",
+   "description": "The National Bank of Blacksburg branch at 2001 E Main St, Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.nbbank.com/about-us/locations/radford-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. FDIC lists this branch as 2001 Norwood Street, 24143; the bank's own page gives 2001 East Main Street.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK047",
+   "slug": "first-community-bank-radford",
+   "name": "First Community Bank (Radford)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "1400 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-2150",
+   "website": "",
+   "hours_note": "",
+   "description": "First Community Bank branch at 1400 Tyler Ave, Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.firstcommunitybank.com/locations/virginia-locations/radford-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-BK048",
+   "slug": "the-bank-of-marion-new-river-valley-loan-office-radford",
+   "name": "The Bank of Marion (New River Valley Loan Office, Radford)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "bank",
+    "branch"
+   ],
+   "address": "220 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-1005",
+   "website": "",
+   "hours_note": "Mon-Fri 9-3; other times by appointment",
+   "description": "The Bank of Marion branch at 220 W Main St, Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Bank's own location page; FDIC BankFind branch record",
+   "source_url": "https://www.bankofmarionva.com/branch/new-river-valley",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page on the bank's corporate site. Described by the bank as a loan office (specialty: home loans); FDIC lists it as a branch.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the bank's corporate site"
   }
  ]
 }
