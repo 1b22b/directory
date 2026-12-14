@@ -11305,6 +11305,483 @@
    "note": "Unverified: DPOR license 2705106189 (William A Tickle, Home Improvement, Class C, expires 2028-05-31) is the only source seen; no phone or independent listing found. Street address withheld as a likely residence.",
    "lat": 37.401,
    "lon": -80.5983
+  },
+  {
+   "id": "REAL-MH001",
+   "slug": "blacksburg-plumbing-heating-electrical-inc",
+   "name": "Blacksburg Plumbing, Heating, & Electrical, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "heating",
+    "electrical",
+    "drain cleaning"
+   ],
+   "address": "605 Center St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-5864",
+   "website": "https://blacksburgplumbing.com/",
+   "hours_note": "",
+   "description": "Plumbing, heating and electrical contractor on Center Street in Blacksburg, in business since 1974, also doing sewer jetting and line camera work.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "Business website; Virginia DPOR license lookup (license 2705017982, Class B, Plumbing/Electrical/HVAC/Gas Fitting, expires 2028-12-31); BBB profile",
+   "source_url": "https://blacksburgplumbing.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705017982 seen 2026-12-14. Business address, not a residence. Site lists service areas including Giles (Pearisburg), but the office is in Blacksburg, so it is listed for Montgomery only.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-MH002",
+   "slug": "mitcham-repair-service-inc",
+   "name": "Mitcham Repair Service Inc",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "electrician",
+    "emergency service"
+   ],
+   "address": "",
+   "town": "Riner",
+   "zip": "24149",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-5658",
+   "website": "https://mitchamrepairservice.com/",
+   "hours_note": "",
+   "description": "Family-owned plumbing and electrical repair business based in Riner, serving Blacksburg, Christiansburg and nearby areas with 24-hour emergency service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "Business website; Virginia DPOR license lookup (license 2705065268, Class C, Plumbing/Electrical/HVAC/Gas Fitting, expires 2027-09-30); BBB profile",
+   "source_url": "https://mitchamrepairservice.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the address on the site and in DPOR (4359 Riner Rd) is the sole proprietor's license address and may be a home. DPOR license 2705065268 seen 2026-12-14 under the name David A Mitcham, DBA Mitcham's Repair Service.",
+   "lat": 37.0186,
+   "lon": -80.4336
+  },
+  {
+   "id": "REAL-MH003",
+   "slug": "aquarius-plumbing",
+   "name": "Aquarius Plumbing",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "drain cleaning",
+    "remodels"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24068",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-2716",
+   "website": "https://www.aquariusplumbing.com/",
+   "hours_note": "",
+   "description": "Plumbing contractor serving Blacksburg, Christiansburg and Radford with repairs, fixture installs, drain and sewer cleaning, and bathroom remodels.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "Business website; BBB profile",
+   "source_url": "https://www.aquariusplumbing.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Only a PO Box (PO Box 116, Christiansburg 24068) is published, so no street address is listed. No DPOR license number recorded: a DPOR name search did not return a matching Aquarius Plumbing in Montgomery County."
+  },
+  {
+   "id": "REAL-MH004",
+   "slug": "next-gen-plumbing-electrical-llc",
+   "name": "Next Gen Plumbing & Electrical LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "electrician"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 250-6077",
+   "website": "",
+   "hours_note": "",
+   "description": "Plumbing and electrical contractor based in Christiansburg, serving Montgomery and surrounding counties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "Virginia DPOR license lookup (license 2705184376, Class C, Plumbing/Electrical, expires 2028-07-31); BBB profile",
+   "source_url": "https://www.bbb.org/us/va/pearisburg/category/plumber",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the DPOR address (Tyler Rd) looks like a residence. DPOR license 2705184376 seen 2026-12-14. No business website found.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-MH005",
+   "slug": "a-s-home-repair-llc",
+   "name": "A&S Home Repair LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "electrician",
+    "home repair"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-4869",
+   "website": "",
+   "hours_note": "",
+   "description": "Plumbing and electrical repair contractor in Christiansburg serving the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "Virginia DPOR license lookup (license 2705128200, Class B, Plumbing, expires 2027-04-30); BBB profile",
+   "source_url": "https://www.bbb.org/us/va/pearisburg/category/plumber",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the address on file (Applewood Dr) is on a residential street. DPOR license 2705128200 seen 2026-12-14. No business website found.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-MH006",
+   "slug": "david-stephens-plumbing-electrical-inc",
+   "name": "David Stephens Plumbing & Electrical, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "electrician"
+   ],
+   "address": "",
+   "town": "Riner",
+   "zip": "24149",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 808-3738",
+   "website": "",
+   "hours_note": "",
+   "description": "Plumbing and electrical contractor based in Riner serving Montgomery County and neighbors.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "Virginia DPOR license lookup (license 2705116658, Class C, Plumbing/Electrical, expires 2027-07-31); BBB profile",
+   "source_url": "https://www.bbb.org/us/va/pearisburg/category/plumber",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the DPOR address is a rural road address that appears to be a home. DPOR license 2705116658 seen 2026-12-14. No business website found.",
+   "lat": 37.0186,
+   "lon": -80.4336
+  },
+  {
+   "id": "REAL-MH007",
+   "slug": "blue-collar-home-maintenance-repair-llc",
+   "name": "Blue Collar Home Maintenance & Repair LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [
+    "handyman",
+    "home repair",
+    "drywall"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-1718",
+   "website": "https://bluecollarnrv.com/",
+   "hours_note": "",
+   "description": "Home maintenance and repair business based in Christiansburg doing small repairs, drywall, painting, trim and similar jobs around the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://bluecollarnrv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based business, no street address published; town only, ZIP set to Christiansburg's 24073 as an assumption. Verified by its own site only. The site has a FAQ about licensing for electrical, plumbing and HVAC work; the answer was not captured, so handyman scope only.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-MH008",
+   "slug": "honest-orange-llc",
+   "name": "Honest Orange LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [
+    "handyman",
+    "lawn care",
+    "maintenance plan"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 357-1300",
+   "website": "https://www.honestorange.net/",
+   "hours_note": "",
+   "description": "Handyman and lawn care business in Blacksburg offering home repairs, fixture installs and a monthly maintenance plan across the New River and Roanoke valleys.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://www.honestorange.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; town only, ZIP set to Blacksburg's 24060 as an assumption. Verified by its own site only; no DPOR license found under this name.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "UNVERIFIED-MH009",
+   "slug": "s-k-hatfield-construction-llc",
+   "name": "S K Hatfield Construction LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Elliston",
+   "zip": "24087",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 391-8085",
+   "website": "https://skhatfield.com/",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "",
+   "source_url": "https://skhatfield.com/services/plumbing/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: site says it is in Elliston and offers plumbing, electrical and remodeling. DPOR license 2705166462 (580 Payne Dr, Blacksburg) is Home Improvement only (expires 2027-11-30), with no Plumbing specialty, so the plumbing claim is unconfirmed; location also differs (Elliston vs Blacksburg).",
+   "lat": 37.2215,
+   "lon": -80.2389
+  },
+  {
+   "id": "UNVERIFIED-MH010",
+   "slug": "chriss-handyman-services-yard-work",
+   "name": "Chris's Handyman Services & Yard Work",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.chrisshandymanservicesyardwork.com/",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.chrisshandymanservicesyardwork.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own website only; no phone, address or last name published, and the testimonials look like template text. 'Serving Christiansburg' only; base location not stated.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-MH011",
+   "slug": "chs-blacksburg",
+   "name": "CHS Blacksburg",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(855) 506-8712",
+   "website": "https://chsblacksburg.com/",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://chsblacksburg.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own website says 'Located in Blacksburg VA' but gives no street address, a toll-free number only, and no owner name. Possibly a lead-generation site. No other source found.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "UNVERIFIED-MH012",
+   "slug": "new-river-valley-handy-helpers",
+   "name": "New River Valley Handy Helpers",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://www.angi.com/companylist/us/va/christiansburg/new-river-valley-handy-helpers-reviews-10474307.htm",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Angi profile only (5 reviews, latest 2022); address given is 2626 Peppers Ferry Rd NW, which is a commercial road but not confirmed. May no longer operate.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-MH013",
+   "slug": "nrv-home-improvement-inc",
+   "name": "NRV Home Improvement, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [],
+   "address": "610 Peppers Ferry Rd Ste A",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 505-3273",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GeneralContractor",
+   "source": "",
+   "source_url": "https://www.bbb.org/us/va/pearisburg/category/plumber",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: BBB category page only (general contractor, listed under plumbers). No DPOR license found under this name and no website, so the plumbing work is unconfirmed.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-MH015",
+   "slug": "altizer-property-services",
+   "name": "Altizer Property Services",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 418-2311",
+   "website": "https://altizerpropertyservices.weebly.com/",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://altizerpropertyservices.weebly.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own site (handyman, home inspection, lawn care, junk removal) serves Blacksburg, Christiansburg and Radford but states no business address, so which county it is based in is unconfirmed; Blacksburg is a guess.",
+   "lat": 37.2605,
+   "lon": -80.4167
   }
  ]
 }

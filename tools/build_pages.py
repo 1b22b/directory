@@ -279,8 +279,10 @@ def jsonld(l, abs_img):
         d["areaServed"] = {"@type": "AdministrativeArea", "name": "New River Valley"}
         d["address"] = {"@type": "PostalAddress", "addressLocality": l["town"], "addressRegion": l["state"], "addressCountry": "US"}
     else:
-        d["address"] = {"@type": "PostalAddress", "streetAddress": l["address"], "addressLocality": l["town"], "addressRegion": l["state"],
+        d["address"] = {"@type": "PostalAddress", "addressLocality": l["town"], "addressRegion": l["state"],
                         "postalCode": l["zip"], "addressCountry": "US"}
+        if l.get("address"):
+            d["address"]["streetAddress"] = l["address"]
         d["geo"] = {"@type": "GeoCoordinates", "latitude": l["lat"], "longitude": l["lon"]}
         if l.get("phone"):
             d["telephone"] = l["phone"]
