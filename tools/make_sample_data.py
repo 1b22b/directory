@@ -35,7 +35,7 @@ CATS = [
  ("lodging","Lodging & Visitor Services","#a3622f",'<path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.4"/>',
   ["Hotels & motels","Cabins & rentals","Bed & breakfasts","Campgrounds (lodging)","Visitor centers"]),
  ("gov","Government Offices & Services","#44546a",'<path d="M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/>',
-  ["Town, county & city offices","Courts & clerks","DMV","Social services","Post offices","Emergency services"]),
+  ["Town, county & city offices","Courts & clerks","DMV","Social services","Health departments","Law enforcement","Post offices","Libraries","Emergency services"]),
  ("community","Community & Education","#7a5a3a",'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 3-6 6-6s6 2.5 6 6M16 5.5a3 3 0 0 1 0 5.5M18 14c2 .8 3 3 3 6"/>',
   ["Nonprofits","Food pantries","Senior services","Churches & faith groups","Schools & colleges","Youth & family"]),
 ]

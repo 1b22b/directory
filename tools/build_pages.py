@@ -441,8 +441,9 @@ def write_data_page(data):
         grid_rows.append((c["name"], cells, sum(cells), icon(c["id"], 16) + " "))
         for loc, n in zip(locs, cells):
             csv_rows.append(["top category", c["name"], "", loc["full"], n])
-    col_tot = [sum(r[1][i] for r in grid_rows) for i in range(len(locs))]
-    grid = table("Top category", grid_rows, ("All categories", col_tot, sum(col_tot)))
+    # totals count each listing once, even when it is listed under more than one top category
+    col_tot = [sum(1 for l in real if in_loc(l, loc)) for loc in locs]
+    grid = table("Top category", grid_rows, ("All listings (each counted once)", col_tot, sum(col_tot)))
 
     # per-category subcategory tables
     subs_html, subs_nav = [], []
@@ -482,7 +483,7 @@ def write_data_page(data):
     intro = ('<p>The tables on this page count the %d verified public listings in the directory, by category and by locality. '
              'A listing is counted once it has been checked against the business\'s own website or at least two independent public sources. '
              'The most recent verification date is %s.</p>'
-             '<p>The counts are not exhaustive. Businesses and places that have not yet been checked are not counted, so a low number can mean '
+             '<p>A listing that belongs to more than one top category is counted in each of them, so the category rows can add up to more than the total. The counts are not exhaustive. Businesses and places that have not yet been checked are not counted, so a low number can mean '
              'that checking is still in progress. The directory aims to keep these the most complete and accurate public listings available, '
              'and the tables are updated each time the site is rebuilt.</p>%s') % (n_real, esc(long_date(latest)), soon_txt)
     title = "About the Data: Listing Counts by Category and Locality | NRV Directory"

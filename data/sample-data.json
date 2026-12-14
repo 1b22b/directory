@@ -158,7 +158,10 @@
     "Courts & clerks",
     "DMV",
     "Social services",
+    "Health departments",
+    "Law enforcement",
     "Post offices",
+    "Libraries",
     "Emergency services"
    ]
   },
@@ -850,117 +853,6 @@
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "BedAndBreakfast",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
-   "id": "SAMPLE-0035",
-   "slug": "sample-town-hall",
-   "name": "Sample Town Hall",
-   "categories": [
-    "gov"
-   ],
-   "subcategories": [
-    "Town, county & city offices"
-   ],
-   "tags": [
-    "utilities",
-    "permits",
-    "town council"
-   ],
-   "address": "345 Sample Street",
-   "town": "Pearisburg",
-   "zip": "24134",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.2599,
-   "lon": -80.7696,
-   "online_only": false,
-   "phone": "(540) 555-0135",
-   "website": "https://example.com/sample-town-hall",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a town hall with utility billing and permits. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "GovernmentOffice",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
-   "id": "SAMPLE-0036",
-   "slug": "sample-county-clerk-courts",
-   "name": "Sample County Clerk & Courts",
-   "categories": [
-    "gov"
-   ],
-   "subcategories": [
-    "Courts & clerks"
-   ],
-   "tags": [
-    "records",
-    "marriage licenses",
-    "court"
-   ],
-   "address": "352 Sample Street",
-   "town": "Pulaski",
-   "zip": "24301",
-   "county": "Pulaski",
-   "state": "VA",
-   "lat": 37.049,
-   "lon": -80.8183,
-   "online_only": false,
-   "phone": "(540) 555-0136",
-   "website": "https://example.com/sample-county-clerk-courts",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a county clerk and courthouse. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Courthouse",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
-   "id": "SAMPLE-0037",
-   "slug": "sample-post-office",
-   "name": "Sample Post Office",
-   "categories": [
-    "gov"
-   ],
-   "subcategories": [
-    "Post offices"
-   ],
-   "tags": [
-    "mail",
-    "passports",
-    "PO boxes"
-   ],
-   "address": "359 Sample Street",
-   "town": "Radford",
-   "zip": "24141",
-   "county": "Radford",
-   "state": "VA",
-   "lat": 37.1072,
-   "lon": -80.5699,
-   "online_only": false,
-   "phone": "(540) 555-0137",
-   "website": "https://example.com/sample-post-office",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a post office. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "PostOffice",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
@@ -14227,7 +14119,8 @@
    "slug": "pearisburg-public-library",
    "name": "Pearisburg Public Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -14261,7 +14154,8 @@
    "slug": "iris-brammer-public-library",
    "name": "Iris Brammer Public Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -14291,11 +14185,12 @@
    "web_presence": "own_site"
   },
   {
-   "id": "UNVERIFIED-CR004",
+   "id": "REAL-CR004",
    "slug": "pembroke-public-library",
    "name": "Pembroke Public Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -14307,18 +14202,18 @@
    "county": "Giles",
    "state": "VA",
    "online_only": false,
-   "phone": "",
+   "phone": "(540) 626-3989",
    "website": "",
    "hours_note": "",
-   "description": "",
+   "description": "Public library on Cascade Drive in Pembroke, described as the smallest library in Virginia.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "Library",
-   "source": "",
-   "source_url": "https://exa.ai/library/place/rwd85s4w2lp",
-   "date_verified": "",
-   "status": "unverified",
-   "note": "Unverified: only a place-directory listing found (107 Cascade Dr; described as one of the smallest libraries in Virginia). No library or county page opened. Hours unknown.",
+   "source": "Macaroni KID local libraries guide; place-data library and GovServ listings",
+   "source_url": "https://nrv.macaronikid.com/guides/62c2f1f012151d23e1ac51ee/local-libraries",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Promoted from unverified: confirmed by the Macaroni KID guide plus two directory listings. No library website found.",
    "lat": 37.3161,
    "lon": -80.6128,
    "web_presence": "directory_only",
@@ -14329,7 +14224,8 @@
    "slug": "rich-creek-public-library",
    "name": "Rich Creek Public Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -14650,7 +14546,8 @@
    "slug": "blacksburg-library",
    "name": "Blacksburg Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -14684,7 +14581,8 @@
    "slug": "christiansburg-library",
    "name": "Christiansburg Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -14718,7 +14616,8 @@
    "slug": "meadowbrook-public-library",
    "name": "Meadowbrook Public Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -15003,7 +14902,8 @@
    "slug": "pulaski-county-library-system-pulaski-library",
    "name": "Pulaski County Library System - Pulaski Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -15037,7 +14937,8 @@
    "slug": "pulaski-county-library-system-dublin-library",
    "name": "Pulaski County Library System - Dublin Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -15145,7 +15046,8 @@
    "slug": "radford-public-library",
    "name": "Radford Public Library",
    "categories": [
-    "arts"
+    "arts",
+    "gov"
    ],
    "subcategories": [
     "Libraries"
@@ -15496,10 +15398,12 @@
    "slug": "giles-county-health-department",
    "name": "Giles County Health Department",
    "categories": [
-    "health"
+    "health",
+    "gov"
    ],
    "subcategories": [
-    "Clinics & doctors"
+    "Clinics & doctors",
+    "Health departments"
    ],
    "tags": [
     "health department"
@@ -15642,10 +15546,12 @@
    "slug": "montgomery-county-health-department",
    "name": "Montgomery County Health Department",
    "categories": [
-    "health"
+    "health",
+    "gov"
    ],
    "subcategories": [
-    "Clinics & doctors"
+    "Clinics & doctors",
+    "Health departments"
    ],
    "tags": [
     "health department"
@@ -15750,10 +15656,12 @@
    "slug": "pulaski-county-health-department",
    "name": "Pulaski County Health Department",
    "categories": [
-    "health"
+    "health",
+    "gov"
    ],
    "subcategories": [
-    "Clinics & doctors"
+    "Clinics & doctors",
+    "Health departments"
    ],
    "tags": [
     "health department"
@@ -15822,10 +15730,12 @@
    "slug": "radford-city-health-department",
    "name": "Radford City Health Department",
    "categories": [
-    "health"
+    "health",
+    "gov"
    ],
    "subcategories": [
-    "Clinics & doctors"
+    "Clinics & doctors",
+    "Health departments"
    ],
    "tags": [
     "health department"
@@ -24917,6 +24827,1412 @@
    "lon": -80.5619,
    "web_presence": "unknown",
    "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "REAL-GV001",
+   "slug": "giles-county-administration",
+   "name": "Giles County Administration",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "1 Taylor Ave, Suite 2",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2525",
+   "website": "",
+   "hours_note": "",
+   "description": "County administration offices and Board of Supervisors for Giles County, in the former hospital building on Taylor Avenue.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Giles County administration contact page (Renew the New); 211 Virginia local official offices listing",
+   "source_url": "https://renewthenew.org/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Offices relocated to 1 Taylor Ave (former hospital) per a November 2025 report; older listings give 315 N Main St.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
+  },
+  {
+   "id": "REAL-GV002",
+   "slug": "giles-county-historic-courthouse",
+   "name": "Giles County Historic Courthouse",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Courts & clerks"
+   ],
+   "tags": [],
+   "address": "120 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Historic Giles County courthouse at North Main Street and Wenonah Avenue, built 1834-1836.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LandmarksOrHistoricalBuildings",
+   "source": "Virginia Association of Counties article; Virginia circuit courts directory",
+   "source_url": "https://www.vaco.org/county-connections/visit-giles-county-and-the-giles-county-historic-courthouse/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Historic building. Court offices are listed separately at 501 Wenonah Ave.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
+  },
+  {
+   "id": "REAL-GV003",
+   "slug": "giles-county-circuit-court-clerk",
+   "name": "Giles County Circuit Court Clerk",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Courts & clerks"
+   ],
+   "tags": [],
+   "address": "501 Wenonah Ave, Suite 1",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1722",
+   "website": "",
+   "hours_note": "",
+   "description": "Clerk of the Giles County Circuit Court, Twenty-Seventh Judicial Circuit.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Courthouse",
+   "source": "Virginia circuit courts directory; Virginia Court Clerks Association clerk list",
+   "source_url": "https://vccaonline.org/?page_id=708",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
+  },
+  {
+   "id": "REAL-GV004",
+   "slug": "giles-county-sheriffs-office",
+   "name": "Giles County Sheriff's Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "1 Taylor Ave, Suite 3",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-0031",
+   "website": "https://sites.google.com/site/gilescountysheriffsoffice/home",
+   "hours_note": "",
+   "description": "Sheriff's office and primary law enforcement agency for Giles County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Sheriff's office website",
+   "source_url": "https://sites.google.com/site/gilescountysheriffsoffice/home",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV005",
+   "slug": "giles-county-department-of-social-services",
+   "name": "Giles County Department of Social Services",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Social services"
+   ],
+   "tags": [],
+   "address": "211 Main St, Suite 109",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-8315",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30-5",
+   "description": "Local department of social services for Giles County, in Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia Department of Social Services local department list; 211 Virginia listing",
+   "source_url": "https://www.dss.virginia.gov/localagency/?page=5&showall=1",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
+  },
+  {
+   "id": "REAL-GV006",
+   "slug": "dmv-select-pearisburg",
+   "name": "DMV Select - Pearisburg",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "DMV"
+   ],
+   "tags": [],
+   "address": "130 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.dmv.virginia.gov/locations/dmv-selects/pearisburg",
+   "hours_note": "Mon-Fri 9-4:30; last Saturday of each month 8:30-11:30",
+   "description": "DMV Select office in Pearisburg, run with the county treasurer's office.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia DMV locations page",
+   "source_url": "https://www.dmv.virginia.gov/locations/dmv-selects/pearisburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Contact listed is the Treasurer, Angela L. Higginbotham.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV007",
+   "slug": "town-of-pearisburg",
+   "name": "Town of Pearisburg",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "112 Tazewell St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-0340",
+   "website": "https://pearisburg.org/",
+   "hours_note": "",
+   "description": "Town government offices of Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Pearisburg government page; Giles County Chamber of Commerce member list",
+   "source_url": "https://pearisburg.org/27/Government",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV008",
+   "slug": "pearisburg-police-department",
+   "name": "Pearisburg Police Department",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "112 Tazewell St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-0340",
+   "website": "https://www.pearisburg.org/1294/Police",
+   "hours_note": "",
+   "description": "Town police department of Pearisburg, at the town offices on Tazewell Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Pearisburg police page",
+   "source_url": "https://www.pearisburg.org/1294/Police",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone shown is the town number.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV009",
+   "slug": "town-of-narrows",
+   "name": "Town of Narrows",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "210 Main St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2423",
+   "website": "https://townofnarrows.org/",
+   "hours_note": "",
+   "description": "Municipal office of the Town of Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Narrows contact page; Giles County Chamber of Commerce member list",
+   "source_url": "https://townofnarrows.org/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 440, Narrows.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV010",
+   "slug": "narrows-police-department",
+   "name": "Narrows Police Department",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "210 Main St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-7985",
+   "website": "https://townofnarrows.org/police-department/",
+   "hours_note": "",
+   "description": "Town police department of Narrows, headquartered at the town office, with 5 full-time and 1 part-time officer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Narrows police department page",
+   "source_url": "https://townofnarrows.org/police-department/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV011",
+   "slug": "town-of-pembroke",
+   "name": "Town of Pembroke",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "500 Snidow St",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7191",
+   "website": "https://pembrokeva.org/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Town office of Pembroke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Pembroke website; Giles County Chamber of Commerce member list",
+   "source_url": "https://pembrokeva.org/?page_id=18",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 5, Pembroke.",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV012",
+   "slug": "town-of-rich-creek",
+   "name": "Town of Rich Creek",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "250 Old Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3260",
+   "website": "http://richcreek.org/",
+   "hours_note": "",
+   "description": "Town government of Rich Creek; council meets in the Rich Creek Municipal Building.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Rich Creek administration page; Giles County Chamber of Commerce member list",
+   "source_url": "http://richcreek.org/townadministration.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town page gives the municipal building as 250 Old Virginia Avenue; the chamber list gives 140 Spruce Street. Address differs between sources.",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV013",
+   "slug": "pearisburg-post-office",
+   "name": "Pearisburg Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "206 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1100",
+   "website": "",
+   "hours_note": "Mon-Fri 9-11 & 12:15-4:30, Sat 10-12",
+   "description": "U.S. Post Office on North Main Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Two independent post office directories (postallocations.com; postofficeshours.com) and the A.T. Guide post office list",
+   "source_url": "https://www.postallocations.com/va/pearisburg/pearisburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "USPS site not checked directly.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-GV014",
+   "slug": "pembroke-post-office",
+   "name": "Pembroke Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "102 Progress St",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "",
+   "source_url": "https://postofficeshours.com/va/pembroke/pembroke",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on one post office directory (102 Progress St, Pembroke, (540) 626-7211). No second source checked.",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-GV015",
+   "slug": "narrows-post-office",
+   "name": "Narrows Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "",
+   "source_url": "https://www.theatguide.com/post-offices/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: A.T. Guide post office list gives 305 Main St, Narrows, (540) 726-327?; only one source checked.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-GV016",
+   "slug": "montgomery-county-government-center",
+   "name": "Montgomery County Government Center",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "755 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 394-2120",
+   "website": "https://montva.com/",
+   "hours_note": "",
+   "description": "Montgomery County administration and government center on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Montgomery County official site, contact page",
+   "source_url": "https://montva.com/1/contact-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV017",
+   "slug": "montgomery-county-courthouse-circuit-court-clerk",
+   "name": "Montgomery County Courthouse (Circuit Court Clerk)",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Courts & clerks"
+   ],
+   "tags": [],
+   "address": "55 E Main St, Suite 1",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-5760",
+   "website": "https://montva.com/",
+   "hours_note": "",
+   "description": "Montgomery County courthouse on East Main Street in Christiansburg, housing the Circuit Court clerk; the General District Court is on the 3rd floor.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Courthouse",
+   "source": "Montgomery County official site, clerk of circuit court pages",
+   "source_url": "https://montva.com/1/departments-services/clerk-of-circuit-court/public-records",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV018",
+   "slug": "montgomery-county-sheriffs-office",
+   "name": "Montgomery County Sheriff's Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "1 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://montva.com/1/departments-services/sheriffs-office",
+   "hours_note": "",
+   "description": "Sheriff's office in the renovated former Montgomery County Courthouse on East Main Street in Christiansburg, shared with the Regional 911 Authority.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Montgomery County official site, Sheriff's Office page",
+   "source_url": "https://montva.com/1/departments-services/sheriffs-office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV019",
+   "slug": "montgomery-county-department-of-social-services",
+   "name": "Montgomery County Department of Social Services",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Social services"
+   ],
+   "tags": [],
+   "address": "210 S Pepper St, Suite B",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6990",
+   "website": "https://montva.com/1/departments-services/social-services",
+   "hours_note": "Mon-Fri 8-4:30",
+   "description": "Local department of social services for Montgomery County, in the Health and Human Services Building.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Montgomery County official site, Social Services page; 211 Virginia listing",
+   "source_url": "https://montva.com/1/departments-services/social-services",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV020",
+   "slug": "dmv-customer-service-center-christiansburg",
+   "name": "DMV Customer Service Center - Christiansburg",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "DMV"
+   ],
+   "tags": [],
+   "address": "385 Arbor Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.dmv.virginia.gov/locations/christiansburg",
+   "hours_note": "Mon-Fri 8-5, Sat 8-12",
+   "description": "Virginia DMV customer service center on Arbor Drive in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia DMV locations page",
+   "source_url": "https://www.dmv.virginia.gov/locations/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV021",
+   "slug": "blacksburg-municipal-building-town-hall",
+   "name": "Blacksburg Municipal Building (Town Hall)",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "300 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 961-1130",
+   "website": "https://www.blacksburg.gov/",
+   "hours_note": "",
+   "description": "Town hall of Blacksburg, home to town administration, finance, human resources, the mayor's office and other offices.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Blacksburg facilities directory and contact page",
+   "source_url": "https://www.blacksburg.gov/Home/Components/FacilityDirectory/FacilityDirectory/4/2512",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Contact page lists (540) 443-1000 as the main number.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV022",
+   "slug": "blacksburg-police-department",
+   "name": "Blacksburg Police Department",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "200 Clay St SE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 443-1400",
+   "website": "https://www.blacksburg.gov/residents/public-safety/police-department",
+   "hours_note": "",
+   "description": "Town police department of Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Blacksburg police page",
+   "source_url": "https://www.blacksburg.gov/residents/public-safety/police-department",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the 24-hour non-emergency line.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV023",
+   "slug": "christiansburg-town-hall",
+   "name": "Christiansburg Town Hall",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "100 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6128",
+   "website": "https://www.christiansburg.org/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Town hall of Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Christiansburg contact page",
+   "source_url": "https://www.christiansburg.org/1732/Contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV024",
+   "slug": "christiansburg-police-department",
+   "name": "Christiansburg Police Department",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "10 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-3131",
+   "website": "https://www.christiansburg.org/107/Police",
+   "hours_note": "",
+   "description": "Town police department of Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Christiansburg police page",
+   "source_url": "https://www.christiansburg.org/107/Police",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV025",
+   "slug": "downtown-blacksburg-post-office",
+   "name": "Downtown Blacksburg Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "118 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-3034",
+   "website": "",
+   "hours_note": "",
+   "description": "U.S. Post Office on North Main Street in downtown Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directory (postallocations.com); Apple Maps place listing",
+   "source_url": "https://www.postallocations.com/va/blacksburg/downtown-blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "USPS site not checked directly.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-GV026",
+   "slug": "downtown-christiansburg-post-office",
+   "name": "Downtown Christiansburg Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "2 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "",
+   "source_url": "https://postofficeshours.com/va/christiansburg/downtown-christiansburg",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on one post office directory (2 E Main St, Christiansburg, (540) 382-7147). No second source checked.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "REAL-GV027",
+   "slug": "pulaski-county-administration",
+   "name": "Pulaski County Administration",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "143 3rd St NW, Suite 1",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-7705",
+   "website": "https://pulaskicounty.org/",
+   "hours_note": "",
+   "description": "Pulaski County administration offices on Third Street NW in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Pulaski County official site, administration page; 211 Virginia listing",
+   "source_url": "https://pulaskicounty.org/administration.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV028",
+   "slug": "pulaski-county-courthouse-circuit-and-general-district-courts",
+   "name": "Pulaski County Courthouse (Circuit and General District Courts)",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Courts & clerks"
+   ],
+   "tags": [],
+   "address": "45 3rd St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-7825",
+   "website": "https://www.pulaskicounty.org/courts.html",
+   "hours_note": "",
+   "description": "Pulaski County courthouse on Third Street NW, housing the Circuit Court (Suite 101) and General District Court (Suite 102).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Courthouse",
+   "source": "Pulaski County official site, Court System page",
+   "source_url": "https://www.pulaskicounty.org/courts.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV029",
+   "slug": "pulaski-county-sheriffs-office",
+   "name": "Pulaski County Sheriff's Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "802 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-7800",
+   "website": "https://www.sheriffsoffice.org/",
+   "hours_note": "",
+   "description": "Sheriff's office for Pulaski County on East Main Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Sheriff's office website",
+   "source_url": "https://www.sheriffsoffice.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV030",
+   "slug": "pulaski-county-department-of-social-services",
+   "name": "Pulaski County Department of Social Services",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Social services"
+   ],
+   "tags": [],
+   "address": "53 Commerce St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-7995",
+   "website": "https://pcdss.org/",
+   "hours_note": "",
+   "description": "Local department of social services for Pulaski County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Department website contact page; Pulaski County official site",
+   "source_url": "https://pcdss.org/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV031",
+   "slug": "dmv-customer-service-center-pulaski",
+   "name": "DMV Customer Service Center - Pulaski",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "DMV"
+   ],
+   "tags": [],
+   "address": "1901 Bob White Blvd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.dmv.virginia.gov/locations/pulaski",
+   "hours_note": "Mon-Fri 8-5, Sat 8-12",
+   "description": "Virginia DMV customer service center on Bob White Boulevard in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia DMV locations page",
+   "source_url": "https://www.dmv.virginia.gov/locations/pulaski",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV032",
+   "slug": "town-of-pulaski",
+   "name": "Town of Pulaski",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "42 1st St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-8600",
+   "website": "https://pulaskitown.org/",
+   "hours_note": "",
+   "description": "Town government offices of Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Pulaski official site",
+   "source_url": "https://pulaskitown.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV033",
+   "slug": "pulaski-police-department",
+   "name": "Pulaski Police Department",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "42 1st St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-8680",
+   "website": "https://pulaskitown.org/departments/police_department/index.php",
+   "hours_note": "",
+   "description": "Town police department of Pulaski, the town's primary law enforcement agency.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Pulaski police department page",
+   "source_url": "https://pulaskitown.org/departments/police_department/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the non-emergency line.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV034",
+   "slug": "town-of-dublin",
+   "name": "Town of Dublin",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "101 Dublin Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://dublintown.org/",
+   "hours_note": "",
+   "description": "Town hall of Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Dublin official site",
+   "source_url": "https://dublintown.org/information/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-GV035",
+   "slug": "pulaski-post-office",
+   "name": "Pulaski Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "109 N Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "",
+   "source_url": "https://www.postallocations.com/va/pulaski/pulaski",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on one post office directory (109 N Washington Ave, Pulaski, (540) 980-4500). No second source checked.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-GV036",
+   "slug": "dublin-post-office",
+   "name": "Dublin Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "1 Town Center Dr",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "",
+   "source_url": "https://www.postallocations.com/va/dublin/dublin",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on one post office directory (1 Town Center Dr, Dublin, (540) 674-5301). No second source checked.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-GV037",
+   "slug": "radford-city-hall-city-managers-office",
+   "name": "Radford City Hall (City Manager's Office)",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "10 Robertson St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3603",
+   "website": "https://www.radfordva.gov/",
+   "hours_note": "",
+   "description": "City government offices of Radford, including the City Manager's Office.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "City of Radford official site, contact page and staff directory",
+   "source_url": "https://www.radfordva.gov/142/Contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV038",
+   "slug": "radford-city-circuit-court-clerk",
+   "name": "Radford City Circuit Court Clerk",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Courts & clerks"
+   ],
+   "tags": [],
+   "address": "619 2nd St, Room 149",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3610",
+   "website": "https://www.radfordva.gov/202/Circuit-Court",
+   "hours_note": "Mon-Fri 8:30-4:30",
+   "description": "Clerk of the Radford City Circuit Court.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Courthouse",
+   "source": "City of Radford official site, Circuit Court page",
+   "source_url": "https://www.radfordva.gov/202/Circuit-Court",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV039",
+   "slug": "radford-sheriffs-office",
+   "name": "Radford Sheriff's Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "619 2nd St, Suite 8",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-5501",
+   "website": "https://radfordva.gov/355/Sheriffs-Office",
+   "hours_note": "",
+   "description": "Sheriff's office for the City of Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "City of Radford official site, Sheriff's Office page",
+   "source_url": "https://radfordva.gov/355/Sheriffs-Office",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV040",
+   "slug": "radford-city-police-department",
+   "name": "Radford City Police Department",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Law enforcement"
+   ],
+   "tags": [],
+   "address": "20 Robertson St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3624",
+   "website": "https://www.radfordva.gov/2398/Police-Department",
+   "hours_note": "",
+   "description": "Police department of the City of Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "City of Radford official site, Police Department page and staff directory",
+   "source_url": "https://www.radfordva.gov/2398/Police-Department",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV041",
+   "slug": "radford-city-department-of-social-services",
+   "name": "Radford City Department of Social Services",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Social services"
+   ],
+   "tags": [],
+   "address": "928 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3663",
+   "website": "https://www.radfordva.gov/254/Social-Services",
+   "hours_note": "",
+   "description": "Local department of social services for the City of Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "City of Radford official site, Social Services page",
+   "source_url": "https://www.radfordva.gov/254/Social-Services",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GV042",
+   "slug": "dmv-select-radford",
+   "name": "DMV Select - Radford",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "DMV"
+   ],
+   "tags": [],
+   "address": "619 2nd St, Room 164",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.dmv.virginia.gov/locations/dmv-selects/radford",
+   "hours_note": "Mon-Fri 8:30-4:30",
+   "description": "DMV Select office in Radford, run with the city treasurer's office.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia DMV locations page",
+   "source_url": "https://www.dmv.virginia.gov/locations/dmv-selects/radford",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-GV043",
+   "slug": "radford-post-office",
+   "name": "Radford Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "901 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "",
+   "source_url": "https://www.postallocations.com/va/radford/radford",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on one post office directory (901 W Main St, Radford, (540) 639-3531). No second source checked.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }

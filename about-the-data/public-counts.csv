@@ -27,7 +27,7 @@ top category,Farms & Markets,,"Giles County, Virginia",2
 top category,Farms & Markets,,"Pulaski County, Virginia",1
 top category,Farms & Markets,,"Montgomery County, Virginia",2
 top category,Farms & Markets,,"City of Radford, Virginia",1
-top category,Arts & Cultural Resources,,"Giles County, Virginia",3
+top category,Arts & Cultural Resources,,"Giles County, Virginia",4
 top category,Arts & Cultural Resources,,"Pulaski County, Virginia",7
 top category,Arts & Cultural Resources,,"Montgomery County, Virginia",11
 top category,Arts & Cultural Resources,,"City of Radford, Virginia",3
@@ -39,10 +39,10 @@ top category,Lodging & Visitor Services,,"Giles County, Virginia",0
 top category,Lodging & Visitor Services,,"Pulaski County, Virginia",0
 top category,Lodging & Visitor Services,,"Montgomery County, Virginia",0
 top category,Lodging & Visitor Services,,"City of Radford, Virginia",0
-top category,Government Offices & Services,,"Giles County, Virginia",0
-top category,Government Offices & Services,,"Pulaski County, Virginia",0
-top category,Government Offices & Services,,"Montgomery County, Virginia",0
-top category,Government Offices & Services,,"City of Radford, Virginia",0
+top category,Government Offices & Services,,"Giles County, Virginia",17
+top category,Government Offices & Services,,"Pulaski County, Virginia",11
+top category,Government Offices & Services,,"Montgomery County, Virginia",14
+top category,Government Offices & Services,,"City of Radford, Virginia",8
 top category,Community & Education,,"Giles County, Virginia",10
 top category,Community & Education,,"Pulaski County, Virginia",9
 top category,Community & Education,,"Montgomery County, Virginia",21
@@ -263,7 +263,7 @@ subcategory,Arts & Cultural Resources,Museums,"Giles County, Virginia",1
 subcategory,Arts & Cultural Resources,Museums,"Pulaski County, Virginia",3
 subcategory,Arts & Cultural Resources,Museums,"Montgomery County, Virginia",6
 subcategory,Arts & Cultural Resources,Museums,"City of Radford, Virginia",2
-subcategory,Arts & Cultural Resources,Libraries,"Giles County, Virginia",2
+subcategory,Arts & Cultural Resources,Libraries,"Giles County, Virginia",3
 subcategory,Arts & Cultural Resources,Libraries,"Pulaski County, Virginia",2
 subcategory,Arts & Cultural Resources,Libraries,"Montgomery County, Virginia",3
 subcategory,Arts & Cultural Resources,Libraries,"City of Radford, Virginia",1
@@ -315,26 +315,38 @@ subcategory,Lodging & Visitor Services,Visitor centers,"Giles County, Virginia",
 subcategory,Lodging & Visitor Services,Visitor centers,"Pulaski County, Virginia",0
 subcategory,Lodging & Visitor Services,Visitor centers,"Montgomery County, Virginia",0
 subcategory,Lodging & Visitor Services,Visitor centers,"City of Radford, Virginia",0
-subcategory,Government Offices & Services,"Town, county & city offices","Giles County, Virginia",0
-subcategory,Government Offices & Services,"Town, county & city offices","Pulaski County, Virginia",0
-subcategory,Government Offices & Services,"Town, county & city offices","Montgomery County, Virginia",0
-subcategory,Government Offices & Services,"Town, county & city offices","City of Radford, Virginia",0
-subcategory,Government Offices & Services,Courts & clerks,"Giles County, Virginia",0
-subcategory,Government Offices & Services,Courts & clerks,"Pulaski County, Virginia",0
-subcategory,Government Offices & Services,Courts & clerks,"Montgomery County, Virginia",0
-subcategory,Government Offices & Services,Courts & clerks,"City of Radford, Virginia",0
-subcategory,Government Offices & Services,DMV,"Giles County, Virginia",0
-subcategory,Government Offices & Services,DMV,"Pulaski County, Virginia",0
-subcategory,Government Offices & Services,DMV,"Montgomery County, Virginia",0
-subcategory,Government Offices & Services,DMV,"City of Radford, Virginia",0
-subcategory,Government Offices & Services,Social services,"Giles County, Virginia",0
-subcategory,Government Offices & Services,Social services,"Pulaski County, Virginia",0
-subcategory,Government Offices & Services,Social services,"Montgomery County, Virginia",0
-subcategory,Government Offices & Services,Social services,"City of Radford, Virginia",0
-subcategory,Government Offices & Services,Post offices,"Giles County, Virginia",0
+subcategory,Government Offices & Services,"Town, county & city offices","Giles County, Virginia",5
+subcategory,Government Offices & Services,"Town, county & city offices","Pulaski County, Virginia",3
+subcategory,Government Offices & Services,"Town, county & city offices","Montgomery County, Virginia",3
+subcategory,Government Offices & Services,"Town, county & city offices","City of Radford, Virginia",1
+subcategory,Government Offices & Services,Courts & clerks,"Giles County, Virginia",2
+subcategory,Government Offices & Services,Courts & clerks,"Pulaski County, Virginia",1
+subcategory,Government Offices & Services,Courts & clerks,"Montgomery County, Virginia",1
+subcategory,Government Offices & Services,Courts & clerks,"City of Radford, Virginia",1
+subcategory,Government Offices & Services,DMV,"Giles County, Virginia",1
+subcategory,Government Offices & Services,DMV,"Pulaski County, Virginia",1
+subcategory,Government Offices & Services,DMV,"Montgomery County, Virginia",1
+subcategory,Government Offices & Services,DMV,"City of Radford, Virginia",1
+subcategory,Government Offices & Services,Social services,"Giles County, Virginia",1
+subcategory,Government Offices & Services,Social services,"Pulaski County, Virginia",1
+subcategory,Government Offices & Services,Social services,"Montgomery County, Virginia",1
+subcategory,Government Offices & Services,Social services,"City of Radford, Virginia",1
+subcategory,Government Offices & Services,Health departments,"Giles County, Virginia",1
+subcategory,Government Offices & Services,Health departments,"Pulaski County, Virginia",1
+subcategory,Government Offices & Services,Health departments,"Montgomery County, Virginia",1
+subcategory,Government Offices & Services,Health departments,"City of Radford, Virginia",1
+subcategory,Government Offices & Services,Law enforcement,"Giles County, Virginia",3
+subcategory,Government Offices & Services,Law enforcement,"Pulaski County, Virginia",2
+subcategory,Government Offices & Services,Law enforcement,"Montgomery County, Virginia",3
+subcategory,Government Offices & Services,Law enforcement,"City of Radford, Virginia",2
+subcategory,Government Offices & Services,Post offices,"Giles County, Virginia",1
 subcategory,Government Offices & Services,Post offices,"Pulaski County, Virginia",0
-subcategory,Government Offices & Services,Post offices,"Montgomery County, Virginia",0
+subcategory,Government Offices & Services,Post offices,"Montgomery County, Virginia",1
 subcategory,Government Offices & Services,Post offices,"City of Radford, Virginia",0
+subcategory,Government Offices & Services,Libraries,"Giles County, Virginia",3
+subcategory,Government Offices & Services,Libraries,"Pulaski County, Virginia",2
+subcategory,Government Offices & Services,Libraries,"Montgomery County, Virginia",3
+subcategory,Government Offices & Services,Libraries,"City of Radford, Virginia",1
 subcategory,Government Offices & Services,Emergency services,"Giles County, Virginia",0
 subcategory,Government Offices & Services,Emergency services,"Pulaski County, Virginia",0
 subcategory,Government Offices & Services,Emergency services,"Montgomery County, Virginia",0

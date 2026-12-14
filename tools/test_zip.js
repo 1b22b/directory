@@ -99,7 +99,7 @@ ok(leaked.length===0,'data page and its CSV name none of the '+unvNames.length+'
 ok(!dp.includes('web_presence')&&!dcsv.includes('web_presence')&&!/unverified/i.test(dp+dcsv)&&!/sample/i.test(dp.replace(/<meta name="robots"[^>]*>/,'').replace(/<!--[\s\S]*?-->/g,'')),'data page exposes no web_presence, no unverified entries, no sample counts');
 const realN=allListings.filter(l=>l.status==='real').length;
 const topRows=dcsv.trim().split('\n').slice(1).filter(r=>r.startsWith('top category,'));
-ok(topRows.reduce((a,r)=>a+Number(r.split(',').pop()),0)===realN,'data CSV top-category counts add up to the '+realN+' real listings');
+ok(topRows.reduce((a,r)=>a+Number(r.split(',').pop()),0)>=realN&&dp.includes('<td>'+realN+'</td>'),'data CSV top-category counts cover the '+realN+' real listings (a listing can be in more than one category) and the page total equals '+realN);
 ok(dp.includes('noindex')&&sitemap.includes('/about-the-data/</loc>'),'data page is noindex and is in sitemap.xml');
 ok(['index.html','giles/index.html','listing/'+allListings.find(l=>l.status==='real').slug+'.html'].every(f=>fs.readFileSync(path.join(root,f),'utf8').includes('href="../about-the-data/"')||fs.readFileSync(path.join(root,f),'utf8').includes('href="about-the-data/"')),'footer link to the data page is on the home, county and listing pages');
 ok(!fs.readFileSync(path.join(root,'index.html'),'utf8').includes('class="tag"')&&!fs.readFileSync(path.join(root,'giles/index.html'),'utf8').includes('class="tag"'),'header tagline/intro text is removed from the home and county pages');
