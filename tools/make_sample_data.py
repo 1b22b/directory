@@ -141,7 +141,7 @@ def build_data(zips):
            "phone":"(540) 555-%04d"%(100+n),"website":"https://example.com/"+slug,
            "hours_note":("Online; replies within a few days" if online else "Sample hours: Mon-Fri 9-5, Sat 9-1"),
            "description":blurb+" Every detail on this page is invented to test the layout.",
-           "photos":photos,"photo":PLACEHOLDER_THUMB,"schema_type":stype,"source":"Invented sample data","date_verified":"2026-12-09","status":"sample"}
+           "photos":photos,"photo":PLACEHOLDER_THUMB,"schema_type":stype,"source":"Invented sample data","web_presence":"unknown","web_presence_note":"Sample data (invented)","date_verified":"2026-12-09","status":"sample"}
         listings.append(l)
     cats=[{"id":c[0],"name":c[1],"color":c[2],"icon":c[3],"subcategories":c[4]} for c in CATS]
     return {"_note":"SAMPLE DATA. Every listing is invented for design testing. Replace this file with real entries later.",

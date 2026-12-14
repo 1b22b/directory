@@ -48,6 +48,10 @@ Every build (`python3 tools/build_pages.py`) rewrites two files that show where 
   2. **Holes**: each top category or subcategory that has 0 real listings in a locality, followed by every listing still on sample data, grouped by locality.
   3. **Unverified entries**: the hidden entries grouped by locality, each with its name, category, town, and note, so they can be checked one by one.
 
+  4. **Web presence**: counts of each listing's `web_presence` per locality, and a pitch list of non-chain listings that are `social_only`, `directory_only` or `broken`.
+
+`web_presence` (with an optional `web_presence_note`) is an internal field on every listing in `data/sample-data.json`: `own_site` (a working site of its own), `chain` (corporate or chain location page), `social_only` (Facebook or social media only), `directory_only` (known only from directories, lists or registries), `broken` (site dead, for sale, spam or not loading), or `unknown`. It is not shown on any page and is stripped from `data/sample-data.js`. Set it on every new listing; the first backfill was done from the website field, notes and sources, so spot-check it before relying on it for outreach.
+
 The `reports/` folder is not part of the public site: it is left out of `sitemap.xml`, and `robots.txt` has `Disallow: /reports/`. Do not edit the report files by hand; change the data and rebuild.
 
 ## Unverified listings (hidden)

@@ -209,7 +209,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0008",
@@ -243,7 +245,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0012",
@@ -278,7 +282,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0014",
@@ -314,7 +320,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0015",
@@ -349,7 +357,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0016",
@@ -387,7 +397,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0017",
@@ -422,7 +434,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0018",
@@ -457,7 +471,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0019",
@@ -492,7 +508,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0020",
@@ -527,7 +545,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0021",
@@ -562,7 +582,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0022",
@@ -597,7 +619,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0023",
@@ -632,7 +656,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0025",
@@ -669,7 +695,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0026",
@@ -709,7 +737,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0027",
@@ -745,7 +775,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0028",
@@ -782,7 +814,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0033",
@@ -817,7 +851,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0034",
@@ -852,7 +888,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0035",
@@ -887,7 +925,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0036",
@@ -922,7 +962,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0037",
@@ -957,7 +999,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0038",
@@ -993,7 +1037,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0039",
@@ -1028,7 +1074,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0041",
@@ -1063,7 +1111,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0042",
@@ -1098,7 +1148,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0043",
@@ -1133,7 +1185,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0044",
@@ -1168,7 +1222,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0045",
@@ -1204,7 +1260,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0046",
@@ -1239,7 +1297,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0047",
@@ -1274,7 +1334,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "SAMPLE-0048",
@@ -1311,7 +1373,9 @@
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
-   "source_url": ""
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   },
   {
    "id": "REAL-0001",
@@ -1350,7 +1414,8 @@
    "source": "Business website",
    "source_url": "https://expertautorepairandcalibration.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0002",
@@ -1388,7 +1453,8 @@
    "source": "Business website; Giles County Chamber of Commerce member list",
    "source_url": "https://leesbodyshopinc.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0003",
@@ -1421,7 +1487,9 @@
    "source": "U.S. DOT FMCSA carrier registration (USDOT 669660); D&B business directory",
    "source_url": "https://ai.fmcsa.dot.gov/SMS/Carrier/669660/CarrierRegistration.aspx",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-0004",
@@ -1456,7 +1524,9 @@
    "source": "NAPA store page; Giles County Chamber of Commerce member list",
    "source_url": "https://www.napaonline.com/en/va/pearisburg/store/22210",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-0005",
@@ -1490,7 +1560,8 @@
    "source": "Business website; Giles County Chamber of Commerce member list",
    "source_url": "https://www.pearisburgcarwash.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0006",
@@ -1529,7 +1600,8 @@
    "source": "Business website; Town of Narrows business list",
    "source_url": "https://autospecialtycare.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0007",
@@ -1564,7 +1636,9 @@
    "source": "Town of Narrows business list",
    "source_url": "https://townofnarrows.org/businesses/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-0008",
@@ -1600,7 +1674,8 @@
    "source": "Business website",
    "source_url": "https://neighborhoodautomotivepearisburg.com/aboutus",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0009",
@@ -1635,7 +1710,9 @@
    "source": "Roadtrippers listing (Yelp data)",
    "source_url": "https://maps.roadtrippers.com/us/rich-creek-va/services/rich-creek-tire-auto-rich-creek-va--0",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-0010",
@@ -1673,7 +1750,8 @@
    "source": "Business website",
    "source_url": "https://www.southmainauto.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0011",
@@ -1712,7 +1790,8 @@
    "source": "Business website; Blacksburg Auto site",
    "source_url": "https://www.blacksburgautorepair.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0012",
@@ -1750,7 +1829,8 @@
    "source": "Business website",
    "source_url": "https://campusauto.co/blacksburg/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0013",
@@ -1790,7 +1870,8 @@
    "source": "Business website",
    "source_url": "https://autorepairspecialistsva.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0014",
@@ -1825,7 +1906,8 @@
    "source": "Business website",
    "source_url": "https://www.collisionplusva.com/request-an-appointment",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0015",
@@ -1860,7 +1942,8 @@
    "source": "Business website",
    "source_url": "https://www.collisionplusva.com/request-an-appointment",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0016",
@@ -1894,7 +1977,9 @@
    "source": "Advance Auto Parts store locator",
    "source_url": "https://stores.advanceautoparts.com/va/blacksburg",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-0017",
@@ -1929,7 +2014,8 @@
    "source": "Business website",
    "source_url": "https://allcalltow.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0018",
@@ -1968,7 +2054,8 @@
    "source": "Business website",
    "source_url": "https://mymodernautomotive.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0019",
@@ -2001,7 +2088,8 @@
    "source": "Business website",
    "source_url": "https://www.themechanicllc.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0020",
@@ -2037,7 +2125,8 @@
    "source": "Business website",
    "source_url": "https://www.mmtire.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0021",
@@ -2071,7 +2160,8 @@
    "source": "Business website (BBB/gottrust page); Yellow Pages listing",
    "source_url": "https://www.gottrust.org/price_s_body_shop_inc",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0022",
@@ -2107,7 +2197,8 @@
    "source": "Business website",
    "source_url": "https://www.shelor.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0023",
@@ -2144,7 +2235,8 @@
    "source": "Business website",
    "source_url": "https://www.shelorchevy.com/",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0024",
@@ -2181,7 +2273,8 @@
    "source": "Business website",
    "source_url": "https://www.shelortoyota.com/contact.htm",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-0025",
@@ -2215,7 +2308,9 @@
    "source": "Advance Auto Parts store page",
    "source_url": "https://stores.advanceautoparts.com/va/christiansburg/2170-roanoke-st",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-0026",
@@ -2249,7 +2344,9 @@
    "source": "O'Reilly store page",
    "source_url": "https://locations.oreillyauto.com/en-us/va/christiansburg/autoparts-2332.html",
    "date_verified": "2026-12-14",
-   "status": "real"
+   "status": "real",
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "UNVERIFIED-rogers-body-shop",
@@ -2268,7 +2365,9 @@
    "note": "Unverified: listed on the Giles County Chamber of Commerce member list (https://gileschamber.net/members/), but its website rogersbodyshop.com now shows a domain-for-sale page, so it may be closed.",
    "zip": "24134",
    "address": "208 Curve Road",
-   "phone": "(540) 921-2524"
+   "phone": "(540) 921-2524",
+   "web_presence": "broken",
+   "web_presence_note": "Domain rogersbodyshop.com shows a domain-for-sale page"
   },
   {
    "id": "UNVERIFIED-narrows-auto-repair",
@@ -2286,7 +2385,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on the Town of Narrows business list (https://townofnarrows.org/businesses/), which may be out of date; no second source checked.",
    "address": "725 Main St.",
-   "phone": "(540) 599-5779"
+   "phone": "(540) 599-5779",
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-stables-garage",
@@ -2304,7 +2405,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on the Town of Narrows business list (https://townofnarrows.org/businesses/), which may be out of date; no second source checked.",
    "address": "319 Poplar St.",
-   "phone": "(540) 726-2197"
+   "phone": "(540) 726-2197",
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-larrys-repair",
@@ -2322,7 +2425,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on the Town of Narrows business list (https://townofnarrows.org/businesses/), which may be out of date; no second source checked. The list does not say what kind of repair it does.",
    "address": "303 Poplar St.",
-   "phone": "(540) 726-7527"
+   "phone": "(540) 726-7527",
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-hometown-auto-mart",
@@ -2342,7 +2447,9 @@
    "zip": "24124",
    "address": "2733 VIRGINIA AVE",
    "phone": "(540) 579-5385",
-   "website": "https://www.hometownautomartva.com/"
+   "website": "https://www.hometownautomartva.com/",
+   "web_presence": "broken",
+   "web_presence_note": "Site did not load when fetched 2026-12-14; recheck"
   },
   {
    "id": "UNVERIFIED-prices-service-center",
@@ -2361,7 +2468,9 @@
    "note": "Unverified: details seen in search-result snippets (CARFAX page https://www.carfax.com/Reviews-Prices-Service-Center-Blacksburg-VA_DEDUU669NA and others); the CARFAX page was blocked when fetched.",
    "zip": "24060",
    "address": "1107 N Main St",
-   "phone": "(540) 552-5041"
+   "phone": "(540) 552-5041",
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-autozone-christiansburg",
@@ -2380,7 +2489,9 @@
    "note": "Unverified: details seen only in a search-result snippet of the AutoZone store page (https://www.autozone.com/locations/va/christiansburg/1100-roanoke-st.html); that page was blocked when fetched.",
    "zip": "24073",
    "address": "1100 Roanoke St",
-   "phone": "(540) 382-8678"
+   "phone": "(540) 382-8678",
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-southern-team-nissan-of-new-river-valley",
@@ -2400,7 +2511,9 @@
    "zip": "24073",
    "address": "2130 N. Franklin Street",
    "phone": "(540) 382-2903",
-   "website": "https://www.southernteamnissanofnewrivervalley.com/contact-us/"
+   "website": "https://www.southernteamnissanofnewrivervalley.com/contact-us/",
+   "web_presence": "own_site",
+   "web_presence_note": "Dealer site returned 403 to the fetch; not confirmed loading"
   },
   {
    "id": "UNVERIFIED-bibb-auto-repair-diesel",
@@ -2420,7 +2533,9 @@
    "zip": "24073",
    "address": "1990 Palmer St NW",
    "phone": "(540) 240-3117",
-   "website": "https://www.bibbautorepair.com/"
+   "website": "https://www.bibbautorepair.com/",
+   "web_presence": "broken",
+   "web_presence_note": "Site did not load when fetched 2026-12-14; recheck"
   },
   {
    "id": "REAL-GF001",
@@ -2455,7 +2570,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-GF002",
@@ -2490,7 +2606,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-GF003",
@@ -2526,7 +2643,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-GF004",
@@ -2561,7 +2679,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF005",
@@ -2597,7 +2717,9 @@
    "status": "real",
    "note": "The Chamber list gives the street as 'Tazewell Ave.'; three directory pages say 'Tazewell St'.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF006",
@@ -2633,7 +2755,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF007",
@@ -2668,7 +2792,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-GF008",
@@ -2703,7 +2829,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-GF009",
@@ -2738,7 +2866,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-GF010",
@@ -2772,7 +2902,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-GF011",
@@ -2806,7 +2938,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-GF012",
@@ -2842,7 +2976,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF013",
@@ -2877,7 +3013,9 @@
    "status": "real",
    "note": "The Chamber list shows a second address (8205 Little River Dam Rd, Radford) and one phone, (540) 250-7291, without saying which belongs to which, so no phone is given.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF014",
@@ -2913,7 +3051,9 @@
    "status": "real",
    "note": "Address and phone are the same as those listed for Anna's Restaurant (see the hidden unverified entry); the building may have changed names.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF015",
@@ -2947,7 +3087,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.4015,
-   "lon": -80.8236
+   "lon": -80.8236,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-GF016",
@@ -2981,7 +3122,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.4015,
-   "lon": -80.8236
+   "lon": -80.8236,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
   },
   {
    "id": "REAL-GF017",
@@ -3016,7 +3159,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.4015,
-   "lon": -80.8236
+   "lon": -80.8236,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-GF018",
@@ -3051,7 +3196,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.4015,
-   "lon": -80.8236
+   "lon": -80.8236,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF019",
@@ -3086,7 +3233,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-GF020",
@@ -3121,7 +3269,9 @@
    "status": "real",
    "note": "Visit Southwest Virginia gives 5840 Virginia Ave; the places directory gives 5870 Virginia Ave.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF021",
@@ -3158,7 +3308,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF022",
@@ -3192,7 +3344,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF023",
@@ -3227,7 +3381,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF024",
@@ -3263,7 +3419,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GF025",
@@ -3299,7 +3457,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2756,
-   "lon": -80.6322
+   "lon": -80.6322,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-GF026",
@@ -3335,7 +3494,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.34,
-   "lon": -80.4825
+   "lon": -80.4825,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "UNVERIFIED-GF027",
@@ -3365,7 +3526,9 @@
    "status": "unverified",
    "note": "Unverified: listed in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) and on usbiz.org, but the 2025-2026 Giles tourism articles name The Iron Skillet at the same address and phone, so it may have been renamed.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF028",
@@ -3393,7 +3556,9 @@
    "source_url": "",
    "date_verified": "",
    "status": "unverified",
-   "note": "Unverified: seen only on a third-party menu page dated April 2026 (https://www.roostcafeandbistro.com/tidal-wave-seafood-24124/); no business site or second source."
+   "note": "Unverified: seen only on a third-party menu page dated April 2026 (https://www.roostcafeandbistro.com/tidal-wave-seafood-24124/); no business site or second source.",
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF029",
@@ -3421,7 +3586,9 @@
    "source_url": "",
    "date_verified": "",
    "status": "unverified",
-   "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) with no usable phone or address."
+   "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) with no usable phone or address.",
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF030",
@@ -3451,7 +3618,9 @@
    "status": "unverified",
    "note": "Unverified: in the Giles visitors guide (phone (540) 921-3006) and on Menupix (https://www.menupix.com/virginia/n/460268/Pearisburg-restaurants, with phone (540) 921-3008 at 165 Kinter Way); the two sources differ and it is not in the 2026 tourism list.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF031",
@@ -3481,7 +3650,9 @@
    "status": "unverified",
    "note": "Unverified: seen only in a places-directory list (https://exa.ai/library/places?ids=yhwfcyw46t1%2Ct6st7ftx63d%2C9mg6gync138%2C9z2l41c5mzh%2Cwdt4c4pmwwz%2Cndl7f98f4r3%2Cjhp0c7mwqnz%2Cgvrxvrrjr4x%2Ckdn81jx6r7z%2C84f43c1k94v) with only 71 ratings; Menupix lists a closed Pizza Hut at the same address.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF032",
@@ -3511,7 +3682,9 @@
    "status": "unverified",
    "note": "Unverified: grocery with a food counter, named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no phone or second source, and it may not fit the restaurant category.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF033",
@@ -3541,7 +3714,9 @@
    "status": "unverified",
    "note": "Unverified: named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no address or phone seen.",
    "lat": 37.4015,
-   "lon": -80.8236
+   "lon": -80.8236,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-GF034",
@@ -3571,7 +3746,9 @@
    "status": "unverified",
    "note": "Unverified: named in the Giles Adventure Guide 2025 (https://virginiasmtnplayground.com/wp-content/uploads/2025/07/Giles-Adventure-Guide-2025b.pdf); no address or phone seen.",
    "lat": 37.4015,
-   "lon": -80.8236
+   "lon": -80.8236,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF035",
@@ -3601,7 +3778,9 @@
    "status": "unverified",
    "note": "Unverified: named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no address or phone seen.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF036",
@@ -3631,7 +3810,9 @@
    "status": "unverified",
    "note": "Unverified: sports bar named in the Giles Adventure Guide 2025 (https://virginiasmtnplayground.com/wp-content/uploads/2025/07/Giles-Adventure-Guide-2025b.pdf); no address or phone seen.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF037",
@@ -3661,7 +3842,9 @@
    "status": "unverified",
    "note": "Unverified: named in the Giles visitors guide and Adventure Guide (https://virginiasmtnplayground.com/wp-content/uploads/2025/07/Giles-Adventure-Guide-2025b.pdf), inside a sporting-goods store; no address seen.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF038",
@@ -3691,7 +3874,9 @@
    "status": "unverified",
    "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf); no address seen and not in the 2026 tourism article.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF039",
@@ -3721,7 +3906,9 @@
    "status": "unverified",
    "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) as on Big Stoney Creek; no address seen and not in the 2026 tourism article.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF040",
@@ -3751,7 +3938,9 @@
    "status": "unverified",
    "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) with the same phone as Hilltop Deli, so it may be the same business.",
    "lat": 37.34,
-   "lon": -80.4825
+   "lon": -80.4825,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF041",
@@ -3781,7 +3970,9 @@
    "status": "unverified",
    "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) as on Route 460 in Newport; no address seen and not in the 2026 tourism article.",
    "lat": 37.34,
-   "lon": -80.4825
+   "lon": -80.4825,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF042",
@@ -3809,7 +4000,9 @@
    "source_url": "",
    "date_verified": "",
    "status": "unverified",
-   "note": "Unverified: deli and grocery named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no address or phone seen, and it may not fit the restaurant category."
+   "note": "Unverified: deli and grocery named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no address or phone seen, and it may not fit the restaurant category.",
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GF043",
@@ -3839,7 +4032,9 @@
    "status": "unverified",
    "note": "Unverified: a convenience-store pizza counter, seen on Restaurantji (https://www.restaurantji.com/va/glen-lyn/hunt-brothers-pizza-/) and a places directory; may not fit the restaurant category.",
    "lat": 37.3851,
-   "lon": -80.8687
+   "lon": -80.8687,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-MF001",
@@ -3875,7 +4070,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF002",
@@ -3910,7 +4106,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF003",
@@ -3945,7 +4142,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF004",
@@ -3981,7 +4179,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF005",
@@ -4018,7 +4217,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF006",
@@ -4056,7 +4256,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF007",
@@ -4090,7 +4291,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF008",
@@ -4124,7 +4327,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF009",
@@ -4157,7 +4362,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF010",
@@ -4191,7 +4398,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF011",
@@ -4226,7 +4434,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF012",
@@ -4263,7 +4472,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF013",
@@ -4299,7 +4509,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF014",
@@ -4335,7 +4546,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF015",
@@ -4370,7 +4582,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF016",
@@ -4406,7 +4619,9 @@
    "status": "real",
    "note": "The restaurant's listed web domain now shows unrelated content, so no website is given.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "broken",
+   "web_presence_note": "Listed domain now shows unrelated content"
   },
   {
    "id": "REAL-MF017",
@@ -4442,7 +4657,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF018",
@@ -4477,7 +4693,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF019",
@@ -4513,7 +4730,9 @@
    "status": "real",
    "note": "Directories list different phone numbers, so none is given.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF020",
@@ -4549,7 +4768,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF021",
@@ -4585,7 +4806,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF022",
@@ -4623,7 +4845,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF023",
@@ -4659,7 +4882,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF024",
@@ -4694,7 +4918,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF025",
@@ -4731,7 +4956,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF026",
@@ -4766,7 +4992,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF027",
@@ -4799,7 +5026,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF028",
@@ -4836,7 +5065,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF029",
@@ -4871,7 +5101,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF030",
@@ -4907,7 +5138,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF031",
@@ -4944,7 +5176,9 @@
    "status": "real",
    "note": "Phone is the hotel's main number. The Tourism Office list still shows the former names Preston's Restaurant and Continental Divide Lounge.",
    "lat": 37.2258,
-   "lon": -80.4262
+   "lon": -80.4262,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF032",
@@ -4980,7 +5214,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-MF033",
@@ -5016,7 +5252,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-MF034",
@@ -5053,7 +5291,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF035",
@@ -5088,7 +5327,8 @@
    "status": "real",
    "note": "Website's posted hours date from 2021, so none are given.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF036",
@@ -5123,7 +5363,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF037",
@@ -5157,7 +5399,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF038",
@@ -5193,7 +5436,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF039",
@@ -5227,7 +5472,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF040",
@@ -5262,7 +5508,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF041",
@@ -5296,7 +5543,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF042",
@@ -5330,7 +5579,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF043",
@@ -5366,7 +5617,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF044",
@@ -5400,7 +5652,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MF045",
@@ -5435,7 +5689,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF046",
@@ -5469,7 +5724,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-MF047",
@@ -5504,7 +5761,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF048",
@@ -5539,7 +5797,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-MF049",
@@ -5574,7 +5834,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-MF050",
@@ -5609,7 +5871,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-MF051",
@@ -5644,7 +5908,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1294,
-   "lon": -80.2497
+   "lon": -80.2497,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF052",
@@ -5678,7 +5943,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2215,
-   "lon": -80.2389
+   "lon": -80.2389,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MF053",
@@ -5714,7 +5980,9 @@
    "status": "real",
    "note": "The Tourism Office list shows 4041 Riner Road; the business website and Chamber directory show 4040.",
    "lat": 37.0186,
-   "lon": -80.4336
+   "lon": -80.4336,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-MF054",
@@ -5749,7 +6017,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.0518,
-   "lon": -80.3174
+   "lon": -80.3174,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-MF055",
@@ -5779,7 +6048,9 @@
    "status": "unverified",
    "note": "Unverified: Restaurantji lists it at 3175 Commerce St (https://www.restaurantji.com/va/blacksburg/), but the Visit NRV list (https://www.visitnrv.com/eat-drink/) gives the Rising Silo address, 2351 Glade Rd, so the location is unclear.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF056",
@@ -5809,7 +6080,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on the Visit NRV list (https://www.visitnrv.com/eat-drink/); its linked business page returned 404.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF057",
@@ -5839,7 +6112,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but Menupix (https://www.menupix.com/virginia/restaurants/337889/The-Greeks-Restaurant-and-Grill-Blacksburg-VA) reports it permanently closed.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF058",
@@ -5869,7 +6144,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but the BBB profile flags it as out of business known or suspected, and the Tourism Office list gives a different address (301 S Main St Suite 106).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-MF059",
@@ -5899,7 +6176,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but MapQuest shows it permanently closed while Yellow Pages and the Crooked Road site show it open.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF060",
@@ -5929,7 +6208,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but one directory (Checkle, Oct 2025) marks the location closed while Menupix and others show hours.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF061",
@@ -5959,7 +6240,9 @@
    "status": "unverified",
    "note": "Unverified: on the Visit NRV list (https://www.visitnrv.com/eat-drink/) but Checkle (Oct 2025) marks the location closed; phone numbers differ between directories.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF062",
@@ -5989,7 +6272,9 @@
    "status": "unverified",
    "note": "Unverified: sports bar seen only on Restaurantji (https://www.restaurantji.com/va/shawsville/), 355 reviews.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF063",
@@ -6019,7 +6304,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/christiansburg/); the Tyler Road address may be outside Christiansburg.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF064",
@@ -6049,7 +6336,9 @@
    "status": "unverified",
    "note": "Unverified: grill at Auburn Hills Golf Club, seen only on Restaurantji (https://www.restaurantji.com/va/riner/).",
    "lat": 37.0186,
-   "lon": -80.4336
+   "lon": -80.4336,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF065",
@@ -6079,7 +6368,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/riner/), 6 reviews.",
    "lat": 37.0186,
-   "lon": -80.4336
+   "lon": -80.4336,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF066",
@@ -6109,7 +6400,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/blacksburg/).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF067",
@@ -6139,7 +6432,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/blacksburg/).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF068",
@@ -6169,7 +6464,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/blacksburg/), 79 reviews.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF069",
@@ -6199,7 +6496,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/blacksburg/).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF070",
@@ -6229,7 +6528,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/blacksburg/).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF071",
@@ -6259,7 +6560,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (Chinese).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF072",
@@ -6289,7 +6592,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (Chinese).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF073",
@@ -6319,7 +6624,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (bagels).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF074",
@@ -6349,7 +6656,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (calzones).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF075",
@@ -6379,7 +6688,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (sports bar).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF076",
@@ -6409,7 +6720,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (Japanese).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF077",
@@ -6439,7 +6752,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (bar).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF078",
@@ -6469,7 +6784,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (wine shop).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF079",
@@ -6499,7 +6816,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (market).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF080",
@@ -6529,7 +6848,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (cafe).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF081",
@@ -6559,7 +6880,9 @@
    "status": "unverified",
    "note": "Unverified: on the Montgomery County Tourism Office restaurant list (https://gotomontva.com/blogposts/restaurants-scene/) but no second source checked yet (unknown cuisine).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF082",
@@ -6589,7 +6912,9 @@
    "status": "unverified",
    "note": "Unverified: on the Visit NRV Sip & Savor list (https://www.visitnrv.com/eat-drink/) with only a Facebook link; type of business not confirmed.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
   },
   {
    "id": "UNVERIFIED-MF083",
@@ -6619,7 +6944,9 @@
    "status": "unverified",
    "note": "Unverified: distillery on the Visit NRV Sip & Savor list (https://www.visitnrv.com/eat-drink/); its linked site returned 404.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF084",
@@ -6649,7 +6976,9 @@
    "status": "unverified",
    "note": "Unverified: food truck seen only on Restaurantji (https://www.restaurantji.com/va/christiansburg/).",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF085",
@@ -6679,7 +7008,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/christiansburg/).",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MF086",
@@ -6709,7 +7040,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/christiansburg/); the company has closed many locations.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-MF087",
@@ -6739,7 +7072,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/christiansburg/).",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-MF088",
@@ -6769,7 +7104,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/christiansburg/).",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-MF089",
@@ -6799,7 +7136,9 @@
    "status": "unverified",
    "note": "Unverified: convenience-store pizza counter seen on Restaurantji (https://www.restaurantji.com/va/shawsville/); a second one is listed at 10446 Roanoke Rd, Elliston.",
    "lat": 37.1294,
-   "lon": -80.2497
+   "lon": -80.2497,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-PK001",
@@ -6837,7 +7176,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK002",
@@ -6873,7 +7213,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK003",
@@ -6908,7 +7249,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK004",
@@ -6943,7 +7286,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK005",
@@ -6979,7 +7323,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK006",
@@ -7015,7 +7361,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK007",
@@ -7052,7 +7400,8 @@
    "status": "real",
    "note": "Phone numbers differ between sources (tourism (540) 509-5540, Restaurantji (540) 509-5533), so none is given.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK008",
@@ -7088,7 +7437,9 @@
    "status": "real",
    "note": "The Pulaski County tourism page lists the address as 934 E Main St; the Town of Pulaski, BBB, and Restaurantji list 1060 E Main St.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK009",
@@ -7124,7 +7475,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK010",
@@ -7158,7 +7510,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK011",
@@ -7193,7 +7547,9 @@
    "status": "real",
    "note": "The Pulaski County tourism page gives the address as 1000 Memorial Dr.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK012",
@@ -7226,7 +7582,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK013",
@@ -7263,7 +7621,9 @@
    "status": "real",
    "note": "Phone numbers differ between sources, so none is given.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK014",
@@ -7297,7 +7657,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-PK015",
@@ -7332,7 +7694,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-PK016",
@@ -7370,7 +7734,8 @@
    "status": "real",
    "note": "Business site says Monday-Saturday 11 AM-8 PM.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK017",
@@ -7404,7 +7769,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK018",
@@ -7438,7 +7804,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK019",
@@ -7473,7 +7840,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-PK020",
@@ -7508,7 +7877,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Platform-hosted page (mom-n-ems.square.site)"
   },
   {
    "id": "REAL-PK021",
@@ -7543,7 +7914,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK022",
@@ -7577,7 +7950,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "REAL-PK023",
@@ -7612,7 +7987,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK024",
@@ -7647,7 +8024,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK025",
@@ -7683,7 +8061,9 @@
    "status": "real",
    "note": "Listed as TJ's Restaurant on the Visit NRV list.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK026",
@@ -7719,7 +8099,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK027",
@@ -7755,7 +8136,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK028",
@@ -7791,7 +8174,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK029",
@@ -7826,7 +8210,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-PK030",
@@ -7861,7 +8247,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-PK031",
@@ -7896,7 +8284,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-PK032",
@@ -7934,7 +8324,8 @@
    "status": "real",
    "note": "Open Friday and Saturday only, per the business website. The mailing address uses Radford, but the location is in Pulaski County (New River Valley regional partnership, newrivervalleyva.org).",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK033",
@@ -7970,7 +8361,9 @@
    "status": "real",
    "note": "The mailing address uses Radford; the golf course is in Fairlawn, Pulaski County.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK034",
@@ -8005,7 +8398,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK035",
@@ -8041,7 +8435,8 @@
    "status": "real",
    "note": "The Pulaski County tourism page gives the address as 7740 Lee Hwy; the business website and Restaurantji give 7440.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK036",
@@ -8076,7 +8471,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK037",
@@ -8111,7 +8508,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PK038",
@@ -8147,7 +8546,8 @@
    "status": "real",
    "note": "Mailing address is often written as Radford; the business is in Fairlawn, Pulaski County.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK039",
@@ -8183,7 +8583,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK040",
@@ -8217,7 +8618,8 @@
    "status": "real",
    "note": "The Pulaski County tourism page lists the phone as (540) 980-1488, which is the Rockhouse Marina number; the business site and BBB give (540) 731-4111.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK041",
@@ -8252,7 +8654,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Platform-hosted page (homesarestaurant.toast.site)"
   },
   {
    "id": "REAL-PK042",
@@ -8288,7 +8692,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK043",
@@ -8323,7 +8728,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-PK044",
@@ -8357,7 +8764,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-PK045",
@@ -8391,7 +8800,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-PK046",
@@ -8429,7 +8840,8 @@
    "status": "real",
    "note": "Restaurantji also lists The Village Coffee Shoppe at the same address; the village site describes both in the same words, so they may be the same cafe.",
    "lat": 36.9741,
-   "lon": -80.7765
+   "lon": -80.7765,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK047",
@@ -8465,7 +8877,8 @@
    "status": "real",
    "note": "Phone is the village's main number, extension 2.",
    "lat": 36.9741,
-   "lon": -80.7765
+   "lon": -80.7765,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK048",
@@ -8500,7 +8913,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 36.9609,
-   "lon": -80.6525
+   "lon": -80.6525,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PK049",
@@ -8535,7 +8949,9 @@
    "status": "real",
    "note": "JBR also has a Giles County listing (1360 Springdale Rd, Pearisburg). The mailing address uses Radford. Confirm which county this site is in.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "UNVERIFIED-PK050",
@@ -8565,7 +8981,9 @@
    "status": "unverified",
    "note": "Unverified: the Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php) marks it 'Coming Soon!', and the Pulaski County tourism page gives a phone that looks mistyped (4504408355). May not be open yet.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PK051",
@@ -8595,7 +9013,9 @@
    "status": "unverified",
    "note": "Unverified: listed on the Pulaski County tourism Wine & Dine page (https://www.visitpulaskiva.org/wine-dine); the marina site (https://rockhousemarina.com/) could not be fetched, and a food trailer called Dockside 2 Curbside posts from the same address, so current status is unclear.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PK052",
@@ -8625,7 +9045,9 @@
    "status": "unverified",
    "note": "Unverified: seasonal ice cream shop in the old Draper High School; its page (https://draperisfordreamers.com/dine/the-conery/) says it is closed for the season November 1, 2026 to March 2027.",
    "lat": 36.9741,
-   "lon": -80.7765
+   "lon": -80.7765,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PK053",
@@ -8655,7 +9077,9 @@
    "status": "unverified",
    "note": "Unverified: small kitchen inside a gas station, seen on Restaurantji (https://www.restaurantji.com/va/fairlawn/nobbys-kitchen-/), Yelp, and Menupix; may not fit the restaurant category.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PK054",
@@ -8685,7 +9109,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/dublin/).",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PK055",
@@ -8715,7 +9141,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK056",
@@ -8745,7 +9173,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK057",
@@ -8775,7 +9205,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK058",
@@ -8805,7 +9237,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK059",
@@ -8835,7 +9269,9 @@
    "status": "unverified",
    "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/), 4 reviews.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PK060",
@@ -8865,7 +9301,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK061",
@@ -8895,7 +9333,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/dublin/).",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK062",
@@ -8925,7 +9365,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/fairlawn/).",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK063",
@@ -8955,7 +9397,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/fairlawn/).",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK064",
@@ -8985,7 +9429,9 @@
    "status": "unverified",
    "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/fairlawn/).",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-PK065",
@@ -9015,7 +9461,9 @@
    "status": "unverified",
    "note": "Unverified: distillery at the same address as Iron Heart Winery, listed on the Pulaski County tourism Wine & Dine page (https://www.visitpulaskiva.org/wine-dine); may be covered by the winery listing and may not fit the category.",
    "lat": 36.9609,
-   "lon": -80.6525
+   "lon": -80.6525,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-RF001",
@@ -9051,7 +9499,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF002",
@@ -9087,7 +9536,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF003",
@@ -9122,7 +9572,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-RF004",
@@ -9157,7 +9609,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF005",
@@ -9192,7 +9645,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF006",
@@ -9228,7 +9682,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-RF007",
@@ -9263,7 +9719,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF008",
@@ -9300,7 +9757,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-RF009",
@@ -9337,7 +9796,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF010",
@@ -9371,7 +9831,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF011",
@@ -9406,7 +9867,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF012",
@@ -9442,7 +9904,8 @@
    "status": "real",
    "note": "The Radford Tourism directory lists the address as 1158 E Main St, which is Arabica Cafe's address; the business site and Restaurantji give 1144.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF013",
@@ -9477,7 +9940,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF014",
@@ -9511,7 +9975,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF015",
@@ -9545,7 +10010,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF016",
@@ -9581,7 +10047,8 @@
    "status": "real",
    "note": "The Radford Tourism directory labels the town Fairlawn, but the address is on West Main Street in the City of Radford.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF017",
@@ -9618,7 +10085,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF018",
@@ -9653,7 +10121,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "REAL-RF019",
@@ -9688,7 +10158,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-RF020",
@@ -9722,7 +10194,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-RF021",
@@ -9757,7 +10231,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "REAL-RF022",
@@ -9794,7 +10270,9 @@
    "status": "real",
    "note": "Phone is the hotel's main number.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-RF023",
@@ -9832,7 +10310,9 @@
    "status": "real",
    "note": "Phone is the hotel's main number.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-RF024",
@@ -9867,7 +10347,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RF025",
@@ -9904,7 +10385,9 @@
    "status": "real",
    "note": "Checkle (Oct 2025) marked the location closed, but Menupix and the Visit NRV list show it; confirm before relying on it.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-RF026",
@@ -9941,7 +10424,9 @@
    "status": "real",
    "note": "Address varies: Restaurantji and places directories give 1017 E Main St; the business website and the tourism directory give 1003 E Main St. The tourism directory phone (540) 633-1011 also differs.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "REAL-RF027",
@@ -9975,7 +10460,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
   },
   {
    "id": "REAL-RF028",
@@ -10010,7 +10497,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-RF029",
@@ -10045,7 +10534,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-RF030",
@@ -10079,7 +10570,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-RF031",
@@ -10114,7 +10607,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-RF032",
@@ -10150,7 +10645,9 @@
    "status": "real",
    "note": "Phone is the Food City store number.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-RF033",
@@ -10186,7 +10683,9 @@
    "status": "real",
    "note": "Chain page uses a Radford mailing address; the location is in Fairlawn, Pulaski County.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-RF034",
@@ -10222,7 +10721,9 @@
    "status": "real",
    "note": "Chain page uses a Radford mailing address; the location is in Fairlawn, Pulaski County. The Radford Tourism directory gives 7406 Lee Highway.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-RF035",
@@ -10257,7 +10758,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-RF036",
@@ -10292,7 +10795,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-RF037",
@@ -10322,7 +10827,9 @@
    "status": "unverified",
    "note": "Unverified: on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), Visit Southwest Virginia, and The Crooked Road, but Restaurantji marks it CLOSED (https://www.restaurantji.com/va/radford/mikes-pizza-/).",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RF038",
@@ -10352,7 +10859,9 @@
    "status": "unverified",
    "note": "Unverified: on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), but MapQuest shows it permanently closed and Checkle marks it closed.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RF039",
@@ -10382,7 +10891,9 @@
    "status": "unverified",
    "note": "Unverified: bar on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26) at 1033 E Main St; other directories give 1033 Norwood St or 1043 E Main St (Riley's Main Street Lounge), so the address is unclear.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RF040",
@@ -10412,7 +10923,9 @@
    "status": "unverified",
    "note": "Unverified: chain location listed only on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), which looks dated; not confirmed elsewhere.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-RF041",
@@ -10442,7 +10955,9 @@
    "status": "unverified",
    "note": "Unverified: convenience store and deli on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); may not fit the restaurant category.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RF042",
@@ -10472,7 +10987,9 @@
    "status": "unverified",
    "note": "Unverified: listed on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), but other directories describe it as a convenience store.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RF043",
@@ -10502,7 +11019,9 @@
    "status": "unverified",
    "note": "Unverified: gourmet popcorn shop on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); not a restaurant.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RF044",
@@ -10532,7 +11051,9 @@
    "status": "unverified",
    "note": "Unverified: food business in Radford seen on third-party pages (https://www.grocery10.com/US/Blacksburg/112500954691138/The-Big-Fish-Slice); a Sept 2026 post begins an update that may announce a closure, and no address was confirmed.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RF045",
@@ -10562,7 +11083,9 @@
    "status": "unverified",
    "note": "Unverified: food truck seen only on a third-party page (https://a-better-place.com/the-beast-of-the-streets-pizza-wings-italian-ice-and-gelato-i1708826/); Peppers Ferry Road address may be in Fairlawn.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RF046",
@@ -10592,7 +11115,9 @@
    "status": "unverified",
    "note": "Unverified: chain location listed only on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); Fairlawn is in Pulaski County though the mailing address says Radford. Left hidden because an earlier unverified entry or single source applies.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-RF047",
@@ -10622,7 +11147,9 @@
    "status": "unverified",
    "note": "Unverified: chain location listed only on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); Fairlawn is in Pulaski County though the mailing address says Radford. Left hidden because an earlier unverified entry or single source applies.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-GH001",
@@ -10658,7 +11185,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the listed address on Wolf Creek Rd/Hwy in Narrows could not be confirmed as a commercial building and sources disagree on the road name. DPOR license 2705185062 seen 2026-12-14. BBB lists service area Giles, Bland, Craig, Montgomery, Pulaski and Radford.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-GH002",
@@ -10694,7 +11222,9 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the address on file, 603 Hale St, looks like a private residence (it is also the registered office of a separate LLC). DPOR license 2705184220 seen 2026-12-14. No business website found.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-GH003",
@@ -10730,7 +11260,9 @@
    "status": "real",
    "note": "Own website (fleemanplumbing.com) did not load, so verified by 3 third-party sources. Address is a Main Street location, not an obvious residence. Phone conflict: BBB lists (540) 921-3182; other sources list (540) 921-3542, used here. DPOR name search was not available (reCAPTCHA gate appeared), so no license number recorded.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "broken",
+   "web_presence_note": "Own site fleemanplumbing.com did not load"
   },
   {
    "id": "UNVERIFIED-GH004",
@@ -10762,7 +11294,9 @@
    "status": "unverified",
    "note": "Unverified: DPOR shows license 2705003398 (John S Nelson, sole proprietor, Plumbing/Electrical/HVAC/Gas Fitting, 884 Woof Creek Hwy, Narrows, expires 2027-07-31) but no independent source confirms it is operating there. Other directories list 'Nelson's Electrical & Plumbing' at 144 Main St with a 276-688-4420 (Bland) phone and some place it in Bland. Needs a check.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GH005",
@@ -10794,7 +11328,9 @@
    "status": "unverified",
    "note": "Unverified: only automated business directories (D&B, HelloSays, Local Contractors), 701 Gale Rd, owner David Stewart, founded 1989. BuildZoom shows David D Stewart with no active license on file. Status unknown.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GH006",
@@ -10826,7 +11362,9 @@
    "status": "unverified",
    "note": "Unverified: on an older Town of Narrows licensed-business directory with phone 540-921-7366; not on the current townofnarrows.org list. Aggregator sites give 100 Hopkins St and phone 540-726-3712 (conflict). No DPOR or other confirmation.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GH007",
@@ -10858,7 +11396,9 @@
    "status": "unverified",
    "note": "Unverified: listed on the Town of Narrows business page (owner Marvin Kirk Jr, Southview Ave). The Virginia entity 'Four Seasons Handyman Service LLC' is shown as dissolved/inactive, so it may be closed. Street address withheld as a likely residence.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GH008",
@@ -10890,7 +11430,9 @@
    "status": "unverified",
    "note": "Unverified: only the Town of Narrows business page (owner Jerry Conley, Poplar St). No second source found. Street address withheld as a likely residence.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GH009",
@@ -10922,7 +11464,9 @@
    "status": "unverified",
    "note": "Unverified: single directory listing (PO Box 104, Narrows; Beverly Kirk; handyman, plumbing, remodeling; founded 2004). Not licensed as far as found.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GH010",
@@ -10954,7 +11498,9 @@
    "status": "unverified",
    "note": "Unverified: Angi profile only ('New to Angi', not Angi Approved). Street address withheld as a likely residence.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-GH011",
@@ -10986,7 +11532,9 @@
    "status": "unverified",
    "note": "Unverified: DPOR license 2705106189 (William A Tickle, Home Improvement, Class C, expires 2028-05-31) is the only source seen; no phone or independent listing found. Street address withheld as a likely residence.",
    "lat": 37.401,
-   "lon": -80.5983
+   "lon": -80.5983,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-MH001",
@@ -11023,7 +11571,8 @@
    "status": "real",
    "note": "DPOR license 2705017982 seen 2026-12-14. Business address, not a residence. Site lists service areas including Giles (Pearisburg), but the office is in Blacksburg, so it is listed for Montgomery only.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MH002",
@@ -11059,7 +11608,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the address on the site and in DPOR (4359 Riner Rd) is the sole proprietor's license address and may be a home. DPOR license 2705065268 seen 2026-12-14 under the name David A Mitcham, DBA Mitcham's Repair Service.",
    "lat": 37.0186,
-   "lon": -80.4336
+   "lon": -80.4336,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MH003",
@@ -11093,7 +11643,8 @@
    "source_url": "https://www.aquariusplumbing.com/",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "Only a PO Box (PO Box 116, Christiansburg 24068) is published, so no street address is listed. No DPOR license number recorded: a DPOR name search did not return a matching Aquarius Plumbing in Montgomery County."
+   "note": "Only a PO Box (PO Box 116, Christiansburg 24068) is published, so no street address is listed. No DPOR license number recorded: a DPOR name search did not return a matching Aquarius Plumbing in Montgomery County.",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MH004",
@@ -11128,7 +11679,9 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the DPOR address (Tyler Rd) looks like a residence. DPOR license 2705184376 seen 2026-12-14. No business website found.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MH005",
@@ -11164,7 +11717,9 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the address on file (Applewood Dr) is on a residential street. DPOR license 2705128200 seen 2026-12-14. No business website found.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MH006",
@@ -11199,7 +11754,9 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the DPOR address is a rural road address that appears to be a home. DPOR license 2705116658 seen 2026-12-14. No business website found.",
    "lat": 37.0186,
-   "lon": -80.4336
+   "lon": -80.4336,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-MH007",
@@ -11235,7 +11792,8 @@
    "status": "real",
    "note": "Home-based business, no street address published; town only, ZIP set to Christiansburg's 24073 as an assumption. Verified by its own site only. The site has a FAQ about licensing for electrical, plumbing and HVAC work; the answer was not captured, so handyman scope only.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-MH008",
@@ -11271,7 +11829,8 @@
    "status": "real",
    "note": "No street address published; town only, ZIP set to Blacksburg's 24060 as an assumption. Verified by its own site only; no DPOR license found under this name.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-MH009",
@@ -11303,7 +11862,8 @@
    "status": "unverified",
    "note": "Unverified: site says it is in Elliston and offers plumbing, electrical and remodeling. DPOR license 2705166462 (580 Payne Dr, Blacksburg) is Home Improvement only (expires 2027-11-30), with no Plumbing specialty, so the plumbing claim is unconfirmed; location also differs (Elliston vs Blacksburg).",
    "lat": 37.2215,
-   "lon": -80.2389
+   "lon": -80.2389,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-MH010",
@@ -11335,7 +11895,8 @@
    "status": "unverified",
    "note": "Unverified: own website only; no phone, address or last name published, and the testimonials look like template text. 'Serving Christiansburg' only; base location not stated.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-MH011",
@@ -11367,7 +11928,8 @@
    "status": "unverified",
    "note": "Unverified: own website says 'Located in Blacksburg VA' but gives no street address, a toll-free number only, and no owner name. Possibly a lead-generation site. No other source found.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-MH012",
@@ -11399,7 +11961,9 @@
    "status": "unverified",
    "note": "Unverified: Angi profile only (5 reviews, latest 2022); address given is 2626 Peppers Ferry Rd NW, which is a commercial road but not confirmed. May no longer operate.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MH013",
@@ -11431,7 +11995,9 @@
    "status": "unverified",
    "note": "Unverified: BBB category page only (general contractor, listed under plumbers). No DPOR license found under this name and no website, so the plumbing work is unconfirmed.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-MH015",
@@ -11463,7 +12029,8 @@
    "status": "unverified",
    "note": "Unverified: own site (handyman, home inspection, lawn care, junk removal) serves Blacksburg, Christiansburg and Radford but states no business address, so which county it is based in is unconfirmed; Blacksburg is a guess.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CU001",
@@ -11499,7 +12066,8 @@
    "status": "real",
    "note": "Official page gives only 'Blacksburg, VA 24061-0002' and the switchboard number, so no street address is listed.",
    "lat": 37.2258,
-   "lon": -80.4262
+   "lon": -80.4262,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CU002",
@@ -11534,7 +12102,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CU003",
@@ -11569,7 +12138,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CU004",
@@ -11604,7 +12174,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CU005",
@@ -11638,7 +12209,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1382,
-   "lon": -80.5508
+   "lon": -80.5508,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CU006",
@@ -11675,7 +12247,8 @@
    "status": "real",
    "note": "University of Virginia facility (not Virginia Tech). The only degree-level program presence found in Giles County; no college campus in the county.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PR001",
@@ -11710,7 +12283,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR002",
@@ -11747,7 +12322,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR003",
@@ -11783,7 +12360,9 @@
    "status": "real",
    "note": "Phone is the Narrows Recreation Director number on the source page.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR004",
@@ -11819,7 +12398,9 @@
    "status": "real",
    "note": "Described on the Giles tourism page; also listed among the Town of Narrows' parks.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR005",
@@ -11854,7 +12435,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR006",
@@ -11890,7 +12473,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR007",
@@ -11925,7 +12510,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR008",
@@ -11962,7 +12549,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3851,
-   "lon": -80.8687
+   "lon": -80.8687,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR009",
@@ -11998,7 +12587,9 @@
    "status": "real",
    "note": "Phone is the Rich Creek Town Office number on the source page.",
    "lat": 37.4015,
-   "lon": -80.8236
+   "lon": -80.8236,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR010",
@@ -12032,7 +12623,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.34,
-   "lon": -80.4825
+   "lon": -80.4825,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR011",
@@ -12067,7 +12660,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.401,
-   "lon": -80.5983
+   "lon": -80.5983,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR012",
@@ -12103,7 +12698,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR013",
@@ -12138,7 +12735,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR014",
@@ -12173,7 +12772,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR015",
@@ -12208,7 +12809,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR016",
@@ -12242,7 +12845,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR017",
@@ -12276,7 +12881,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR018",
@@ -12312,7 +12919,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR019",
@@ -12348,7 +12957,9 @@
    "status": "real",
    "note": "Town page says the Huckleberry Trail is six miles of paved trail within Blacksburg's greenway network; the connection to Christiansburg is not verified here.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR020",
@@ -12383,7 +12994,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR021",
@@ -12417,7 +13030,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR022",
@@ -12451,7 +13066,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR023",
@@ -12485,7 +13102,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR024",
@@ -12520,7 +13139,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR025",
@@ -12555,7 +13176,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR026",
@@ -12587,7 +13210,9 @@
    "status": "real",
    "note": "Name and address from the county's parks-and-recreation facilities list; no further detail verified.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-PR027",
@@ -12619,7 +13244,9 @@
    "status": "real",
    "note": "Name and address from the county's parks-and-recreation facilities list; no further detail verified.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "UNVERIFIED-PR028",
@@ -12651,7 +13278,9 @@
    "status": "unverified",
    "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (three ball fields, playground, picnic shelter, multipurpose field and paved walking path) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PR029",
@@ -12683,7 +13312,9 @@
    "status": "unverified",
    "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (half-mile trail along the South Fork Roanoke River, playground, picnic shelter and canoe/kayak launch points) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PR030",
@@ -12715,7 +13346,9 @@
    "status": "unverified",
    "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (walking path, youth ball fields, playgrounds and picnic shelter) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PR031",
@@ -12747,7 +13380,9 @@
    "status": "unverified",
    "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (tournament-style baseball/softball fields, multipurpose field, picnic shelter and playground) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PR032",
@@ -12779,7 +13414,9 @@
    "status": "unverified",
    "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (open green space, youth ball field, playground, picnic shelter and walking track) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-PR033",
@@ -12811,7 +13448,9 @@
    "status": "unverified",
    "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (concrete ramp on the New River for fishing and boating) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-PR034",
@@ -12847,7 +13486,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR035",
@@ -12883,7 +13524,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-PR036",
@@ -12920,7 +13562,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR037",
@@ -12954,7 +13598,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR038",
@@ -12989,7 +13635,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR039",
@@ -13023,7 +13671,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR040",
@@ -13057,7 +13707,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR041",
@@ -13091,7 +13743,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR042",
@@ -13125,7 +13779,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR043",
@@ -13159,7 +13815,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR044",
@@ -13194,7 +13852,9 @@
    "status": "real",
    "note": "Listed on the Pulaski County Tourism page and tied in by the Town of Pulaski's Dora Trail page. The park spans several counties; Pulaski/24301 marks the connection point only. State park page not opened this session.",
    "lat": 36.9741,
-   "lon": -80.7765
+   "lon": -80.7765,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR045",
@@ -13229,7 +13889,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR046",
@@ -13264,7 +13926,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR047",
@@ -13299,7 +13963,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-PR048",
@@ -13332,7 +13998,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-FM001",
@@ -13367,7 +14035,8 @@
    "status": "real",
    "note": "Hours from the Onward NRV 2023 trail page; the town page lists Saturdays only. A local newspaper (Apr 2026) gave a 2026 season starting May 2.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-FM002",
@@ -13402,7 +14071,9 @@
    "status": "real",
    "note": "Schedule conflict between sources: Visit SWVA gives Saturday 9-2 plus third Thursday 4-8; CropCart gives Thursday 4-7; Onward NRV (2023) gives third Friday 5-7:30; older listings give Saturday 8:30-1. Hours shown are from Visit SWVA; confirm before relying. Phone is from the NRV Food & Farm Guide listing.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-FM003",
@@ -13437,7 +14108,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-FM004",
@@ -13472,7 +14144,8 @@
    "status": "real",
    "note": "Street address not published on the town page, so left blank. Older sources listed 1600 N Franklin St; the town page now says Huckleberry Park.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-FM005",
@@ -13507,7 +14180,9 @@
    "status": "real",
    "note": "Hours from the Onward NRV trail page and the town page (Tuesday evenings, May-August). Street address comes from a community listing (patchworkave.com), not the town page.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-FM006",
@@ -13542,7 +14217,8 @@
    "status": "real",
    "note": "Phone is the City of Radford main line listed on the page; the market's own contact is an email address.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR001",
@@ -13578,7 +14254,8 @@
    "status": "real",
    "note": "Phone from the Visit NRV listing for the Historical Society. The Johnston House is part of the same complex.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR002",
@@ -13611,7 +14288,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR003",
@@ -13644,7 +14322,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-CR004",
@@ -13676,7 +14355,9 @@
    "status": "unverified",
    "note": "Unverified: only a place-directory listing found (107 Cascade Dr; described as one of the smallest libraries in Virginia). No library or county page opened. Hours unknown.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-CR005",
@@ -13708,7 +14389,9 @@
    "status": "unverified",
    "note": "Unverified: the Giles tourism page says the Rich Creek Community Center houses the Town Office and Public Library; no library page, address or hours found.",
    "lat": 37.4015,
-   "lon": -80.8236
+   "lon": -80.8236,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-CR006",
@@ -13743,7 +14426,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR007",
@@ -13778,7 +14462,8 @@
    "status": "real",
    "note": "Address from the museum's own site. The Montgomery Museum's local-museums page lists 1000 Smithfield Plantation Rd, an older address for the same site.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR008",
@@ -13812,7 +14497,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR009",
@@ -13846,7 +14532,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR010",
@@ -13881,7 +14568,8 @@
    "status": "real",
    "note": "Street address and hours not captured from the site this session.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR011",
@@ -13916,7 +14604,8 @@
    "status": "real",
    "note": "Address and hours not captured from the site this session.",
    "lat": 37.2258,
-   "lon": -80.4262
+   "lon": -80.4262,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR012",
@@ -13951,7 +14640,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2258,
-   "lon": -80.4262
+   "lon": -80.4262,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR013",
@@ -13986,7 +14676,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-CR014",
@@ -14019,7 +14711,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR015",
@@ -14052,7 +14745,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR016",
@@ -14085,7 +14779,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1294,
-   "lon": -80.2497
+   "lon": -80.2497,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-CR017",
@@ -14117,7 +14812,9 @@
    "status": "unverified",
    "note": "Unverified: listed only on the Montgomery Museum's local-museums page (630 Depot St NE). No own site or hours found.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "UNVERIFIED-CR018",
@@ -14149,7 +14846,9 @@
    "status": "unverified",
    "note": "Unverified: listed on the Montgomery Museum's local-museums page and as a Blacksburg Museum & Cultural Foundation site (Alexander Black House page), but no visit details were opened.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-CR019",
@@ -14183,7 +14882,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR020",
@@ -14219,7 +14919,8 @@
    "status": "real",
    "note": "Hours conflict: museum site says Wednesday-Saturday; Visit SWVA says Tuesday-Saturday. Museum site used.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR021",
@@ -14254,7 +14955,9 @@
    "status": "real",
    "note": "Phone on the tourism page is the same number as the Wilderness Road Regional Museum, so it is not listed here.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-CR022",
@@ -14288,7 +14991,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-CR023",
@@ -14324,7 +15029,9 @@
    "status": "real",
    "note": "Phone and hours not captured.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-CR024",
@@ -14357,7 +15064,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR025",
@@ -14391,7 +15099,8 @@
    "status": "real",
    "note": "Phone conflict between sources ((540) 643-0111 vs (540) 674-2856), so no phone listed.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR026",
@@ -14427,7 +15136,8 @@
    "status": "real",
    "note": "Hours differ slightly between the city page and the museum site; confirm before visiting.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR027",
@@ -14462,7 +15172,8 @@
    "status": "real",
    "note": "Campus street address not stated on the page; call to confirm hours.",
    "lat": 37.1382,
-   "lon": -80.5508
+   "lon": -80.5508,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-CR028",
@@ -14495,7 +15206,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-SM001",
@@ -14529,7 +15241,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-SM002",
@@ -14563,7 +15276,9 @@
    "status": "real",
    "note": "No mall website found. Address and phone (540) 552-0882 agree on Facebook and Apple Maps; another listing gives (540) 231-3080. Opening hours vary by store.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
   },
   {
    "id": "REAL-SM003",
@@ -14598,7 +15313,9 @@
    "status": "real",
    "note": "Also called Kroger-Fairlawn Plaza. No plaza website found; verified through three third-party listings.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "UNVERIFIED-SM004",
@@ -14630,7 +15347,9 @@
    "status": "unverified",
    "note": "Unverified: two listing sites (CompStak lease data, a place directory) put it at 7478 Lee Hwy in Fairlawn, which is in Pulaski County despite the name. The directory's description (grocery, movie theater) does not match the CompStak tenant (Workout Anytime), so what is there is unclear.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-SM005",
@@ -14662,7 +15381,9 @@
    "status": "unverified",
    "note": "Unverified: only a 2018 property-management press release (1200 East Main St, Pulaski). Current tenants and status unknown.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-SM006",
@@ -14694,7 +15415,9 @@
    "status": "unverified",
    "note": "Unverified: only a commercial-lease listing (26,335 sq ft retail at 900 Wenonah Ave). No tenant list or second source found.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-HC001",
@@ -14728,7 +15451,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-HC002",
@@ -14761,7 +15486,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-HC003",
@@ -14796,7 +15523,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HC004",
@@ -14830,7 +15558,9 @@
    "status": "real",
    "note": "VDH locations page (updated Sept 3, 2026) gives 1 Taylor Ave Suite 4, second floor of the old Giles County Hospital. A VDH WIC page lists 120 North Main St; the locations page was used.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-HC005",
@@ -14864,7 +15594,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-HC006",
@@ -14899,7 +15631,9 @@
    "status": "real",
    "note": "Address and phone from the hospital's site (search result text; page itself rate-limited when fetched) and confirmed on a Radford University page.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-HC007",
@@ -14935,7 +15669,8 @@
    "status": "real",
    "note": "Clinical annex at 209 Roanoke St. Naming history ('Free Clinic') is from an outside directory, not the center's site.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HC008",
@@ -14968,7 +15703,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-HC009",
@@ -15003,7 +15740,8 @@
    "status": "real",
    "note": "Serves Virginia Tech students.",
    "lat": 37.2258,
-   "lon": -80.4262
+   "lon": -80.4262,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HC010",
@@ -15038,7 +15776,9 @@
    "status": "real",
    "note": "Address and phone from the hospital's site (search result text; page rate-limited when fetched) and confirmed on a Radford University page.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-HC011",
@@ -15071,7 +15811,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-HC012",
@@ -15107,7 +15849,8 @@
    "status": "real",
    "note": "Also runs a school-based clinic at Pulaski County High School, 5414 Cougar Trail Rd, Dublin.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HC013",
@@ -15140,7 +15883,9 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   },
   {
    "id": "REAL-HC014",
@@ -15174,7 +15919,9 @@
    "status": "real",
    "note": "Clinic page did not render text for the fetch; address from NPIN, phone from a Carilion provider page for this location.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
   },
   {
    "id": "REAL-HC015",
@@ -15209,7 +15956,8 @@
    "status": "real",
    "note": "Serves Radford University students. Page lists ZIP 24142 for the university; the clinic address is given without a ZIP.",
    "lat": 37.1382,
-   "lon": -80.5508
+   "lon": -80.5508,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-HC016",
@@ -15241,7 +15989,9 @@
    "status": "unverified",
    "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((540) 382-6000). No second source or own site checked.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-HC017",
@@ -15273,7 +16023,9 @@
    "status": "unverified",
    "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((540) 961-8040). No second source or own site checked.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "UNVERIFIED-HC018",
@@ -15305,7 +16057,9 @@
    "status": "unverified",
    "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((540) 381-2745). No second source or own site checked.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "UNVERIFIED-HC019",
@@ -15337,7 +16091,9 @@
    "status": "unverified",
    "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((866) 389-2727). No second source or own site checked.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   },
   {
    "id": "REAL-SP001",
@@ -15373,7 +16129,8 @@
    "status": "real",
    "note": "Phone from the Montgomery County Chamber listing; hours differ between sources so none listed. Located in Colony Park.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-SP002",
@@ -15408,7 +16165,8 @@
    "status": "real",
    "note": "Website domain is allurespaskinhealth.com; a separate review-site listing for 'Allure Spa and Skin Health Boutique' in Pearisburg may be an earlier location (see unverified entry).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-SP003",
@@ -15444,7 +16202,8 @@
    "status": "real",
    "note": "Own site (pamperedhealing.com) did not render text. BBB and Yellow Pages agree on 100 Arbor Dr; an older directory lists 207 W Main St Suite 3. Hours not confirmed.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-SP004",
@@ -15480,7 +16239,9 @@
    "status": "real",
    "note": "Business has a Facebook page and takes messages or texts at (540) 235-7012; no standalone website found. Hours not confirmed.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
   },
   {
    "id": "REAL-SP005",
@@ -15515,7 +16276,8 @@
    "status": "real",
    "note": "Listed once, here; also a hair salon.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-SP006",
@@ -15551,7 +16313,8 @@
    "status": "real",
    "note": "Parking and entrance are behind the building.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-SP007",
@@ -15585,7 +16348,8 @@
    "status": "real",
    "note": "Street address withheld: site describes a private lower-level studio at what may be a residence (519 Second St, Radford). Town and ZIP only.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-SP008",
@@ -15617,7 +16381,9 @@
    "status": "unverified",
    "note": "Unverified: only a review-site listing (602 Wenonah Ave). Its name matches the Blacksburg Allure website, so it may have moved or closed. No own site for Pearisburg location.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-SP009",
@@ -15649,7 +16415,9 @@
    "status": "unverified",
    "note": "Unverified: Giles Chamber member list (Beauty/Spa/Tanning), (540) 921-4428. Single source; services (tanning) and current status not confirmed.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-SP010",
@@ -15681,7 +16449,9 @@
    "status": "unverified",
    "note": "Unverified: website describes lash extensions, brow shaping and facials in Dublin but gave no address, phone or hours in the page text; possibly home-based.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "UNVERIFIED-SP011",
@@ -15713,7 +16483,9 @@
    "status": "unverified",
    "note": "Unverified: booking page lists facials and waxing in Christiansburg; no address or second source seen.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-NS001",
@@ -15747,7 +16519,8 @@
    "status": "real",
    "note": "Site's contact block shows a typo'd +1 (504) number once; (540) 308-9389 appears everywhere else.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-NS002",
@@ -15780,7 +16553,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-NS003",
@@ -15813,7 +16587,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-NS004",
@@ -15846,7 +16621,8 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-NS005",
@@ -15880,7 +16656,9 @@
    "status": "real",
    "note": "Address and phone agree across BBB, Yelp and directories; only a Facebook page, no website. Hours not confirmed.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
   },
   {
    "id": "REAL-NS006",
@@ -15914,7 +16692,9 @@
    "status": "real",
    "note": "Address agrees across three sources. Phone left blank: one directory gives (540) 994-9575, another (540) 577-3329. No own website found.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-NS007",
@@ -15948,7 +16728,9 @@
    "status": "real",
    "note": "Address and phone agree across directories; no own website found. Hours differ between listings so none given.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "UNVERIFIED-NS008",
@@ -15982,7 +16764,9 @@
    "status": "unverified",
    "note": "Unverified: only business-directory listings. One directory calls it 'Giles Nail Salon' and another 'Classic Images' ((540) 921-2494) at the same address, so name and current status are unclear.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-NS009",
@@ -16016,7 +16800,9 @@
    "status": "unverified",
    "note": "Unverified: search result shows a Blacksburg nail salon site, but the page text fetched had no address, phone or hours.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "UNVERIFIED-NS010",
@@ -16050,7 +16836,9 @@
    "status": "unverified",
    "note": "Unverified: Booksy page only; the listed address (217 Mona Dr) looks residential, so it is withheld pending confirmation of a commercial location.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-NS011",
@@ -16084,7 +16872,9 @@
    "status": "unverified",
    "note": "Unverified: individual nail technician's booking page (Parrott, VA); no address or second source. Likely home-based.",
    "lat": 37.2038,
-   "lon": -80.6592
+   "lon": -80.6592,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-RO001",
@@ -16120,7 +16910,8 @@
    "status": "real",
    "note": "DPOR license 2705182551 seen 2026-12-14 under Samuel Timothy Austin Hungate DBA Modern Day Roofing, same address. Second office in Roanoke.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RO002",
@@ -16156,7 +16947,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the site gives none and the DPOR address (2813 Catawba Rd) may be a home. DPOR shows Henderson Roofing & Construction licenses 2705020643 and 2705028656 at that address, but both expiration dates are in the past (1995 and 2005); current licensing not confirmed. Site also lists Giles County, Radford and Dublin as service areas; office is in Blacksburg so it is listed for Montgomery only.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RO003",
@@ -16191,7 +16983,8 @@
    "status": "real",
    "note": "DPOR license 2705045078 seen 2026-12-14 (Eastern Construction Corp; Commercial Building, Electrical, Plumbing, Residential Building). Roofing is one of several services.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RO004",
@@ -16228,7 +17021,8 @@
    "status": "real",
    "note": "DPOR license 2705112368 seen 2026-12-14 under Joseph D Ashby DBA Blue Ridge Home Improvement, 1105 West St (the shop address). Also serves Dublin and Pulaski.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RO005",
@@ -16265,7 +17059,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the site gives none and the DPOR address (1503 Staples St, Radford) may be a residence. DPOR license 2705096152 seen 2026-12-14 (Home Improvement, Commercial Improvement). Site says it serves Montgomery, Pulaski and Floyd counties.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RO006",
@@ -16300,7 +17095,8 @@
    "status": "real",
    "note": "Fairlawn is in Pulaski County. No DPOR record found by name search on 2026-12-14 (not proof of no license).",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RO007",
@@ -16338,7 +17134,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the site gives only 'Fairlawn, VA 24141'. No DPOR record found by name search on 2026-12-14. An older site (davesroofingva.com) lists the same phone.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-RO008",
@@ -16374,7 +17171,9 @@
    "status": "real",
    "note": "Its own site walkervalleyroofing.com did not respond on 2026-12-14, so it is not linked. A MerchantCircle listing gives (540) 921-7471; (855) 775-5277 is on three other listings. Hours not confirmed.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "broken",
+   "web_presence_note": "Own site walkervalleyroofing.com did not respond"
   },
   {
    "id": "REAL-RO009",
@@ -16410,7 +17209,9 @@
    "status": "real",
    "note": "Town and ZIP only: DPOR lists a PO Box (Route 623-203 River Rd) and the business may be run from a home. DPOR license 2705038137 seen 2026-12-14 under Mark L Rice DBA TBM Roofing. No own website found.",
    "lat": 37.3161,
-   "lon": -80.6128
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "UNVERIFIED-RO010",
@@ -16442,7 +17243,9 @@
    "status": "unverified",
    "note": "Unverified: single directory listing (WhereOrg) under roofing/siding/sheet metal; no own site, DPOR or second source checked. Possibly a residence.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-RO011",
@@ -16474,7 +17277,9 @@
    "status": "unverified",
    "note": "Unverified: single directory listing (WhereOrg), phone only; no own site or second source.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-EL001",
@@ -16510,7 +17315,8 @@
    "status": "real",
    "note": "DPOR license 2705168512 seen 2026-12-14 under Bell Electric of Blacksburg LLC at 560 Depot St NE (the office address).",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-EL002",
@@ -16547,7 +17353,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): DPOR lists only a PO Box (414, Christiansburg) and the site gives none. DPOR license 2701033268 seen 2026-12-14. Fax (540) 382-7626.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-EL003",
@@ -16582,7 +17389,8 @@
    "status": "real",
    "note": "DPOR license 2705192677 seen 2026-12-14, same Hubbard St suite address.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-EL004",
@@ -16618,7 +17426,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the site gives none and the DPOR address (2531 Fire Tower Rd) may be a residence. DPOR license 2705115540 seen 2026-12-14. Site also lists Giles, Pulaski and Radford service areas; based in Christiansburg.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-EL005",
@@ -16653,7 +17462,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the 1001 Doubletree Ln address on the site and in DPOR may be a residence. DPOR license 2705194823 seen 2026-12-14. Also advertises Giles, Pulaski and Radford service.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-EL006",
@@ -16689,7 +17499,8 @@
    "status": "real",
    "note": "DPOR license 2705167804 seen 2026-12-14, same address.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-EL007",
@@ -16724,7 +17535,8 @@
    "status": "real",
    "note": "Street address withheld (town and ZIP only): the DPOR address (1181 Arrington Rd) may be a residence. DPOR license 2705190502 seen 2026-12-14.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-EL008",
@@ -16758,7 +17570,9 @@
    "status": "real",
    "note": "Town and ZIP only: DPOR address (109 Orchard Dr, Narrows) may be a residence. DPOR license 2705188983 seen 2026-12-14. No own website found (a similarly named California firm is a different business). BBB page returned a block when fetched; listing seen in search results.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "REAL-EL009",
@@ -16792,7 +17606,9 @@
    "status": "real",
    "note": "DPOR license 2705060434 seen 2026-12-14. No own website found. The 5635 Dunlap Rd address may double as a residence; not confirmed.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "UNVERIFIED-EL010",
@@ -16824,7 +17640,9 @@
    "status": "unverified",
    "note": "Unverified: Giles Chamber member list only; the phone has a West Virginia area code (304). No DPOR record or second source checked.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-EL011",
@@ -16856,7 +17674,9 @@
    "status": "unverified",
    "note": "Unverified: DPOR shows licenses 2705077988 (expired 2007-08-31) and 2705111554 at 6172 Skyview Cir, Dublin (looks residential, so address withheld); BuildZoom page marks it verified. Current license status and any website not confirmed.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-EL012",
@@ -16888,7 +17708,9 @@
    "status": "unverified",
    "note": "Unverified: BuildZoom page only, citing a DPOR electrical license; address looks residential. Address withheld. Not independently confirmed.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-EL013",
@@ -16920,7 +17742,9 @@
    "status": "unverified",
    "note": "Unverified: BuildZoom page only, citing a DPOR license; no own website seen; address looks residential. Address withheld. Not independently confirmed.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-EL014",
@@ -16952,7 +17776,9 @@
    "status": "unverified",
    "note": "Unverified: BuildZoom page only (owner-run, listed with a residential building license); address looks residential. Address withheld. Not independently confirmed.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-HV001",
@@ -16989,7 +17815,8 @@
    "status": "real",
    "note": "DPOR license 2705088253 seen 2026-12-14, Suite 1 at the same address.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HV002",
@@ -17025,7 +17852,8 @@
    "status": "real",
    "note": "No DPOR record found by name search on 2026-12-14 (the search lists many unrelated 'Blue Ridge' firms; not proof of no license).",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HV003",
@@ -17061,7 +17889,8 @@
    "status": "real",
    "note": "DPOR license 2705192711 seen 2026-12-14, same address.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HV004",
@@ -17098,7 +17927,8 @@
    "status": "real",
    "note": "Town and ZIP only: the site gives no street address and the DPOR address (5336 Broad Shoals Rd, Riner) may be a home. DPOR license 2705186927 seen 2026-12-14. Another DPOR firm of similar name is in Louisa; not this one.",
    "lat": 37.0186,
-   "lon": -80.4336
+   "lon": -80.4336,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HV005",
@@ -17134,7 +17964,8 @@
    "status": "real",
    "note": "Address as shown on the site ('Visit us'); mailing address is PO Box 64. No DPOR record found by name search on 2026-12-14.",
    "lat": 37.0186,
-   "lon": -80.4336
+   "lon": -80.4336,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HV006",
@@ -17170,7 +18001,8 @@
    "status": "real",
    "note": "DPOR license 2705068048 seen 2026-12-14 under New River Heating & A/C Inc, same address. Its site also has Narrows/Giles service pages; based in Radford.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HV007",
@@ -17206,7 +18038,8 @@
    "status": "real",
    "note": "Town and ZIP only: the 3050 Mount Olivet Rd address on the site and in DPOR may be a home. DPOR license 2705171831 seen 2026-12-14.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-HV008",
@@ -17242,7 +18075,9 @@
    "status": "real",
    "note": "Town and ZIP only: 306 Park Dr (town list, DPOR, BBB) may also be a residence. DPOR license 2705009308 seen 2026-12-14 (also lists plumbing/electrical per BuildZoom). No own website found.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   },
   {
    "id": "UNVERIFIED-HV009",
@@ -17274,7 +18109,9 @@
    "status": "unverified",
    "note": "Unverified: Yellow Pages ('56 years in business') and an unclaimed Birdeye page list the HVAC business at 200 Sunset Dr. DPOR license 2701021644 (Class A, HVAC) shows expiration 2024-10-31, i.e. lapsed. No own website reached. Current operation not confirmed.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-HV010",
@@ -17306,7 +18143,9 @@
    "status": "unverified",
    "note": "Unverified: own site has a Pulaski County service page and phone (540) 953-1513 but no street address; base location not found, so county assignment is uncertain. No DPOR match by name. Town/ZIP set to Pulaski only as a placeholder.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "REAL-LS001",
@@ -17341,7 +18180,8 @@
    "status": "real",
    "note": "Address as shown on the site; it may also be the owner's residence (not confirmed). No DPOR record found by name search on 2026-12-14; landscaping generally does not require a contractor license.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-LS002",
@@ -17375,7 +18215,8 @@
    "source_url": "https://wemowinc.com/",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "DPOR license 2705038089 (Wemow Inc, 300 Eakin St SE, Blacksburg 24063) seen 2026-12-14; the site gives only the city and ZIP."
+   "note": "DPOR license 2705038089 (Wemow Inc, 300 Eakin St SE, Blacksburg 24063) seen 2026-12-14; the site gives only the city and ZIP.",
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-LS003",
@@ -17412,7 +18253,8 @@
    "status": "real",
    "note": "Town and ZIP only: the 144 Unity Rd address on the site may be a home. Phone has a West Virginia area code (304). Not the same business as Precision Landscaping, LLC (Radford area).",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-LS004",
@@ -17447,7 +18289,9 @@
    "status": "real",
    "note": "Town and ZIP only (home-based). Site shows 'Pearisburg, Virginia, 24162'; ZIP 24134 is Pearisburg's, so the site's ZIP is probably a typo. Services list not fully confirmed.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Platform-hosted page (lucas-lawn-care.ueniweb.com)"
   },
   {
    "id": "REAL-LS005",
@@ -17487,7 +18331,8 @@
    "status": "real",
    "note": "BBB (not accredited) confirms address and phone. Site also lists tree services.",
    "lat": 37.1676,
-   "lon": -80.7176
+   "lon": -80.7176,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-LS006",
@@ -17519,7 +18364,9 @@
    "status": "unverified",
    "note": "Unverified: own site (lawn care, landscaping, snow and leaf removal, tree service in Christiansburg and Blacksburg) but the fetched page had no address or phone, and no base town was confirmed.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "UNVERIFIED-LS007",
@@ -17551,7 +18398,9 @@
    "status": "unverified",
    "note": "Unverified: own site, phone 540-641-2035, serves Blacksburg, Christiansburg, Radford and Pulaski, but the page did not load text and no base location was confirmed. Town/ZIP (Blacksburg) is a placeholder, not a confirmed base.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded without readable text; base location unknown"
   },
   {
    "id": "UNVERIFIED-LS008",
@@ -17583,7 +18432,9 @@
    "status": "unverified",
    "note": "Unverified: own site says 'Serving Fairlawn & Radford, VA' with a 276 area-code phone (276-730-4080) and no address; base location not confirmed.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "UNVERIFIED-LS009",
@@ -17615,7 +18466,9 @@
    "status": "unverified",
    "note": "Unverified: own site (phone (540) 808-9480) says the owner is a Radford native and serves Radford, Christiansburg, Blacksburg, Pulaski, Claytor Lake and Riner, but no business address or base town is shown.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "UNVERIFIED-LS010",
@@ -17647,7 +18500,9 @@
    "status": "unverified",
    "note": "Unverified: Angi listing only (4.9 stars, 7 reviews); no own site or second source.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-LS011",
@@ -17679,7 +18534,9 @@
    "status": "unverified",
    "note": "Unverified: SnowLawn directory listing only ((540) 599-3574); no own site or second source.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-LS012",
@@ -17711,7 +18568,9 @@
    "status": "unverified",
    "note": "Unverified: Town of Narrows licensed-business list only ((540) 599-2241); likely home-based, address withheld.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "UNVERIFIED-LS013",
@@ -17743,7 +18602,9 @@
    "status": "unverified",
    "note": "Unverified: Town of Narrows licensed-business list only ((540) 235-0330, PO Box 11); no other source.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
    "id": "REAL-TR001",
@@ -17779,7 +18640,8 @@
    "status": "real",
    "note": "Christiansburg office listed. Hours as shown on the Christiansburg office page. Second location in the Roanoke Valley.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-TR002",
@@ -17816,7 +18678,8 @@
    "status": "real",
    "note": "Site gives 1175 Cambria St NE, Christiansburg, and elsewhere describes the company as based in Riner; the street address may be a mailing address. Also has a Pulaski service page; listed for Montgomery only.",
    "lat": 37.1347,
-   "lon": -80.4231
+   "lon": -80.4231,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-TR003",
@@ -17851,7 +18714,8 @@
    "status": "real",
    "note": "Town and ZIP only: the site gives 'Blacksburg, VA 24060' and no street address.",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-TR004",
@@ -17887,7 +18751,8 @@
    "status": "real",
    "note": "Town and ZIP only (home or service-area based; site says its base is in Narrows). No phone could be read from the fetched page.",
    "lat": 37.3059,
-   "lon": -80.866
+   "lon": -80.866,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-TR005",
@@ -17922,7 +18787,8 @@
    "status": "real",
    "note": "Town and ZIP only: directories show 317 Chestnut St, Pearisburg, which may be a home; BBB shows town and ZIP only.",
    "lat": 37.2479,
-   "lon": -80.7776
+   "lon": -80.7776,
+   "web_presence": "own_site"
   },
   {
    "id": "REAL-TR006",
@@ -17957,7 +18823,8 @@
    "status": "real",
    "note": "Town and ZIP only: site lists 'Pulaski, VA' with no street address. Phone has a 276 area code.",
    "lat": 37.065,
-   "lon": -80.8183
+   "lon": -80.8183,
+   "web_presence": "own_site"
   },
   {
    "id": "UNVERIFIED-TR007",
@@ -17989,7 +18856,9 @@
    "status": "unverified",
    "note": "Unverified: own site (phone (540) 200-5203) covers Radford, Christiansburg, Blacksburg, Fairlawn, Pulaski and Dublin with pages for Radford, but no base location or address is shown.",
    "lat": 37.1072,
-   "lon": -80.5619
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   },
   {
    "id": "UNVERIFIED-TR008",
@@ -18021,7 +18890,9 @@
    "status": "unverified",
    "note": "Unverified: own site, phone (540) 420-4590, covers the New River Valley, Floyd County and Roanoke Valley; no base location found (Blacksburg is a placeholder).",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   }
  ]
 }

@@ -510,6 +510,35 @@ def write_coverage(data):
             out.append("- **%s** (%s%s, %s): %s" % (l["name"], cats_txt, " / " + subs_txt if subs_txt else "", l.get("town", ""),
                                                     (l.get("note") or "(no note)").replace("\n", " ")))
         out.append("")
+
+    # web presence (real and unverified listings; sample data is invented and left out)
+    WP = ["own_site", "chain", "social_only", "directory_only", "broken", "unknown"]
+    real_unv = [l for l in data["listings"] if status(l) in ("real", "unverified")]
+    out += ["## 4. Web presence", "",
+            "`web_presence` is an internal field (never shown on the site): `own_site` = a working site of its own; `chain` = corporate or chain location page; "
+            "`social_only` = Facebook or social media only; `directory_only` = known only from directories, lists or registries; `broken` = site dead, for sale, spam or not loading; "
+            "`unknown`. Counts cover real and unverified listings; sample data is left out.", "",
+            "| Locality | " + " | ".join(WP) + " | Total |", "|---|" + "---:|" * (len(WP) + 1)]
+    for county, state, label in locs:
+        mine = [l for l in real_unv if in_loc(l, county, state)]
+        cnt = dict((k, sum(1 for l in mine if l.get("web_presence", "unknown") == k)) for k in WP)
+        out.append("| %s | %s | %d |" % (label, " | ".join(str(cnt[k]) for k in WP), len(mine)))
+    cnt = dict((k, sum(1 for l in real_unv if l.get("web_presence", "unknown") == k)) for k in WP)
+    out += ["| **All** | " + " | ".join("**%d**" % cnt[k] for k in WP) + " | **%d** |" % len(real_unv), "",
+            "### Pitch list: non-chain listings that are social_only, directory_only or broken", "",
+            "Format: name (category / subcategory, town) [real or unverified] web presence: note.", ""]
+    for county, state, label in locs:
+        mine = sorted([l for l in real_unv if in_loc(l, county, state) and l.get("web_presence") in ("social_only", "directory_only", "broken")],
+                      key=lambda l: (l.get("categories", [""])[0], l["name"].lower()))
+        if not mine:
+            continue
+        out += ["#### %s (%d)" % (label, len(mine)), ""]
+        for l in mine:
+            subs_txt = ", ".join(l.get("subcategories") or [])
+            out.append("- %s (%s%s, %s) [%s] %s%s" % (
+                l["name"], cat_name.get(l["categories"][0], l["categories"][0]) if l.get("categories") else "", " / " + subs_txt if subs_txt else "",
+                l.get("town", ""), status(l), l.get("web_presence"), (": " + l["web_presence_note"]) if l.get("web_presence_note") else ""))
+        out.append("")
     write("reports/coverage.md", "\n".join(out))
 
 
@@ -561,7 +590,9 @@ def main():
     write_coverage(data)
     # the browser copy of the data leaves out unverified entries; data/sample-data.json keeps them
     public = dict(data)
-    public["listings"] = [l for l in data["listings"] if l.get("status") != "unverified"]
+    # web_presence and web_presence_note are internal (used by reports/coverage.md) and stay out of the browser copy
+    public["listings"] = [dict((k, v) for k, v in l.items() if k not in ("web_presence", "web_presence_note"))
+                          for l in data["listings"] if l.get("status") != "unverified"]
     write("data/sample-data.js", "window.NRV_DATA = " + json.dumps(public) + ";\n")
     # remove listing pages left over from entries that are now unverified or deleted
     keep = set(l["slug"] + ".html" for l in listings) | set(["pitch-a.html", "pitch-b.html", "pitch-c.html"])

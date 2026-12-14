@@ -86,4 +86,8 @@ ok(cov[0]==='top_category,subcategory,locality,real,unverified,sample,latest_dat
 const md=fs.readFileSync(path.join(root,'reports/coverage.md'),'utf8');
 ok(md.includes('## 1. Top category by locality')&&md.includes('## 2. Holes')&&md.includes('## 3. Unverified entries')&&allListings.filter(l=>l.status==='unverified').every(l=>md.includes('**'+l.name+'**')),'reports/coverage.md has the three parts and lists every unverified entry');
 ok(!sitemap.includes('/reports/')&&fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /reports/'),'reports/ is out of the sitemap and disallowed in robots.txt');
+// 13. web_presence is set on every listing, valid, and not exposed in the browser copy
+const WPV=['own_site','chain','social_only','directory_only','broken','unknown'];
+ok(allListings.every(l=>WPV.includes(l.web_presence)),'every listing (real, unverified, sample) has a valid web_presence');
+ok(!pub.includes('web_presence')&&!md.includes('undefined'),'web_presence stays out of data/sample-data.js; report has a Web presence section: '+md.includes('## 4. Web presence'));
 console.log('\nAll '+n+' checks passed.');

@@ -291,3 +291,240 @@ Totals: 349 real, 146 unverified (hidden), 32 sample.
 - **The Big Fish Slice** (Food & Drink, Radford): Unverified: food business in Radford seen on third-party pages (https://www.grocery10.com/US/Blacksburg/112500954691138/The-Big-Fish-Slice); a Sept 2026 post begins an update that may announce a closure, and no address was confirmed.
 - **The Tie Dyed Pig Diner & Bakery** (Food & Drink, Radford): Unverified: on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), but MapQuest shows it permanently closed and Checkle marks it closed.
 - **W.A.Z. Tree Services** (Home, Building & Trades / Tree service, Radford): Unverified: own site (phone (540) 200-5203) covers Radford, Christiansburg, Blacksburg, Fairlawn, Pulaski and Dublin with pages for Radford, but no base location or address is shown.
+
+## 4. Web presence
+
+`web_presence` is an internal field (never shown on the site): `own_site` = a working site of its own; `chain` = corporate or chain location page; `social_only` = Facebook or social media only; `directory_only` = known only from directories, lists or registries; `broken` = site dead, for sale, spam or not loading; `unknown`. Counts cover real and unverified listings; sample data is left out.
+
+| Locality | own_site | chain | social_only | directory_only | broken | unknown | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Giles County, Virginia | 25 | 10 | 2 | 72 | 4 | 0 | 113 |
+| Pulaski County, Virginia | 54 | 25 | 1 | 32 | 0 | 0 | 112 |
+| Montgomery County, Virginia | 112 | 19 | 2 | 69 | 2 | 0 | 204 |
+| Floyd County, Virginia | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| City of Radford, Virginia | 36 | 8 | 1 | 21 | 0 | 0 | 66 |
+| Mercer County, West Virginia | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Monroe County, West Virginia | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **All** | **227** | **62** | **6** | **194** | **6** | **0** | **495** |
+
+### Pitch list: non-chain listings that are social_only, directory_only or broken
+
+Format: name (category / subcategory, town) [real or unverified] web presence: note.
+
+#### Giles County, Virginia (78)
+
+- Pembroke Public Library (Arts & Cultural Resources / Libraries, Pembroke) [unverified] directory_only: Seen only in a list, directory or search result
+- Rich Creek Public Library (Arts & Cultural Resources / Libraries, Rich Creek) [unverified] directory_only: Seen only in a list, directory or search result
+- Hometown Auto Mart (Auto, Narrows) [unverified] broken: Site did not load when fetched 2026-12-14; recheck
+- John's Auto Service, Inc. (Auto / Repair & service, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- Larry's Repair (Auto, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Narrows Auto Repair (Auto, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Narrows Quicklube & Carwash (Auto / Repair & service, Car washes, Narrows) [real] directory_only: Known from directories, lists or registries
+- Rich Creek Tire & Auto (Auto / Tires, Repair & service, Rich Creek) [real] directory_only: Known from directories, lists or registries
+- Roger's Body Shop (Auto, Pearisburg) [unverified] broken: Domain rogersbodyshop.com shows a domain-for-sale page
+- Stables Garage (Auto, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Anna's Restaurant (Food & Drink, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Blue Moon Cafe (Food & Drink, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Cascade Cafe at Tangent Outfitters (Food & Drink / Cafes & coffee, Restaurants, Pembroke) [real] directory_only: Known from directories, lists or registries
+- Deer Country Restaurant (Food & Drink, Pembroke) [unverified] directory_only: Seen only in a list, directory or search result
+- El Ranchero Mexican Restaurant (Food & Drink, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Harvest Restaurant at Mountain Lake Lodge (Food & Drink / Restaurants, Pembroke) [real] directory_only: Known from directories, lists or registries
+- Hilltop Deli (Food & Drink / Restaurants, Newport) [real] directory_only: Known from directories, lists or registries
+- Hilltop Grill (Food & Drink, Newport) [unverified] directory_only: Seen only in a list, directory or search result
+- Hunt Brothers Pizza (Glen Lyn) (Food & Drink, Glen Lyn) [unverified] directory_only: Seen only in a list, directory or search result
+- Hunter's Grill (Pembroke Stop N Save) (Food & Drink, Pembroke) [unverified] directory_only: Seen only in a list, directory or search result
+- J & J Grocery (Food & Drink, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- JBR Vineyards & Winery (Food & Drink / Breweries, wineries & cideries, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- Lost in Taste (Food & Drink, Pembroke) [unverified] directory_only: Seen only in a list, directory or search result
+- Lucky Star Chinese Restaurant (Food & Drink / Restaurants, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- Mikie's 7th (Food & Drink, Newport) [unverified] directory_only: Seen only in a list, directory or search result
+- New Central Restaurant (Food & Drink / Restaurants, Rich Creek) [real] social_only: Facebook/social page only
+- New River Grill (Food & Drink, Pembroke) [unverified] directory_only: Seen only in a list, directory or search result
+- Papa's Pizzeria & Subs (Food & Drink / Restaurants, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- Queen's Pizza & Subs (Food & Drink / Restaurants, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- Queen's Pizza (Rich Creek) (Food & Drink / Restaurants, Rich Creek) [real] directory_only: Known from directories, lists or registries
+- Riviera Mexican Grill (Pembroke) (Food & Drink / Restaurants, Pembroke) [real] directory_only: Known from directories, lists or registries
+- Salt Pond Pub at Mountain Lake Lodge (Food & Drink / Bars, Restaurants, Pembroke) [real] directory_only: Known from directories, lists or registries
+- Scoops Ice Cream (Food & Drink, Pembroke) [unverified] directory_only: Seen only in a list, directory or search result
+- Stony Creek Tavern at Mountain Lake Lodge (Food & Drink / Bars, Restaurants, Pembroke) [real] directory_only: Known from directories, lists or registries
+- Sugar + Flour (Food & Drink / Cafes & coffee, Bakeries, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- Sugar Mountain Bakery (Food & Drink, Rich Creek) [unverified] directory_only: Seen only in a list, directory or search result
+- The Iron Skillet (Food & Drink / Restaurants, Narrows) [real] directory_only: Known from directories, lists or registries
+- Tidal Wave Seafood (Food & Drink, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Walker Valley Market (Food & Drink, White Gate) [unverified] directory_only: Seen only in a list, directory or search result
+- Yamato Steak House of Japan (Food & Drink, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Allure Spa and Skin Health Boutique (Pearisburg) (Health & Wellness / Salons & barbers, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Bronze Impressions (Health & Wellness / Salons & barbers, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Giles Nail Salon (510 Wenonah Ave) (Health & Wellness / Salons & barbers, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- ParClair Esthetics (Health & Wellness / Salons & barbers, Pearisburg) [real] social_only: Facebook/social page only
+- A T's Handyman & Home Improvement (Home, Building & Trades / Handyman, Ripplemead) [unverified] directory_only: Seen only in a list, directory or search result
+- Bill Riddle Plumbing (Home, Building & Trades / Plumbing, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Bradley Electric and Custom Finishes (Home, Building & Trades / Electrical, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Chris's Lawn Care & Service (Home, Building & Trades / Landscaping, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- D & B General Services (Home, Building & Trades / Handyman, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Fleeman Plumbing & Mechanical Contractor (Home, Building & Trades / Plumbing, Pearisburg) [real] broken: Own site fleemanplumbing.com did not load
+- Four Seasons Handyman (Home, Building & Trades / Handyman, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Gary Downes Handyman (Home, Building & Trades / Handyman, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Gray's Lawn Care (Home, Building & Trades / Landscaping, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Joe Fix-It Handy Service LLC (Home, Building & Trades / Handyman, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- M. Perdue LLC (Home, Building & Trades / Landscaping, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Nelson's Electrical and Plumbing Services (Home, Building & Trades / Plumbing, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Quality Handyman (Home, Building & Trades / Handyman, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Roger St Clair Construction (Home, Building & Trades / Roofing, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Shining Light Electric, LLC (Home, Building & Trades / Electrical, Narrows) [real] directory_only: Known from directories, lists or registries
+- St Clair Roofing Contractor (Home, Building & Trades / Roofing, Narrows) [unverified] directory_only: Seen only in a list, directory or search result
+- Stewart's Plumbing & Water Treatment (Home, Building & Trades / Plumbing, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Strong's Inc (Home, Building & Trades / HVAC, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+- TBM Roofing & Siding (Home, Building & Trades / Roofing, Pembroke) [real] directory_only: Known from directories, lists or registries
+- Tickle Heating & Air Conditioning, Inc. (Home, Building & Trades / HVAC, Narrows) [real] directory_only: Known from directories, lists or registries
+- Walker Valley Roofing (Home, Building & Trades / Roofing, Pearisburg) [real] broken: Own site walkervalleyroofing.com did not respond
+- Camp Success Campground (Recreation / Campgrounds, River & lake access, Narrows) [real] directory_only: Known from directories, lists or registries
+- Castle Rock Golf and Recreation (Recreation / Sports & recreation centers, Pembroke) [real] directory_only: Known from directories, lists or registries
+- Glen Alton Farm (Recreation / Parks, Ripplemead) [real] directory_only: Known from directories, lists or registries
+- Glen Lyn Park (Recreation / Parks, River & lake access, Campgrounds, Glen Lyn) [real] directory_only: Known from directories, lists or registries
+- Mill Creek Nature Park (Recreation / Parks, Trails, Narrows) [real] directory_only: Known from directories, lists or registries
+- Mill Pond (Narrows) (Recreation / Parks, Narrows) [real] directory_only: Known from directories, lists or registries
+- Narrows Town Park (The Boom) (Recreation / Parks, Narrows) [real] directory_only: Known from directories, lists or registries
+- Newport Recreation Center (Recreation / Sports & recreation centers, Newport) [real] directory_only: Known from directories, lists or registries
+- Pearisburg Town Park (Recreation / Parks, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- Pembroke Park (Recreation / Parks, River & lake access, Pembroke) [real] directory_only: Known from directories, lists or registries
+- Whitt-Riverbend Park (Recreation / Parks, River & lake access, Trails, Pearisburg) [real] directory_only: Known from directories, lists or registries
+- Woodland Park (Rich Creek) (Recreation / Parks, Rich Creek) [real] directory_only: Known from directories, lists or registries
+- Pearisburg Shopping Center (Shopping & Retail / Malls & shopping centers, Pearisburg) [unverified] directory_only: Seen only in a list, directory or search result
+
+#### Pulaski County, Virginia (33)
+
+- Fine Arts Center for the New River Valley (Arts & Cultural Resources / Visual artists & galleries, Cultural centers & festivals, Pulaski) [real] directory_only: Known from directories, lists or registries
+- Pulaski Theatre (Arts & Cultural Resources / Theaters & venues, Pulaski) [real] directory_only: Known from directories, lists or registries
+- Chang Hua Chinese Restaurant (Food & Drink / Restaurants, Pulaski) [real] directory_only: Known from directories, lists or registries
+- China Wok (Pulaski) (Food & Drink, Pulaski) [unverified] directory_only: Seen only in a list, directory or search result
+- Compadres Mexican Restaurant (Food & Drink / Restaurants, Pulaski) [real] directory_only: Known from directories, lists or registries
+- Family Market & Corner Deli (Food & Drink / Restaurants, Pulaski) [real] directory_only: Known from directories, lists or registries
+- Ginza Asian Fusion (Food & Drink / Restaurants, Pulaski) [real] directory_only: Known from directories, lists or registries
+- Hank's Drive-In (Food & Drink / Restaurants, Fairlawn) [real] directory_only: Known from directories, lists or registries
+- King Buffet (Food & Drink / Restaurants, Fairlawn) [real] directory_only: Known from directories, lists or registries
+- Nobby's Kitchen (Food & Drink, Fairlawn) [unverified] directory_only: Seen only in a list, directory or search result
+- Old Road Steakhouse (Food & Drink / Restaurants, Pulaski) [real] directory_only: Known from directories, lists or registries
+- Patty's Kitchen (Food & Drink / Restaurants, Dublin) [real] directory_only: Known from directories, lists or registries
+- Preston's at the River Course (Food & Drink / Restaurants, Fairlawn) [real] directory_only: Known from directories, lists or registries
+- Rockhouse Marina Dockside Grill (Food & Drink, Pulaski) [unverified] directory_only: Seen only in a list, directory or search result
+- Salty Stash Distillery (Food & Drink, Allisonia) [unverified] directory_only: Seen only in a list, directory or search result
+- Shamrock Cafe (Food & Drink / Restaurants, Cafes & coffee, Dublin) [real] directory_only: Known from directories, lists or registries
+- Tha Dawg House (Dublin) (Food & Drink, Dublin) [unverified] directory_only: Seen only in a list, directory or search result
+- Tha Dawg House (Pulaski) (Food & Drink / Restaurants, Pulaski) [real] directory_only: Known from directories, lists or registries
+- The Barn Cafe (Food & Drink, Pulaski) [unverified] directory_only: Seen only in a list, directory or search result
+- The Conery (Food & Drink, Draper) [unverified] directory_only: Seen only in a list, directory or search result
+- The Five Forty Grille (Food & Drink / Restaurants, Bars, Pulaski) [real] directory_only: Known from directories, lists or registries
+- TJ's Place (Food & Drink / Restaurants, Dublin) [real] directory_only: Known from directories, lists or registries
+- Tom's Drive-In (Food & Drink / Restaurants, Pulaski) [real] directory_only: Known from directories, lists or registries
+- Verona's Pizzeria & Italian (Food & Drink / Restaurants, Dublin) [real] directory_only: Known from directories, lists or registries
+- Golden Nails (Health & Wellness / Salons & barbers, Pulaski) [real] directory_only: Known from directories, lists or registries
+- Majestic Phoenix (Health & Wellness / Salons & barbers, Parrott) [unverified] directory_only: Seen only in a list, directory or search result
+- Top Shelf Nail Service (Health & Wellness / Salons & barbers, Dublin) [real] social_only: Facebook/social page only
+- Christians Electrical Services LLC (Home, Building & Trades / Electrical, Dublin) [unverified] directory_only: Seen only in a list, directory or search result
+- Dublin Electrical Contractors, Inc. (Home, Building & Trades / Electrical, Dublin) [real] directory_only: Known from directories, lists or registries
+- Reeder's Acres Landscape Maintenance, LLC (Home, Building & Trades / Landscaping, Pulaski) [unverified] directory_only: Seen only in a list, directory or search result
+- Fairlawn Plaza (Shopping & Retail / Malls & shopping centers, Fairlawn) [real] directory_only: Known from directories, lists or registries
+- Pulaski Plaza (Shopping & Retail / Malls & shopping centers, Pulaski) [unverified] directory_only: Seen only in a list, directory or search result
+- Radford Shopping Plaza (Shopping & Retail / Malls & shopping centers, Fairlawn) [unverified] directory_only: Seen only in a list, directory or search result
+
+#### Montgomery County, Virginia (73)
+
+- The Lyric Theatre (Blacksburg) (Arts & Cultural Resources / Theaters & venues, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Bibb Auto Repair & Diesel (Auto, Christiansburg) [unverified] broken: Site did not load when fetched 2026-12-14; recheck
+- Price's Service Center (Auto, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Aly's Family Italian Restaurant (Food & Drink, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Beast of Blacksburg (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Blacksburg Wine Lab (Food & Drink / Bars, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Bollo's Cafe & Bakery (Food & Drink / Cafes & coffee, Bakeries, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Bottom of the Stairs (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Bruegger's Bagels (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Cafe de Bangkok (Food & Drink / Restaurants, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Champs Cafe and Sports Bar (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- D.P. Dough Blacksburg (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Dude's Drive-In (Food & Drink / Restaurants, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Eastern Divide Brewing Company (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Fairways Grill (Food & Drink, Riner) [unverified] directory_only: Seen only in a list, directory or search result
+- Feather Bone Provisions & Assembly (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Gaucho Brazilian Grille (Food & Drink / Restaurants, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Gran Rodeo Mexican Restaurant (Food & Drink / Restaurants, Bars, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Great Road on Main (Food & Drink, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Halwa Bakery and Cafe (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Happy Wok (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Hunan House (Food & Drink / Restaurants, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Hunan King (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Hunt Brothers Pizza (Shawsville) (Food & Drink, Shawsville) [unverified] directory_only: Seen only in a list, directory or search result
+- India Garden Restaurant (Food & Drink / Restaurants, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- JH Bards Spirit Co (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Little River Grill (Food & Drink, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Lost in Taste (Christiansburg) (Food & Drink, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- McAlister's Deli (Food & Drink / Restaurants, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Namaste Kitchen (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Origami (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Pupuseria Restaurant Mari (Food & Drink, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Rivermill Bar and Grill (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Sam's Hot Dog Stand (Food & Drink, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Spicity (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Strange Coffee Company (Food & Drink, Riner) [unverified] directory_only: Seen only in a list, directory or search result
+- Tacos El Tio (food truck) (Food & Drink, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- The Black Hen & Bar Blue (Food & Drink / Restaurants, Bars, Blacksburg) [real] broken: Listed domain now shows unrelated content
+- The Burg Resto-Bar (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- The Farmhouse (Food & Drink / Restaurants, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- The Greeks' Restaurant & Grill (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- The Loyal Restaurant & Bar (Food & Drink / Restaurants, Bars, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- The Summit Restaurant (Food & Drink / Restaurants, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Twisted Liquid (Food & Drink, Blacksburg) [unverified] social_only: Facebook/social page only
+- Vintage Cellar (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- West End Market (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Wikiteria Cafe (Food & Drink, Blacksburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Luxe Lineage Esthetics (Health & Wellness / Salons & barbers, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- A&S Home Repair LLC (Home, Building & Trades / Plumbing, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- David Stephens Plumbing & Electrical, Inc. (Home, Building & Trades / Plumbing, Riner) [real] directory_only: Known from directories, lists or registries
+- New River Valley Handy Helpers (Home, Building & Trades / Handyman, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Next Gen Plumbing & Electrical LLC (Home, Building & Trades / Plumbing, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- NRV Home Improvement, Inc. (Home, Building & Trades / Plumbing, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Blacksburg Municipal Park (Recreation / Parks, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Blacksburg Rotary Mountain Skills Bike Park (Recreation / Parks, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Christiansburg Aquatic Center (Recreation / Sports & recreation centers, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Christiansburg Huckleberry Park (Recreation / Parks, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Christiansburg Recreation Center (Recreation / Sports & recreation centers, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Coal Mining Heritage Park (Recreation / Parks, Trails, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Creed Fields Park (Recreation / Parks, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Depot Park (Christiansburg) (Recreation / Parks, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Downtown Park (Christiansburg) (Recreation / Parks, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Eastern Montgomery Park (Recreation / Parks, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Gateway Park (Blacksburg) (Recreation / Parks, Trails, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Heritage Community Park (Recreation / Parks, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Kiwanis Park (Christiansburg) (Recreation / Parks, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- McCoy Park (Recreation / Parks, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Montgomery County Mid County Park (Recreation / Parks, Christiansburg) [real] directory_only: Known from directories, lists or registries
+- Motor Mile Park (Recreation / Parks, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Plum Creek Park (Recreation / Parks, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- Toms Creek Park and Softball Field (Recreation / Parks, Blacksburg) [real] directory_only: Known from directories, lists or registries
+- Whitethorne Public Boat Launch (Recreation / Parks, Christiansburg) [unverified] directory_only: Seen only in a list, directory or search result
+- University Mall (Shopping & Retail / Malls & shopping centers, Blacksburg) [real] social_only: Facebook/social page only
+
+#### City of Radford, Virginia (22)
+
+- Arabica Cafe & Bakery (Food & Drink / Cafes & coffee, Bakeries, Radford) [real] directory_only: Known from directories, lists or registries
+- Bee & Butter (Food & Drink / Restaurants, Bars, Radford) [real] directory_only: Known from directories, lists or registries
+- Brick House Pizza (Food & Drink / Restaurants, Radford) [real] directory_only: Known from directories, lists or registries
+- Golden Bowl (Food & Drink / Restaurants, Radford) [real] directory_only: Known from directories, lists or registries
+- Lil Bit Corny (Food & Drink, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- Mike's Famous Pizza (Food & Drink, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- Pazar (Food & Drink / Restaurants, Cafes & coffee, Radford) [real] directory_only: Known from directories, lists or registries
+- Quick Way (Food & Drink, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- R&R Market (Food & Drink, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- Red Provisions (Food & Drink / Cafes & coffee, Restaurants, Radford) [real] directory_only: Known from directories, lists or registries
+- Riley's Sports Bar & Grill (Food & Drink, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- Roma Pizza (Food & Drink / Restaurants, Radford) [real] social_only: Facebook/social page only
+- Sweet & Savory Donuts and Bagels (Food & Drink / Bakeries, Cafes & coffee, Radford) [real] directory_only: Known from directories, lists or registries
+- Tha' Dawg House (Radford) (Food & Drink / Restaurants, Radford) [real] directory_only: Known from directories, lists or registries
+- The Beast of the Streets (food truck) (Food & Drink, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- The Big Fish Slice (Food & Drink, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- The Tie Dyed Pig Diner & Bakery (Food & Drink, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- Nailsssbyren (Health & Wellness / Salons & barbers, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- Tulip Nails (Health & Wellness / Salons & barbers, Radford) [real] directory_only: Known from directories, lists or registries
+- Focus Electric LLC (Home, Building & Trades / Electrical, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- Little River Ventures (Home, Building & Trades / Electrical, Radford) [unverified] directory_only: Seen only in a list, directory or search result
+- Morris Plumbing and Electrical (Home, Building & Trades / Electrical, Radford) [unverified] directory_only: Seen only in a list, directory or search result
