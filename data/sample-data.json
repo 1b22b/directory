@@ -21712,6 +21712,549 @@
    "lon": -80.5619,
    "web_presence": "own_site",
    "web_presence_note": "Own site"
+  },
+  {
+   "id": "REAL-TX001",
+   "slug": "nrv-tax-services-inc",
+   "name": "NRV Tax Services, Inc.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "enrolled agent",
+    "bookkeeping"
+   ],
+   "address": "405 N Franklin St, Suite D",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 202-1400",
+   "website": "https://www.nrvtaxservice.com/",
+   "hours_note": "",
+   "description": "Locally owned tax practice with enrolled agents: individual and business tax preparation, bookkeeping, payroll and tax debt resolution, in person and remote.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website; Appointy booking page",
+   "source_url": "https://www.nrvtaxservice.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 11135, Blacksburg.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TX002",
+   "slug": "danby-freer-tax-service-llc",
+   "name": "Danby & Freer Tax Service, LLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation"
+   ],
+   "address": "3225 N Franklin St, Suite 1",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-5149",
+   "website": "https://dandftaxservice.com/",
+   "hours_note": "",
+   "description": "Tax preparation office on North Franklin Street serving the New River Valley for over 40 years; in its own full-service office since 2018.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website; BBB business profile",
+   "source_url": "https://dandftaxservice.com/services.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "BBB accredited (A+) per BBB profile. Own site returned 403 to a direct fetch; address and history taken from its search-result text and the BBB profile.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site appears in search results; returned 403 to an automated fetch, so not checked directly"
+  },
+  {
+   "id": "REAL-TX003",
+   "slug": "h-r-block-christiansburg",
+   "name": "H&R Block (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "H&R Block"
+   ],
+   "address": "80 Spradlin Farm Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-8989",
+   "website": "",
+   "hours_note": "",
+   "description": "H&R Block tax preparation office at 80 Spradlin Farm Dr.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "H&R Block office page",
+   "source_url": "https://www.hrblock.com/local-tax-offices/virginia/christiansburg/80-spradlin-farm-dr/44997/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Seasonal chain office page on hrblock.com.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate office page on hrblock.com"
+  },
+  {
+   "id": "REAL-TX004",
+   "slug": "h-r-block-blacksburg",
+   "name": "H&R Block (Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "H&R Block"
+   ],
+   "address": "1344 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-1040",
+   "website": "",
+   "hours_note": "",
+   "description": "H&R Block tax preparation office at 1344 S Main St.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "H&R Block office page",
+   "source_url": "https://www.hrblock.com/local-tax-offices/virginia/blacksburg/1344-s-main-st/44996/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Seasonal chain office page on hrblock.com.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate office page on hrblock.com"
+  },
+  {
+   "id": "REAL-TX005",
+   "slug": "jackson-hewitt-walmart-christiansburg",
+   "name": "Jackson Hewitt (Walmart, Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "Jackson Hewitt"
+   ],
+   "address": "2400 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(434) 237-9285",
+   "website": "",
+   "hours_note": "",
+   "description": "Jackson Hewitt tax preparation inside the Christiansburg Walmart Supercenter, with drop-off available.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Jackson Hewitt office page",
+   "source_url": "https://office.jacksonhewitt.com/tax-preparation-services-locations/en/va/christiansburg/2400-n-franklin-street/51292",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Located in the Walmart. The phone shown on the corporate page is a (434) number. Likely seasonal.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate office page on jacksonhewitt.com"
+  },
+  {
+   "id": "UNVERIFIED-TX006",
+   "slug": "liberty-tax-christiansburg",
+   "name": "Liberty Tax (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://listings.allpages.com/va-E0001ZTQ34-christiansburg.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on a business directory (Jth Tax Inc dba Liberty Tax, 101 S Franklin St, (540) 381-4577). The Liberty Tax Virginia office list was not checked for this location, and the office may be closed or seasonal.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only on one business directory"
+  },
+  {
+   "id": "REAL-TX007",
+   "slug": "mark-hubbard-accounting-services",
+   "name": "Mark Hubbard Accounting Services",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "bookkeeping"
+   ],
+   "address": "617 S Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3595",
+   "website": "",
+   "hours_note": "",
+   "description": "Tax preparation and bookkeeping office on South Main Street in Pearisburg; Mark J. Hubbard is an IRS-registered tax preparer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Tax-preparer directory (PTIN Directory); place-data library (Exa)",
+   "source_url": "https://www.ptindirectory.com/tax-firms/virginia/pearisburg-va/362547/mark-hubbard-accounting-services/mark-j-hubbard",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; confirmed by two directory sources, not with the business. The address appears to be a business office but was not checked.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-TX008",
+   "slug": "h-r-block-pearisburg",
+   "name": "H&R Block (Pearisburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "H&R Block"
+   ],
+   "address": "154 B Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1634",
+   "website": "",
+   "hours_note": "",
+   "description": "H&R Block tax preparation office at 154 B Kinter Way.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "H&R Block office page",
+   "source_url": "https://www.hrblock.com/local-tax-offices/virginia/pearisburg/154-b-kinter-way/44995/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Seasonal chain office page on hrblock.com.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate office page on hrblock.com"
+  },
+  {
+   "id": "UNVERIFIED-TX009",
+   "slug": "1st-refund-tax-pearisburg",
+   "name": "1st Refund Tax (Pearisburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://www.1stpawnllc.com/1st-refund-tax.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the only source is the 1st Refund Tax page on the 1stpawnllc.com site, which lists a Pearisburg office by phone (540) 787-5006 only, with no street address. Likely seasonal and tied to a pawn business.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only on a related business's page"
+  },
+  {
+   "id": "REAL-TX010",
+   "slug": "wall-associates-inc",
+   "name": "Wall & Associates, Inc.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "tax representation",
+    "enrolled agent"
+   ],
+   "address": "58 N Washington Ave, Suite 100",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.wallandassociates.net/",
+   "hours_note": "",
+   "description": "Enrolled agent and CPA tax practice in Pulaski that also does tax representation and negotiation with the IRS and state tax agencies.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website; MapQuest and TaxBuzz directory pages",
+   "source_url": "https://www.wallandassociates.net/about-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The firm's own site presents it as a national tax representation firm and does not give a Pulaski street address in the text checked; the Pulaski office address comes from MapQuest and TaxBuzz. A directory page also shows P.O. Box 1301, Pulaski, (540) 382-5662. Phone not recorded.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TX011",
+   "slug": "h-r-block-pulaski",
+   "name": "H&R Block (Pulaski)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "H&R Block"
+   ],
+   "address": "1016 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-1901",
+   "website": "",
+   "hours_note": "",
+   "description": "H&R Block tax preparation office at 1016 E Main St.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "H&R Block office page",
+   "source_url": "https://www.hrblock.com/local-tax-offices/virginia/pulaski/1016-e-main-st/44992/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Seasonal chain office page on hrblock.com.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate office page on hrblock.com"
+  },
+  {
+   "id": "REAL-TX012",
+   "slug": "shelton-accounting-service",
+   "name": "Shelton Accounting Service",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "enrolled agent",
+    "bookkeeping",
+    "payroll"
+   ],
+   "address": "7379 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-2089",
+   "website": "https://sheltontax.com/",
+   "hours_note": "Mon-Fri 10-5",
+   "description": "Tax accountants and enrolled agents offering tax preparation, bookkeeping, QuickBooks and payroll, beside I Pawn on Lee Highway.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://sheltontax.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site gives the town as Radford/Fairlawn, 24141; placed in Pulaski County (Fairlawn) but the exact county line for this address was not checked.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-TX013",
+   "slug": "liberty-tax-pulaski",
+   "name": "Liberty Tax (Pulaski)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://opengovny.com/place/ChIJtwd-bLT9TYgRaQnYfHW4gYo",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only as a map-place record (611 E Main St, Pulaski, one-star rating). Not found on the Liberty Tax Virginia office list that was checked; may be closed or seasonal.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in one map-place record"
+  },
+  {
+   "id": "UNVERIFIED-TX014",
+   "slug": "1st-refund-tax-pulaski",
+   "name": "1st Refund Tax (Pulaski)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://www.1stpawnllc.com/1st-refund-tax.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the only source is the 1st Refund Tax page on the 1stpawnllc.com site, which lists a Pulaski office by phone (540) 980-4687 only, with no street address. Likely seasonal and tied to a pawn business.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only on a related business's page"
+  },
+  {
+   "id": "REAL-TX015",
+   "slug": "h-r-block-radford",
+   "name": "H&R Block (Radford)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "H&R Block"
+   ],
+   "address": "610A W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-1900",
+   "website": "",
+   "hours_note": "",
+   "description": "H&R Block tax preparation office at 610A W Main St.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "H&R Block office page",
+   "source_url": "https://www.hrblock.com/local-tax-offices/virginia/radford/610a-w-main-st/44991/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Seasonal chain office page on hrblock.com.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate office page on hrblock.com"
   }
  ]
 }
