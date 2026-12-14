@@ -23163,6 +23163,1760 @@
    "lon": -80.5619,
    "web_presence": "broken",
    "web_presence_note": "Listed website returned 'site not found' on 2026-12-14"
+  },
+  {
+   "id": "REAL-CH001",
+   "slug": "christ-episcopal-church-pearisburg",
+   "name": "Christ Episcopal Church (Pearisburg)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "529 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 505-7444",
+   "website": "https://christchurchpburg.wixsite.com/home",
+   "hours_note": "",
+   "description": "Episcopal church on Wenonah Avenue in Pearisburg, the only Episcopal church in Giles County; Sunday school and worship on Sundays.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://christchurchpburg.wixsite.com/home",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Services are primarily lay-led.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH002",
+   "slug": "pearisburg-first-united-methodist-church",
+   "name": "Pearisburg First United Methodist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "401 Hale St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1021",
+   "website": "https://pfumc.net/",
+   "hours_note": "",
+   "description": "United Methodist church on Hale Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://pfumc.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 400, Pearisburg.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH003",
+   "slug": "pearisburg-presbyterian-church",
+   "name": "Pearisburg Presbyterian Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "114 Easley St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3161",
+   "website": "",
+   "hours_note": "",
+   "description": "Presbyterian church on Easley Street in Pearisburg, founded in 1850.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Presbytery of the Peaks church page; WhereOrg and Original YP church directories",
+   "source_url": "https://www.peakspresbytery.org/church/pearisburg-presbyterian-church/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No congregation website found; confirmed by the presbytery page and two directories.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-CH004",
+   "slug": "holy-family-catholic-church",
+   "name": "Holy Family Catholic Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "516 Mason Court Dr",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3547",
+   "website": "http://holyfamilypearisburg.org/",
+   "hours_note": "",
+   "description": "Roman Catholic parish on Mason Court Drive in Pearisburg, founded in 1965.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Diocese of Richmond parish page; WhereOrg and Original YP church directories",
+   "source_url": "https://richmonddiocese.org/parishes/holy-family/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Parish website listed by the diocese did not load from here (connection error); confirmed by the diocese page and directories.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "REAL-CH005",
+   "slug": "pearisburg-baptist-church",
+   "name": "Pearisburg Baptist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "600 Tazewell St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3851",
+   "website": "",
+   "hours_note": "",
+   "description": "Southern Baptist church on Tazewell Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Three church directories (Hubbiz, churchesinusa.com, BibleTimes) and WhereOrg",
+   "source_url": "https://hubbiz.com/w/pearisburg-baptist-church-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No congregation website found. Mailing address P.O. Box 403.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-CH006",
+   "slug": "the-first-baptist-church-of-rich-creek",
+   "name": "The First Baptist Church of Rich Creek",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "300 Giles Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://sites.google.com/view/thefirstbaptistchurchrichcreek/home",
+   "hours_note": "",
+   "description": "Small Baptist church in Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://sites.google.com/view/thefirstbaptistchurchrichcreek/home",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH007",
+   "slug": "first-united-methodist-church-of-rich-creek",
+   "name": "First United Methodist Church of Rich Creek",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "108 Old Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-7386",
+   "website": "http://www.richcreekfirst.com/",
+   "hours_note": "",
+   "description": "United Methodist church on Old Virginia Avenue in Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Holston Conference church page",
+   "source_url": "https://www.holston.org/church/2692941",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Congregation website listed by the conference did not load from here; details from the conference page.",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "REAL-CH008",
+   "slug": "first-united-methodist-church-of-narrows",
+   "name": "First United Methodist Church of Narrows",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "398 Main St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2223",
+   "website": "",
+   "hours_note": "",
+   "description": "United Methodist church on Main Street in Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Holston Conference church page; FaithStreet church directory",
+   "source_url": "https://www.holston.org/church/2692933",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 398, Narrows.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-CH009",
+   "slug": "first-united-methodist-church-of-pembroke",
+   "name": "First United Methodist Church of Pembroke",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "5908 Virginia Ave",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-3838",
+   "website": "https://www.pembroke-umc.org/",
+   "hours_note": "",
+   "description": "United Methodist church on Virginia Avenue in Pembroke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Virginia Conference (VAUMC) church page",
+   "source_url": "https://vaumc.org/church/first-umc-pembroke/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Congregation website listed by the conference; not loaded from here.",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-CH010",
+   "slug": "first-christian-church-pearisburg",
+   "name": "First Christian Church (Pearisburg)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.unitedstateschurches.com/virginia/first-christian-church-pearisburg/195386",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed at 208 Fort Branch Rd, Pearisburg ((540) 921-3468) by church directories (unitedstateschurches.com, churcheslist.com, WhereOrg, Original YP), which appear to share directory data. No congregation website found.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-CH011",
+   "slug": "eggleston-united-methodist-church",
+   "name": "Eggleston United Methodist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Eggleston",
+   "zip": "24086",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.holston.org/church/2692891",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Holston Conference page lists physical address 3629 Church Hill Rd and mailing address 323 Old Schoolhouse Rd, both Eggleston; UMC Find-A-Church lists the same physical address. Only denominational listings found, no congregation website; not confirmed further.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-CH012",
+   "slug": "blacksburg-united-methodist-church",
+   "name": "Blacksburg United Methodist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "111 Church St SE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.blacksburgumc.org/",
+   "hours_note": "",
+   "description": "United Methodist church on Church Street in Blacksburg, with early and traditional Sunday services.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.blacksburgumc.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 931, Blacksburg.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH013",
+   "slug": "blacksburg-presbyterian-church",
+   "name": "Blacksburg Presbyterian Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "701 Church St SE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-2504",
+   "website": "https://www.blacksburgpres.org/",
+   "hours_note": "",
+   "description": "Presbyterian church on Church Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.blacksburgpres.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH014",
+   "slug": "christ-episcopal-church-blacksburg",
+   "name": "Christ Episcopal Church (Blacksburg)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "120 Church St NE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-2411",
+   "website": "https://www.christchurchblacksburg.org/",
+   "hours_note": "",
+   "description": "Episcopal church on Church Street in Blacksburg with two Sunday services in the academic year.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.christchurchblacksburg.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH015",
+   "slug": "church-on-main-blacksburg-baptist-church",
+   "name": "Church on Main (Blacksburg Baptist Church)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "550 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-3869",
+   "website": "https://churchonmain.church/",
+   "hours_note": "",
+   "description": "Baptist church on North Main Street in Blacksburg, also listed as Blacksburg Baptist Church, with traditional and contemporary Sunday services.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://churchonmain.church/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH016",
+   "slug": "blacksburg-christian-church",
+   "name": "Blacksburg Christian Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "240 Watson Ave",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-4810",
+   "website": "https://www.blacksburgchristian.org/",
+   "hours_note": "",
+   "description": "Christian Church (Disciples of Christ) on Watson Avenue in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.blacksburgchristian.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH017",
+   "slug": "st-marys-catholic-church",
+   "name": "St. Mary's Catholic Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "1205 Old Mill Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-1091",
+   "website": "https://stmarysblacksburg.org/",
+   "hours_note": "",
+   "description": "Roman Catholic parish on Old Mill Road in Blacksburg, founded in 1938, with a Catholic campus ministry for Virginia Tech.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Diocese of Richmond parish page; church website (search result)",
+   "source_url": "https://richmonddiocese.org/parishes/saint-mary-2/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Church website showed a browser check page to an automated fetch; not bypassed. Address and phone from the diocese page.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH018",
+   "slug": "harvest-baptist-church",
+   "name": "Harvest Baptist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "201 Lucas Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-1267",
+   "website": "https://www.harvestofblacksburg.com/",
+   "hours_note": "",
+   "description": "Baptist church on Lucas Drive in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.harvestofblacksburg.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH019",
+   "slug": "saint-philips-anglican-church",
+   "name": "Saint Philip's Anglican Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "306 Progress St NE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-1771",
+   "website": "https://www.stphilipsblacksburg.org/",
+   "hours_note": "",
+   "description": "Anglican church on Progress Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.stphilipsblacksburg.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH020",
+   "slug": "st-michael-lutheran-church",
+   "name": "St. Michael Lutheran Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "2308 Merrimac Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-8951",
+   "website": "https://www.st-michael-lutheran-church.org/",
+   "hours_note": "",
+   "description": "Lutheran church on Merrimac Road in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.st-michael-lutheran-church.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH021",
+   "slug": "islamic-society-of-new-river-valley",
+   "name": "Islamic Society of New River Valley",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "mosque",
+    "Islamic center"
+   ],
+   "address": "1284 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 961-5210",
+   "website": "https://www.home.isnrv.org/",
+   "hours_note": "",
+   "description": "Mosque and Islamic center on North Main Street in Blacksburg serving the New River Valley, with Friday Jumaa prayers and Sunday Islamic school.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.home.isnrv.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH022",
+   "slug": "redeemer-church-arp-christiansburg",
+   "name": "Redeemer Church ARP (Christiansburg)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "560 Cinnabar Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.redeemerblacksburg.org/",
+   "hours_note": "",
+   "description": "Reformed (Associate Reformed Presbyterian) church on Cinnabar Road in Christiansburg, between Blacksburg and Christiansburg, with a second Sunday service in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.redeemerblacksburg.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site also lists a Radford service at 1020 Tyler Ave.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH023",
+   "slug": "christiansburg-presbyterian-church",
+   "name": "Christiansburg Presbyterian Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "107 W Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2802",
+   "website": "https://www.christiansburgpres.org/",
+   "hours_note": "",
+   "description": "Presbyterian church on West Main Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.christiansburgpres.org/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH024",
+   "slug": "st-thomas-episcopal-church",
+   "name": "St. Thomas Episcopal Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "103 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-4365",
+   "website": "https://www.stthomaschristiansburg.org/",
+   "hours_note": "",
+   "description": "Episcopal church on East Main Street in Christiansburg with Sunday services in person and on Zoom.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.stthomaschristiansburg.org/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH025",
+   "slug": "holy-spirit-catholic-church",
+   "name": "Holy Spirit Catholic Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "355 Independence Blvd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0299",
+   "website": "https://holyspiritcatholic.net/",
+   "hours_note": "",
+   "description": "Roman Catholic parish on Independence Boulevard in Christiansburg, founded in 1995, with English and Spanish Masses.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://holyspiritcatholic.net/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH026",
+   "slug": "cambria-baptist-church",
+   "name": "Cambria Baptist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "1310 Cambria St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2490",
+   "website": "https://www.cambriabaptistchurch.org/",
+   "hours_note": "",
+   "description": "Baptist church on Cambria Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.cambriabaptistchurch.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH027",
+   "slug": "christiansburg-baptist-church",
+   "name": "Christiansburg Baptist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "2895 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 394-3200",
+   "website": "https://www.christiansburgbaptist.org/",
+   "hours_note": "",
+   "description": "Baptist church on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.christiansburgbaptist.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH028",
+   "slug": "asbury-united-methodist-church",
+   "name": "Asbury United Methodist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "500 Stuart St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-0743",
+   "website": "https://www.asburyunitedmc.org/",
+   "hours_note": "",
+   "description": "United Methodist church on Stuart Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.asburyunitedmc.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH029",
+   "slug": "christiansburg-mennonite-fellowship",
+   "name": "Christiansburg Mennonite Fellowship",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "40 Farmview Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-8787",
+   "website": "https://www.christiansburgmennonite.org/",
+   "hours_note": "",
+   "description": "Mennonite congregation on Farmview Road in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.christiansburgmennonite.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-CH030",
+   "slug": "blue-ridge-church-christiansburg",
+   "name": "Blue Ridge Church (Christiansburg)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "http://www.blueridgechurch.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: place data lists Blue Ridge Church at 1655 Roanoke St, Christiansburg, with website blueridgechurch.com, but the site did not load from here; address not confirmed on the church's own page.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "UNVERIFIED-CH031",
+   "slug": "christian-growth-center",
+   "name": "Christian Growth Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.christiansburg.org/BusinessDirectoryii.aspx?lngBusinessCategoryID=37",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Town of Christiansburg resource directory lists Christian Growth Center at 1850 Electric Way NE, (540) 382-2908, with site cgcchurch.com; the site did not load from here and no second source was checked.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "UNVERIFIED-CH032",
+   "slug": "main-street-baptist-church-christiansburg",
+   "name": "Main Street Baptist Church (Christiansburg)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.christiansburg.org/BusinessDirectoryii.aspx?lngBusinessCategoryID=37",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Town of Christiansburg resource directory lists Main Street Baptist Church at 100 W Main St, (540) 382-2200; no congregation website found (mainstreetbaptist.org is a church in Missouri) and no second source checked.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-CH033",
+   "slug": "dublin-baptist-church",
+   "name": "Dublin Baptist Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "100 Hawkins St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-6061",
+   "website": "https://www.dublinbaptistchurchva.org/",
+   "hours_note": "",
+   "description": "Baptist church on Hawkins Street in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.dublinbaptistchurchva.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 669, Dublin.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH034",
+   "slug": "heritage-church-dublin",
+   "name": "Heritage Church (Dublin)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "6195 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-9220",
+   "website": "https://www.heritagechurch.net/",
+   "hours_note": "",
+   "description": "Church on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.heritagechurch.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH035",
+   "slug": "valley-harvest-ministries",
+   "name": "Valley Harvest Ministries",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "1 Harvest Pl",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4729",
+   "website": "https://www.vhmdublin.org/",
+   "hours_note": "",
+   "description": "Church in Dublin with Sunday worship and a Hispanic ministry service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.vhmdublin.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH036",
+   "slug": "new-dublin-presbyterian-church",
+   "name": "New Dublin Presbyterian Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "5331 New Dublin Church Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-6147",
+   "website": "https://www.newdublin.org/",
+   "hours_note": "",
+   "description": "Presbyterian church on New Dublin Church Road in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.newdublin.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH037",
+   "slug": "pulaski-church-of-god",
+   "name": "Pulaski Church of God",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "1621 Bob White Blvd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.pulaskicog.church/",
+   "hours_note": "",
+   "description": "Church of God congregation on Bob White Boulevard in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.pulaskicog.church/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH038",
+   "slug": "first-united-methodist-church-of-pulaski",
+   "name": "First United Methodist Church of Pulaski",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "135 4th St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-3331",
+   "website": "https://www.fumcpulaski.org/",
+   "hours_note": "",
+   "description": "United Methodist church in Pulaski with Sunday worship, also broadcast on Facebook and radio WBLB.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website; Original YP church directory",
+   "source_url": "https://www.fumcpulaski.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address from the Original YP directory; the church site shows the phone but the address was not in the fetched text.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH039",
+   "slug": "saint-edward-mission-catholic",
+   "name": "Saint Edward Mission (Catholic)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "N Washington Ave & 7th St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-6511",
+   "website": "https://stedwardpulaski.org/",
+   "hours_note": "",
+   "description": "Roman Catholic parish at North Washington Avenue and 7th Street NW in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://stedwardpulaski.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 1670, Pulaski.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH040",
+   "slug": "trinity-lutheran-church-pulaski",
+   "name": "Trinity Lutheran Church (Pulaski)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "2 5th St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-3624",
+   "website": "https://www.trinitypulaski.org/",
+   "hours_note": "",
+   "description": "Lutheran (ELCA) church on Fifth Street NW in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.trinitypulaski.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-CH041",
+   "slug": "first-presbyterian-church-of-pulaski",
+   "name": "First Presbyterian Church of Pulaski",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://pcusa.org/congregation/first-church-pulaski-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: PC(USA) congregation page lists 408 N Jefferson Ave, Pulaski, (540) 980-2132, and website firstpresbyterianpulaski.org, which did not load from here; no second source checked.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "UNVERIFIED-CH042",
+   "slug": "dublin-christian-church",
+   "name": "Dublin Christian Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "http://www.dublincc.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: newspaper church page and place data list Dublin Christian Church at 5605 Dunlap Rd, Dublin, (540) 674-8434, with site dublincc.com, which did not load from here.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "UNVERIFIED-CH043",
+   "slug": "fairlawn-church-of-god",
+   "name": "Fairlawn Church of God",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "http://fairlawncog.org/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: place data lists Fairlawn Church of God at 7858 Peppers Ferry Blvd, (540) 639-1511, with site fairlawncog.org, which did not load from here.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "UNVERIFIED-CH044",
+   "slug": "pulaski-christian-church",
+   "name": "Pulaski Christian Church",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "https://www.pulaskichristianchurch.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: newspaper church page lists Pulaski Christian Church at 4531 Brookmont Rd, Pulaski, with site pulaskichristianchurch.com, which did not load from here.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
+  },
+  {
+   "id": "REAL-CH045",
+   "slug": "unity-christian-church-radford",
+   "name": "Unity Christian Church (Radford)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "400 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3696",
+   "website": "https://unitychristianchurchradford.org/",
+   "hours_note": "",
+   "description": "Church on Tyler Avenue in Radford with Sunday worship at 11 a.m.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://unitychristianchurchradford.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH046",
+   "slug": "grace-episcopal-church-radford",
+   "name": "Grace Episcopal Church (Radford)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "210 4th St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3494",
+   "website": "https://www.graceradford.org/",
+   "hours_note": "",
+   "description": "Episcopal church on Fourth Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://www.graceradford.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH047",
+   "slug": "compassion-church-radford",
+   "name": "Compassion Church (Radford)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "1820 2nd St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-6287",
+   "website": "https://compassionradford.cc/",
+   "hours_note": "",
+   "description": "Church on Second Street in Radford, formerly listed as Radford Worship Center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://compassionradford.cc/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH048",
+   "slug": "radford-church-of-christ",
+   "name": "Radford Church of Christ",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "700 8th St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3550",
+   "website": "https://radfordchurchofchrist.com/",
+   "hours_note": "",
+   "description": "Church of Christ congregation on 8th Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://radfordchurchofchrist.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH049",
+   "slug": "first-baptist-church-radford",
+   "name": "First Baptist Church (Radford)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "215 3rd Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-4419",
+   "website": "https://fbcradford.org/",
+   "hours_note": "",
+   "description": "Baptist church at 3rd Avenue and Downey Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://fbcradford.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-CH050",
+   "slug": "the-presbyterian-church-of-radford",
+   "name": "The Presbyterian Church of Radford",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [
+    "church"
+   ],
+   "address": "201 4th St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-2585",
+   "website": "https://pcradford.org/",
+   "hours_note": "",
+   "description": "Presbyterian church on Fourth Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "Church website",
+   "source_url": "https://pcradford.org/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-CH051",
+   "slug": "community-life-church-radford",
+   "name": "Community Life Church (Radford)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Churches & faith groups"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PlaceOfWorship",
+   "source": "",
+   "source_url": "http://www.clife.church/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: place data lists Community Life Church at 1014 Tyler Ave, Radford, (540) 818-6267, with site clife.church, which did not load from here.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the build machine on 2026-12-14; not checked"
   }
  ]
 }

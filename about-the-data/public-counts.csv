@@ -43,10 +43,10 @@ top category,Government Offices & Services,,"Giles County, Virginia",0
 top category,Government Offices & Services,,"Pulaski County, Virginia",0
 top category,Government Offices & Services,,"Montgomery County, Virginia",0
 top category,Government Offices & Services,,"City of Radford, Virginia",0
-top category,Community & Education,,"Giles County, Virginia",1
-top category,Community & Education,,"Pulaski County, Virginia",1
-top category,Community & Education,,"Montgomery County, Virginia",3
-top category,Community & Education,,"City of Radford, Virginia",1
+top category,Community & Education,,"Giles County, Virginia",10
+top category,Community & Education,,"Pulaski County, Virginia",9
+top category,Community & Education,,"Montgomery County, Virginia",21
+top category,Community & Education,,"City of Radford, Virginia",7
 subcategory,Food & Drink,Restaurants,"Giles County, Virginia",24
 subcategory,Food & Drink,Restaurants,"Pulaski County, Virginia",46
 subcategory,Food & Drink,Restaurants,"Montgomery County, Virginia",46
@@ -351,10 +351,10 @@ subcategory,Community & Education,Senior services,"Giles County, Virginia",0
 subcategory,Community & Education,Senior services,"Pulaski County, Virginia",0
 subcategory,Community & Education,Senior services,"Montgomery County, Virginia",0
 subcategory,Community & Education,Senior services,"City of Radford, Virginia",0
-subcategory,Community & Education,Churches & faith groups,"Giles County, Virginia",0
-subcategory,Community & Education,Churches & faith groups,"Pulaski County, Virginia",0
-subcategory,Community & Education,Churches & faith groups,"Montgomery County, Virginia",0
-subcategory,Community & Education,Churches & faith groups,"City of Radford, Virginia",0
+subcategory,Community & Education,Churches & faith groups,"Giles County, Virginia",9
+subcategory,Community & Education,Churches & faith groups,"Pulaski County, Virginia",8
+subcategory,Community & Education,Churches & faith groups,"Montgomery County, Virginia",18
+subcategory,Community & Education,Churches & faith groups,"City of Radford, Virginia",6
 subcategory,Community & Education,Schools & colleges,"Giles County, Virginia",1
 subcategory,Community & Education,Schools & colleges,"Pulaski County, Virginia",1
 subcategory,Community & Education,Schools & colleges,"Montgomery County, Virginia",3
