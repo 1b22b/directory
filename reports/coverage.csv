@@ -261,7 +261,7 @@ Professional & Financial Services,IT & web,"Monroe County, West Virginia",0,0,0,
 Health & Wellness,Clinics & doctors,"Giles County, Virginia",4,0,0,2026-12-14
 Health & Wellness,Clinics & doctors,"Pulaski County, Virginia",3,0,0,2026-12-14
 Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",5,3,0,2026-12-14
-Health & Wellness,Clinics & doctors,"Floyd County, Virginia",0,0,0,
+Health & Wellness,Clinics & doctors,"Floyd County, Virginia",3,0,0,2026-12-14
 Health & Wellness,Clinics & doctors,"City of Radford, Virginia",3,1,0,2026-12-14
 Health & Wellness,Clinics & doctors,"Mercer County, West Virginia",0,0,1,
 Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",0,0,0,
@@ -296,7 +296,7 @@ Health & Wellness,Fitness,"Monroe County, West Virginia",0,0,0,
 Health & Wellness,Salons & barbers,"Giles County, Virginia",1,3,0,2026-12-14
 Health & Wellness,Salons & barbers,"Pulaski County, Virginia",3,2,0,2026-12-14
 Health & Wellness,Salons & barbers,"Montgomery County, Virginia",7,2,0,2026-12-14
-Health & Wellness,Salons & barbers,"Floyd County, Virginia",0,0,0,
+Health & Wellness,Salons & barbers,"Floyd County, Virginia",4,1,0,2026-12-14
 Health & Wellness,Salons & barbers,"City of Radford, Virginia",3,1,0,2026-12-14
 Health & Wellness,Salons & barbers,"Mercer County, West Virginia",0,0,0,
 Health & Wellness,Salons & barbers,"Monroe County, West Virginia",0,0,0,
@@ -345,7 +345,7 @@ Farms & Markets,Nurseries,"Monroe County, West Virginia",0,0,0,
 Arts & Cultural Resources,Visual artists & galleries,"Giles County, Virginia",0,0,0,
 Arts & Cultural Resources,Visual artists & galleries,"Pulaski County, Virginia",1,0,1,2026-12-14
 Arts & Cultural Resources,Visual artists & galleries,"Montgomery County, Virginia",0,0,0,
-Arts & Cultural Resources,Visual artists & galleries,"Floyd County, Virginia",0,0,0,
+Arts & Cultural Resources,Visual artists & galleries,"Floyd County, Virginia",2,0,0,2026-12-14
 Arts & Cultural Resources,Visual artists & galleries,"City of Radford, Virginia",0,0,0,
 Arts & Cultural Resources,Visual artists & galleries,"Mercer County, West Virginia",0,0,0,
 Arts & Cultural Resources,Visual artists & galleries,"Monroe County, West Virginia",0,0,0,
@@ -366,14 +366,14 @@ Arts & Cultural Resources,Musicians & bands,"Monroe County, West Virginia",0,0,0
 Arts & Cultural Resources,Theaters & venues,"Giles County, Virginia",0,0,0,
 Arts & Cultural Resources,Theaters & venues,"Pulaski County, Virginia",1,0,0,2026-12-14
 Arts & Cultural Resources,Theaters & venues,"Montgomery County, Virginia",2,0,0,2026-12-14
-Arts & Cultural Resources,Theaters & venues,"Floyd County, Virginia",0,0,0,
+Arts & Cultural Resources,Theaters & venues,"Floyd County, Virginia",2,0,0,2026-12-14
 Arts & Cultural Resources,Theaters & venues,"City of Radford, Virginia",0,0,0,
 Arts & Cultural Resources,Theaters & venues,"Mercer County, West Virginia",0,0,1,
 Arts & Cultural Resources,Theaters & venues,"Monroe County, West Virginia",0,0,0,
 Arts & Cultural Resources,Museums,"Giles County, Virginia",1,0,0,2026-12-14
 Arts & Cultural Resources,Museums,"Pulaski County, Virginia",3,0,0,2026-12-14
 Arts & Cultural Resources,Museums,"Montgomery County, Virginia",6,2,0,2026-12-14
-Arts & Cultural Resources,Museums,"Floyd County, Virginia",0,0,0,
+Arts & Cultural Resources,Museums,"Floyd County, Virginia",1,0,0,2026-12-14
 Arts & Cultural Resources,Museums,"City of Radford, Virginia",2,0,0,2026-12-14
 Arts & Cultural Resources,Museums,"Mercer County, West Virginia",0,0,0,
 Arts & Cultural Resources,Museums,"Monroe County, West Virginia",0,0,0,
@@ -387,21 +387,21 @@ Arts & Cultural Resources,Libraries,"Monroe County, West Virginia",0,0,1,
 Arts & Cultural Resources,Cultural centers & festivals,"Giles County, Virginia",0,0,0,
 Arts & Cultural Resources,Cultural centers & festivals,"Pulaski County, Virginia",1,0,0,2026-12-14
 Arts & Cultural Resources,Cultural centers & festivals,"Montgomery County, Virginia",1,0,0,2026-12-14
-Arts & Cultural Resources,Cultural centers & festivals,"Floyd County, Virginia",0,0,0,
+Arts & Cultural Resources,Cultural centers & festivals,"Floyd County, Virginia",1,0,0,2026-12-14
 Arts & Cultural Resources,Cultural centers & festivals,"City of Radford, Virginia",0,0,0,
 Arts & Cultural Resources,Cultural centers & festivals,"Mercer County, West Virginia",0,0,0,
 Arts & Cultural Resources,Cultural centers & festivals,"Monroe County, West Virginia",0,0,0,
 Recreation,Parks,"Giles County, Virginia",10,0,0,2026-12-14
 Recreation,Parks,"Pulaski County, Virginia",8,0,0,2026-12-14
 Recreation,Parks,"Montgomery County, Virginia",11,6,0,2026-12-14
-Recreation,Parks,"Floyd County, Virginia",0,0,0,
+Recreation,Parks,"Floyd County, Virginia",3,0,0,2026-12-14
 Recreation,Parks,"City of Radford, Virginia",3,0,0,2026-12-14
 Recreation,Parks,"Mercer County, West Virginia",0,0,0,
 Recreation,Parks,"Monroe County, West Virginia",0,0,0,
 Recreation,Trails,"Giles County, Virginia",3,0,0,2026-12-14
 Recreation,Trails,"Pulaski County, Virginia",3,0,0,2026-12-14
 Recreation,Trails,"Montgomery County, Virginia",3,0,0,2026-12-14
-Recreation,Trails,"Floyd County, Virginia",0,0,0,
+Recreation,Trails,"Floyd County, Virginia",2,0,0,2026-12-14
 Recreation,Trails,"City of Radford, Virginia",1,0,0,2026-12-14
 Recreation,Trails,"Mercer County, West Virginia",0,0,0,
 Recreation,Trails,"Monroe County, West Virginia",0,0,0,
@@ -415,14 +415,14 @@ Recreation,River & lake access,"Monroe County, West Virginia",0,0,0,
 Recreation,Campgrounds,"Giles County, Virginia",2,0,0,2026-12-14
 Recreation,Campgrounds,"Pulaski County, Virginia",2,0,0,2026-12-14
 Recreation,Campgrounds,"Montgomery County, Virginia",0,0,0,
-Recreation,Campgrounds,"Floyd County, Virginia",0,0,0,
+Recreation,Campgrounds,"Floyd County, Virginia",1,0,0,2026-12-14
 Recreation,Campgrounds,"City of Radford, Virginia",0,0,0,
 Recreation,Campgrounds,"Mercer County, West Virginia",0,0,0,
 Recreation,Campgrounds,"Monroe County, West Virginia",0,0,0,
 Recreation,Sports & recreation centers,"Giles County, Virginia",2,0,0,2026-12-14
 Recreation,Sports & recreation centers,"Pulaski County, Virginia",0,0,0,
 Recreation,Sports & recreation centers,"Montgomery County, Virginia",2,0,0,2026-12-14
-Recreation,Sports & recreation centers,"Floyd County, Virginia",0,0,0,
+Recreation,Sports & recreation centers,"Floyd County, Virginia",2,0,0,2026-12-14
 Recreation,Sports & recreation centers,"City of Radford, Virginia",1,0,0,2026-12-14
 Recreation,Sports & recreation centers,"Mercer County, West Virginia",0,0,0,
 Recreation,Sports & recreation centers,"Monroe County, West Virginia",0,0,0,

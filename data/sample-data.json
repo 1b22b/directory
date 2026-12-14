@@ -26534,11 +26534,13 @@
    "slug": "floyd-country-store",
    "name": "The Floyd Country Store (Cafe & Soda Fountain)",
    "categories": [
-    "food"
+    "food",
+    "arts"
    ],
    "subcategories": [
     "Restaurants",
-    "Cafes & coffee"
+    "Cafes & coffee",
+    "Theaters & venues"
    ],
    "tags": [
     "cafe",
@@ -28147,6 +28149,631 @@
    "lon": -80.3213,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-FLC001",
+   "slug": "carilion-clinic-family-medicine-floyd",
+   "name": "Carilion Clinic Family Medicine - Floyd",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "family medicine",
+    "primary care"
+   ],
+   "address": "911 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2031",
+   "website": "https://www.carilionclinic.org/locations/carilion-clinic-family-medicine-floyd",
+   "hours_note": "Mon-Fri 7:30 a.m.-5:30 p.m. (per VirginiaNavigator)",
+   "description": "Carilion primary-care practice on East Main Street in Floyd offering family medicine for adults and children.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Carilion Clinic location page; VirginiaNavigator; WebMD practice listing",
+   "source_url": "https://www.carilionclinic.org/locations/carilion-clinic-family-medicine-floyd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Carilion Clinic corporate location page"
+  },
+  {
+   "id": "REAL-FLC002",
+   "slug": "tri-area-community-health-floyd",
+   "name": "Tri-Area Community Health - Floyd",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "community health center",
+    "primary care",
+    "behavioral health"
+   ],
+   "address": "140 Christiansburg Pike NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-9290",
+   "website": "https://www.triareahealth.org/floyd",
+   "hours_note": "",
+   "description": "Community health center clinic in Floyd providing primary care and behavioral health, with a sliding-scale program.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Tri-Area Community Health website; 211 Virginia",
+   "source_url": "https://www.triareahealth.org/floyd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Appointment number from the Tri-Area patients page.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLC003",
+   "slug": "win-care-health-clinic",
+   "name": "WIN Care Health Clinic",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "primary care",
+    "integrative"
+   ],
+   "address": "706 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-8700",
+   "website": "http://www.wincarehealth.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Wholistic Integrative Networked (WIN) Care primary-care clinic on East Main Street, opened in October 2025.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Business website; Floyd Times (Nov 2025); Google Maps listing data",
+   "source_url": "https://www.floydtimes.com/wincare-offers-new-services-in-floyd/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLB001",
+   "slug": "living-river-wellness-day-spa",
+   "name": "Living River Wellness & Day Spa",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "massage",
+    "facials",
+    "spa"
+   ],
+   "address": "187 N Locust St (upstairs)",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-7721",
+   "website": "https://www.massagebook.com/biz/LivingRiverWellness",
+   "hours_note": "By appointment",
+   "description": "Day spa upstairs on North Locust Street offering therapeutic massage, facials and other spa treatments, by appointment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "Visit Floyd; MassageBook booking page; Google Maps listing data",
+   "source_url": "https://visitfloydva.com/business/living-river-wellness-womanly-arts/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Website field is the business's MassageBook booking page.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Only a third-party booking page (MassageBook) and directories"
+  },
+  {
+   "id": "REAL-FLB002",
+   "slug": "suzannes-day-spa-living-light-river-studio",
+   "name": "Suzanne's Day Spa (Living Light River Studio)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "massage",
+    "Rolfing",
+    "sauna"
+   ],
+   "address": "407 Slusher Store Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 525-9065",
+   "website": "https://www.suzannesdayspa.com/home",
+   "hours_note": "By appointment",
+   "description": "Massage therapy and spa services by appointment at Living Light River Studio; Rolfing sessions and sauna also offered at the studio.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "Business website",
+   "source_url": "https://www.suzannesdayspa.com/home",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site says massage therapy is the only service available at the time of the check.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLN001",
+   "slug": "twinkle-toes-nail-salon",
+   "name": "Twinkle Toes Nail Salon",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "manicure",
+    "pedicure"
+   ],
+   "address": "613 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 267-6219",
+   "website": "https://twinkletoesfloyd.square.site/",
+   "hours_note": "",
+   "description": "Nail salon on East Main Street offering manicures and pedicures.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Business booking site; Salons10 directory; Google Maps listing data",
+   "source_url": "https://twinkletoesfloyd.square.site/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Square-hosted booking/store site"
+  },
+  {
+   "id": "REAL-FLN002",
+   "slug": "four-season-nails-studio-llc",
+   "name": "Four Season Nails Studio, LLC",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "nails",
+    "acrylic"
+   ],
+   "address": "222B E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 229-5487",
+   "website": "",
+   "hours_note": "Tue-Sat 10-7, Sun-Mon closed",
+   "description": "Nail salon on East Main Street with acrylic and other nail services.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "Salons10 directory; New River Valley Best directory; Google Maps listing data",
+   "source_url": "https://www.salons10.org/US/Floyd/112763041729521/Four-Season-Nails-Studio%2C-LLC",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; confirmed by three directory sources.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-FLN003",
+   "slug": "creative-edge-nail-studio",
+   "name": "Creative Edge Nail Studio",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [],
+   "address": "177 Webbs Mill Rd N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NailSalon",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only one directory page found (AllPages, 540-745-2661).",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-FLK001",
+   "slug": "warren-g-lineberry-community-park",
+   "name": "Warren G. Lineberry Community Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "community park",
+    "stage",
+    "gazebo"
+   ],
+   "address": "250 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Town of Floyd community park with a stage, gazebo, playground area and open field for events, next to downtown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Partnership for Floyd; Town of Floyd master plan (2016); Exa Places",
+   "source_url": "https://partnershipforfloyd.org/lineberry-park-3/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Maintained by the Town of Floyd; developed by Partnership for Floyd.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
+  },
+  {
+   "id": "REAL-FLK002",
+   "slug": "rocky-knob-recreation-area-blue-ridge-parkway-milepost-169",
+   "name": "Rocky Knob Recreation Area (Blue Ridge Parkway, Milepost 169)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails",
+    "Campgrounds"
+   ],
+   "tags": [
+    "Blue Ridge Parkway",
+    "campground",
+    "picnic area",
+    "hiking"
+   ],
+   "address": "Blue Ridge Parkway, Milepost 169",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Visitor center weekends in season; check NPS",
+   "description": "One of the original Blue Ridge Parkway recreation areas, with a campground, picnic area, visitor center and the 10.8-mile Rock Castle Gorge Trail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "National Park Service; Visit Floyd; Recreation.gov",
+   "source_url": "https://www.nps.gov/blri/planyourvisit/rocky-knob.htm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Near the Floyd-Patrick county line; shown under Floyd per Visit Floyd. ZIP given is Floyd's.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
+  },
+  {
+   "id": "REAL-FLK003",
+   "slug": "buffalo-mountain-natural-area-preserve",
+   "name": "Buffalo Mountain Natural Area Preserve",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "hiking",
+    "natural area preserve",
+    "summit views"
+   ],
+   "address": "Trailhead parking off VA 799 (Conner Grove Rd)",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "2,121-acre Virginia DCR natural area preserve around Buffalo Mountain with hiking trails to a 3,971-foot summit; a small gravel lot serves the trailheads.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Virginia DCR; Virginia DWR Birding & Wildlife Trail",
+   "source_url": "https://www.dcr.virginia.gov/natural-heritage/natural-area-preserves/buffalo",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Reach by US 221, then VA 727 and VA 799; check DCR for parking rules and hunting closures. Street address not published.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official state agency page used as source"
+  },
+  {
+   "id": "REAL-FLK004",
+   "slug": "floyd-county-parks-and-recreation",
+   "name": "Floyd County Parks and Recreation",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "athletics",
+    "youth sports",
+    "recreation programs"
+   ],
+   "address": "210 Park Dr NW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-6393",
+   "website": "https://floydcountyparksandrec.org/",
+   "hours_note": "",
+   "description": "County recreation department running youth and adult athletics, programs and community events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Floyd County government site; department website",
+   "source_url": "https://www.floydcova.gov/recreation",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLK005",
+   "slug": "buffalo-mountain-disc-golf-course",
+   "name": "Buffalo Mountain Disc Golf Course",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "disc golf",
+    "tee times"
+   ],
+   "address": "",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://buffalomountaindiscgolf.com/",
+   "hours_note": "",
+   "description": "36-hole disc golf course on a 100-acre farm in Willis, open daily by scheduled tee time; cabins on site.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Business website; Visit Floyd",
+   "source_url": "https://buffalomountaindiscgolf.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address not shown on the pages read; it is part of the Cabins Off The Parkway farm in Willis.",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLU001",
+   "slug": "floyd-county-historical-society-museum",
+   "name": "Floyd County Historical Society Museum",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "local history",
+    "free admission"
+   ],
+   "address": "217 N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3247",
+   "website": "https://floydhistoricalsociety.org/",
+   "hours_note": "Fri-Sat noon-4 p.m., April-December; reopens April 16, 2027",
+   "description": "Local history museum in The Ridgemont, a 1913 former hospital, with exhibits, a small store and special tours; free admission.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "Business website; Visit Floyd",
+   "source_url": "https://floydhistoricalsociety.org/about/hours-directions/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLU002",
+   "slug": "floyd-center-for-the-arts",
+   "name": "Floyd Center for the Arts",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Visual artists & galleries",
+    "Cultural centers & festivals"
+   ],
+   "tags": [
+    "gallery",
+    "classes",
+    "gift shop"
+   ],
+   "address": "220 Parkway Ln S, Suite 1",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2784",
+   "website": "https://www.floydartcenter.org/",
+   "hours_note": "",
+   "description": "Arts center with gallery space, classes, a gift shop supporting local artists, concerts and festivals; free admission.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ArtGallery",
+   "source": "Business website; Visit Floyd",
+   "source_url": "https://www.floydartcenter.org/visit-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLU003",
+   "slug": "a-new-leaf-gallery-floyd-artists-association",
+   "name": "A New Leaf Gallery (Floyd Artists Association)",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Visual artists & galleries"
+   ],
+   "tags": [
+    "gallery",
+    "First Friday"
+   ],
+   "address": "203 S Locust St (The Station)",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-7367",
+   "website": "https://anewleaf-gallery.com/",
+   "hours_note": "",
+   "description": "Artist-run gallery in The Station showcasing member artists, with First Friday receptions and classes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ArtGallery",
+   "source": "Business website; Visit Floyd",
+   "source_url": "https://anewleaf-gallery.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-FLU004",
+   "slug": "the-june-bug-center-floyd-community-theatre-guild",
+   "name": "The June Bug Center (Floyd Community Theatre Guild)",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Theaters & venues"
+   ],
+   "tags": [
+    "theatre",
+    "community theater",
+    "classes"
+   ],
+   "address": "251 Parkway Ln S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-6550",
+   "website": "",
+   "hours_note": "",
+   "description": "Performing arts and education center on Parkway Lane South; home of the Floyd Community Theatre Guild's year-round adult and youth shows and classes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsTheater",
+   "source": "Floyd County Chamber of Commerce; Visit Floyd; Exa Places",
+   "source_url": "https://visitfloydva.com/business/floyd-community-theatre-guild/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Website floydctg.com did not load from the box; not listed as the website.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from the county chamber and tourism listings; the guild's own site did not load from the box"
   }
  ]
 }

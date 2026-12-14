@@ -27,7 +27,7 @@ top category,Professional & Financial Services,,"City of Radford, Virginia",16
 top category,Health & Wellness,,"Giles County, Virginia",5
 top category,Health & Wellness,,"Pulaski County, Virginia",6
 top category,Health & Wellness,,"Montgomery County, Virginia",12
-top category,Health & Wellness,,"Floyd County, Virginia",0
+top category,Health & Wellness,,"Floyd County, Virginia",7
 top category,Health & Wellness,,"City of Radford, Virginia",6
 top category,Farms & Markets,,"Giles County, Virginia",2
 top category,Farms & Markets,,"Pulaski County, Virginia",1
@@ -37,12 +37,12 @@ top category,Farms & Markets,,"City of Radford, Virginia",1
 top category,Arts & Cultural Resources,,"Giles County, Virginia",4
 top category,Arts & Cultural Resources,,"Pulaski County, Virginia",7
 top category,Arts & Cultural Resources,,"Montgomery County, Virginia",11
-top category,Arts & Cultural Resources,,"Floyd County, Virginia",0
+top category,Arts & Cultural Resources,,"Floyd County, Virginia",5
 top category,Arts & Cultural Resources,,"City of Radford, Virginia",3
 top category,Recreation,,"Giles County, Virginia",13
 top category,Recreation,,"Pulaski County, Virginia",11
 top category,Recreation,,"Montgomery County, Virginia",14
-top category,Recreation,,"Floyd County, Virginia",0
+top category,Recreation,,"Floyd County, Virginia",5
 top category,Recreation,,"City of Radford, Virginia",4
 top category,Lodging & Visitor Services,,"Giles County, Virginia",0
 top category,Lodging & Visitor Services,,"Pulaski County, Virginia",0
@@ -247,7 +247,7 @@ subcategory,Professional & Financial Services,IT & web,"City of Radford, Virgini
 subcategory,Health & Wellness,Clinics & doctors,"Giles County, Virginia",4
 subcategory,Health & Wellness,Clinics & doctors,"Pulaski County, Virginia",3
 subcategory,Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",5
-subcategory,Health & Wellness,Clinics & doctors,"Floyd County, Virginia",0
+subcategory,Health & Wellness,Clinics & doctors,"Floyd County, Virginia",3
 subcategory,Health & Wellness,Clinics & doctors,"City of Radford, Virginia",3
 subcategory,Health & Wellness,Dentists,"Giles County, Virginia",0
 subcategory,Health & Wellness,Dentists,"Pulaski County, Virginia",0
@@ -272,7 +272,7 @@ subcategory,Health & Wellness,Fitness,"City of Radford, Virginia",0
 subcategory,Health & Wellness,Salons & barbers,"Giles County, Virginia",1
 subcategory,Health & Wellness,Salons & barbers,"Pulaski County, Virginia",3
 subcategory,Health & Wellness,Salons & barbers,"Montgomery County, Virginia",7
-subcategory,Health & Wellness,Salons & barbers,"Floyd County, Virginia",0
+subcategory,Health & Wellness,Salons & barbers,"Floyd County, Virginia",4
 subcategory,Health & Wellness,Salons & barbers,"City of Radford, Virginia",3
 subcategory,Farms & Markets,Farmers markets,"Giles County, Virginia",2
 subcategory,Farms & Markets,Farmers markets,"Pulaski County, Virginia",1
@@ -307,7 +307,7 @@ subcategory,Farms & Markets,Nurseries,"City of Radford, Virginia",0
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Pulaski County, Virginia",1
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Montgomery County, Virginia",0
-subcategory,Arts & Cultural Resources,Visual artists & galleries,"Floyd County, Virginia",0
+subcategory,Arts & Cultural Resources,Visual artists & galleries,"Floyd County, Virginia",2
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"City of Radford, Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Pulaski County, Virginia",0
@@ -322,12 +322,12 @@ subcategory,Arts & Cultural Resources,Musicians & bands,"City of Radford, Virgin
 subcategory,Arts & Cultural Resources,Theaters & venues,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Theaters & venues,"Pulaski County, Virginia",1
 subcategory,Arts & Cultural Resources,Theaters & venues,"Montgomery County, Virginia",2
-subcategory,Arts & Cultural Resources,Theaters & venues,"Floyd County, Virginia",0
+subcategory,Arts & Cultural Resources,Theaters & venues,"Floyd County, Virginia",2
 subcategory,Arts & Cultural Resources,Theaters & venues,"City of Radford, Virginia",0
 subcategory,Arts & Cultural Resources,Museums,"Giles County, Virginia",1
 subcategory,Arts & Cultural Resources,Museums,"Pulaski County, Virginia",3
 subcategory,Arts & Cultural Resources,Museums,"Montgomery County, Virginia",6
-subcategory,Arts & Cultural Resources,Museums,"Floyd County, Virginia",0
+subcategory,Arts & Cultural Resources,Museums,"Floyd County, Virginia",1
 subcategory,Arts & Cultural Resources,Museums,"City of Radford, Virginia",2
 subcategory,Arts & Cultural Resources,Libraries,"Giles County, Virginia",3
 subcategory,Arts & Cultural Resources,Libraries,"Pulaski County, Virginia",2
@@ -337,17 +337,17 @@ subcategory,Arts & Cultural Resources,Libraries,"City of Radford, Virginia",1
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Pulaski County, Virginia",1
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Montgomery County, Virginia",1
-subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Floyd County, Virginia",0
+subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Floyd County, Virginia",1
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"City of Radford, Virginia",0
 subcategory,Recreation,Parks,"Giles County, Virginia",10
 subcategory,Recreation,Parks,"Pulaski County, Virginia",8
 subcategory,Recreation,Parks,"Montgomery County, Virginia",11
-subcategory,Recreation,Parks,"Floyd County, Virginia",0
+subcategory,Recreation,Parks,"Floyd County, Virginia",3
 subcategory,Recreation,Parks,"City of Radford, Virginia",3
 subcategory,Recreation,Trails,"Giles County, Virginia",3
 subcategory,Recreation,Trails,"Pulaski County, Virginia",3
 subcategory,Recreation,Trails,"Montgomery County, Virginia",3
-subcategory,Recreation,Trails,"Floyd County, Virginia",0
+subcategory,Recreation,Trails,"Floyd County, Virginia",2
 subcategory,Recreation,Trails,"City of Radford, Virginia",1
 subcategory,Recreation,River & lake access,"Giles County, Virginia",4
 subcategory,Recreation,River & lake access,"Pulaski County, Virginia",2
@@ -357,12 +357,12 @@ subcategory,Recreation,River & lake access,"City of Radford, Virginia",0
 subcategory,Recreation,Campgrounds,"Giles County, Virginia",2
 subcategory,Recreation,Campgrounds,"Pulaski County, Virginia",2
 subcategory,Recreation,Campgrounds,"Montgomery County, Virginia",0
-subcategory,Recreation,Campgrounds,"Floyd County, Virginia",0
+subcategory,Recreation,Campgrounds,"Floyd County, Virginia",1
 subcategory,Recreation,Campgrounds,"City of Radford, Virginia",0
 subcategory,Recreation,Sports & recreation centers,"Giles County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"Pulaski County, Virginia",0
 subcategory,Recreation,Sports & recreation centers,"Montgomery County, Virginia",2
-subcategory,Recreation,Sports & recreation centers,"Floyd County, Virginia",0
+subcategory,Recreation,Sports & recreation centers,"Floyd County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"City of Radford, Virginia",1
 subcategory,Recreation,Outfitters & rentals,"Giles County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Pulaski County, Virginia",0
