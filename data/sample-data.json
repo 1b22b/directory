@@ -176,41 +176,6 @@
  ],
  "listings": [
   {
-   "id": "SAMPLE-0003",
-   "slug": "sample-electric-service",
-   "name": "Sample Electric Service",
-   "categories": [
-    "home"
-   ],
-   "subcategories": [
-    "Electrical"
-   ],
-   "tags": [
-    "wiring",
-    "generators",
-    "panel upgrades"
-   ],
-   "address": "121 Sample Street",
-   "town": "Christiansburg",
-   "zip": "24073",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.1187,
-   "lon": -80.4231,
-   "online_only": false,
-   "phone": "(540) 555-0103",
-   "website": "https://example.com/sample-electric-service",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for an electrician handling home wiring and panel upgrades. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Electrician",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0004",
    "slug": "sample-heating-cooling",
    "name": "Sample Heating & Cooling",
@@ -16544,6 +16509,484 @@
    "note": "Unverified: single directory listing (WhereOrg), phone only; no own site or second source.",
    "lat": 37.3059,
    "lon": -80.866
+  },
+  {
+   "id": "REAL-EL001",
+   "slug": "bell-electric",
+   "name": "Bell Electric",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician",
+    "residential",
+    "commercial"
+   ],
+   "address": "560 Depot St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-5397",
+   "website": "https://www.bellelectric.com/",
+   "hours_note": "",
+   "description": "Electrical contractor in Christiansburg's Cambria district, serving the New River Valley since 1981.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2705168512, Class A, Electrical, expires 2028-07-31); business website",
+   "source_url": "https://www.bellelectric.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705168512 seen 2026-12-14 under Bell Electric of Blacksburg LLC at 560 Depot St NE (the office address).",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-EL002",
+   "slug": "tony-houff-electrical-contractor-inc",
+   "name": "Tony Houff Electrical Contractor, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician",
+    "residential",
+    "commercial",
+    "industrial"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-8118",
+   "website": "https://www.tonyhouffelectric.com/",
+   "hours_note": "Monday-Friday 8 a.m.-4 p.m.",
+   "description": "Electrical contractor serving Blacksburg, Christiansburg, Radford and the New River Valley since 1978; residential, commercial and industrial work.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2701033268, Class A, Electrical, expires 2028-11-30); business website",
+   "source_url": "https://www.tonyhouffelectric.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): DPOR lists only a PO Box (414, Christiansburg) and the site gives none. DPOR license 2701033268 seen 2026-12-14. Fax (540) 382-7626.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-EL003",
+   "slug": "tech-connect-electric",
+   "name": "Tech Connect Electric",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician",
+    "emergency service"
+   ],
+   "address": "100 Hubbard St, Suite E",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 200-8678",
+   "website": "https://techconnectelectric.com/",
+   "hours_note": "",
+   "description": "Licensed electrician in Blacksburg offering residential electrical service and 24/7 emergency calls.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2705192677, Class C, Electrical, expires 2028-07-31); business website",
+   "source_url": "https://techconnectelectric.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705192677 seen 2026-12-14, same Hubbard St suite address.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-EL004",
+   "slug": "kenley-electric-inc",
+   "name": "Kenley Electric, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician",
+    "generators",
+    "panels"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 392-5638",
+   "website": "https://kenleyelectric.com/",
+   "hours_note": "Monday-Friday 7:30 a.m.-4 p.m.",
+   "description": "Class A electrical contractor for residential, commercial and industrial work, including generators and breaker panels.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2705115540, Class A, Electrical, expires 2027-06-30); business website",
+   "source_url": "https://kenleyelectric.com/aboutcontact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the site gives none and the DPOR address (2531 Fire Tower Rd) may be a residence. DPOR license 2705115540 seen 2026-12-14. Site also lists Giles, Pulaski and Radford service areas; based in Christiansburg.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-EL005",
+   "slug": "dannys-electrical-service-inc",
+   "name": "Danny's Electrical Service, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician",
+    "panels"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 998-5750",
+   "website": "https://dannyselectrical.com/",
+   "hours_note": "",
+   "description": "Residential electrical service, including panel installs and repairs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2705194823, Class C, Electrical, expires 2027-03-31); business website",
+   "source_url": "https://dannyselectrical.com/giles-county/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the 1001 Doubletree Ln address on the site and in DPOR may be a residence. DPOR license 2705194823 seen 2026-12-14. Also advertises Giles, Pulaski and Radford service.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-EL006",
+   "slug": "alvis-laing-electric-company",
+   "name": "Alvis-Laing Electric Company",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician",
+    "industrial",
+    "commercial"
+   ],
+   "address": "115 Industrial Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-9351",
+   "website": "https://www.alvislaingelectric.com/",
+   "hours_note": "",
+   "description": "Industrial and commercial electrical contractor serving the New River Valley since 1973.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2705167804, Class A, Electrical, expires 2028-03-31); business website",
+   "source_url": "https://www.alvislaingelectric.com/about",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705167804 seen 2026-12-14, same address.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-EL007",
+   "slug": "buddy-electric-llc",
+   "name": "Buddy Electric LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician",
+    "residential"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 427-7177",
+   "website": "https://buddyelectricllc.com/",
+   "hours_note": "",
+   "description": "Residential electrician serving Blacksburg, Roanoke and the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2705190502, Class A, Electrical, expires 2028-01-31); business website",
+   "source_url": "https://buddyelectricllc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the DPOR address (1181 Arrington Rd) may be a residence. DPOR license 2705190502 seen 2026-12-14.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-EL008",
+   "slug": "shining-light-electric-llc",
+   "name": "Shining Light Electric, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 235-4710",
+   "website": "",
+   "hours_note": "",
+   "description": "Electrical contractor in Narrows serving Giles County and nearby counties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2705188983, Class B, Electrical, expires 2028-02-29); Giles County Chamber member directory; BBB listing",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: DPOR address (109 Orchard Dr, Narrows) may be a residence. DPOR license 2705188983 seen 2026-12-14. No own website found (a similarly named California firm is a different business). BBB page returned a block when fetched; listing seen in search results.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-EL009",
+   "slug": "dublin-electrical-contractors-inc",
+   "name": "Dublin Electrical Contractors, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [
+    "electrician"
+   ],
+   "address": "5635 Dunlap Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1037",
+   "website": "",
+   "hours_note": "",
+   "description": "Electrical contractor on Dunlap Road in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Virginia DPOR license lookup (license 2705060434, Class A, Electrical, expires 2027-02-28); BuildZoom contractor listing",
+   "source_url": "https://www.buildzoom.com/contractor/dublin-electrical-contractors-inc",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705060434 seen 2026-12-14. No own website found. The 5635 Dunlap Rd address may double as a residence; not confirmed.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "UNVERIFIED-EL010",
+   "slug": "bradley-electric-and-custom-finishes",
+   "name": "Bradley Electric and Custom Finishes",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [],
+   "address": "309 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Giles Chamber member list only; the phone has a West Virginia area code (304). No DPOR record or second source checked.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-EL011",
+   "slug": "christians-electrical-services-llc",
+   "name": "Christians Electrical Services LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "",
+   "source_url": "https://www.buildzoom.com/contractor/christians-electrical-services-llc",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: DPOR shows licenses 2705077988 (expired 2007-08-31) and 2705111554 at 6172 Skyview Cir, Dublin (looks residential, so address withheld); BuildZoom page marks it verified. Current license status and any website not confirmed.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "UNVERIFIED-EL012",
+   "slug": "focus-electric-llc",
+   "name": "Focus Electric LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "",
+   "source_url": "https://www.buildzoom.com/contractor/focus-electric-llc-radford-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: BuildZoom page only, citing a DPOR electrical license; address looks residential. Address withheld. Not independently confirmed.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-EL013",
+   "slug": "morris-plumbing-and-electrical",
+   "name": "Morris Plumbing and Electrical",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "",
+   "source_url": "https://www.buildzoom.com/contractor/morris-plumbing-and-electrical",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: BuildZoom page only, citing a DPOR license; no own website seen; address looks residential. Address withheld. Not independently confirmed.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-EL014",
+   "slug": "little-river-ventures",
+   "name": "Little River Ventures",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "",
+   "source_url": "https://www.buildzoom.com/contractor/little-river-ventures",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: BuildZoom page only (owner-run, listed with a residential building license); address looks residential. Address withheld. Not independently confirmed.",
+   "lat": 37.1072,
+   "lon": -80.5619
   }
  ]
 }
