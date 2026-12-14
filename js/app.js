@@ -6,7 +6,6 @@
   var data = window.NRV_DATA, zips = window.NRV_ZIPS;
   if (scope) data = { categories: data.categories, listings: data.listings.filter(function (l) { return l.county === scope.county && l.state === scope.state; }) };
   var DEFAULT_RADIUS = scope ? '0' : '25';
-  var sampleWord = data.listings.length && data.listings.every(function (l) { return l.status === 'sample'; }) ? 'sample listing' : 'listing';
   var CATS = {}; data.categories.forEach(function (c) { CATS[c.id] = c; });
   var $ = function (id) { return document.getElementById(id); };
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
@@ -60,7 +59,7 @@
       status.textContent = res.results.length + ' listing' + (res.results.length === 1 ? '' : 's') + rad + res.origin.label + (r.opts.radius ? ', nearest first.' : '.') +
         (res.outside ? ' ' + res.outside + ' online listing' + (res.outside === 1 ? '' : 's') + ' shown regardless of distance.' : '');
     } else if (!(r.zipTyped.length > 0 && r.zipTyped.length < 5)) {
-      status.textContent = res.results.length + ' ' + sampleWord + (res.results.length === 1 ? '' : 's') + ', sorted by name. Enter a ZIP code to sort by distance.';
+      status.textContent = res.results.length + ' listing' + (res.results.length === 1 ? '' : 's') + ', sorted by name. Enter a ZIP code to sort by distance.';
     }
     lastResult = res.results; list.innerHTML = '';
     if (!res.results.length) { list.appendChild(el('li', 'empty', 'No listings match. Try a larger distance or fewer keywords.')); return; }
@@ -72,7 +71,7 @@
       var dist = x.distance != null ? '<span class="dist">' + miles(x.distance) + (x.beyond ? ' (shown regardless of distance)' : '') + '</span>' : '';
       li.innerHTML = '<a class="th" href="' + base + 'listing/' + l.slug + '.html" tabindex="-1" aria-hidden="true"><img src="' + thumbSrc(l) + '" alt="" loading="lazy"></a>' +
         '<div class="bd"><h3><a href="' + base + 'listing/' + l.slug + '.html">' + esc(l.name) + '</a></h3>' +
-        '<p class="meta">' + (l.status === 'sample' ? '<span class="pill">Sample</span>' : '') + where + dist + '</p>' +
+        '<p class="meta">' + (l.status !== 'real' ? '<span class="pill">Sample</span>' : '') + where + dist + '</p>' +
         '<p class="meta">' + cats + '</p>' +
         '<p class="desc">' + esc(l.description.split('. ')[0]) + '.</p>' +
         '<ul class="tags">' + l.tags.concat(l.subcategories).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';

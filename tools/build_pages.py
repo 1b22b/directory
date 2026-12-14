@@ -113,6 +113,14 @@ def place(l):
     return "%s, %s" % (l["town"], county_label(l))
 
 
+def is_real(l):
+    return l.get("status") == "real"
+
+
+def has_sample(listings):
+    return any(not is_real(l) for l in listings)
+
+
 def is_sample(listings):
     return bool(listings) and all(l.get("status") == "sample" for l in listings)
 
@@ -144,7 +152,7 @@ def tiles_html(listings, sample):
         for c in l["categories"]:
             counts[c] = counts.get(c, 0) + 1
     out = []
-    word = "sample listing" if sample else "listing"
+    word = "listing"
     for c in CAT.values():
         n = counts.get(c["id"], 0)
         out.append('<li><button class="tile" type="button" data-cat="%s" aria-pressed="false" style="--c:%s"%s>%s<span><b>%s</b><small>%d %s%s</small></span></button></li>'
@@ -164,7 +172,7 @@ def doc_li(l, base, sample):
     return ('<li class="doc" style="--c:%s" id="%s"><a class="th" href="%slisting/%s.html" tabindex="-1" aria-hidden="true"><img src="%s%s" alt="" loading="lazy"></a>'
             '<div class="bd"><h3><a href="%slisting/%s.html">%s</a></h3><p class="meta">%s%s</p><p class="meta">%s</p><p class="desc">%s.</p><ul class="tags">%s</ul></div></li>'
             % (c["color"], esc(l["slug"]), base, esc(l["slug"]), base, thumb, base, esc(l["slug"]), esc(l["name"]),
-               '<span class="pill">Sample</span>' if l.get("status") == "sample" else "", where, cats,
+               '<span class="pill">Sample</span>' if not is_real(l) else "", where, cats,
                esc(l["description"].split(". ")[0]), tags))
 
 
@@ -172,12 +180,13 @@ def landing_page(listings, loc=None):
     """Landing page (loc=None) or a county page."""
     base = "../" if loc else ""
     sample = is_sample(listings)
+    mixed = has_sample(listings)
     if loc:
         title, meta = loc["title"], loc["meta"]
         canon = "%s/%s/" % (DOMAIN, loc["slug"])
         n = len(listings)
         intro = ("Businesses, artists, parks, and public services in %s, including %s. "
-                 "%d %slisting%s below; enter a ZIP code to sort by distance.") % (loc["full"], loc["towns"], n, "sample " if sample else "", "" if n == 1 else "s")
+                 "%d listing%s below; enter a ZIP code to sort by distance.") % (loc["full"], loc["towns"], n, "" if n == 1 else "s")
         head_block = ('<a href="../index.html" aria-label="NRV Directory home">%s</a>\n<h1 class="loc-title">%s</h1>\n<p class="tag">%s</p>'
                       % (LOGO_SVG, esc(loc["full"]), esc(intro)))
         scope = '<script>window.NRV_BASE="../";window.NRV_SCOPE={county:%s,state:%s};</script>' % (json.dumps(loc["county"]), json.dumps(loc["state"]))
@@ -203,7 +212,13 @@ def landing_page(listings, loc=None):
     ld_tags = '<script type="application/ld+json">%s</script>\n' % json.dumps(ld, indent=1)
     if bc:
         ld_tags += '<script type="application/ld+json">%s</script>\n' % json.dumps(bc, indent=1)
-    status = "%d %slisting%s, sorted by name. Enter a ZIP code to sort by distance." % (len(listings), "sample " if sample else "", "" if len(listings) == 1 else "s")
+    status = "%d listing%s, sorted by name. Enter a ZIP code to sort by distance." % (len(listings), "" if len(listings) == 1 else "s")
+    if mixed:
+        bar = ('<div class="sample-bar">Prototype. Listings marked "Sample" are invented for design testing; the others are real businesses.</div>'
+               if any(is_real(l) for l in listings) else
+               '<div class="sample-bar">Design prototype with invented sample data. None of these listings are real. <a href="%spitches.html">See the three listing-page designs</a></div>' % base)
+    else:
+        bar = ""
     return '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -215,7 +230,7 @@ def landing_page(listings, loc=None):
 <link rel="stylesheet" href="%(base)scss/site.css"><link rel="stylesheet" href="%(base)scss/landing.css">
 %(ld)s</head>
 <body>
-<div class="sample-bar">Design prototype with invented sample data. None of these listings are real. <a href="%(base)spitches.html">See the three listing-page designs</a></div>
+%(bar)s
 <header class="masthead">
 %(head)s
 <div class="riverbar">%(wavy)s
@@ -250,7 +265,7 @@ def landing_page(listings, loc=None):
 <script src="%(base)sjs/search.js"></script><script src="%(base)sjs/app.js"></script>
 </body></html>
 ''' % dict(title=esc(title), meta=esc(meta), robots=robots_meta(), canon=canon, base=base, ld=ld_tags, head=head_block, wavy=WAVY,
-           locales=locales_nav(base, loc["slug"] if loc else None), crumbs=crumbs, tiles=tiles_html(listings, sample), radius=radius_opts,
+           locales=locales_nav(base, loc["slug"] if loc else None), crumbs=crumbs, tiles=tiles_html(listings, sample), bar=bar, radius=radius_opts,
            status=status, items="".join(doc_li(l, base, sample) for l in listings), scope=scope)
 
 
@@ -267,8 +282,10 @@ def jsonld(l, abs_img):
         d["address"] = {"@type": "PostalAddress", "streetAddress": l["address"], "addressLocality": l["town"], "addressRegion": l["state"],
                         "postalCode": l["zip"], "addressCountry": "US"}
         d["geo"] = {"@type": "GeoCoordinates", "latitude": l["lat"], "longitude": l["lon"]}
-        d["telephone"] = l["phone"]
-    d["sameAs"] = [l["website"]]
+        if l.get("phone"):
+            d["telephone"] = l["phone"]
+    if l.get("website"):
+        d["sameAs"] = [l["website"]]
     return d
 
 
@@ -295,14 +312,22 @@ def facts_dl(l):
     rows = []
     if l["online_only"]:
         rows.append(("Where", esc("Online. Serves the New River Valley (based in %s, %s)" % (l["town"], county_label(l)))))
-    else:
+    elif l.get("address"):
         rows.append(("Address", esc("%s, %s, %s %s" % (l["address"], l["town"], l["state"], l["zip"]))))
+    else:
+        rows.append(("Location", esc("%s, %s" % (l["town"], county_label(l)))))
         rows.append(("County", esc(county_label(l))))
-    rows.append(("Phone", esc(l["phone"])))
-    rows.append(("Website", '<a href="%s" rel="nofollow noopener">%s</a>' % (esc(l["website"]), esc(l["website"].replace("https://", "")))))
-    rows.append(("Hours", esc(l["hours_note"])))
-    rows.append(("Last verified", esc(l["date_verified"]) + (" (sample)" if l.get("status") == "sample" else "")))
-    rows.append(("Source", esc(l["source"])))
+    if l.get("phone"):
+        rows.append(("Phone", esc(l["phone"])))
+    if l.get("website"):
+        rows.append(("Website", '<a href="%s" rel="nofollow noopener">%s</a>' % (esc(l["website"]), esc(l["website"].replace("https://", "")))))
+    if l.get("hours_note"):
+        rows.append(("Hours", esc(l["hours_note"])))
+    rows.append(("Last verified", esc(l["date_verified"]) + ("" if is_real(l) else " (sample)")))
+    if is_real(l) and l.get("source_url"):
+        rows.append(("Source", '%s (<a href="%s" rel="nofollow noopener">source page</a>)' % (esc(l["source"]), esc(l["source_url"]))))
+    else:
+        rows.append(("Source", esc(l["source"])))
     return '<dl class="facts">' + "".join("<dt>%s</dt><dd>%s</dd>" % (k, v) for k, v in rows) + "</dl>"
 
 
@@ -311,7 +336,7 @@ def listing_page(l):
     sub = l["subcategories"][0]
     loc = loc_for(l)
     where = "online, serving the New River Valley" if l["online_only"] else "%s, %s" % (l["town"], loc["full"] if loc else county_label(l))
-    desc = "%s: %s listing in %s.%s" % (l["name"], sub.lower(), where, " Sample data for design testing." if l.get("status") == "sample" else "")
+    desc = "%s: %s listing in %s.%s" % (l["name"], sub.lower(), where, " Sample data for design testing." if not is_real(l) else "")
     abs_img = "" if not l.get("photos") else "%s/%s" % (DOMAIN, l["photos"][0])
     title = "%s | %s in %s | NRV Directory" % (l["name"], sub, ("%s, %s" % (l["town"], l["state"])) if not l["online_only"] else "the NRV")
     imgs = [("../" + x, "") for x in l.get("photos", [])] or [("../" + PLACEHOLDER, PLACEHOLDER_ALT)]
@@ -360,10 +385,11 @@ def listing_page(l):
 ''' % dict(title=esc(title), desc=esc(desc), robots=robots_meta(), domain=DOMAIN, slug=esc(l["slug"]),
            ogimg=('<meta property="og:image" content="%s">' % abs_img) if abs_img else "",
            ld=json.dumps(jsonld(l, abs_img), indent=2), bc=json.dumps(breadcrumb(l), indent=2),
-           samplebar='<div class="sample-bar">Sample listing for design testing. Not a real business.</div>' if l.get("status") == "sample" else "",
+           samplebar='<div class="sample-bar">Sample listing for design testing. Not a real business.</div>' if not is_real(l) else "",
            mini=mini, crumb=crumb, sub=esc(sub), name=esc(l["name"]), badges=badges, cls=cls, m0=imgs[0][0], a0=esc(imgs[0][1]), cap=cap,
            thumbs=thumbs, d=esc(l["description"]), tags=tags, facts=facts_dl(l), script=script,
-           foot='Prototype with invented sample data. The listing image is the "NRV Business" placeholder until a real photo is added.' if l.get("status") == "sample" else "")
+           foot=('Prototype with invented sample data. The listing image is the "NRV Business" placeholder until a real photo is added.' if not is_real(l)
+                 else 'The listing image is the "NRV Business" placeholder until a photo is added.'))
 
 
 # ---------------------------------------------------------------- main
