@@ -63,6 +63,7 @@ const real=data.listings.filter(l=>l.status==='real');
 ok(real.length>=26&&real.every(l=>(l.county==='Giles'||l.county==='Montgomery')&&l.state==='VA'),real.length+' real listings, all in Giles or Montgomery, VA');
 ok(real.every(l=>l.source_url&&/^https?:\/\//.test(l.source_url)&&l.date_verified&&l.source),'every real listing has a source, source URL, and verified date');
 ok(!data.listings.some(l=>l.status!=='real'&&(l.categories.includes('auto')||l.categories[0]==='food')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto or food listings remain in Giles or Montgomery');
+const rf=c=>real.filter(l=>l.categories.includes('food')&&l.county===c).length; ok(rf('Giles')>=20&&rf('Montgomery')>=40,'real restaurant listings: '+rf('Giles')+' in Giles, '+rf('Montgomery')+' in Montgomery');
 ok(data.listings.every(l=>l.status==='real'||l.status==='sample'),'every listing is marked real or sample');
 real.forEach(l=>{ if(!fs.existsSync(path.join(root,'listing',l.slug+'.html'))) throw new Error('no page for '+l.slug); }); ok(true,'every real listing has a listing page');
 // 11. unverified entries are kept in the data but hidden everywhere on the site
