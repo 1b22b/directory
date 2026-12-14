@@ -60,9 +60,9 @@ Object.keys(loc).forEach(k=>{
 data.listings.forEach(l=>{ if(!sitemap.includes('/listing/'+l.slug+'.html')) throw new Error('missing from sitemap: '+l.slug); }); ok(true,'all '+data.listings.length+' listing pages are in sitemap.xml');
 // 10. real data: Giles and Montgomery auto listings
 const real=data.listings.filter(l=>l.status==='real');
-ok(real.length>=26&&real.every(l=>l.categories.includes('auto')&&(l.county==='Giles'||l.county==='Montgomery')&&l.state==='VA'),real.length+' real listings, all auto, Giles or Montgomery, VA');
+ok(real.length>=26&&real.every(l=>(l.county==='Giles'||l.county==='Montgomery')&&l.state==='VA'),real.length+' real listings, all in Giles or Montgomery, VA');
 ok(real.every(l=>l.source_url&&/^https?:\/\//.test(l.source_url)&&l.date_verified&&l.source),'every real listing has a source, source URL, and verified date');
-ok(!data.listings.some(l=>l.status!=='real'&&l.categories.includes('auto')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto listings remain in Giles or Montgomery');
+ok(!data.listings.some(l=>l.status!=='real'&&(l.categories.includes('auto')||l.categories[0]==='food')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto or food listings remain in Giles or Montgomery');
 ok(data.listings.every(l=>l.status==='real'||l.status==='sample'),'every listing is marked real or sample');
 real.forEach(l=>{ if(!fs.existsSync(path.join(root,'listing',l.slug+'.html'))) throw new Error('no page for '+l.slug); }); ok(true,'every real listing has a listing page');
 // 11. unverified entries are kept in the data but hidden everywhere on the site

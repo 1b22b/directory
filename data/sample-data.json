@@ -383,41 +383,6 @@
    "source_url": ""
   },
   {
-   "id": "SAMPLE-0009",
-   "slug": "sample-cafe-on-main",
-   "name": "Sample Cafe on Main",
-   "categories": [
-    "food"
-   ],
-   "subcategories": [
-    "Cafes & coffee"
-   ],
-   "tags": [
-    "coffee",
-    "breakfast",
-    "pastries"
-   ],
-   "address": "163 Sample Street",
-   "town": "Pearisburg",
-   "zip": "24134",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.2399,
-   "lon": -80.7816,
-   "online_only": false,
-   "phone": "(540) 555-0109",
-   "website": "https://example.com/sample-cafe-on-main",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a downtown cafe serving breakfast and lunch. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "CafeOrCoffeeShop",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0010",
    "slug": "sample-smokehouse-bbq",
    "name": "Sample Smokehouse BBQ",
@@ -453,43 +418,6 @@
    "source_url": ""
   },
   {
-   "id": "SAMPLE-0011",
-   "slug": "sample-brewing-co",
-   "name": "Sample Brewing Co.",
-   "categories": [
-    "food",
-    "arts"
-   ],
-   "subcategories": [
-    "Breweries, wineries & cideries",
-    "Theaters & venues"
-   ],
-   "tags": [
-    "craft beer",
-    "live music",
-    "taproom"
-   ],
-   "address": "177 Sample Street",
-   "town": "Blacksburg",
-   "zip": "24060",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.2405,
-   "lon": -80.4367,
-   "online_only": false,
-   "phone": "(540) 555-0111",
-   "website": "https://example.com/sample-brewing-co",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a brewery taproom that also hosts live music nights. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Brewery",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0012",
    "slug": "sample-bakery",
    "name": "Sample Bakery",
@@ -519,41 +447,6 @@
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "Bakery",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
-   "id": "SAMPLE-0013",
-   "slug": "sample-food-truck",
-   "name": "Sample Food Truck",
-   "categories": [
-    "food"
-   ],
-   "subcategories": [
-    "Food trucks"
-   ],
-   "tags": [
-    "tacos",
-    "festivals",
-    "events"
-   ],
-   "address": "191 Sample Street",
-   "town": "Blacksburg",
-   "zip": "24060",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.2725,
-   "lon": -80.4087,
-   "online_only": false,
-   "phone": "(540) 555-0113",
-   "website": "https://example.com/sample-food-truck",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a food truck that moves between events. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "FoodEstablishment",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
@@ -2915,6 +2808,1425 @@
    "address": "1990 Palmer St NW",
    "phone": "(540) 240-3117",
    "website": "https://www.bibbautorepair.com/"
+  },
+  {
+   "id": "REAL-GF001",
+   "slug": "the-happy-hog",
+   "name": "The Happy Hog",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "southern food",
+    "burgers",
+    "sandwiches"
+   ],
+   "address": "100 S Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 922-8100",
+   "website": "https://thehappyhogva.com/",
+   "hours_note": "Monday-Sunday 11 AM-9 PM",
+   "description": "Southern-style restaurant on South Main Street in Pearisburg serving lunch and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Giles County tourism article (Feb 2026)",
+   "source_url": "https://thehappyhogva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF002",
+   "slug": "friends-family-restaurant",
+   "name": "Friends & Family Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "address": "100 Woodland Dr",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-4717",
+   "website": "https://www.friendsandfamilyva.com/",
+   "hours_note": "",
+   "description": "Restaurant on Woodland Drive in Pearisburg serving breakfast, lunch, and dinner. Giles tourism listed it as reopening in February 2026.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Giles County tourism article (Feb 2026)",
+   "source_url": "https://www.friendsandfamilyva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF003",
+   "slug": "la-barranca-mexican-grill",
+   "name": "La Barranca Mexican Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "Mexican",
+    "bar",
+    "catering"
+   ],
+   "address": "418 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2323",
+   "website": "https://labarrancamexicangrill.shop/",
+   "hours_note": "",
+   "description": "Mexican restaurant on North Main Street in Pearisburg with a bar area, outdoor dining, and catering.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giles County Chamber of Commerce member list; Giles County tourism article (Feb 2026)",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF004",
+   "slug": "lucky-star-chinese-restaurant",
+   "name": "Lucky Star Chinese Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Chinese",
+    "buffet",
+    "takeout"
+   ],
+   "address": "316 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2808",
+   "website": "",
+   "hours_note": "",
+   "description": "Chinese restaurant on North Main Street in Pearisburg with a buffet and a full menu.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giles County Chamber of Commerce member list; Giles County tourism article (Feb 2026)",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF005",
+   "slug": "papas-pizzeria-subs",
+   "name": "Papa's Pizzeria & Subs",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "subs",
+    "takeout"
+   ],
+   "address": "111 Tazewell St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1333",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned pizza and sub shop in Pearisburg, serving the community since 1976.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giles County Chamber of Commerce member list; Giles County tourism article (Feb 2026)",
+   "source_url": "https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Chamber list gives the street as 'Tazewell Ave.'; three directory pages say 'Tazewell St'.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF006",
+   "slug": "queens-pizza-subs",
+   "name": "Queen's Pizza & Subs",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "subs",
+    "pasta",
+    "delivery"
+   ],
+   "address": "144 Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-4321",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza and sub shop on Kinter Way in Pearisburg with pasta, salads, and delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giles County tourism article (Feb 2026); New River Water Trail dining page; Menupix",
+   "source_url": "https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF007",
+   "slug": "pizza-plus-pearisburg",
+   "name": "Pizza Plus (Pearisburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "wings",
+    "lunch buffet"
+   ],
+   "address": "507 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3100",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza restaurant on North Main Street in Pearisburg, one of two Pizza Plus locations in Giles County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji listing; Giles County tourism article (Feb 2026)",
+   "source_url": "https://www.restaurantji.com/va/pearisburg/pizza-plus-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF008",
+   "slug": "dominos-pearisburg",
+   "name": "Domino's (Pearisburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "delivery",
+    "chain"
+   ],
+   "address": "165 Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 787-2100",
+   "website": "",
+   "hours_note": "",
+   "description": "Domino's Pizza location on Kinter Way in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Giles County Chamber of Commerce member list",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF009",
+   "slug": "dairy-queen-pearisburg",
+   "name": "Dairy Queen (Pearisburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "ice cream",
+    "burgers",
+    "chain"
+   ],
+   "address": "503 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1476",
+   "website": "",
+   "hours_note": "",
+   "description": "Dairy Queen quick-service restaurant on North Main Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Giles County Chamber of Commerce member list; Giles County tourism article (Feb 2026)",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF010",
+   "slug": "mcdonalds-pearisburg",
+   "name": "McDonald's (Pearisburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "fast food",
+    "chain"
+   ],
+   "address": "1801 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "McDonald's restaurant on Wenonah Avenue in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Places directory listing (address and 753 ratings, Nov 2026)",
+   "source_url": "https://exa.ai/library/places?ids=yhwfcyw46t1%2Ct6st7ftx63d%2C9mg6gync138%2C9z2l41c5mzh%2Cwdt4c4pmwwz%2Cndl7f98f4r3%2Cjhp0c7mwqnz%2Cgvrxvrrjr4x%2Ckdn81jx6r7z%2C84f43c1k94v",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF011",
+   "slug": "hardees-pearisburg",
+   "name": "Hardee's (Pearisburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "fast food",
+    "chain"
+   ],
+   "address": "528 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Hardee's restaurant on North Main Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Places directory listing (address and 421 ratings, Nov 2026)",
+   "source_url": "https://exa.ai/library/places?ids=yhwfcyw46t1%2Ct6st7ftx63d%2C9mg6gync138%2C9z2l41c5mzh%2Cwdt4c4pmwwz%2Cndl7f98f4r3%2Cjhp0c7mwqnz%2Cgvrxvrrjr4x%2Ckdn81jx6r7z%2C84f43c1k94v",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF012",
+   "slug": "sugar-flour",
+   "name": "Sugar + Flour",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Bakeries"
+   ],
+   "tags": [
+    "coffee",
+    "bakery",
+    "sandwiches"
+   ],
+   "address": "129 S Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 599-5057",
+   "website": "",
+   "hours_note": "",
+   "description": "Coffee shop and bakery on South Main Street in Pearisburg that also makes sandwiches to order.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Apple Maps and Restaurantji listings; Giles County tourism article (Feb 2026)",
+   "source_url": "https://www.restaurantji.com/va/pearisburg/sugar-and-flour-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF013",
+   "slug": "jbr-vineyards-winery",
+   "name": "JBR Vineyards & Winery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries"
+   ],
+   "tags": [
+    "winery",
+    "wine tasting"
+   ],
+   "address": "1360 Springdale Rd",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Farm winery on Springdale Road near Pearisburg offering wine tastings.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Winery",
+   "source": "Giles County Chamber of Commerce member list; Giles County tourism article (Feb 2026)",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Chamber list shows a second address (8205 Little River Dam Rd, Radford) and one phone, (540) 250-7291, without saying which belongs to which, so no phone is given.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-GF014",
+   "slug": "the-iron-skillet",
+   "name": "The Iron Skillet",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "barbecue",
+    "buffet",
+    "catering"
+   ],
+   "address": "100 Monroe St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3545",
+   "website": "",
+   "hours_note": "",
+   "description": "Restaurant in downtown Narrows serving smoked barbecue, sandwiches, and a daily buffet, with catering.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giles County tourism articles (Aug 2025, Feb 2026); restaurants10 directory",
+   "source_url": "https://www.restaurants10.org/US/Narrows/319540997915143/The-Iron-Skillet",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address and phone are the same as those listed for Anna's Restaurant (see the hidden unverified entry); the building may have changed names.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-GF015",
+   "slug": "finleys-diner",
+   "name": "Finley's Diner",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "diner",
+    "catering"
+   ],
+   "address": "792 Federal St",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-7644",
+   "website": "https://finleysdiner.com/",
+   "hours_note": "",
+   "description": "Locally owned diner on Federal Street in Rich Creek with weekly features and catering.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Giles County tourism article (Feb 2026)",
+   "source_url": "https://finleysdiner.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236
+  },
+  {
+   "id": "REAL-GF016",
+   "slug": "new-central-restaurant",
+   "name": "New Central Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "southern food",
+    "country cooking"
+   ],
+   "address": "101 Church St",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3660",
+   "website": "",
+   "hours_note": "Monday-Sunday 11 AM-8 PM",
+   "description": "Country-style restaurant on Church Street in Rich Creek serving breakfast, lunch, and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Menupix listing; Giles visitors guide (2026)",
+   "source_url": "https://www.menupix.com/virginia/restaurants/4609368/New-Central-Restaurant-Rich-Creek-VA",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236
+  },
+  {
+   "id": "REAL-GF017",
+   "slug": "pizza-plus-rich-creek",
+   "name": "Pizza Plus (Rich Creek)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "wings",
+    "lunch buffet"
+   ],
+   "address": "158 Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3100",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza restaurant on Virginia Avenue in Rich Creek, the second Pizza Plus location in Giles County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji listing; Giles County tourism article (Feb 2026)",
+   "source_url": "https://www.restaurantji.com/va/rich-creek/pizza-plus-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236
+  },
+  {
+   "id": "REAL-GF018",
+   "slug": "queens-pizza-rich-creek",
+   "name": "Queen's Pizza (Rich Creek)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "calzones",
+    "stromboli"
+   ],
+   "address": "",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-8322",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza shop in Rich Creek serving pizza, calzones, and stromboli.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giles County tourism article (Feb 2026); New River Water Trail dining page",
+   "source_url": "https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236
+  },
+  {
+   "id": "REAL-GF019",
+   "slug": "bluegrass-bbq",
+   "name": "Bluegrass BBQ",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "barbecue",
+    "catering",
+    "takeout"
+   ],
+   "address": "609 Snidow St",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-2271",
+   "website": "https://www.bluegrassbbq.net/",
+   "hours_note": "Tuesday-Wednesday 11 AM-7 PM, Thursday-Saturday 11 AM-8 PM, Sunday 12-7 PM, closed Monday",
+   "description": "Barbecue restaurant on Snidow Street in Pembroke serving smoked meats, ribs, catfish, and sandwiches, with catering.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website",
+   "source_url": "https://www.bluegrassbbq.net/location/bluegrass-bbq/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-GF020",
+   "slug": "riviera-mexican-grill-pembroke",
+   "name": "Riviera Mexican Grill (Pembroke)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "takeout"
+   ],
+   "address": "5870 Virginia Ave",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-5441",
+   "website": "",
+   "hours_note": "",
+   "description": "Mexican restaurant on Route 460 (Virginia Avenue) in Pembroke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Places directory listing; Visit Southwest Virginia; Giles County tourism article (Feb 2026)",
+   "source_url": "https://visitswva.org/attractions/riviera-mexican-grill/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Visit Southwest Virginia gives 5840 Virginia Ave; the places directory gives 5870 Virginia Ave.",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-GF021",
+   "slug": "cascade-cafe-at-tangent-outfitters",
+   "name": "Cascade Cafe at Tangent Outfitters",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Restaurants"
+   ],
+   "tags": [
+    "deli",
+    "sandwiches",
+    "breakfast",
+    "packed lunches"
+   ],
+   "address": "201 Cascade Dr",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-4567",
+   "website": "",
+   "hours_note": "Monday-Saturday 6 AM-7 PM, Sunday 7 AM-7 PM",
+   "description": "Deli-style cafe inside Tangent Outfitters in Pembroke serving breakfast, lunch, and dinner, with packed lunches for outdoor trips.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Restaurantji and places directory listings; Giles County tourism article (Feb 2026)",
+   "source_url": "https://www.restaurantji.com/va/pembroke/cascade-cafe-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-GF022",
+   "slug": "harvest-restaurant-at-mountain-lake-lodge",
+   "name": "Harvest Restaurant at Mountain Lake Lodge",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Southwest Virginia cuisine",
+    "reservations"
+   ],
+   "address": "115 Hotel Cir",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7121",
+   "website": "",
+   "hours_note": "",
+   "description": "Restaurant at Mountain Lake Lodge serving food with a Southwest Virginia focus; open daily and takes reservations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giles County tourism article (Feb 2026); Giles County Chamber of Commerce member list (lodge address and phone)",
+   "source_url": "https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-GF023",
+   "slug": "stony-creek-tavern-at-mountain-lake-lodge",
+   "name": "Stony Creek Tavern at Mountain Lake Lodge",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bars",
+    "Restaurants"
+   ],
+   "tags": [
+    "tavern",
+    "full menu"
+   ],
+   "address": "115 Hotel Cir",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7121",
+   "website": "",
+   "hours_note": "",
+   "description": "Tavern with a full menu inside the main stone lodge at Mountain Lake Lodge.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BarOrPub",
+   "source": "Giles County tourism article (Feb 2026); Giles County Chamber of Commerce member list (lodge address and phone)",
+   "source_url": "https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-GF024",
+   "slug": "salt-pond-pub-at-mountain-lake-lodge",
+   "name": "Salt Pond Pub at Mountain Lake Lodge",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bars",
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "tapas",
+    "seasonal"
+   ],
+   "address": "115 Hotel Cir",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7121",
+   "website": "",
+   "hours_note": "Seasonal",
+   "description": "Seasonal pub on the grounds of Mountain Lake Lodge serving pizzas and tapas.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BarOrPub",
+   "source": "Giles County tourism article (Feb 2026); Giles County Chamber of Commerce member list (lodge address and phone)",
+   "source_url": "https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-GF025",
+   "slug": "the-palisades-restaurant",
+   "name": "The Palisades Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "contemporary American",
+    "live music",
+    "catering"
+   ],
+   "address": "168 Village St",
+   "town": "Eggleston",
+   "zip": "24086",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-2828",
+   "website": "https://thepalisadesrestaurant.com/",
+   "hours_note": "Wednesday-Thursday 4-8:30 PM, Friday-Saturday 4-9 PM, Sunday 3-8 PM, closed Monday and Tuesday",
+   "description": "Restaurant in the former Pyne's General Store in Eggleston, serving contemporary cuisine with live music on Sundays and catering.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website",
+   "source_url": "https://thepalisadesrestaurant.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2756,
+   "lon": -80.6322
+  },
+  {
+   "id": "REAL-GF026",
+   "slug": "hilltop-deli",
+   "name": "Hilltop Deli",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "deli",
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "address": "7887 Virginia Ave",
+   "town": "Newport",
+   "zip": "24128",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7682",
+   "website": "",
+   "hours_note": "",
+   "description": "Deli on Route 460 in Newport serving made-to-order breakfast, lunch, and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giles County tourism article (Feb 2026); Trucker Path listing",
+   "source_url": "https://truckerpath.com/locations/diesel-stations-near-me/virginia/newport/hilltop-deli-11126000/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.34,
+   "lon": -80.4825
+  },
+  {
+   "id": "UNVERIFIED-GF027",
+   "slug": "annas-restaurant",
+   "name": "Anna's Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "100 Monroe St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3545",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) and on usbiz.org, but the 2025-2026 Giles tourism articles name The Iron Skillet at the same address and phone, so it may have been renamed.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-GF028",
+   "slug": "tidal-wave-seafood",
+   "name": "Tidal Wave Seafood",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "124 MacArthur Ln",
+   "town": "Narrows",
+   "zip": "",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 358-2132",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: seen only on a third-party menu page dated April 2026 (https://www.roostcafeandbistro.com/tidal-wave-seafood-24124/); no business site or second source."
+  },
+  {
+   "id": "UNVERIFIED-GF029",
+   "slug": "blue-moon-cafe",
+   "name": "Blue Moon Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) with no usable phone or address."
+  },
+  {
+   "id": "UNVERIFIED-GF030",
+   "slug": "el-ranchero-mexican-restaurant",
+   "name": "El Ranchero Mexican Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "165 Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3006",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: in the Giles visitors guide (phone (540) 921-3006) and on Menupix (https://www.menupix.com/virginia/n/460268/Pearisburg-restaurants, with phone (540) 921-3008 at 165 Kinter Way); the two sources differ and it is not in the 2026 tourism list.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-GF031",
+   "slug": "yamato-steak-house-of-japan",
+   "name": "Yamato Steak House of Japan",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "806 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: seen only in a places-directory list (https://exa.ai/library/places?ids=yhwfcyw46t1%2Ct6st7ftx63d%2C9mg6gync138%2C9z2l41c5mzh%2Cwdt4c4pmwwz%2Cndl7f98f4r3%2Cjhp0c7mwqnz%2Cgvrxvrrjr4x%2Ckdn81jx6r7z%2C84f43c1k94v) with only 71 ratings; Menupix lists a closed Pizza Hut at the same address.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-GF032",
+   "slug": "j-j-grocery",
+   "name": "J & J Grocery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "2909 Pulaski Giles Turnpike",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: grocery with a food counter, named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no phone or second source, and it may not fit the restaurant category.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-GF033",
+   "slug": "dairy-queen-rich-creek",
+   "name": "Dairy Queen (Rich Creek)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no address or phone seen.",
+   "lat": 37.4015,
+   "lon": -80.8236
+  },
+  {
+   "id": "UNVERIFIED-GF034",
+   "slug": "sugar-mountain-bakery",
+   "name": "Sugar Mountain Bakery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the Giles Adventure Guide 2025 (https://virginiasmtnplayground.com/wp-content/uploads/2025/07/Giles-Adventure-Guide-2025b.pdf); no address or phone seen.",
+   "lat": 37.4015,
+   "lon": -80.8236
+  },
+  {
+   "id": "UNVERIFIED-GF035",
+   "slug": "scoops-ice-cream",
+   "name": "Scoops Ice Cream",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no address or phone seen.",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "UNVERIFIED-GF036",
+   "slug": "lost-in-taste",
+   "name": "Lost in Taste",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: sports bar named in the Giles Adventure Guide 2025 (https://virginiasmtnplayground.com/wp-content/uploads/2025/07/Giles-Adventure-Guide-2025b.pdf); no address or phone seen.",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "UNVERIFIED-GF037",
+   "slug": "hunters-grill-pembroke-stop-n-save",
+   "name": "Hunter's Grill (Pembroke Stop N Save)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7077",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the Giles visitors guide and Adventure Guide (https://virginiasmtnplayground.com/wp-content/uploads/2025/07/Giles-Adventure-Guide-2025b.pdf), inside a sporting-goods store; no address seen.",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "UNVERIFIED-GF038",
+   "slug": "new-river-grill",
+   "name": "New River Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2133",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf); no address seen and not in the 2026 tourism article.",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "UNVERIFIED-GF039",
+   "slug": "deer-country-restaurant",
+   "name": "Deer Country Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7100",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) as on Big Stoney Creek; no address seen and not in the 2026 tourism article.",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "UNVERIFIED-GF040",
+   "slug": "hilltop-grill",
+   "name": "Hilltop Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Newport",
+   "zip": "24128",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7682",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) with the same phone as Hilltop Deli, so it may be the same business.",
+   "lat": 37.34,
+   "lon": -80.4825
+  },
+  {
+   "id": "UNVERIFIED-GF041",
+   "slug": "mikies-7th",
+   "name": "Mikie's 7th",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Newport",
+   "zip": "24128",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 544-0007",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named in the 2026 Giles visitors guide (https://wildcountrystudios.com/wp-content/uploads/2026/05/Visitors-Guide-reduced.pdf) as on Route 460 in Newport; no address seen and not in the 2026 tourism article.",
+   "lat": 37.34,
+   "lon": -80.4825
+  },
+  {
+   "id": "UNVERIFIED-GF042",
+   "slug": "walker-valley-market",
+   "name": "Walker Valley Market",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "White Gate",
+   "zip": "",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: deli and grocery named in the Feb 2026 Giles tourism article (https://virginiasmtnplayground.com/warm-up-with-these-giles-eats-drinks/); no address or phone seen, and it may not fit the restaurant category."
+  },
+  {
+   "id": "UNVERIFIED-GF043",
+   "slug": "hunt-brothers-pizza-glen-lyn",
+   "name": "Hunt Brothers Pizza (Glen Lyn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "110 Davis Ave",
+   "town": "Glen Lyn",
+   "zip": "24093",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3203",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: a convenience-store pizza counter, seen on Restaurantji (https://www.restaurantji.com/va/glen-lyn/hunt-brothers-pizza-/) and a places directory; may not fit the restaurant category.",
+   "lat": 37.3851,
+   "lon": -80.8687
   }
  ]
 }
