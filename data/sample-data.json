@@ -22,6 +22,7 @@
    "icon": "<path d=\"M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2\"/>",
    "subcategories": [
     "Downtown shops",
+    "Malls & shopping centers",
     "Gifts & crafts",
     "Antiques & thrift",
     "Clothing",
@@ -14599,6 +14600,205 @@
    "status": "real",
    "lat": 37.1072,
    "lon": -80.5619
+  },
+  {
+   "id": "REAL-SM001",
+   "slug": "uptown-christiansburg-new-river-valley-mall",
+   "name": "Uptown Christiansburg (New River Valley Mall)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "mall",
+    "department store"
+   ],
+   "address": "782 New River Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0005",
+   "website": "https://uptownchristiansburg.com/",
+   "hours_note": "Monday-Saturday 10 a.m.-8 p.m., Sunday noon-6 p.m. (holiday hours run to Jan 2, 2027)",
+   "description": "Enclosed regional mall in Christiansburg with department stores, shops and restaurants, now branded Uptown Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Mall website (info and store directory pages)",
+   "source_url": "https://uptownchristiansburg.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-SM002",
+   "slug": "university-mall",
+   "name": "University Mall",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center"
+   ],
+   "address": "801 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-0882",
+   "website": "",
+   "hours_note": "",
+   "description": "Shopping center on University City Boulevard in Blacksburg with a gym, salon and a mix of shops.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Mall Facebook page; Apple Maps; Waze place listing",
+   "source_url": "https://www.facebook.com/181165908881337",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No mall website found. Address and phone (540) 552-0882 agree on Facebook and Apple Maps; another listing gives (540) 231-3080. Opening hours vary by store.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-SM003",
+   "slug": "fairlawn-plaza",
+   "name": "Fairlawn Plaza",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "Kroger"
+   ],
+   "address": "7464 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "188,000 sq ft shopping center on Lee Highway in Fairlawn anchored by Kroger and Rural King.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Brandmarch shopping-center database; MapQuest; plaza tenant directory",
+   "source_url": "https://www.brandmarch.com/shopping-center/fairlawn-plaza-fairlawn-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Also called Kroger-Fairlawn Plaza. No plaza website found; verified through three third-party listings.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-SM004",
+   "slug": "radford-shopping-plaza",
+   "name": "Radford Shopping Plaza",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [],
+   "address": "7478 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "",
+   "source_url": "https://property.compstak.com/7478-Lee-Highway-Fairlawn/p/3110756",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: two listing sites (CompStak lease data, a place directory) put it at 7478 Lee Hwy in Fairlawn, which is in Pulaski County despite the name. The directory's description (grocery, movie theater) does not match the CompStak tenant (Workout Anytime), so what is there is unclear.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-SM005",
+   "slug": "pulaski-plaza",
+   "name": "Pulaski Plaza",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [],
+   "address": "1200 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "",
+   "source_url": "https://www.baltimore.citybuzz.co/article/458893/cushman-wakefield-thalhimer-awarded-commercial-management-and-leasing-of-pulaski-plaza-in-western-virginia",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only a 2018 property-management press release (1200 East Main St, Pulaski). Current tenants and status unknown.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-SM006",
+   "slug": "pearisburg-shopping-center",
+   "name": "Pearisburg Shopping Center",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [],
+   "address": "900 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "",
+   "source_url": "https://www.commercialcafe.com/commercial-property/us/va/pearisburg/pearisburg-shopping-center/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only a commercial-lease listing (26,335 sq ft retail at 900 Wenonah Ave). No tenant list or second source found.",
+   "lat": 37.2479,
+   "lon": -80.7776
   }
  ]
 }
