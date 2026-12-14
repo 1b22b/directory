@@ -21358,6 +21358,360 @@
    "lon": -80.5619,
    "web_presence": "chain",
    "web_presence_note": "Branch page on the bank's corporate site"
+  },
+  {
+   "id": "REAL-CC001",
+   "slug": "freedom-first-credit-union-christiansburg",
+   "name": "Freedom First Credit Union (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "417 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 389-0244",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5; drive-thru Mon-Thu 9-5, Fri 9-6, Sat 9-12",
+   "description": "Freedom First Credit Union branch in Christiansburg with drive-thru.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Credit union's own location page",
+   "source_url": "https://www.freedomfirst.com/about-us/locations/christiansburg-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the credit union's corporate site"
+  },
+  {
+   "id": "REAL-CC002",
+   "slug": "freedom-first-credit-union-south-main-blacksburg",
+   "name": "Freedom First Credit Union (South Main, Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "1204 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 389-0244",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5; drive-thru Mon-Thu 9-5, Fri 9-6, Sat 9-12",
+   "description": "Freedom First Credit Union branch on South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Credit union's own location page",
+   "source_url": "https://www.freedomfirst.com/about-us/locations/south-main-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the credit union's corporate site"
+  },
+  {
+   "id": "REAL-CC003",
+   "slug": "freedom-first-credit-union-prices-fork-blacksburg",
+   "name": "Freedom First Credit Union (Prices Fork, Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "2701 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 389-0244",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 9-5; drive-thru Mon-Thu 9-5, Fri 9-6",
+   "description": "Freedom First Credit Union branch on Prices Fork Road in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Credit union's own location page",
+   "source_url": "https://www.freedomfirst.com/about-us/locations/prices-fork-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the credit union's corporate site"
+  },
+  {
+   "id": "REAL-CC004",
+   "slug": "virginia-credit-union-blacksburg",
+   "name": "Virginia Credit Union (Blacksburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "200 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(800) 285-6609",
+   "website": "",
+   "hours_note": "Mon-Fri 9-5, Sat 9-12",
+   "description": "Virginia Credit Union branch on North Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Credit union's own location page",
+   "source_url": "https://www.vacu.org/blacksburg-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Branch page says the branch is new (opened April 2026).",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the credit union's corporate site"
+  },
+  {
+   "id": "REAL-CC005",
+   "slug": "member-one-federal-credit-union-christiansburg",
+   "name": "Member One Federal Credit Union (Christiansburg)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "105 Oaktree Blvd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-5979",
+   "website": "",
+   "hours_note": "Drive-thru Mon-Fri 9-5:30",
+   "description": "Member One Federal Credit Union branch in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Montgomery County Chamber of Commerce member page; BranchSpot and Banks-America branch directories",
+   "source_url": "https://business.montgomerycc.org/list/member/member-one-federal-credit-union-11163",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Credit union's own page not fetched; confirmed by the Montgomery County Chamber member page and two independent branch directories. Phone is the chamber-listed local number; toll-free (800) 666-8811.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the credit union's corporate site"
+  },
+  {
+   "id": "REAL-CC006",
+   "slug": "celco-community-credit-union-narrows",
+   "name": "Celco Community Credit Union (Narrows)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "3381 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2700",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Community credit union serving Giles County, with branch and ATM in Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Credit union's own location page",
+   "source_url": "https://www.celcofcu.org/about-us/locations-and-phone-numbers",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 361, Narrows. Headquarters branch.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site, locations page"
+  },
+  {
+   "id": "REAL-CC007",
+   "slug": "celco-community-credit-union-pembroke",
+   "name": "Celco Community Credit Union (Pembroke)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "5862 Virginia Ave",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-2700",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Celco Community Credit Union branch and ATM in Pembroke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Credit union's own location page",
+   "source_url": "https://www.celcofcu.org/about-us/locations-and-phone-numbers",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site, locations page"
+  },
+  {
+   "id": "REAL-CC008",
+   "slug": "truliant-federal-credit-union-fairlawn",
+   "name": "Truliant Federal Credit Union (Fairlawn)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "7321 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(800) 822-0382",
+   "website": "",
+   "hours_note": "Lobby Mon-Thu 9-5, Fri 9-6",
+   "description": "Truliant Federal Credit Union branch with drive-thru, listed by the credit union as its Radford branch.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Credit union's own location page",
+   "source_url": "https://www.truliantfcu.org/locations/radford-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Truliant calls this its Radford branch; the address is in Fairlawn, Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the credit union's corporate site"
+  },
+  {
+   "id": "UNVERIFIED-CC009",
+   "slug": "new-river-valley-truck-plant-federal-credit-union",
+   "name": "New River Valley Truck Plant Federal Credit Union",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "",
+   "source_url": "https://exa.ai/library/legal/entity/jhswgtv7161",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in a registry record (NCUA charter 22684, formed 1977). No address, phone or website found; likely an employee credit union for the Dublin truck plant, but a Pulaski County location is not confirmed.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a registry record"
+  },
+  {
+   "id": "REAL-CC010",
+   "slug": "first-nrv-federal-credit-union",
+   "name": "First NRV Federal Credit Union",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "900 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-0885",
+   "website": "",
+   "hours_note": "Lobby Mon-Fri 8-5; drive-thru Mon-Thu 8-5, Fri 8-6",
+   "description": "Locally headquartered credit union in Radford (NCUA-insured) serving the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Credit union's own location page",
+   "source_url": "https://firstnrvcreditunion.com/find-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Headquarters. Also serves Pulaski County members.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site"
   }
  ]
 }
