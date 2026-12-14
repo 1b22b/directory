@@ -176,41 +176,6 @@
  ],
  "listings": [
   {
-   "id": "SAMPLE-0002",
-   "slug": "sample-roofing-siding",
-   "name": "Sample Roofing & Siding",
-   "categories": [
-    "home"
-   ],
-   "subcategories": [
-    "Roofing"
-   ],
-   "tags": [
-    "metal roof",
-    "shingles",
-    "siding"
-   ],
-   "address": "114 Sample Street",
-   "town": "Pulaski",
-   "zip": "24301",
-   "county": "Pulaski",
-   "state": "VA",
-   "lat": 37.077,
-   "lon": -80.8103,
-   "online_only": false,
-   "phone": "(540) 555-0102",
-   "website": "https://example.com/sample-roofing-siding",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a roofing contractor working on homes and barns. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "RoofingContractor",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0003",
    "slug": "sample-electric-service",
    "name": "Sample Electric Service",
@@ -16189,6 +16154,396 @@
    "note": "Unverified: individual nail technician's booking page (Parrott, VA); no address or second source. Likely home-based.",
    "lat": 37.2038,
    "lon": -80.6592
+  },
+  {
+   "id": "REAL-RO001",
+   "slug": "modern-day-roofing",
+   "name": "Modern Day Roofing",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "roof repair",
+    "metal roofing"
+   ],
+   "address": "80 College St, Suite R",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 553-6007",
+   "website": "https://moderndayroof.com/",
+   "hours_note": "",
+   "description": "Roofing contractor with offices in Christiansburg and Roanoke: roof replacement, repair, metal and shingle roofing, storm damage and gutters.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Business website; Virginia DPOR license lookup (license 2705182551, Class B, Residential Building, expires 2028-03-31)",
+   "source_url": "https://moderndayroof.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705182551 seen 2026-12-14 under Samuel Timothy Austin Hungate DBA Modern Day Roofing, same address. Second office in Roanoke.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-RO002",
+   "slug": "henderson-roofing",
+   "name": "Henderson Roofing",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "roof repair",
+    "shingles"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-8259",
+   "website": "https://hendersonroofingva.com/",
+   "hours_note": "Monday-Friday 8 a.m.-4 p.m.",
+   "description": "Family-owned roofing business in Blacksburg since 1994: asphalt and fiberglass shingles, cedar shakes, flat and EPDM roofing, soffit and fascia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Business website; Virginia DPOR license lookup",
+   "source_url": "https://hendersonroofingva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the site gives none and the DPOR address (2813 Catawba Rd) may be a home. DPOR shows Henderson Roofing & Construction licenses 2705020643 and 2705028656 at that address, but both expiration dates are in the past (1995 and 2005); current licensing not confirmed. Site also lists Giles County, Radford and Dublin as service areas; office is in Blacksburg so it is listed for Montgomery only.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-RO003",
+   "slug": "eastern-construction-inc",
+   "name": "Eastern Construction, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "general contractor"
+   ],
+   "address": "335 Perry St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 357-1454",
+   "website": "https://www.easternformyhome.com/",
+   "hours_note": "",
+   "description": "General contractor in Christiansburg offering roofing, new roofs, metal roofing and roof repair, along with other building work.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Business website; Virginia DPOR license lookup (license 2705045078, Class B, expires 2027-01-31)",
+   "source_url": "https://www.easternformyhome.com/roofing.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705045078 seen 2026-12-14 (Eastern Construction Corp; Commercial Building, Electrical, Plumbing, Residential Building). Roofing is one of several services.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-RO004",
+   "slug": "blue-ridge-roofing-home-improvement",
+   "name": "Blue Ridge Roofing & Home Improvement",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "metal roofing",
+    "siding",
+    "gutters"
+   ],
+   "address": "1105 West St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 765-7786",
+   "website": "https://www.brrhi.com/",
+   "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+   "description": "Radford roofing and exterior contractor since 2007: roof replacement and repair, metal and commercial roofing, siding, gutters, windows and decks.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Business website; Virginia DPOR license lookup (license 2705112368, Class A, expires 2028-08-31)",
+   "source_url": "https://www.brrhi.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705112368 seen 2026-12-14 under Joseph D Ashby DBA Blue Ridge Home Improvement, 1105 West St (the shop address). Also serves Dublin and Pulaski.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RO005",
+   "slug": "new-river-valley-roofing-sheet-metal",
+   "name": "New River Valley Roofing & Sheet Metal",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "sheet metal",
+    "gutters",
+    "chimney"
+   ],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-2373",
+   "website": "https://nrvroofing.com/",
+   "hours_note": "",
+   "description": "Roofing and sheet-metal contractor, in business nearly 25 years: roof replacement and repair, skylights, fascia, gutters and chimney work.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Business website; Virginia DPOR license lookup (license 2705096152, Class C, expires 2027-06-30)",
+   "source_url": "https://nrvroofing.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the site gives none and the DPOR address (1503 Staples St, Radford) may be a residence. DPOR license 2705096152 seen 2026-12-14 (Home Improvement, Commercial Improvement). Site says it serves Montgomery, Pulaski and Floyd counties.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RO006",
+   "slug": "adams-sons-roofing-llc",
+   "name": "Adams & Sons Roofing LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "roof repair"
+   ],
+   "address": "7486 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 300-4600",
+   "website": "https://adamssonsroofingllc.site/",
+   "hours_note": "",
+   "description": "Roofing company on Lee Highway in Fairlawn: roof repair and replacement, storm damage, leak repair, flat roofs and gutters.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Business website; roofing directory listings",
+   "source_url": "https://adamssonsroofingllc.site/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Fairlawn is in Pulaski County. No DPOR record found by name search on 2026-12-14 (not proof of no license).",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RO007",
+   "slug": "daves-home-experts-and-roofing",
+   "name": "Dave's Home Experts and Roofing",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing",
+    "Electrical",
+    "HVAC"
+   ],
+   "tags": [
+    "roofing",
+    "electrical",
+    "HVAC"
+   ],
+   "address": "",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 392-3800",
+   "website": "https://daveshomeimp.com/",
+   "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+   "description": "Fairlawn contractor doing roofing, electrical and HVAC work for homes and businesses.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "Business website",
+   "source_url": "https://daveshomeimp.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld (town and ZIP only): the site gives only 'Fairlawn, VA 24141'. No DPOR record found by name search on 2026-12-14. An older site (davesroofingva.com) lists the same phone.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RO008",
+   "slug": "walker-valley-roofing",
+   "name": "Walker Valley Roofing",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "commercial roofing",
+    "agricultural"
+   ],
+   "address": "420 Springdale Rd",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(855) 775-5277",
+   "website": "",
+   "hours_note": "",
+   "description": "Roofing company in Pearisburg working on agricultural, industrial and commercial buildings: installation, repair, restoration and replacement.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Business directory listings (MerchantCircle claimed listing, 2findlocal, Unilocal, LaCartes); owner's LinkedIn profile",
+   "source_url": "https://www.merchantcircle.com/walker-valley-roofing-pearisburg-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Its own site walkervalleyroofing.com did not respond on 2026-12-14, so it is not linked. A MerchantCircle listing gives (540) 921-7471; (855) 775-5277 is on three other listings. Hours not confirmed.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-RO009",
+   "slug": "tbm-roofing-siding",
+   "name": "TBM Roofing & Siding",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [
+    "roofing",
+    "siding",
+    "shingles"
+   ],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7295",
+   "website": "",
+   "hours_note": "",
+   "description": "Residential roofing and siding in Pembroke: architectural and 3-tab shingle installation and re-roofing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "Virginia DPOR license lookup (license 2705038137, Class C, Home Improvement, expires 2027-04-30); business directory listings",
+   "source_url": "https://www.buildzoom.com/contractor/tbm-roofing",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: DPOR lists a PO Box (Route 623-203 River Rd) and the business may be run from a home. DPOR license 2705038137 seen 2026-12-14 under Mark L Rice DBA TBM Roofing. No own website found.",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "UNVERIFIED-RO010",
+   "slug": "roger-st-clair-construction",
+   "name": "Roger St Clair Construction",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [],
+   "address": "1464 Clendennin Rd",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "",
+   "source_url": "https://www.whereorg.com/businesses/roofing-siding-and-sheet-metal-work-3-in-giles-cty-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: single directory listing (WhereOrg) under roofing/siding/sheet metal; no own site, DPOR or second source checked. Possibly a residence.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-RO011",
+   "slug": "st-clair-roofing-contractor",
+   "name": "St Clair Roofing Contractor",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "",
+   "source_url": "https://www.whereorg.com/businesses/roofing-siding-and-sheet-metal-work-3-in-giles-cty-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: single directory listing (WhereOrg), phone only; no own site or second source.",
+   "lat": 37.3059,
+   "lon": -80.866
   }
  ]
 }
