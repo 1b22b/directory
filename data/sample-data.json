@@ -14799,6 +14799,649 @@
    "note": "Unverified: only a commercial-lease listing (26,335 sq ft retail at 900 Wenonah Ave). No tenant list or second source found.",
    "lat": 37.2479,
    "lon": -80.7776
+  },
+  {
+   "id": "REAL-HC001",
+   "slug": "carilion-giles-community-hospital",
+   "name": "Carilion Giles Community Hospital",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "hospital",
+    "emergency room"
+   ],
+   "address": "159 Hartley Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-6000",
+   "website": "https://www.carilionclinic.org/locations/carilion-giles-community-hospital",
+   "hours_note": "",
+   "description": "25-bed critical access hospital with an emergency room, imaging, surgery and rehabilitation services.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hospital",
+   "source": "Carilion Clinic website",
+   "source_url": "https://www.carilionclinic.org/locations/carilion-giles-community-hospital",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-HC002",
+   "slug": "carilion-clinic-family-medicine-giles",
+   "name": "Carilion Clinic Family Medicine - Giles",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "family medicine"
+   ],
+   "address": "430 Boxwood Ln",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-6110",
+   "website": "https://www.carilionclinic.org/locations/carilion-clinic-family-medicine-giles",
+   "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+   "description": "Family medicine practice, a department of Carilion Giles Community Hospital, offering acute care, immunizations, lab work, physical exams and well visits.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Carilion Clinic website",
+   "source_url": "https://www.carilionclinic.org/locations/carilion-clinic-family-medicine-giles",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-HC003",
+   "slug": "community-health-center-of-the-new-river-valley-giles-center",
+   "name": "Community Health Center of the New River Valley - Giles Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "community health center",
+    "dental",
+    "behavioral health"
+   ],
+   "address": "219 S Buchanan St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3502",
+   "website": "https://chcnrv.org/",
+   "hours_note": "Medical and dental Monday-Thursday 7:30 a.m.-6 p.m.; behavioral health Monday-Thursday 8:30 a.m.-5 p.m. (hours effective 3/19/2025)",
+   "description": "Community health center with medical, behavioral health and dental care.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Community Health Center of NRV website",
+   "source_url": "https://chcnrv.org/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-HC004",
+   "slug": "giles-county-health-department",
+   "name": "Giles County Health Department",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "health department"
+   ],
+   "address": "1 Taylor Ave, Suite 4",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 235-3135",
+   "website": "",
+   "hours_note": "Monday-Friday 8 a.m.-4:30 p.m.",
+   "description": "Local office of the Virginia Department of Health's New River Health District.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia Department of Health (New River Health District)",
+   "source_url": "https://www.vdh.virginia.gov/new-river/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "VDH locations page (updated Sept 3, 2026) gives 1 Taylor Ave Suite 4, second floor of the old Giles County Hospital. A VDH WIC page lists 120 North Main St; the locations page was used.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-HC005",
+   "slug": "carilion-new-river-valley-medical-center",
+   "name": "Carilion New River Valley Medical Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "hospital",
+    "emergency room"
+   ],
+   "address": "2900 Lamb Cir",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-2000",
+   "website": "https://www.carilionclinic.org/locations/carilion-new-river-valley-medical-center",
+   "hours_note": "",
+   "description": "Hospital with an emergency department serving the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hospital",
+   "source": "Carilion Clinic website; Radford University Student Health Services page",
+   "source_url": "https://www.carilionclinic.org/locations/carilion-new-river-valley-medical-center",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-HC006",
+   "slug": "lewisgale-hospital-montgomery",
+   "name": "LewisGale Hospital Montgomery",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "hospital",
+    "emergency room"
+   ],
+   "address": "3700 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-1111",
+   "website": "https://www.hcavirginia.com/locations/lewisgale-hospital-montgomery",
+   "hours_note": "",
+   "description": "Hospital with an emergency department on South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hospital",
+   "source": "LewisGale/HCA Virginia website; Radford University Student Health Services page",
+   "source_url": "https://www.hcavirginia.com/locations/lewisgale-hospital-montgomery",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address and phone from the hospital's site (search result text; page itself rate-limited when fetched) and confirmed on a Radford University page.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-HC007",
+   "slug": "community-health-center-of-the-new-river-valley-montgomery-center",
+   "name": "Community Health Center of the New River Valley - Montgomery Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "community health center",
+    "dental",
+    "behavioral health"
+   ],
+   "address": "215 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0820",
+   "website": "https://chcnrv.org/",
+   "hours_note": "Medical Monday-Tuesday 7 a.m.-5 p.m., Wednesday 7 a.m.-7 p.m., Thursday-Friday 8 a.m.-7 p.m., Saturday 8 a.m.-noon (effective 3/19/2025)",
+   "description": "Community health center (formerly the Free Clinic of the New River Valley) with medical, behavioral health and dental care.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Community Health Center of NRV website",
+   "source_url": "https://chcnrv.org/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Clinical annex at 209 Roanoke St. Naming history ('Free Clinic') is from an outside directory, not the center's site.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-HC008",
+   "slug": "montgomery-county-health-department",
+   "name": "Montgomery County Health Department",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "health department"
+   ],
+   "address": "210 S Pepper St, Suite A",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 585-3300",
+   "website": "",
+   "hours_note": "Monday-Friday 8 a.m.-4:30 p.m.",
+   "description": "Local office of the Virginia Department of Health and headquarters of the New River Health District.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia Department of Health (New River Health District)",
+   "source_url": "https://www.vdh.virginia.gov/new-river/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-HC009",
+   "slug": "schiffert-health-center-virginia-tech",
+   "name": "Schiffert Health Center (Virginia Tech)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "student health",
+    "university"
+   ],
+   "address": "895 Washington St SW, McComas Hall",
+   "town": "Blacksburg",
+   "zip": "24061",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 231-6444",
+   "website": "https://healthcenter.vt.edu/",
+   "hours_note": "",
+   "description": "Virginia Tech's student health center, with a medical clinic in McComas Hall.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Virginia Tech Schiffert Health Center website",
+   "source_url": "https://healthcenter.vt.edu/about/contact_us.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Serves Virginia Tech students.",
+   "lat": 37.2258,
+   "lon": -80.4262
+  },
+  {
+   "id": "REAL-HC010",
+   "slug": "lewisgale-hospital-pulaski",
+   "name": "LewisGale Hospital Pulaski",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "hospital",
+    "emergency room"
+   ],
+   "address": "2400 Lee Hwy",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-8100",
+   "website": "https://www.hcavirginia.com/locations/lewisgale-hospital-pulaski",
+   "hours_note": "",
+   "description": "Hospital with an emergency department on Lee Highway in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hospital",
+   "source": "LewisGale/HCA Virginia website; Radford University Student Health Services page",
+   "source_url": "https://www.hcavirginia.com/locations/lewisgale-hospital-pulaski",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address and phone from the hospital's site (search result text; page rate-limited when fetched) and confirmed on a Radford University page.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-HC011",
+   "slug": "pulaski-county-health-department",
+   "name": "Pulaski County Health Department",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "health department"
+   ],
+   "address": "170 4th St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 440-2188",
+   "website": "",
+   "hours_note": "Monday-Friday 8 a.m.-4:30 p.m.",
+   "description": "Local office of the Virginia Department of Health at Fourth and Randolph Streets; environmental health is at 143 3rd St NW, Suite 4, (540) 440-2166.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia Department of Health (New River Health District)",
+   "source_url": "https://www.vdh.virginia.gov/new-river/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-HC012",
+   "slug": "community-health-center-of-the-new-river-valley-radford-pulaski-center",
+   "name": "Community Health Center of the New River Valley - Radford/Pulaski Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "community health center",
+    "dental",
+    "behavioral health"
+   ],
+   "address": "5826 Ruebush Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 585-1310",
+   "website": "https://chcnrv.org/",
+   "hours_note": "Medical Tuesday-Friday (hours vary by day); no medical services Monday (effective 3/19/2025)",
+   "description": "Community health center with medical, behavioral health and dental care, in the Valley Medical Center building.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Community Health Center of NRV website; Virginia Community Healthcare Association",
+   "source_url": "https://chcnrv.org/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Also runs a school-based clinic at Pulaski County High School, 5414 Cougar Trail Rd, Dublin.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-HC013",
+   "slug": "radford-city-health-department",
+   "name": "Radford City Health Department",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "health department"
+   ],
+   "address": "220 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 267-8255",
+   "website": "",
+   "hours_note": "Monday-Friday 8 a.m.-4:30 p.m.",
+   "description": "Local office of the Virginia Department of Health, with the WIC office on the lower level.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Virginia Department of Health (New River Health District)",
+   "source_url": "https://www.vdh.virginia.gov/new-river/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-HC014",
+   "slug": "carilion-clinic-family-medicine-radford",
+   "name": "Carilion Clinic Family Medicine - Radford",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "family medicine"
+   ],
+   "address": "701 Randolph St, Suite 120",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3200",
+   "website": "https://www.carilionclinic.org/locations/carilion-clinic-family-medicine-radford",
+   "hours_note": "",
+   "description": "Family medicine practice in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Carilion Clinic provider page; CDC National Prevention Information Network",
+   "source_url": "https://www.carilionclinic.org/locations/carilion-clinic-family-medicine-radford",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Clinic page did not render text for the fetch; address from NPIN, phone from a Carilion provider page for this location.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-HC015",
+   "slug": "radford-university-student-health-services",
+   "name": "Radford University Student Health Services",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "student health",
+    "university"
+   ],
+   "address": "518 Jefferson St, Moffett Hall",
+   "town": "Radford",
+   "zip": "24142",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 831-5111",
+   "website": "https://www.radford.edu/student-health/index.html",
+   "hours_note": "",
+   "description": "Student health clinic in Moffett Hall, run with Carilion Clinic.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Radford University website",
+   "source_url": "https://www.radford.edu/student-health/index.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Serves Radford University students. Page lists ZIP 24142 for the university; the clinic address is given without a ZIP.",
+   "lat": 37.1382,
+   "lon": -80.5508
+  },
+  {
+   "id": "UNVERIFIED-HC016",
+   "slug": "carilion-velocity-care-christiansburg",
+   "name": "Carilion Velocity Care",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [],
+   "address": "434 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "",
+   "source_url": "https://www.radford.edu/student-health/index.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((540) 382-6000). No second source or own site checked.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-HC017",
+   "slug": "carilion-velocity-care-blacksburg",
+   "name": "Carilion Velocity Care",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [],
+   "address": "215 Gilbert St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "",
+   "source_url": "https://www.radford.edu/student-health/index.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((540) 961-8040). No second source or own site checked.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "UNVERIFIED-HC018",
+   "slug": "med-express-urgent-care",
+   "name": "Med Express Urgent Care",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [],
+   "address": "100 Spradlin Farm Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "",
+   "source_url": "https://www.radford.edu/student-health/index.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((540) 381-2745). No second source or own site checked.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-HC019",
+   "slug": "cvs-minuteclinic",
+   "name": "CVS MinuteClinic",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [],
+   "address": "31 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "",
+   "source_url": "https://www.radford.edu/student-health/index.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((866) 389-2727). No second source or own site checked.",
+   "lat": 37.1072,
+   "lon": -80.5619
   }
  ]
 }
