@@ -176,41 +176,6 @@
  ],
  "listings": [
   {
-   "id": "SAMPLE-0004",
-   "slug": "sample-heating-cooling",
-   "name": "Sample Heating & Cooling",
-   "categories": [
-    "home"
-   ],
-   "subcategories": [
-    "HVAC"
-   ],
-   "tags": [
-    "furnace",
-    "heat pump",
-    "air conditioning"
-   ],
-   "address": "128 Sample Street",
-   "town": "Blacksburg",
-   "zip": "24060",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.2605,
-   "lon": -80.4247,
-   "online_only": false,
-   "phone": "(540) 555-0104",
-   "website": "https://example.com/sample-heating-cooling",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for an HVAC installer and repair shop. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "HVACBusiness",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0006",
    "slug": "sample-tire-towing",
    "name": "Sample Tire & Towing",
@@ -16987,6 +16952,360 @@
    "note": "Unverified: BuildZoom page only (owner-run, listed with a residential building license); address looks residential. Address withheld. Not independently confirmed.",
    "lat": 37.1072,
    "lon": -80.5619
+  },
+  {
+   "id": "REAL-HV001",
+   "slug": "mcgrady-perdue-heating-cooling",
+   "name": "McGrady-Perdue Heating & Cooling",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "heating",
+    "air conditioning",
+    "generators"
+   ],
+   "address": "407 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-3922",
+   "website": "https://mcgradyperdue.net/",
+   "hours_note": "",
+   "description": "Heating and air-conditioning contractor on Roanoke Street with 24-hour emergency service, air-quality products and Generac and Briggs & Stratton generators.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Virginia DPOR license lookup (license 2705088253, Class A, HVAC and Gas Fitting, expires 2028-08-31); business website",
+   "source_url": "https://mcgradyperdue.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705088253 seen 2026-12-14, Suite 1 at the same address.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-HV002",
+   "slug": "blue-ridge-heating-air",
+   "name": "Blue Ridge Heating & Air",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "heating",
+    "air conditioning"
+   ],
+   "address": "925 Cambria St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-1137",
+   "website": "https://blueridgeheatingandair.com/",
+   "hours_note": "",
+   "description": "Family-run heating and air-conditioning company with over 35 years of service in Blacksburg, Christiansburg and Roanoke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Business website",
+   "source_url": "https://blueridgeheatingandair.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No DPOR record found by name search on 2026-12-14 (the search lists many unrelated 'Blue Ridge' firms; not proof of no license).",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-HV003",
+   "slug": "elite-ac-heating",
+   "name": "Elite AC & Heating",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "heating",
+    "air conditioning"
+   ],
+   "address": "675 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 236-0200",
+   "website": "https://www.eliteacinc.com/",
+   "hours_note": "",
+   "description": "HVAC contractor on Roanoke Street offering AC and heating service in Christiansburg and the New River Valley, with a membership plan.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Virginia DPOR license lookup (license 2705192711, Class A, HVAC, Gas Fitting, Plumbing, Electrical, expires 2028-07-31); business website",
+   "source_url": "https://www.eliteacinc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705192711 seen 2026-12-14, same address.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-HV004",
+   "slug": "little-river-heating-air-conditioning",
+   "name": "Little River Heating & Air Conditioning",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "heating",
+    "air conditioning",
+    "generators"
+   ],
+   "address": "",
+   "town": "Riner",
+   "zip": "24149",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 553-2971",
+   "website": "https://littleriverheatingandair.com/",
+   "hours_note": "",
+   "description": "HVAC contractor with over 40 years of experience: residential and commercial heating and cooling, gas installation and generators.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Virginia DPOR license lookup (license 2705186927, Class A, HVAC and Gas Fitting, expires 2027-01-31); business website",
+   "source_url": "https://littleriverheatingandair.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: the site gives no street address and the DPOR address (5336 Broad Shoals Rd, Riner) may be a home. DPOR license 2705186927 seen 2026-12-14. Another DPOR firm of similar name is in Louisa; not this one.",
+   "lat": 37.0186,
+   "lon": -80.4336
+  },
+  {
+   "id": "REAL-HV005",
+   "slug": "air-tech-heating-cooling",
+   "name": "Air Tech Heating & Cooling",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "heating",
+    "air conditioning"
+   ],
+   "address": "4008 Riner Rd",
+   "town": "Riner",
+   "zip": "24149",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-3131",
+   "website": "https://www.airtechnrv.com/",
+   "hours_note": "Open 24 hours per the site",
+   "description": "HVAC company on Riner Road serving Blacksburg, Christiansburg and the New River Valley, with 24-hour service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Business website",
+   "source_url": "https://www.airtechnrv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address as shown on the site ('Visit us'); mailing address is PO Box 64. No DPOR record found by name search on 2026-12-14.",
+   "lat": 37.0186,
+   "lon": -80.4336
+  },
+  {
+   "id": "REAL-HV006",
+   "slug": "new-river-heating-air",
+   "name": "New River Heating & Air",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "heating",
+    "air conditioning"
+   ],
+   "address": "91 Ingles St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-1979",
+   "website": "https://newriverheatingandair.com/",
+   "hours_note": "Monday-Friday 8 a.m.-5 p.m.; after-hours emergency service",
+   "description": "Radford HVAC contractor, described on its site as the longest-serving HVAC company in the NRV: heating, cooling and commercial service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Virginia DPOR license lookup (license 2705068048, Class A, HVAC, Gas Fitting, Plumbing, Electrical, expires 2028-06-30); business website",
+   "source_url": "https://newriverheatingandair.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "DPOR license 2705068048 seen 2026-12-14 under New River Heating & A/C Inc, same address. Its site also has Narrows/Giles service pages; based in Radford.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-HV007",
+   "slug": "thermal-solutions-hvac",
+   "name": "Thermal Solutions HVAC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "heating",
+    "air conditioning"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 392-9143",
+   "website": "https://thermalsolutions-hvac.com/",
+   "hours_note": "",
+   "description": "HVAC contractor serving the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Virginia DPOR license lookup (license 2705171831, Class A, HVAC and Gas Fitting, expires 2028-03-31); business website",
+   "source_url": "https://thermalsolutions-hvac.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: the 3050 Mount Olivet Rd address on the site and in DPOR may be a home. DPOR license 2705171831 seen 2026-12-14.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-HV008",
+   "slug": "tickle-heating-air-conditioning-inc",
+   "name": "Tickle Heating & Air Conditioning, Inc.",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "heating",
+    "air conditioning"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2945",
+   "website": "",
+   "hours_note": "",
+   "description": "Heating and air-conditioning contractor in Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Virginia DPOR license lookup (license 2705009308, Narrows); Town of Narrows business list; BBB profile",
+   "source_url": "https://townofnarrows.org/businesses/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only: 306 Park Dr (town list, DPOR, BBB) may also be a residence. DPOR license 2705009308 seen 2026-12-14 (also lists plumbing/electrical per BuildZoom). No own website found.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "UNVERIFIED-HV009",
+   "slug": "strongs-inc",
+   "name": "Strong's Inc",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [],
+   "address": "200 Sunset Dr",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "",
+   "source_url": "https://www.yellowpages.com/pearisburg-va/mip/strongs-inc-9997938",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Yellow Pages ('56 years in business') and an unclaimed Birdeye page list the HVAC business at 200 Sunset Dr. DPOR license 2701021644 (Class A, HVAC) shows expiration 2024-10-31, i.e. lapsed. No own website reached. Current operation not confirmed.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-HV010",
+   "slug": "a1-heating-cooling",
+   "name": "A1 Heating & Cooling",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "",
+   "source_url": "https://www.a1heatingandcooling.net/pulaski-county-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: own site has a Pulaski County service page and phone (540) 953-1513 but no street address; base location not found, so county assignment is uncertain. No DPOR match by name. Town/ZIP set to Pulaski only as a placeholder.",
+   "lat": 37.065,
+   "lon": -80.8183
   }
  ]
 }
