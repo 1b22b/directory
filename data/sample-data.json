@@ -738,41 +738,6 @@
    "source_url": ""
   },
   {
-   "id": "SAMPLE-0024",
-   "slug": "sample-valley-farmers-market",
-   "name": "Sample Valley Farmers Market",
-   "categories": [
-    "farms"
-   ],
-   "subcategories": [
-    "Farmers markets"
-   ],
-   "tags": [
-    "Saturday market",
-    "produce",
-    "crafts"
-   ],
-   "address": "268 Sample Street",
-   "town": "Blacksburg",
-   "zip": "24060",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.2725,
-   "lon": -80.4087,
-   "online_only": false,
-   "phone": "(540) 555-0124",
-   "website": "https://example.com/sample-valley-farmers-market",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a weekly farmers market. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "LocalBusiness",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0025",
    "slug": "sample-orchard-cider",
    "name": "Sample Orchard & Cider",
@@ -13541,6 +13506,216 @@
    "source_url": "https://www.radfordva.gov/facilities/facility/details/Sparkys-Run-Dog-Park-2",
    "date_verified": "2026-12-14",
    "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-FM001",
+   "slug": "narrows-farmers-market",
+   "name": "Narrows Farmers Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "saturday"
+   ],
+   "address": "135 Monroe St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://townofnarrows.org/narrows-farmers-market/",
+   "hours_note": "Saturdays, 9 a.m.-1 p.m. (seasonal, spring through fall)",
+   "description": "Town-run market in downtown Narrows with onsite vendor tables, a sheltered pavilion and restrooms, open Saturdays in season.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Town of Narrows official site; NRV regional farmers market trail page (Onward NRV)",
+   "source_url": "https://townofnarrows.org/narrows-farmers-market/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Hours from the Onward NRV 2023 trail page; the town page lists Saturdays only. A local newspaper (Apr 2026) gave a 2026 season starting May 2.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-FM002",
+   "slug": "pearisburg-community-market",
+   "name": "Pearisburg Community Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "community market"
+   ],
+   "address": "1410 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-0340",
+   "website": "",
+   "hours_note": "Saturdays 9 a.m.-2 p.m. and third Thursday evenings, May-October (per Visit SWVA)",
+   "description": "Community market on the front lawn of the Pearisburg Community Center with local produce, artisans and a food stand.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Visit Southwest Virginia (Friends of Southwest Virginia) listing; NRV Food & Farm Guide; CropCart market directory",
+   "source_url": "https://visitswva.org/attractions/pearisburgs-community-market/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Schedule conflict between sources: Visit SWVA gives Saturday 9-2 plus third Thursday 4-8; CropCart gives Thursday 4-7; Onward NRV (2023) gives third Friday 5-7:30; older listings give Saturday 8:30-1. Hours shown are from Visit SWVA; confirm before relying. Phone is from the NRV Food & Farm Guide listing.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-FM003",
+   "slug": "blacksburg-farmers-market",
+   "name": "Blacksburg Farmers Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "producer-only",
+    "year-round"
+   ],
+   "address": "100 Draper Rd SW",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-8290",
+   "website": "https://www.blacksburgfarmersmarket.com/",
+   "hours_note": "Year-round; see the market site for current days and hours",
+   "description": "Year-round, producer-only market at Market Square Park in downtown Blacksburg with vendors from within 50 miles selling produce, meats, baked goods and crafts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Market website; Town of Blacksburg facilities directory (Market Square Park)",
+   "source_url": "https://www.blacksburgfarmersmarket.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-FM004",
+   "slug": "christiansburg-farmers-market",
+   "name": "Christiansburg Farmers Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "thursday"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2349",
+   "website": "https://www.christiansburg.org/876/Farmers-Market",
+   "hours_note": "Thursdays, 3-7 p.m., May-October",
+   "description": "Town-run Thursday market at Christiansburg Huckleberry Park with seasonal produce, plants, baked goods, crafts and flowers.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Town of Christiansburg official site",
+   "source_url": "https://www.christiansburg.org/876/Farmers-Market",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address not published on the town page, so left blank. Older sources listed 1600 N Franklin St; the town page now says Huckleberry Park.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-FM005",
+   "slug": "the-marketplace-pulaski-train-station",
+   "name": "The Marketplace (Pulaski Train Station)",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "tuesday evening"
+   ],
+   "address": "20 S Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Tuesdays 4-7 p.m., May-August",
+   "description": "Local farmers market at the restored Pulaski train station, with local foods and artisans, sponsored with Pulaski on Main.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Town of Pulaski official site (Parks & Trails page); NRV regional farmers market trail page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Hours from the Onward NRV trail page and the town page (Tuesday evenings, May-August). Street address comes from a community listing (patchworkave.com), not the town page.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-FM006",
+   "slug": "radford-farmers-market",
+   "name": "Radford Farmers Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "saturday"
+   ],
+   "address": "600 Unruh Dr",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3603",
+   "website": "https://www.radfordva.gov/498/Farmers-Market",
+   "hours_note": "Saturdays 9 a.m.-1 p.m., April-October, rain or shine",
+   "description": "Saturday market in downtown Radford with produce, meats, plants, baked goods and crafts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "City of Radford official site",
+   "source_url": "https://www.radfordva.gov/498/Farmers-Market",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the City of Radford main line listed on the page; the market's own contact is an email address.",
    "lat": 37.1072,
    "lon": -80.5619
   }
