@@ -1314,41 +1314,6 @@
    "source_url": ""
   },
   {
-   "id": "SAMPLE-0040",
-   "slug": "sample-community-college-annex",
-   "name": "Sample Community College Annex",
-   "categories": [
-    "community"
-   ],
-   "subcategories": [
-    "Schools & colleges"
-   ],
-   "tags": [
-    "classes",
-    "workforce training",
-    "GED"
-   ],
-   "address": "380 Sample Street",
-   "town": "Dublin",
-   "zip": "24084",
-   "county": "Pulaski",
-   "state": "VA",
-   "lat": 37.1716,
-   "lon": -80.7056,
-   "online_only": false,
-   "phone": "(540) 555-0140",
-   "website": "https://example.com/sample-community-college-annex",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a community college satellite location. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "School",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0041",
    "slug": "sample-downtown-diner",
    "name": "Sample Downtown Diner",
@@ -11782,6 +11747,218 @@
    "note": "Unverified: own site (handyman, home inspection, lawn care, junk removal) serves Blacksburg, Christiansburg and Radford but states no business address, so which county it is based in is unconfirmed; Blacksburg is a guess.",
    "lat": 37.2605,
    "lon": -80.4167
+  },
+  {
+   "id": "REAL-CU001",
+   "slug": "virginia-tech",
+   "name": "Virginia Tech",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Schools & colleges"
+   ],
+   "tags": [
+    "university",
+    "college",
+    "research"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24061",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 231-6000",
+   "website": "https://www.vt.edu/",
+   "hours_note": "",
+   "description": "Virginia Polytechnic Institute and State University, the state's land-grant research university, with its main campus in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CollegeOrUniversity",
+   "source": "Virginia Tech official site (Address and Phone page)",
+   "source_url": "https://www.vt.edu/contacts/address-phone.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Official page gives only 'Blacksburg, VA 24061-0002' and the switchboard number, so no street address is listed.",
+   "lat": 37.2258,
+   "lon": -80.4262
+  },
+  {
+   "id": "REAL-CU002",
+   "slug": "edward-via-college-of-osteopathic-medicine-vcom-virginia-campus",
+   "name": "Edward Via College of Osteopathic Medicine (VCOM) - Virginia Campus",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Schools & colleges"
+   ],
+   "tags": [
+    "medical school",
+    "college",
+    "osteopathic"
+   ],
+   "address": "2265 Kraft Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 231-4000",
+   "website": "https://www.vcom.edu/locations/virginia",
+   "hours_note": "",
+   "description": "Private osteopathic medical school at the Virginia Tech Corporate Research Center in Blacksburg; its first campus, opened in 2003.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CollegeOrUniversity",
+   "source": "VCOM official site (Virginia campus page and contact page)",
+   "source_url": "https://www.vcom.edu/locations/virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-CU003",
+   "slug": "new-river-community-college-christiansburg-site",
+   "name": "New River Community College - Christiansburg Site",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Schools & colleges"
+   ],
+   "tags": [
+    "community college",
+    "STEM",
+    "workforce training"
+   ],
+   "address": "782 New River Rd NW Ste 400",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-3610",
+   "website": "https://www.nr.edu/christiansburg/",
+   "hours_note": "",
+   "description": "New River Community College instructional site in Christiansburg offering general education and STEM courses, advising, testing and workforce classes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CollegeOrUniversity",
+   "source": "NRCC official site (Christiansburg site pages; college catalog)",
+   "source_url": "https://www.nr.edu/christiansburg/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-CU004",
+   "slug": "new-river-community-college",
+   "name": "New River Community College",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Schools & colleges"
+   ],
+   "tags": [
+    "community college",
+    "workforce training",
+    "nursing"
+   ],
+   "address": "5251 College Dr",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-3600",
+   "website": "https://www.nr.edu/",
+   "hours_note": "",
+   "description": "Two-year public community college in Dublin serving Floyd, Giles, Montgomery and Pulaski counties and the city of Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CollegeOrUniversity",
+   "source": "NRCC official site (contacts page and board handbook)",
+   "source_url": "https://www.nr.edu/visitors/contacts.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-CU005",
+   "slug": "radford-university",
+   "name": "Radford University",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Schools & colleges"
+   ],
+   "tags": [
+    "university",
+    "college"
+   ],
+   "address": "801 E Main St",
+   "town": "Radford",
+   "zip": "24142",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 831-5000",
+   "website": "https://www.radford.edu/",
+   "hours_note": "",
+   "description": "Public four-year university in the City of Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CollegeOrUniversity",
+   "source": "Radford University official site",
+   "source_url": "https://www.radford.edu/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1382,
+   "lon": -80.5508
+  },
+  {
+   "id": "REAL-CU006",
+   "slug": "mountain-lake-biological-station",
+   "name": "Mountain Lake Biological Station",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Schools & colleges"
+   ],
+   "tags": [
+    "field station",
+    "summer courses",
+    "research",
+    "University of Virginia"
+   ],
+   "address": "240 Salt Pond Cir",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7196",
+   "website": "https://mlbs.virginia.edu/",
+   "hours_note": "",
+   "description": "University of Virginia field station on Salt Pond Mountain offering summer field courses and research programs for undergraduates.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CollegeOrUniversity",
+   "source": "Station official site (contact and travel pages)",
+   "source_url": "https://mlbs.virginia.edu/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "University of Virginia facility (not Virginia Tech). The only degree-level program presence found in Giles County; no college campus in the county.",
+   "lat": 37.3161,
+   "lon": -80.6128
   }
  ]
 }
