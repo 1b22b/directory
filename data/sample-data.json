@@ -995,79 +995,6 @@
    "source_url": ""
   },
   {
-   "id": "SAMPLE-0031",
-   "slug": "sample-river-access-trailhead",
-   "name": "Sample River Access & Trailhead",
-   "categories": [
-    "recreation"
-   ],
-   "subcategories": [
-    "River & lake access",
-    "Trails"
-   ],
-   "tags": [
-    "boat launch",
-    "fishing",
-    "walking"
-   ],
-   "address": "317 Sample Street",
-   "town": "Ripplemead",
-   "zip": "24150",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.393,
-   "lon": -80.6023,
-   "online_only": false,
-   "phone": "(540) 555-0131",
-   "website": "https://example.com/sample-river-access-trailhead",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a river access point and trailhead. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Park",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
-   "id": "SAMPLE-0032",
-   "slug": "sample-lake-state-park",
-   "name": "Sample Lake State Park",
-   "categories": [
-    "recreation",
-    "lodging"
-   ],
-   "subcategories": [
-    "Parks",
-    "Campgrounds"
-   ],
-   "tags": [
-    "swimming",
-    "camping",
-    "picnic shelters"
-   ],
-   "address": "324 Sample Street",
-   "town": "Dublin",
-   "zip": "24084",
-   "county": "Pulaski",
-   "state": "VA",
-   "lat": 37.1756,
-   "lon": -80.7296,
-   "online_only": false,
-   "phone": "(540) 555-0132",
-   "website": "https://example.com/sample-lake-state-park",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a lakeside park with campsites. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Park",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0033",
    "slug": "sample-riverside-cabins",
    "name": "Sample Riverside Cabins",
@@ -11959,6 +11886,1663 @@
    "note": "University of Virginia facility (not Virginia Tech). The only degree-level program presence found in Giles County; no college campus in the county.",
    "lat": 37.3161,
    "lon": -80.6128
+  },
+  {
+   "id": "REAL-PK001",
+   "slug": "pearisburg-town-park",
+   "name": "Pearisburg Town Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "playground",
+    "tennis",
+    "pool"
+   ],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Twenty-acre town park next to the Pearisburg Community Center with a picnic shelter, playground, tennis courts and a public swimming pool.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-PK002",
+   "slug": "whitt-riverbend-park",
+   "name": "Whitt-Riverbend Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "River & lake access",
+    "Trails"
+   ],
+   "tags": [
+    "New River",
+    "boat ramp",
+    "trail"
+   ],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Town of Pearisburg park on 28 acres along the New River with a 1.1-mile loop trail, athletic fields, playground, picnic shelter and public boat ramp.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-PK003",
+   "slug": "narrows-town-park-the-boom",
+   "name": "Narrows Town Park (The Boom)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "swimming",
+    "playground",
+    "tennis"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2961",
+   "website": "",
+   "hours_note": "",
+   "description": "Five-acre town park on Wolf Creek with a lifeguarded swimming area in season (May 1-Sept 30), courts, playground, bath house and picnic shelters.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the Narrows Recreation Director number on the source page.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-PK004",
+   "slug": "mill-creek-nature-park",
+   "name": "Mill Creek Nature Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "hiking",
+    "fishing"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Narrows nature park with hiking, fishing and picnic tables.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Described on the Giles tourism page; also listed among the Town of Narrows' parks.",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-PK005",
+   "slug": "mill-pond-narrows",
+   "name": "Mill Pond (Narrows)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "pond",
+    "fishing",
+    "ducks"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Two-acre pond at the old mill dam on Wolf Creek at the edge of downtown Narrows, with benches, waterfowl and fishing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-PK006",
+   "slug": "camp-success-campground",
+   "name": "Camp Success Campground",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Campgrounds",
+    "River & lake access"
+   ],
+   "tags": [
+    "camping",
+    "boat ramp",
+    "fishing"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Primitive eight-acre campground at the confluence of Wolf Creek and the New River with camp sites, bank fishing and a boat ramp.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866
+  },
+  {
+   "id": "REAL-PK007",
+   "slug": "pembroke-park",
+   "name": "Pembroke Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "River & lake access"
+   ],
+   "tags": [
+    "walking trail",
+    "boat ramp"
+   ],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Town park with a walking trail, athletic fields, playground, picnic shelter and public boat ramp.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-PK008",
+   "slug": "glen-lyn-park",
+   "name": "Glen Lyn Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "River & lake access",
+    "Campgrounds"
+   ],
+   "tags": [
+    "camping",
+    "boat ramp",
+    "fishing"
+   ],
+   "address": "",
+   "town": "Glen Lyn",
+   "zip": "24093",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park with views of the old bridge piers in the New River, with camping, fishing, a boat ramp, playground and paved walking trail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3851,
+   "lon": -80.8687
+  },
+  {
+   "id": "REAL-PK009",
+   "slug": "woodland-park-rich-creek",
+   "name": "Woodland Park (Rich Creek)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "pavilion",
+    "playground",
+    "walking trail"
+   ],
+   "address": "",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3260",
+   "website": "",
+   "hours_note": "",
+   "description": "Town-owned park with a pavilion and kitchen, playground, courts and a paved walking trail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the Rich Creek Town Office number on the source page.",
+   "lat": 37.4015,
+   "lon": -80.8236
+  },
+  {
+   "id": "REAL-PK010",
+   "slug": "newport-recreation-center",
+   "name": "Newport Recreation Center",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "community center",
+    "athletic fields"
+   ],
+   "address": "",
+   "town": "Newport",
+   "zip": "24128",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Community center in the former Newport high school (built 1933) used for meetings, events, classes and youth activities, with athletic fields.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.34,
+   "lon": -80.4825
+  },
+  {
+   "id": "REAL-PK011",
+   "slug": "glen-alton-farm",
+   "name": "Glen Alton Farm",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "ponds",
+    "walking paths",
+    "wildlife watching"
+   ],
+   "address": "",
+   "town": "Ripplemead",
+   "zip": "24150",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Historic home and grounds with two ponds, walking paths through wetlands, woods and fields, picnic tables and wildlife watching; hosts seasonal outdoor events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.401,
+   "lon": -80.5983
+  },
+  {
+   "id": "REAL-PK012",
+   "slug": "cascades-day-use-area",
+   "name": "Cascades Day Use Area",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "waterfall",
+    "hiking",
+    "national forest"
+   ],
+   "address": "2068 Cascade Dr",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Jefferson National Forest day-use area with picnic spots, a trout stream and the four-mile Cascades Trail to a 66-foot waterfall.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "US Forest Service, Cascades Day Use Area page; Virginia DWR Birding & Wildlife Trail page",
+   "source_url": "https://www.fs.usda.gov/r08/gwj/recreation/cascades-day-use-area",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-PK013",
+   "slug": "castle-rock-golf-and-recreation",
+   "name": "Castle Rock Golf and Recreation",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "golf",
+    "pool",
+    "tennis"
+   ],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7276",
+   "website": "",
+   "hours_note": "",
+   "description": "Recreation facility with an 18-hole golf course, junior Olympic-size pool, lighted tennis courts and picnic shelter.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Giles County tourism office (Virginia's Mountain Playground), Parks and Recreation page",
+   "source_url": "https://virginiasmtnplayground.com/parks-and-recreation/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128
+  },
+  {
+   "id": "REAL-PK014",
+   "slug": "heritage-community-park",
+   "name": "Heritage Community Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "birding",
+    "wildlife",
+    "trails"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "169-acre Blacksburg park of meadows and floodplain, known for birdwatching with more than 120 species recorded.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-PK015",
+   "slug": "blacksburg-municipal-park",
+   "name": "Blacksburg Municipal Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "playground",
+    "tennis",
+    "soccer"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "35-acre park with Blacksburg's largest play area, soccer fields, tennis courts, roller hockey court, skate park, grills and picnic areas.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-PK016",
+   "slug": "toms-creek-park-and-softball-field",
+   "name": "Toms Creek Park and Softball Field",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "ball fields",
+    "dog park"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park with lighted baseball, soccer and softball fields that can be rented by the hour or for tournaments; the Blacksburg Dog Park is also here.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-PK017",
+   "slug": "blacksburg-rotary-mountain-skills-bike-park",
+   "name": "Blacksburg Rotary Mountain Skills Bike Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "mountain biking",
+    "bike park"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Off-road bike skills park with shelters and trails, for riders working on technique.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-PK018",
+   "slug": "gateway-park-blacksburg",
+   "name": "Gateway Park (Blacksburg)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "hiking",
+    "horseback",
+    "national forest access"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "15-acre park with hiking, biking and horseback trails and a gazebo, with legal access to the Jefferson National Forest.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-PK019",
+   "slug": "huckleberry-trail",
+   "name": "Huckleberry Trail",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Trails"
+   ],
+   "tags": [
+    "paved trail",
+    "biking",
+    "walking"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Paved multi-use trail through Blacksburg, with connecting paved trails to other parts of town.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Blacksburg, Parks and Trails (greenways) page",
+   "source_url": "https://www.blacksburg.gov/residents/parks-and-recreation/greenways/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town page says the Huckleberry Trail is six miles of paved trail within Blacksburg's greenway network; the connection to Christiansburg is not verified here.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-PK020",
+   "slug": "christiansburg-huckleberry-park",
+   "name": "Christiansburg Huckleberry Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "splash pad",
+    "sports fields",
+    "dog park"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park with four multipurpose sports fields, a splash pad, dog park, inclusive playground, fitness zone, pavilions and paved trails.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-PK021",
+   "slug": "depot-park-christiansburg",
+   "name": "Depot Park (Christiansburg)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "playground",
+    "basketball"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park with basketball courts, a playground, a soccer field and a creekside walking path that leads to the skate park and aquatic center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-PK022",
+   "slug": "downtown-park-christiansburg",
+   "name": "Downtown Park (Christiansburg)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "playground",
+    "pavilion"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park with a paved trail to the library, playground, horseshoe pits, basketball court and pavilion shelter.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-PK023",
+   "slug": "kiwanis-park-christiansburg",
+   "name": "Kiwanis Park (Christiansburg)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "ball fields",
+    "picnic shelter"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park with two lighted multipurpose baseball and softball fields, a picnic shelter and a playground.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Regional Tourism Office, Parks page",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-PK024",
+   "slug": "montgomery-county-mid-county-park",
+   "name": "Montgomery County Mid County Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "disc golf",
+    "pool",
+    "trails"
+   ],
+   "address": "390 Cinnabar Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "89-acre county park with a basketball court, playground, three picnic shelters, nature trails, the Golden Hills disc golf course, the Mid-County Activity Center and the Frog Pond swimming pool.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Parks & Recreation (parks list); Montgomery County Regional Tourism Office",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-PK025",
+   "slug": "coal-mining-heritage-park",
+   "name": "Coal Mining Heritage Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "history",
+    "trail"
+   ],
+   "address": "751 Merrimac Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park on 30 acres at the former Merrimac mining community with a trail loop, wooden bridge, old mine entrance and remnants of the community.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Montgomery County Parks & Recreation (parks list); Montgomery County Regional Tourism Office",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-PK026",
+   "slug": "christiansburg-recreation-center",
+   "name": "Christiansburg Recreation Center",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [],
+   "address": "1600 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Town recreation center in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Montgomery County Parks & Recreation facilities list; Town of Christiansburg Parks & Rec",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Name and address from the county's parks-and-recreation facilities list; no further detail verified.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-PK027",
+   "slug": "christiansburg-aquatic-center",
+   "name": "Christiansburg Aquatic Center",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [],
+   "address": "595 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Town aquatic center in Christiansburg next to the skate park and Depot Park.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Montgomery County Parks & Recreation facilities list; Town of Christiansburg Parks & Rec",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Name and address from the county's parks-and-recreation facilities list; no further detail verified.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-PK028",
+   "slug": "creed-fields-park",
+   "name": "Creed Fields Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (three ball fields, playground, picnic shelter, multipurpose field and paved walking path) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-PK029",
+   "slug": "eastern-montgomery-park",
+   "name": "Eastern Montgomery Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (half-mile trail along the South Fork Roanoke River, playground, picnic shelter and canoe/kayak launch points) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-PK030",
+   "slug": "mccoy-park",
+   "name": "McCoy Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (walking path, youth ball fields, playgrounds and picnic shelter) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-PK031",
+   "slug": "motor-mile-park",
+   "name": "Motor Mile Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (tournament-style baseball/softball fields, multipurpose field, picnic shelter and playground) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-PK032",
+   "slug": "plum-creek-park",
+   "name": "Plum Creek Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (open green space, youth ball field, playground, picnic shelter and walking track) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "UNVERIFIED-PK033",
+   "slug": "whitethorne-public-boat-launch",
+   "name": "Whitethorne Public Boat Launch",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "",
+   "source_url": "https://gotomontva.com/blogposts/parks/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Montgomery County Regional Tourism Office lists this county facility (concrete ramp on the New River for fishing and boating) at https://gotomontva.com/blogposts/parks/ but the page gives no town, ZIP or address, so the location is unconfirmed. Town and ZIP here are placeholders.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-PK034",
+   "slug": "claytor-lake-state-park",
+   "name": "Claytor Lake State Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "River & lake access",
+    "Campgrounds"
+   ],
+   "tags": [
+    "state park",
+    "lake"
+   ],
+   "address": "6620 Ben H Bolen Dr",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 643-2500",
+   "website": "",
+   "hours_note": "",
+   "description": "Virginia state park on Claytor Lake in Dublin, open daily 6 a.m. to 10 p.m., with parking fees.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Virginia DCR, Claytor Lake State Park page (address, phone, hours)",
+   "source_url": "https://www.dcr.virginia.gov/state-parks/claytor-lake",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK035",
+   "slug": "randolph-park-dublin",
+   "name": "Randolph Park (Dublin)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "ball fields",
+    "disc golf",
+    "water park",
+    "trails"
+   ],
+   "address": "5100 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-2622",
+   "website": "https://randolphpark.org/",
+   "hours_note": "",
+   "description": "87-acre county recreation complex with four ball fields, soccer and football field, courts, a water park, an 18-hole disc golf course and walking trails.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Pulaski County Tourism, Outdoor Recreation page",
+   "source_url": "https://www.visitpulaskiva.org/outdoor-recreation",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK036",
+   "slug": "gatewood-park-and-reservoir",
+   "name": "Gatewood Park and Reservoir",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Campgrounds",
+    "River & lake access"
+   ],
+   "tags": [
+    "camping",
+    "reservoir",
+    "boating"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Town-owned 700-acre park in Jefferson National Forest around a 160-acre reservoir, with a 35-site campground (April-October), picnic area and boat, canoe and paddleboat rentals.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Pulaski official site, Parks & Trails page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK037",
+   "slug": "draper-mountain-trails",
+   "name": "Draper Mountain Trails",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Trails"
+   ],
+   "tags": [
+    "mountain biking",
+    "hiking"
+   ],
+   "address": "3535 Valley Rd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "System of more than 8 miles of biking and hiking trails on the north side of Draper Mountain, with parking on Valley Road and the Draper Mountain Overlook.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Pulaski official site, Parks & Trails page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK038",
+   "slug": "dora-trail",
+   "name": "Dora Trail",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Trails"
+   ],
+   "tags": [
+    "walking",
+    "biking",
+    "New River Trail"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "2.5-mile path connecting downtown Pulaski to the New River Trail State Park.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Pulaski official site, Parks & Trails page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK039",
+   "slug": "jackson-park-pulaski",
+   "name": "Jackson Park (Pulaski)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "gazebo",
+    "events"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Small park with a gazebo and fountain in front of the municipal building on First Street, used for festivals and events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Pulaski official site, Parks & Trails page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK040",
+   "slug": "heritage-park-pulaski",
+   "name": "Heritage Park (Pulaski)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "shelter",
+    "playground"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park on Dora Highway with a covered picnic shelter, gazebo, pollinator garden and playground, alongside the Dora Trail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Pulaski official site, Parks & Trails page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK041",
+   "slug": "cool-springs-park-and-splash-pad",
+   "name": "Cool Springs Park and Splash Pad",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "splash pad",
+    "soccer"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park at Dora Highway and Birch Street with a summer splash pad and a football/soccer field.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Pulaski official site, Parks & Trails page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK042",
+   "slug": "pulaski-bike-park",
+   "name": "Pulaski Bike Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "bike park",
+    "pollinator garden"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Bike park off Route 99 with jump lines and technical features for a range of riders, opened in fall 2022, with access to Peak Creek and the Dora Connector Trail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Pulaski official site, Parks & Trails page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK043",
+   "slug": "first-street-park-pulaski",
+   "name": "First Street Park (Pulaski)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "skate park",
+    "basketball"
+   ],
+   "address": "99 1st St NE",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Park with a skate park, basketball courts and a restored walking bridge over Peak Creek to the Main Street district.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Pulaski official site, Parks & Trails page",
+   "source_url": "https://www.pulaskitown.org/departments/parks/index.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK044",
+   "slug": "new-river-trail-state-park-pulaski-county-section",
+   "name": "New River Trail State Park (Pulaski County section)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Trails"
+   ],
+   "tags": [
+    "rail trail",
+    "New River"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "State park rail trail along the New River; the Town of Pulaski's Dora Trail connects it to downtown Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Pulaski County Tourism, Outdoor Recreation page",
+   "source_url": "https://www.visitpulaskiva.org/outdoor-recreation",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed on the Pulaski County Tourism page and tied in by the Town of Pulaski's Dora Trail page. The park spans several counties; Pulaski/24301 marks the connection point only. State park page not opened this session.",
+   "lat": 36.9741,
+   "lon": -80.7765
+  },
+  {
+   "id": "REAL-PK045",
+   "slug": "bisset-park",
+   "name": "Bisset Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "New River",
+    "picnic shelters",
+    "playground"
+   ],
+   "address": "49 Berkley Williams Dr",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "City park on the New River with a gazebo, picnic shelters, soccer field, playground and canoe and tube rental at one shelter.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "City of Radford official site (facilities and Parks & Recreation pages)",
+   "source_url": "https://www.radfordva.gov/facilities",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK046",
+   "slug": "wildwood-park",
+   "name": "Wildwood Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "trails",
+    "birding"
+   ],
+   "address": "Wildwood Park Dr",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Wooded city park with trails, a bird-watching tower, outdoor classroom, pavilion and restrooms.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "City of Radford official site (facilities and Parks & Recreation pages)",
+   "source_url": "https://www.radfordva.gov/facilities/facility/details/Wildwood-Park-16",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK047",
+   "slug": "radford-recreation-center-and-thomas-r-trigg-recreational-park",
+   "name": "Radford Recreation Center and Thomas R. Trigg Recreational Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "rec center",
+    "fitness",
+    "gym"
+   ],
+   "address": "200 George St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3633",
+   "website": "",
+   "hours_note": "",
+   "description": "City recreation center with gym, track, fitness and racquetball rooms, in Thomas R. Trigg Recreational Park.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "City of Radford official site (facilities and Parks & Recreation pages)",
+   "source_url": "https://www.radfordva.gov/255/Parks",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK048",
+   "slug": "sparkys-run-dog-park",
+   "name": "Sparky's Run Dog Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "dog park"
+   ],
+   "address": "102 Pulaski St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3633",
+   "website": "",
+   "hours_note": "",
+   "description": "City dog park open sunrise to sunset.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "City of Radford official site (facilities and Parks & Recreation pages)",
+   "source_url": "https://www.radfordva.gov/facilities/facility/details/Sparkys-Run-Dog-Park-2",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
   }
  ]
 }
