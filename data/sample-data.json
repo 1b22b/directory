@@ -70,9 +70,11 @@
    "subcategories": [
     "Legal",
     "Accounting & tax",
+    "Tax preparation",
     "Insurance",
     "Real estate",
-    "Banks & credit unions",
+    "Banks",
+    "Credit unions",
     "IT & web"
    ]
   },
@@ -431,43 +433,6 @@
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "InsuranceAgency",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
-   "id": "SAMPLE-0018",
-   "slug": "sample-tax-bookkeeping",
-   "name": "Sample Tax & Bookkeeping",
-   "categories": [
-    "pro"
-   ],
-   "subcategories": [
-    "Accounting & tax"
-   ],
-   "tags": [
-    "tax returns",
-    "small business",
-    "payroll"
-   ],
-   "address": "226 Sample Street",
-   "town": "Pearisburg",
-   "zip": "24134",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.2519,
-   "lon": -80.7656,
-   "online_only": false,
-   "phone": "(540) 555-0118",
-   "website": "https://example.com/sample-tax-bookkeeping",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a tax and bookkeeping office. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "AccountingService",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
@@ -18893,6 +18858,730 @@
    "lon": -80.4167,
    "web_presence": "own_site",
    "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "REAL-AC001",
+   "slug": "patton-associates-cpas",
+   "name": "Patton & Associates, CPAs",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "advisory"
+   ],
+   "address": "1111-B N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-2721",
+   "website": "https://www.pattoncpas.com/",
+   "hours_note": "Jan 1-Apr 15: Mon-Fri 8-5; Apr 16-Dec 31: Mon-Thu 9-4, Fri 9-12",
+   "description": "Certified public accounting firm in Blacksburg offering tax, financial and advisory services for businesses and individuals.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://www.pattoncpas.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC002",
+   "slug": "darryl-j-gillespie-p-c-cpa",
+   "name": "Darryl J. Gillespie, P.C., CPA",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "bookkeeping",
+    "payroll"
+   ],
+   "address": "60 First St SE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-4913",
+   "website": "https://www.darrylgillespie.com/",
+   "hours_note": "",
+   "description": "Full-service accounting firm in downtown Christiansburg: tax preparation, bookkeeping and payroll for individuals, farms, rentals and small businesses.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://www.darrylgillespie.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site prints the address as 60 East 1st Street, Christiansburg.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC003",
+   "slug": "martin-arthur-cpas",
+   "name": "Martin Arthur CPAs",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "audit",
+    "bookkeeping"
+   ],
+   "address": "405 N Franklin St, Suite B",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-2340",
+   "website": "https://www.martinarthur.cpa/",
+   "hours_note": "Mon-Fri 8:30-5",
+   "description": "CPA firm offering tax preparation and planning, audits, reviews, compilations, bookkeeping and payroll.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://www.martinarthur.cpa/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC004",
+   "slug": "brown-edwards-cpa-new-river-valley-office",
+   "name": "Brown Edwards, CPA (New River Valley office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "advisory"
+   ],
+   "address": "105 Arbor Dr, 3rd Floor",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 443-3606",
+   "website": "https://becpas.com/",
+   "hours_note": "",
+   "description": "Regional accounting and advisory firm with a New River Valley office in Christiansburg: tax planning, business advisory and financial planning.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://becpas.com/contact/new-river-valley/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Regional multi-office firm; this is its Christiansburg office.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC005",
+   "slug": "kevin-stieper-cpa",
+   "name": "Kevin Stieper, CPA",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "CFO services",
+    "tax"
+   ],
+   "address": "2000 Kraft Dr, Suite 1103",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-7439",
+   "website": "https://stiepercpa.com/",
+   "hours_note": "",
+   "description": "CPA practice in Blacksburg offering accounting, outsourced CFO services, tax planning and business formation help.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://stiepercpa.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC006",
+   "slug": "cooke-lavender-massey-blacksburg",
+   "name": "Cooke, Lavender, Massey & Company, P.C. (Blacksburg office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "audit",
+    "payroll"
+   ],
+   "address": "2001 S Main St, Suite 6",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-1152",
+   "website": "https://www.cpacooke.com/",
+   "hours_note": "",
+   "description": "CPA firm serving the New River and Roanoke valleys: tax preparation, bookkeeping, audits and reviews, estates and trusts, payroll and compilations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website; Montgomery County Chamber of Commerce member page",
+   "source_url": "https://www.cpacooke.com/contact-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Firm also has a Radford office (listed separately).",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC007",
+   "slug": "worley-accounting",
+   "name": "Worley Accounting",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "accounting",
+    "bookkeeping"
+   ],
+   "address": "4 W Main St, Suite 225",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 998-9200",
+   "website": "https://www.worleyaccounting.com/",
+   "hours_note": "",
+   "description": "Local full-service accounting firm serving Blacksburg, Christiansburg and the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://www.worleyaccounting.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC008",
+   "slug": "michael-d-tuck-cpa-pc",
+   "name": "Michael D. Tuck, CPA, PC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "payroll"
+   ],
+   "address": "508 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-3531",
+   "website": "",
+   "hours_note": "",
+   "description": "CPA practice in Blacksburg offering small-business accounting and consulting, payroll and bookkeeping, and individual and corporate tax services.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Yelp business page; Chamber of Commerce business directory (Blacksburg)",
+   "source_url": "https://www.yelp.com/biz/michael-d-tuck-cpa-blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; confirmed by two independent directory pages (Yelp and chamberofcommerce.com). Not independently confirmed with the firm.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-AC009",
+   "slug": "kimberly-merrell-cpa",
+   "name": "Kimberly Merrell CPA",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://business.montgomerycc.org/list/member/kimberly-merrell-cpa-blacksburg-12498",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on the Montgomery County Chamber of Commerce member page (1995 S Main St, Suite 904, Blacksburg; (540) 250-2210). No second source or website found; the same suite is listed for Haskins & Winbery CPAs PC.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-AC010",
+   "slug": "haskins-winbery-cpas-pc",
+   "name": "Haskins & Winbery CPAs PC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://www.ptindirectory.com/tax-firms/virginia/blacksburg-va/361119/haskins-and-winbery-cpas-pc/vickie-d-haskins",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on a tax-preparer directory (1995 S Main St, Suite 904, Blacksburg; (540) 552-5077). Same suite as Kimberly Merrell CPA; may be a former name or shared office. No firm website found.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-AC011",
+   "slug": "vance-rorrer-p-c-cpas",
+   "name": "Vance & Rorrer, P.C. (CPAs)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "accounting",
+    "tax"
+   ],
+   "address": "Giles Professional Building",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1071",
+   "website": "",
+   "hours_note": "",
+   "description": "Public accounting practice in the Giles Professional Building, Pearisburg, listing CPAs Edward O. Vance and Tony Rorrer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Two independent business directory pages (mccog.com; Manta)",
+   "source_url": "https://www.mccog.com/Pearisburg/VA/accountants/directory-2018389.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found. Street number not shown by the directories (Giles Professional Building, Pearisburg). Not confirmed with the firm.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-AC012",
+   "slug": "loq-consulting",
+   "name": "LOQ Consulting",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://www.loqconsultingllc.com/contact",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: has its own site (tax planning and preparation; (540) 503-3343) and is on the Giles County Chamber of Commerce member list under Tax and Accounting Services (phone there (540) 626-3730), but no street address or town is shown, so the Giles location is not confirmed. Pearisburg is a placeholder.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site has no address"
+  },
+  {
+   "id": "REAL-AC013",
+   "slug": "swva-tax-accounting",
+   "name": "SWVA Tax & Accounting",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "accounting",
+    "tax",
+    "enrolled agent",
+    "bookkeeping"
+   ],
+   "address": "251 W Main St",
+   "town": "Dublin",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 250-3198",
+   "website": "https://swvatax.com/",
+   "hours_note": "By appointment",
+   "description": "Family-run tax and accounting firm with an enrolled agent: bookkeeping, payroll, tax preparation and business advisory for small businesses and real estate investors.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://swvatax.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site prints the address as Dublin, VA 24301 (ZIP as printed).",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC014",
+   "slug": "steven-m-burcham-cpa",
+   "name": "Steven M. Burcham, CPA",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax"
+   ],
+   "address": "232 N Jefferson Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-6410",
+   "website": "",
+   "hours_note": "",
+   "description": "CPA practice on North Jefferson Avenue in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "BBB business profile; Yellow Pages listing",
+   "source_url": "https://www.bbb.org/us/va/pulaski/profile/cpa/steven-m-burcham-cpa-0613-9010154",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Confirmed by two independent directory pages (BBB, Yellow Pages); no own website found. Not confirmed with the firm.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-AC015",
+   "slug": "leesa-h-cregger-cpa-pc",
+   "name": "Leesa H. Cregger, CPA PC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://exa.ai/library/legal/entity/y6b5lh76nyn",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed at 7 5th St NE, Pulaski ((540) 509-5253) on MapQuest, CPAdirectory and LinkedIn, but the Virginia SCC record for Leesa H. Cregger, CPA PC shows the corporation dissolved on 2023-08-01. Practice status unclear.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-AC016",
+   "slug": "dominion-accounting-tax-services",
+   "name": "Dominion Accounting & Tax Services",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://dominionaccounting.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directories list 38 5th St NE, Pulaski ((540) 980-4432), but the firm's own site (dominionaccounting.com) shows (540) 992-2234 and a P O Box mailing address in Daleville, so a Pulaski office is not confirmed.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site is for a Daleville-based firm; Pulaski office unconfirmed"
+  },
+  {
+   "id": "UNVERIFIED-AC017",
+   "slug": "geraldine-b-scott-cpa-inc",
+   "name": "Geraldine B. Scott, CPA, Inc.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://www.businessdatabase.us/geraldine-b-scott-cpa-inc-pulaski-va-24301.usbiz",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only on a business-database page (Pulaski, VA 24301). No address, phone, website or second source found.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only on a business-database page"
+  },
+  {
+   "id": "REAL-AC018",
+   "slug": "cooke-lavender-massey-radford",
+   "name": "Cooke, Lavender, Massey & Company, P.C. (Radford office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "audit",
+    "payroll"
+   ],
+   "address": "117 3rd Ave, Suite C",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-9611",
+   "website": "https://www.cpacooke.com/",
+   "hours_note": "",
+   "description": "CPA firm serving the New River and Roanoke valleys: tax preparation, bookkeeping, audits and reviews, estates and trusts, payroll and compilations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website",
+   "source_url": "https://www.cpacooke.com/contact-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Firm's second office is in Blacksburg (listed separately).",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC019",
+   "slug": "patrick-d-morris-cpa",
+   "name": "Patrick D. Morris, CPA",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "tax",
+    "bookkeeping"
+   ],
+   "address": "1225 W Main St, Suite 200",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 315-4995",
+   "website": "https://pdmcpa.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "CPA practice in Radford providing tax preparation, planning, bookkeeping and accounting.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Business website; BestProsInTown and invoice24 directory pages",
+   "source_url": "https://pdmcpa.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "A Christiansburg office (125 Akers Farm Rd, Suite C) appears on a third-party page; not confirmed and not listed.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-AC020",
+   "slug": "genesis-accounting-service",
+   "name": "Genesis Accounting Service",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "accounting",
+    "bookkeeping"
+   ],
+   "address": "225 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-0136",
+   "website": "",
+   "hours_note": "",
+   "description": "Accounting and bookkeeping service on West Main Street in Radford (owner listed as Dwayne Linkous).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Yahoo Local; AllPages business directory",
+   "source_url": "https://listings.allpages.com/va-E0001EZ14Y-radford.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; confirmed by two independent directory pages. Not confirmed with the firm.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   }
  ]
 }
