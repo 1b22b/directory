@@ -80,4 +80,10 @@ unv.forEach(l=>{
 });
 ok(true,'no unverified entry appears in index.html, county pages, sitemap.xml, data/sample-data.js, or as a listing page');
 ok(!S.search(allListings&&{listings:allListings},zips,{radius:0}).results.some(x=>x.listing.status==='unverified'),'search never returns unverified entries');
+// 12. coverage report is rebuilt, and kept out of the sitemap; robots.txt disallows it
+const cov=fs.readFileSync(path.join(root,'reports/coverage.csv'),'utf8').trim().split('\n');
+ok(cov[0]==='top_category,subcategory,locality,real,unverified,sample,latest_date_verified'&&cov.length>500,'reports/coverage.csv exists with header and '+ (cov.length-1)+' rows');
+const md=fs.readFileSync(path.join(root,'reports/coverage.md'),'utf8');
+ok(md.includes('## 1. Top category by locality')&&md.includes('## 2. Holes')&&md.includes('## 3. Unverified entries')&&allListings.filter(l=>l.status==='unverified').every(l=>md.includes('**'+l.name+'**')),'reports/coverage.md has the three parts and lists every unverified entry');
+ok(!sitemap.includes('/reports/')&&fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /reports/'),'reports/ is out of the sitemap and disallowed in robots.txt');
 console.log('\nAll '+n+' checks passed.');

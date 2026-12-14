@@ -35,6 +35,21 @@ Tests: `node tools/test_zip.js` (distance sorting, online checkbox, West Virgini
 Before launch: replace the sample data, set `NOINDEX = False` in `tools/build_pages.py`, rebuild, and geocode real addresses.
 Data-gathering rule: searches skip photos and only fill the spreadsheet; Brian adds photos later.
 
+## Coverage report (`reports/`)
+
+Every build (`python3 tools/build_pages.py`) rewrites two files that show where the directory has data and where it has holes:
+
+- `reports/coverage.csv`: one row per subcategory and locality, for all 7 localities (Giles, Pulaski, Montgomery, Floyd, City of Radford, Mercer WV, Monroe WV).
+  Columns: `top_category`, `subcategory`, `locality`, `real`, `unverified`, `sample`, `latest_date_verified` (the newest `date_verified` among the real listings in that row; blank if none).
+  Open it in a spreadsheet and filter or sort to find gaps. A listing in two subcategories is counted in both rows, so column totals can be higher than the number of listings.
+  Unverified entries that have no subcategory (most unverified restaurants and auto shops) are not in the CSV rows, but they are counted in the top-category grid and listed in part 3 of the Markdown report.
+- `reports/coverage.md`: a readable summary in three parts.
+  1. **Top category by locality**: real/unverified counts per top category and locality, like a progress table.
+  2. **Holes**: each top category or subcategory that has 0 real listings in a locality, followed by every listing still on sample data, grouped by locality.
+  3. **Unverified entries**: the hidden entries grouped by locality, each with its name, category, town, and note, so they can be checked one by one.
+
+The `reports/` folder is not part of the public site: it is left out of `sitemap.xml`, and `robots.txt` has `Disallow: /reports/`. Do not edit the report files by hand; change the data and rebuild.
+
 ## Unverified listings (hidden)
 
 `data/sample-data.json` also holds entries with `"status": "unverified"`: businesses that were seen somewhere but not confirmed.
