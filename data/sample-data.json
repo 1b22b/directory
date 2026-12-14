@@ -9368,6 +9368,1613 @@
    "note": "Unverified: distillery at the same address as Iron Heart Winery, listed on the Pulaski County tourism Wine & Dine page (https://www.visitpulaskiva.org/wine-dine); may be covered by the winery listing and may not fit the category.",
    "lat": 36.9609,
    "lon": -80.6525
+  },
+  {
+   "id": "REAL-RF001",
+   "slug": "long-way-brewing",
+   "name": "Long Way Brewing",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries"
+   ],
+   "tags": [
+    "brewery",
+    "nanobrewery",
+    "live music",
+    "trivia"
+   ],
+   "address": "501 2nd St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2229",
+   "website": "https://www.longwaybrewing.com/",
+   "hours_note": "Wednesday-Thursday 4-9 PM, Friday 3-9 PM, Saturday 12-9 PM, Sunday 1-7 PM; closed Monday-Tuesday",
+   "description": "Craft brewery in downtown Radford with rotating taps, live music, trivia nights, and visiting food trucks.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Brewery",
+   "source": "Business website; Visit NRV list; Radford Tourism resource directory (dining)",
+   "source_url": "https://www.longwaybrewing.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF002",
+   "slug": "bts-restaurant",
+   "name": "BT's Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "American",
+    "full service",
+    "downtown"
+   ],
+   "address": "218 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-1282",
+   "website": "https://www.btsradford.com/",
+   "hours_note": "",
+   "description": "Full-service American restaurant on Tyler Avenue across from Radford University.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website and Toast ordering page; Visit NRV list; Radford Tourism resource directory (dining)",
+   "source_url": "https://www.btsradford.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF003",
+   "slug": "brick-house-pizza",
+   "name": "Brick House Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "wood-fired",
+    "craft beer"
+   ],
+   "address": "311 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-5793",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza restaurant on West Main Street in Radford with a wood-fired oven and craft beer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Visit NRV list; Radford Tourism resource directory (dining); The Crooked Road and Restaurantji listings",
+   "source_url": "https://www.visitnrv.com/eat-drink/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF004",
+   "slug": "benny-nicolas-pizza",
+   "name": "Benny Nicola's Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "large slices",
+    "near Radford University"
+   ],
+   "address": "1018 Clement St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2088",
+   "website": "https://www.bennysva.com/locations/benny-nicolas/",
+   "hours_note": "Monday-Thursday 11 AM-10 PM, Friday-Saturday 11 AM-2 AM, Sunday 11 AM-10 PM",
+   "description": "Pizza shop near Radford University serving New York-style pizza by the slice and 28-inch pies, open since 2013.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Visit NRV list; Radford Tourism resource directory (dining)",
+   "source_url": "https://www.bennysva.com/locations/benny-nicolas/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF005",
+   "slug": "macados-radford",
+   "name": "Macado's (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "sandwiches",
+    "bar"
+   ],
+   "address": "510 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4879",
+   "website": "https://macados.net/",
+   "hours_note": "",
+   "description": "Restaurant and bar on East Main Street in Radford known for large sandwiches.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Apple Maps and Restaurantji listings; Visit Southwest Virginia; Radford Tourism resource directory (dining)",
+   "source_url": "https://visitswva.org/attractions/macados-radford/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF006",
+   "slug": "pazar",
+   "name": "Pazar",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "breakfast",
+    "comfort food",
+    "diner"
+   ],
+   "address": "703 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2414",
+   "website": "",
+   "hours_note": "Wednesday-Sunday 8 AM-2 PM; closed Monday-Tuesday",
+   "description": "Neighborhood restaurant on West Main Street in Radford serving homemade comfort food, soups, and breakfast.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Radford Tourism resource directory (dining); Visit Southwest Virginia; Restaurantji",
+   "source_url": "https://visitswva.org/attractions/pazar/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF007",
+   "slug": "radford-coffee-company",
+   "name": "Radford Coffee Company",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee",
+    "roaster",
+    "cafe"
+   ],
+   "address": "333 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2399",
+   "website": "https://www.radfordcoffeeco.com/",
+   "hours_note": "Monday, Wednesday-Friday 7 AM-5 PM, Saturday 8 AM-7 PM, Sunday 8 AM-4 PM; closed Tuesday",
+   "description": "Coffee shop and roaster on West Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Business website; Visit NRV list; Radford Tourism resource directory (dining)",
+   "source_url": "https://www.radfordcoffeeco.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF008",
+   "slug": "arabica-cafe-bakery",
+   "name": "Arabica Cafe & Bakery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Bakeries"
+   ],
+   "tags": [
+    "coffee",
+    "bakery",
+    "Middle Eastern",
+    "breakfast"
+   ],
+   "address": "1158 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2220",
+   "website": "",
+   "hours_note": "",
+   "description": "Cafe and bakery on East Main Street in Radford serving coffee, breakfast, and baked goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Apple Maps, Restaurantji, and Menupix listings",
+   "source_url": "https://www.restaurantji.com/va/radford/arabica-cafe-and-bakery-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF009",
+   "slug": "phoenix-rising-dough",
+   "name": "Phoenix Rising Dough",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "bakery",
+    "sourdough",
+    "sandwiches",
+    "coffee"
+   ],
+   "address": "1019 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 505-0702",
+   "website": "https://www.phoenixrisingdough.com/",
+   "hours_note": "",
+   "description": "Bakery and cafe on East Main Street in Radford making sourdough bread, sandwiches, and coffee.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Business website; places directory; MapQuest",
+   "source_url": "https://www.phoenixrisingdough.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF010",
+   "slug": "thai-this-express",
+   "name": "Thai This Express",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Thai",
+    "counter service"
+   ],
+   "address": "1401 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2329",
+   "website": "https://thaithisexpress.com/",
+   "hours_note": "",
+   "description": "Thai restaurant on Tyler Avenue in Radford with counter service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Radford Tourism resource directory (dining); Restaurantji",
+   "source_url": "https://thaithisexpress.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF011",
+   "slug": "latinos-taste",
+   "name": "Latino's Taste",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Salvadoran",
+    "pupusas",
+    "Latin American"
+   ],
+   "address": "1126 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-5633",
+   "website": "https://latinostasteradford.com/",
+   "hours_note": "",
+   "description": "Salvadoran and Latin American restaurant on West Main Street in Radford serving pupusas and tamales.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Visit Southwest Virginia; Radford Tourism resource directory (dining)",
+   "source_url": "https://latinostasteradford.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF012",
+   "slug": "nagoya-sushi",
+   "name": "Nagoya Sushi",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sushi",
+    "Chinese",
+    "takeout"
+   ],
+   "address": "1144 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-6008",
+   "website": "https://www.nagoyaradford.com/",
+   "hours_note": "Daily 10:30 AM-8:30 PM",
+   "description": "Sushi and Chinese restaurant on East Main Street in Radford with dine-in, takeout, and delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Restaurantji; Menupix",
+   "source_url": "https://www.nagoyaradford.com/contact-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Radford Tourism directory lists the address as 1158 E Main St, which is Arabica Cafe's address; the business site and Restaurantji give 1144.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF013",
+   "slug": "lins-house",
+   "name": "Lin's House",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Chinese",
+    "takeout",
+    "delivery"
+   ],
+   "address": "1200 Tyler Ave Ste E",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-6128",
+   "website": "https://www.linshouseradford.com/",
+   "hours_note": "Tuesday-Thursday 11 AM-10 PM, Friday-Saturday 11 AM-10:30 PM, Sunday 12-10 PM; closed Monday",
+   "description": "Chinese restaurant on Tyler Avenue in Radford with takeout and delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Radford Tourism resource directory (dining); Restaurantji",
+   "source_url": "https://www.linshouseradford.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF014",
+   "slug": "la-caba-a-mexican-grill",
+   "name": "La Caba\u00f1a Mexican Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "fajitas"
+   ],
+   "address": "310 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-1000",
+   "website": "https://www.lacabanaradford.com/",
+   "hours_note": "Monday-Friday 11 AM-10 PM, Saturday 12-10 PM",
+   "description": "Mexican restaurant on East Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Restaurantji; Yelp",
+   "source_url": "https://www.lacabanaradford.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF015",
+   "slug": "el-charro-mexican-grill",
+   "name": "El Charro Mexican Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "salsa made from scratch"
+   ],
+   "address": "713 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-0051",
+   "website": "https://charromexgrill.com/",
+   "hours_note": "",
+   "description": "Mexican restaurant on West Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Radford Tourism resource directory (dining); Restaurantji",
+   "source_url": "https://charromexgrill.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF016",
+   "slug": "sals-italian-restaurant-pizzeria",
+   "name": "Sal's Italian Restaurant & Pizzeria",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Italian",
+    "pizza",
+    "since 1978"
+   ],
+   "address": "709 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-9669",
+   "website": "https://salsradford.com/",
+   "hours_note": "",
+   "description": "Italian restaurant and pizzeria on West Main Street in Radford, open since 1978.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Radford Tourism resource directory (dining); Restaurantji",
+   "source_url": "https://salsradford.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Radford Tourism directory labels the town Fairlawn, but the address is on West Main Street in the City of Radford.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF017",
+   "slug": "sharkeys-wing-rib-joint-radford",
+   "name": "Sharkey's Wing & Rib Joint (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "wings",
+    "ribs",
+    "burgers",
+    "bar"
+   ],
+   "address": "1202 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 267-3434",
+   "website": "https://www.sharkeyswingandribjoint.com/",
+   "hours_note": "",
+   "description": "Wing, rib, and burger restaurant and bar on East Main Street in Radford; a second location is in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Radford Tourism resource directory (dining); Restaurantji",
+   "source_url": "https://www.sharkeyswingandribjoint.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF018",
+   "slug": "highlander-pizza",
+   "name": "Highlander Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "subs",
+    "late night"
+   ],
+   "address": "700 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4444",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza shop on East Main Street in Radford near Radford University, serving pizza, calzones, subs, and pasta.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Radford Tourism resource directory (dining); Menupix",
+   "source_url": "https://www.highlanderpizzava.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF019",
+   "slug": "golden-bowl",
+   "name": "Golden Bowl",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Asian",
+    "sushi",
+    "Chinese"
+   ],
+   "address": "1802 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-1106",
+   "website": "",
+   "hours_note": "",
+   "description": "Asian restaurant on East Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Radford Tourism resource directory (dining); Restaurantji; Beyond Menu",
+   "source_url": "https://www.restaurantji.com/va/radford/golden-bowl-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF020",
+   "slug": "tha-dawg-house-radford",
+   "name": "Tha' Dawg House (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "hot dogs",
+    "American"
+   ],
+   "address": "600 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2119",
+   "website": "",
+   "hours_note": "",
+   "description": "Hot dog restaurant on West Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Yellow Pages; chamberofcommerce.com listing",
+   "source_url": "https://www.restaurantji.com/va/radford/tha-dawg-house-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF021",
+   "slug": "happy-cinco-de-mayo-mexican-grill-radford",
+   "name": "Happy Cinco De Mayo Mexican Grill (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "Mexican",
+    "bar and grill"
+   ],
+   "address": "1121 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-2200",
+   "website": "",
+   "hours_note": "",
+   "description": "Mexican bar and grill on East Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Radford Tourism resource directory (dining); business website; Sirved and Zmenu listings",
+   "source_url": "https://m.eztouseweb.com/happy-cinco-de-mayo-mexican-grill/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF022",
+   "slug": "bee-butter",
+   "name": "Bee & Butter",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "rooftop",
+    "restaurant and bar",
+    "hotel"
+   ],
+   "address": "604 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-1500",
+   "website": "",
+   "hours_note": "",
+   "description": "Rooftop restaurant and bar at The Highlander Hotel on Tyler Avenue in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Highlander Hotel website; Visit NRV list; Radford Tourism resource directory (dining)",
+   "source_url": "https://highlanderradford.com/bee-and-butter/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the hotel's main number.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF023",
+   "slug": "red-provisions",
+   "name": "Red Provisions",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Restaurants"
+   ],
+   "tags": [
+    "coffee",
+    "breakfast",
+    "lunch",
+    "hotel cafe"
+   ],
+   "address": "604 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-1500",
+   "website": "",
+   "hours_note": "",
+   "description": "Cafe in The Highlander Hotel on Tyler Avenue serving coffee, breakfast, and lunch.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Highlander Hotel website; Visit NRV list",
+   "source_url": "https://highlanderradford.com/red-provisions/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the hotel's main number.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF024",
+   "slug": "coco-nuts-artistic-cakes-cupcakes",
+   "name": "Coco-Nut's Artistic Cakes & Cupcakes",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "bakery",
+    "cupcakes",
+    "custom cakes"
+   ],
+   "address": "1027 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 577-0198",
+   "website": "https://coconutscupcakes.com/",
+   "hours_note": "",
+   "description": "Bakery on East Main Street in Radford making cupcakes and custom cakes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Business website; Visit NRV list; Restaurantji",
+   "source_url": "https://coconutscupcakes.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF025",
+   "slug": "sweet-savory-donuts-and-bagels",
+   "name": "Sweet & Savory Donuts and Bagels",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "donuts",
+    "bagels",
+    "breakfast"
+   ],
+   "address": "1026A Clement St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-9085",
+   "website": "",
+   "hours_note": "",
+   "description": "Donut and bagel shop in Tyler Place on Clement Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Radford Tourism resource directory (dining); Visit NRV list; Menupix",
+   "source_url": "https://www.visitnrv.com/eat-drink/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Checkle (Oct 2025) marked the location closed, but Menupix and the Visit NRV list show it; confirm before relying on it.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF026",
+   "slug": "screamers-sports-grill",
+   "name": "Screamer's Sports Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bars",
+    "Restaurants"
+   ],
+   "tags": [
+    "sports bar",
+    "burgers",
+    "late night"
+   ],
+   "address": "1017 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-0700",
+   "website": "",
+   "hours_note": "",
+   "description": "Sports bar and grill on East Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BarOrPub",
+   "source": "Restaurantji; places directory; business website",
+   "source_url": "http://www.screamerssportsgrill.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address varies: Restaurantji and places directories give 1017 E Main St; the business website and the tourism directory give 1003 E Main St. The tourism directory phone (540) 633-1011 also differs.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF027",
+   "slug": "roma-pizza",
+   "name": "Roma Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "breadsticks"
+   ],
+   "address": "501 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 831-2222",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza restaurant on East Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Radford Tourism resource directory (dining); Menupix; hubbiz listing",
+   "source_url": "https://www.menupix.com/virginia/restaurants/32069858/Roma-Pizza-Radford-VA",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF028",
+   "slug": "dominos-radford",
+   "name": "Domino's (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "delivery",
+    "chain"
+   ],
+   "address": "1700 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-6144",
+   "website": "",
+   "hours_note": "",
+   "description": "Domino's Pizza location on East Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Domino's location page; Radford Tourism resource directory (dining)",
+   "source_url": "https://pizza.dominos.com/virginia/radford/1700-e-main-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF029",
+   "slug": "papa-johns-radford",
+   "name": "Papa John's (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "delivery",
+    "chain"
+   ],
+   "address": "1200 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-2222",
+   "website": "",
+   "hours_note": "",
+   "description": "Papa John's pizza location on Tyler Avenue in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Papa John's location page; Radford Tourism resource directory (dining)",
+   "source_url": "https://locations.papajohns.com/united-states/va/24141/radford/1200-tyler-avenue",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF030",
+   "slug": "jimmy-johns-radford",
+   "name": "Jimmy John's (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches",
+    "chain"
+   ],
+   "address": "1020A Clement St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3900",
+   "website": "",
+   "hours_note": "",
+   "description": "Jimmy John's sandwich shop on Clement Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Jimmy John's location page; Radford Tourism resource directory (dining)",
+   "source_url": "https://locations.jimmyjohns.com/va/radford/sandwiches-2381.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF031",
+   "slug": "sonic-drive-in-radford",
+   "name": "Sonic Drive-In (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "drive-in",
+    "fast food",
+    "chain"
+   ],
+   "address": "113 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-2800",
+   "website": "",
+   "hours_note": "",
+   "description": "Sonic Drive-In on West Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Sonic location page; Radford Tourism resource directory (dining); Restaurantji",
+   "source_url": "https://www.sonicdrivein.com/locations/us/va/radford/113-west-main-street/store-3358/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF032",
+   "slug": "starbucks-radford-food-city",
+   "name": "Starbucks (Radford, Food City)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee",
+    "chain",
+    "grocery store"
+   ],
+   "address": "1701 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-3376",
+   "website": "",
+   "hours_note": "",
+   "description": "Starbucks coffee counter inside the Food City store on Tyler Avenue in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Food City store page; Restaurantji and places directory listings",
+   "source_url": "https://www.foodcity.com/stores/store-details/858",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the Food City store number.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF033",
+   "slug": "taco-bell-fairlawn",
+   "name": "Taco Bell (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "fast food",
+    "chain"
+   ],
+   "address": "7369 Peppers Ferry Rd NW",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-1154",
+   "website": "",
+   "hours_note": "",
+   "description": "Taco Bell restaurant on Peppers Ferry Road in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Taco Bell location page; Visit Southwest Virginia (Fairlawn)",
+   "source_url": "https://locations.tacobell.com/va/radford/7369-peppers-ferry-road.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Chain page uses a Radford mailing address; the location is in Fairlawn, Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF034",
+   "slug": "wendys-fairlawn",
+   "name": "Wendy's (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "fast food",
+    "burgers",
+    "chain"
+   ],
+   "address": "7370 Peppers Ferry Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3170",
+   "website": "",
+   "hours_note": "",
+   "description": "Wendy's restaurant on Peppers Ferry Road in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Wendy's location page; Visit Southwest Virginia (Fairlawn)",
+   "source_url": "https://locations.wendys.com/united-states/va/radford/7370-peppers-ferry-road",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Chain page uses a Radford mailing address; the location is in Fairlawn, Pulaski County. The Radford Tourism directory gives 7406 Lee Highway.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF035",
+   "slug": "hardees-fairlawn",
+   "name": "Hardee's (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "fast food",
+    "burgers",
+    "chain"
+   ],
+   "address": "7353 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-0917",
+   "website": "",
+   "hours_note": "",
+   "description": "Hardee's restaurant on Lee Highway in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Hardee's location page; Radford Tourism resource directory (dining) (lists Fairlawn)",
+   "source_url": "https://locations.hardees.com/va/radford/7353-lee-highway/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-RF036",
+   "slug": "pizza-hut-fairlawn",
+   "name": "Pizza Hut (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "chain",
+    "delivery"
+   ],
+   "address": "6103 Fulk Dr Ste D",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-3833",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza Hut location on Fulk Drive in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Pizza Hut location page; Waze and Restaurantji (Fairlawn)",
+   "source_url": "https://locations.pizzahut.com/va/fairlawn/6103-fulk-drive",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF037",
+   "slug": "mikes-famous-pizza",
+   "name": "Mike's Famous Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1116 Grove Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-0833",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), Visit Southwest Virginia, and The Crooked Road, but Restaurantji marks it CLOSED (https://www.restaurantji.com/va/radford/mikes-pizza-/).",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF038",
+   "slug": "the-tie-dyed-pig-diner-bakery",
+   "name": "The Tie Dyed Pig Diner & Bakery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "103 3rd Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4880",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), but MapQuest shows it permanently closed and Checkle marks it closed.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF039",
+   "slug": "rileys-sports-bar-grill",
+   "name": "Riley's Sports Bar & Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-1796",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: bar on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26) at 1033 E Main St; other directories give 1033 Norwood St or 1043 E Main St (Riley's Main Street Lounge), so the address is unclear.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF040",
+   "slug": "subway-radford",
+   "name": "Subway (Radford)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "310 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-1015",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location listed only on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), which looks dated; not confirmed elsewhere.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF041",
+   "slug": "r-r-market",
+   "name": "R&R Market",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1611 Wadsworth St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-6636",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: convenience store and deli on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); may not fit the restaurant category.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF042",
+   "slug": "quick-way",
+   "name": "Quick Way",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1123 Fairfax St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-5011",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26), but other directories describe it as a convenience store.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF043",
+   "slug": "lil-bit-corny",
+   "name": "Lil Bit Corny",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "111 3rd Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: gourmet popcorn shop on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); not a restaurant.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF044",
+   "slug": "the-big-fish-slice",
+   "name": "The Big Fish Slice",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: food business in Radford seen on third-party pages (https://www.grocery10.com/US/Blacksburg/112500954691138/The-Big-Fish-Slice); a Sept 2026 post begins an update that may announce a closure, and no address was confirmed.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF045",
+   "slug": "the-beast-of-the-streets-food-truck",
+   "name": "The Beast of the Streets (food truck)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "3653 Peppers Ferry Rd",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: food truck seen only on a third-party page (https://a-better-place.com/the-beast-of-the-streets-pizza-wings-italian-ice-and-gelato-i1708826/); Peppers Ferry Road address may be in Fairlawn.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF046",
+   "slug": "bojangles-fairlawn",
+   "name": "Bojangles (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "7455 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-0753",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location listed only on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); Fairlawn is in Pulaski County though the mailing address says Radford. Left hidden because an earlier unverified entry or single source applies.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-RF047",
+   "slug": "cook-out-fairlawn",
+   "name": "Cook Out (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "7400 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-3781",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location listed only on the Radford Tourism directory (https://www.visitradford.com/BusinessDirectoryII.aspx?lngBusinessCategoryID=26); Fairlawn is in Pulaski County though the mailing address says Radford. Left hidden because an earlier unverified entry or single source applies.",
+   "lat": 37.1072,
+   "lon": -80.5619
   }
  ]
 }
