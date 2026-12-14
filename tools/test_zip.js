@@ -90,4 +90,17 @@ ok(!sitemap.includes('/reports/')&&fs.readFileSync(path.join(root,'robots.txt'),
 const WPV=['own_site','chain','social_only','directory_only','broken','unknown'];
 ok(allListings.every(l=>WPV.includes(l.web_presence)),'every listing (real, unverified, sample) has a valid web_presence');
 ok(!pub.includes('web_presence')&&!md.includes('undefined'),'web_presence stays out of data/sample-data.js; report has a Web presence section: '+md.includes('## 4. Web presence'));
+// 14. public data page: real counts only, no unverified names, no web_presence; footer link on the pages; header tagline removed
+const dp=fs.readFileSync(path.join(root,'about-the-data/index.html'),'utf8');
+const dcsv=fs.readFileSync(path.join(root,'about-the-data/public-counts.csv'),'utf8');
+const unvNames=allListings.filter(l=>l.status==='unverified');
+const leaked=unvNames.filter(l=>dp.includes(l.name)||dp.includes(l.slug)||dcsv.includes(l.name));
+ok(leaked.length===0,'data page and its CSV name none of the '+unvNames.length+' unverified entries');
+ok(!dp.includes('web_presence')&&!dcsv.includes('web_presence')&&!/unverified/i.test(dp+dcsv)&&!/sample/i.test(dp.replace(/<meta name="robots"[^>]*>/,'').replace(/<!--[\s\S]*?-->/g,'')),'data page exposes no web_presence, no unverified entries, no sample counts');
+const realN=allListings.filter(l=>l.status==='real').length;
+const topRows=dcsv.trim().split('\n').slice(1).filter(r=>r.startsWith('top category,'));
+ok(topRows.reduce((a,r)=>a+Number(r.split(',').pop()),0)===realN,'data CSV top-category counts add up to the '+realN+' real listings');
+ok(dp.includes('noindex')&&sitemap.includes('/about-the-data/</loc>'),'data page is noindex and is in sitemap.xml');
+ok(['index.html','giles/index.html','listing/'+allListings.find(l=>l.status==='real').slug+'.html'].every(f=>fs.readFileSync(path.join(root,f),'utf8').includes('href="../about-the-data/"')||fs.readFileSync(path.join(root,f),'utf8').includes('href="about-the-data/"')),'footer link to the data page is on the home, county and listing pages');
+ok(!fs.readFileSync(path.join(root,'index.html'),'utf8').includes('class="tag"')&&!fs.readFileSync(path.join(root,'giles/index.html'),'utf8').includes('class="tag"'),'header tagline/intro text is removed from the home and county pages');
 console.log('\nAll '+n+' checks passed.');

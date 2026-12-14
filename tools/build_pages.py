@@ -187,8 +187,8 @@ def landing_page(listings, loc=None):
         n = len(listings)
         intro = ("Businesses, artists, parks, and public services in %s, including %s. "
                  "%d listing%s below; enter a ZIP code to sort by distance.") % (loc["full"], loc["towns"], n, "" if n == 1 else "s")
-        head_block = ('<a href="../index.html" aria-label="NRV Directory home">%s</a>\n<h1 class="loc-title">%s</h1>\n<p class="tag">%s</p>'
-                      % (LOGO_SVG, esc(loc["full"]), esc(intro)))
+        head_block = ('<a href="../index.html" aria-label="NRV Directory home">%s</a>\n<h1 class="sr-only">%s</h1>'
+                      % (LOGO_SVG, esc(loc["full"])))
         scope = '<script>window.NRV_BASE="../";window.NRV_SCOPE={county:%s,state:%s};</script>' % (json.dumps(loc["county"]), json.dumps(loc["state"]))
         default_radius = 0
         crumbs = '<nav class="crumbs top" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <span>%s</span></nav>' % esc(loc["name"])
@@ -201,7 +201,7 @@ def landing_page(listings, loc=None):
     else:
         title, meta = HOME_TITLE, HOME_META
         canon = DOMAIN + "/"
-        head_block = '%s\n<h1 class="sr-only">NRV Directory</h1>\n<p class="tag">%s</p>' % (LOGO_SVG, esc(HOME_TAG))
+        head_block = '%s\n<h1 class="sr-only">NRV Directory</h1>' % LOGO_SVG
         scope = '<script>window.NRV_BASE="";window.NRV_SCOPE=null;</script>'
         default_radius = 25
         crumbs = ""
@@ -245,7 +245,7 @@ def landing_page(listings, loc=None):
 <main class="wrap">
 %(crumbs)s<ul class="tiles" id="tiles">%(tiles)s</ul>
 
-<h2 class="sec" id="search" style="margin-top:34px">Find what is closest</h2>
+<h2 class="sec" id="search" style="margin-top:22px">Find what is closest</h2>
 <section class="search" aria-label="Search">
 <div class="controls">
 <label class="field">Distance<select id="radius">%(radius)s</select></label>
@@ -260,7 +260,7 @@ def landing_page(listings, loc=None):
 <ul class="doc-list" id="results">%(items)s</ul>
 <p class="pitches">Prototype notes: ZIP distances use Census ZIP-area center points, so they are approximate. Sample listing positions are the town ZIP center plus a small offset; real entries would be geocoded once.</p>
 </main>
-<footer class="footband">%(locales)s<p>New River Directory, prototype. Not live. Photos from Wikimedia Commons are credited in <a href="%(base)sphoto-credits.csv">photo-credits.csv</a>.</p></footer>
+<footer class="footband">%(locales)s<p>New River Directory, prototype. Not live. Photos from Wikimedia Commons are credited in <a href="%(base)sphoto-credits.csv">photo-credits.csv</a>.</p><p class="data-link"><a href="%(base)sabout-the-data/">About the data</a></p></footer>
 %(scope)s<script src="%(base)sdata/sample-data.js"></script><script src="%(base)sdata/zips.js"></script>
 <script src="%(base)sjs/search.js"></script><script src="%(base)sjs/app.js"></script>
 </body></html>
@@ -392,7 +392,129 @@ def listing_page(l):
            mini=mini, crumb=crumb, sub=esc(sub), name=esc(l["name"]), badges=badges, cls=cls, m0=imgs[0][0], a0=esc(imgs[0][1]), cap=cap,
            thumbs=thumbs, d=esc(l["description"]), tags=tags, facts=facts_dl(l), script=script,
            foot=('Prototype with invented sample data. The listing image is the "NRV Business" placeholder until a real photo is added.' if not is_real(l)
-                 else 'The listing image is the "NRV Business" placeholder until a photo is added.'))
+                 else 'The listing image is the "NRV Business" placeholder until a photo is added.') + ' <a href="../about-the-data/">About the data</a>')
+
+
+# ---------------------------------------------------------------- public data page
+DATA_PAGE = "about-the-data"
+DATA_CSV = "public-counts.csv"
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def long_date(d):
+    """'2026-12-14' -> 'December 14, 2026'; anything else is returned unchanged."""
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", d or "")
+    return "%s %d, %s" % (MONTHS[int(m.group(2)) - 1], int(m.group(3)), m.group(1)) if m else (d or "")
+
+
+def write_data_page(data):
+    """Writes about-the-data/index.html and about-the-data/public-counts.csv: counts of real public listings only.
+    Unverified entries, notes, web_presence and sample listings are never counted or named here."""
+    import csv
+    import io
+    cats = data["categories"]
+    real = [l for l in data["listings"] if l.get("status") == "real"]
+    locs = [loc for loc in LOCALITIES if any(l.get("county") == loc["county"] and l.get("state", "VA") == loc["state"] for l in real)]
+    soon = [loc for loc in LOCALITIES if loc not in locs]
+
+    def in_loc(l, loc):
+        return l.get("county") == loc["county"] and l.get("state", "VA") == loc["state"]
+
+    dates = [l.get("date_verified") for l in real if l.get("date_verified")]
+    latest = max(dates) if dates else ""
+    short = [loc["name"] for loc in locs]
+
+    def table(head, rows, foot=None):
+        h = '<div class="tscroll" tabindex="0"><table class="dtable"><thead><tr><th scope="col">%s</th>%s<th scope="col">Total</th></tr></thead><tbody>' % (
+            esc(head), "".join('<th scope="col">%s</th>' % esc(x) for x in short))
+        for label, cells, total, dot in rows:
+            h += '<tr><th scope="row">%s%s</th>%s<td>%d</td></tr>' % (dot, esc(label), "".join("<td>%d</td>" % n for n in cells), total)
+        h += "</tbody>"
+        if foot:
+            h += '<tfoot><tr><th scope="row">%s</th>%s<td>%d</td></tr></tfoot>' % (esc(foot[0]), "".join("<td>%d</td>" % n for n in foot[1]), foot[2])
+        return h + "</table></div>"
+
+    # top category x locality
+    grid_rows, csv_rows = [], []
+    for c in cats:
+        cells = [sum(1 for l in real if in_loc(l, loc) and c["id"] in l.get("categories", [])) for loc in locs]
+        grid_rows.append((c["name"], cells, sum(cells), icon(c["id"], 16) + " "))
+        for loc, n in zip(locs, cells):
+            csv_rows.append(["top category", c["name"], "", loc["full"], n])
+    col_tot = [sum(r[1][i] for r in grid_rows) for i in range(len(locs))]
+    grid = table("Top category", grid_rows, ("All categories", col_tot, sum(col_tot)))
+
+    # per-category subcategory tables
+    subs_html, subs_nav = [], []
+    for c in cats:
+        subs = list(c.get("subcategories", []))
+        own = set(subs)
+        if any(c["id"] in l.get("categories", []) and not any(x in own for x in (l.get("subcategories") or [])) for l in real):
+            subs.append(None)   # listings in the category with none of its subcategories
+        rows = []
+        for sub in subs:
+            def match(l, sub=sub):
+                if c["id"] not in l.get("categories", []):
+                    return False
+                ls = l.get("subcategories") or []
+                return (not any(x in own for x in ls)) if sub is None else (sub in ls)
+            cells = [sum(1 for l in real if in_loc(l, loc) and match(l)) for loc in locs]
+            label = sub if sub is not None else "(no subcategory)"
+            rows.append((label, cells, sum(cells), ""))
+            for loc, n in zip(locs, cells):
+                csv_rows.append(["subcategory", c["name"], label, loc["full"], n])
+        if not rows:
+            continue
+        subs_nav.append('<li><a href="#%s">%s</a></li>' % (c["id"], esc(c["name"])))
+        subs_html.append('<h3 id="%s">%s%s</h3>%s' % (c["id"], icon(c["id"], 18), esc(c["name"]), table("Subcategory", rows)))
+
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(["level", "top_category", "subcategory", "locality", "real_listings"])
+    w.writerows(csv_rows)
+    write("%s/%s" % (DATA_PAGE, DATA_CSV), buf.getvalue())
+
+    soon_txt = ""
+    if soon:
+        names = [loc["full"] for loc in soon]
+        soon_txt = "<p>%s: coming soon.</p>" % esc(", ".join(names[:-1]) + ("; and " if len(names) > 2 else " and " if len(names) > 1 else "") + names[-1])
+    n_real = len(real)
+    intro = ('<p>The tables on this page count the %d verified public listings in the directory, by category and by locality. '
+             'A listing is counted once it has been checked against the business\'s own website or at least two independent public sources. '
+             'The most recent verification date is %s.</p>'
+             '<p>The counts are not exhaustive. Businesses and places that have not yet been checked are not counted, so a low number can mean '
+             'that checking is still in progress. The directory aims to keep these the most complete and accurate public listings available, '
+             'and the tables are updated each time the site is rebuilt.</p>%s') % (n_real, esc(long_date(latest)), soon_txt)
+    title = "About the Data: Listing Counts by Category and Locality | NRV Directory"
+    meta = "Counts of verified public listings in the NRV Directory by category, subcategory, and locality, with the latest verification date and a CSV download."
+    mini = ('<a class="mini-logo" href="../index.html" aria-label="NRV Directory home"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">'
+            '<circle cx="20" cy="20" r="19" fill="#fbf7ec" stroke="#8a1f12" stroke-width="2"/><path d="M4 28 L12 17 L17 23 L24 13 L36 28 Z" fill="#3d5a3a"/>'
+            '<path d="M3 29 C9 25 12 32 18 29 S28 26 37 30 L37 36 L3 36 Z" fill="#2f6f9f"/></svg><span>NRV Directory</span></a>')
+    page = '''<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%(title)s</title>
+<meta name="description" content="%(meta)s">
+%(robots)s<link rel="canonical" href="%(domain)s/%(page)s/">
+<link rel="stylesheet" href="../css/site.css"><link rel="stylesheet" href="../css/listing.css"><link rel="stylesheet" href="../css/landing.css"><link rel="stylesheet" href="../css/data.css">
+</head>
+<body class="datapage"><header class="topbar">%(mini)s<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <span>About the data</span></nav></header>
+<main class="wrap data">
+<h1>About the data</h1>
+<div class="intro">%(intro)s</div>
+<p class="dl"><a class="btn" href="%(csv)s" download>Download the counts (CSV)</a></p>
+<h2 class="sec">Listings by top category and locality</h2>
+<p class="note">Verified public listings. Columns are localities; the last column is the total.</p>
+%(grid)s
+<h2 class="sec">Listings by subcategory and locality</h2>
+<ul class="jump">%(nav)s</ul>
+%(subs)s
+</main>
+<footer class="footband">%(locales)s<p>New River Directory, prototype. Not live. Photos from Wikimedia Commons are credited in <a href="../photo-credits.csv">photo-credits.csv</a>.</p><p class="data-link"><a href="../%(page)s/" aria-current="page">About the data</a></p></footer>
+</body></html>
+''' % dict(title=esc(title), meta=esc(meta), robots=robots_meta(), domain=DOMAIN, page=DATA_PAGE, mini=mini, intro=intro, csv=DATA_CSV,
+           grid=grid, nav="".join(subs_nav), subs="\n".join(subs_html), locales=locales_nav("../"))
+    write("%s/index.html" % DATA_PAGE, page)
 
 
 # ---------------------------------------------------------------- main
@@ -583,6 +705,8 @@ def main():
     for l in listings:
         write("listing/%s.html" % l["slug"], listing_page(l))
         urls.append("%s/listing/%s.html" % (DOMAIN, l["slug"]))
+    write_data_page(data)
+    urls.append("%s/%s/" % (DOMAIN, DATA_PAGE))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join("  <url><loc>%s</loc></url>\n" % u for u in urls) + "</urlset>\n")
     write("robots.txt", "# Prototype with sample data: pages carry noindex. For launch, set NOINDEX = False in tools/build_pages.py and keep the line below.\n"

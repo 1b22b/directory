@@ -1,0 +1,21 @@
+/* Public data page (about-the-data/), loaded after site.css, listing.css and landing.css. */
+.data { padding-bottom:20px; }
+.data h1 { font-weight:normal; font-size:36px; margin:22px 0 6px; }
+.data .intro { max-width:760px; }
+.data .intro p { margin:8px 0; }
+.data .dl { margin:16px 0 4px; }
+.data .dl .btn { display:inline-block; text-decoration:none; }
+.data .note { margin:4px 0 10px; color:var(--muted); font:14px Arial, Helvetica, sans-serif; }
+.tscroll { overflow-x:auto; margin:6px 0 10px; }
+.dtable { border-collapse:collapse; width:100%; background:var(--paper); font:15px Arial, Helvetica, sans-serif; }
+.dtable th, .dtable td { border:1px solid var(--rule); padding:6px 10px; text-align:right; }
+.dtable thead th { background:rgba(233,225,205,.7); text-align:right; font-weight:bold; }
+.dtable th:first-child, .dtable thead th:first-child { text-align:left; }
+.dtable tbody th { font-weight:normal; }
+.dtable tbody th .cat-dot { margin-right:6px; vertical-align:middle; }
+.dtable tfoot th, .dtable tfoot td { font-weight:bold; background:rgba(233,225,205,.45); }
+.data h3 { font-weight:normal; font-size:24px; margin:22px 0 6px; display:flex; align-items:center; gap:8px; }
+.data .jump { list-style:none; margin:8px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:4px 16px; font:14px Arial, Helvetica, sans-serif; }
+.footband .data-link { margin:10px 0 0; font-size:13px; }
+.foot a[href$="about-the-data/"] { margin-left:6px; }
+@media (max-width:560px) { .dtable { font-size:13px; } .dtable th, .dtable td { padding:5px 6px; } .data h1 { font-size:30px; } }

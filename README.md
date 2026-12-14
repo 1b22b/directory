@@ -70,3 +70,7 @@ To publish one after checking it:
 
 Missing fields are filled with safe defaults when the page is built (placeholder image, no description), and a missing map position
 comes from the ZIP center point, or from a ZIP named for the town if the entry has no ZIP.
+
+## Public data page (`about-the-data/`)
+
+`tools/build_pages.py` also writes `about-the-data/index.html` and `about-the-data/public-counts.csv`: counts of real, verified public listings by top category and locality, and by subcategory and locality, with the latest verification date. It counts only real listings and never shows unverified entries, notes, `web_presence` or sample counts. Localities with no real listings yet are listed as "coming soon". The page is linked only from a small "About the data" link in the footer, is in the sitemap, and is noindex like the rest of the site.
