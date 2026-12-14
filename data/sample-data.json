@@ -383,41 +383,6 @@
    "source_url": ""
   },
   {
-   "id": "SAMPLE-0010",
-   "slug": "sample-smokehouse-bbq",
-   "name": "Sample Smokehouse BBQ",
-   "categories": [
-    "food"
-   ],
-   "subcategories": [
-    "Restaurants"
-   ],
-   "tags": [
-    "barbecue",
-    "takeout",
-    "catering"
-   ],
-   "address": "170 Sample Street",
-   "town": "Pulaski",
-   "zip": "24301",
-   "county": "Pulaski",
-   "state": "VA",
-   "lat": 37.073,
-   "lon": -80.8303,
-   "online_only": false,
-   "phone": "(540) 555-0110",
-   "website": "https://example.com/sample-smokehouse-bbq",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a barbecue restaurant with takeout and catering. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Restaurant",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": ""
-  },
-  {
    "id": "SAMPLE-0012",
    "slug": "sample-bakery",
    "name": "Sample Bakery",
@@ -7187,6 +7152,2222 @@
    "note": "Unverified: convenience-store pizza counter seen on Restaurantji (https://www.restaurantji.com/va/shawsville/); a second one is listed at 10446 Roanoke Rd, Elliston.",
    "lat": 37.1294,
    "lon": -80.2497
+  },
+  {
+   "id": "REAL-PK001",
+   "slug": "broussards-general-store",
+   "name": "Broussard's General Store",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Restaurants"
+   ],
+   "tags": [
+    "coffee",
+    "breakfast",
+    "lunch",
+    "ice cream",
+    "general store"
+   ],
+   "address": "89 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 235-6249",
+   "website": "https://www.broussardsgeneralstore.com",
+   "hours_note": "Monday-Saturday 9 AM-6 PM",
+   "description": "General store, coffee shop, and cafe on West Main Street in downtown Pulaski serving coffee, breakfast, lunch, milkshakes, and hand-dipped ice cream.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Business website; Pulaski County tourism Wine & Dine page",
+   "source_url": "https://www.broussardsgeneralstore.com",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK002",
+   "slug": "great-wilderness-brewing-company",
+   "name": "Great Wilderness Brewing Company",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries",
+    "Restaurants"
+   ],
+   "tags": [
+    "brewery",
+    "flatbreads",
+    "veteran owned"
+   ],
+   "address": "91 1st St NE",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 440-8109",
+   "website": "https://greatwildernessbrewing.com/",
+   "hours_note": "Wednesday-Thursday 3-9 PM, Friday 3-10 PM, Saturday 12-10 PM, Sunday 12-8 PM; closed Monday-Tuesday",
+   "description": "Veteran-owned brewery on 1st Street NE in downtown Pulaski serving craft beer and stone-oven flatbreads.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Brewery",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php)",
+   "source_url": "https://greatwildernessbrewing.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK003",
+   "slug": "old-road-steakhouse",
+   "name": "Old Road Steakhouse",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "steakhouse",
+    "buffet",
+    "salad bar"
+   ],
+   "address": "140 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 440-8110",
+   "website": "",
+   "hours_note": "",
+   "description": "Steakhouse on East Main Street in downtown Pulaski serving steak, fish, and chicken, with a salad bar and buffet.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php)",
+   "source_url": "https://www.pulaskitown.org/departments/visit.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK004",
+   "slug": "purple-cactus-taqueria",
+   "name": "Purple Cactus Taqueria",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "tacos",
+    "taqueria",
+    "cocktails"
+   ],
+   "address": "73 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 995-5242",
+   "website": "https://www.purplecactustaqueria.com/",
+   "hours_note": "",
+   "description": "Taqueria on West Main Street in downtown Pulaski serving tacos and cocktails.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php)",
+   "source_url": "https://www.purplecactustaqueria.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK005",
+   "slug": "the-five-forty-grille",
+   "name": "The Five Forty Grille",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "smash burgers",
+    "steaks",
+    "bar"
+   ],
+   "address": "1100 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 440-8166",
+   "website": "",
+   "hours_note": "",
+   "description": "Grill on East Main Street in Pulaski serving bar bites, smash burgers, and steaks, with a bar.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php)",
+   "source_url": "https://www.visitpulaskiva.org/wine-dine",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK006",
+   "slug": "toms-drive-in",
+   "name": "Tom's Drive-In",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "drive-in",
+    "curb service",
+    "burgers",
+    "breakfast"
+   ],
+   "address": "620 S Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-1752",
+   "website": "",
+   "hours_note": "Monday-Saturday 7 AM-9 PM, Sunday 11 AM-9 PM; breakfast until 11 AM",
+   "description": "Small family-owned drive-in on South Washington Avenue with curb service and a dining room, serving breakfast, lunch, and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php); Visit NRV list",
+   "source_url": "https://www.visitpulaskiva.org/wine-dine",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK007",
+   "slug": "tuscano-pizza",
+   "name": "Tuscano Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "wings",
+    "subs",
+    "calzones"
+   ],
+   "address": "313 N Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://tuscanopizza.com/",
+   "hours_note": "",
+   "description": "Pizza restaurant on North Washington Avenue in Pulaski serving pizza, wings, calzones, stromboli, and subs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php); Restaurantji",
+   "source_url": "https://tuscanopizza.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone numbers differ between sources (tourism (540) 509-5540, Restaurantji (540) 509-5533), so none is given.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK008",
+   "slug": "tha-dawg-house-pulaski",
+   "name": "Tha Dawg House (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "hot dogs",
+    "burgers",
+    "fast food"
+   ],
+   "address": "1060 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-2275",
+   "website": "",
+   "hours_note": "",
+   "description": "Hot dog and burger restaurant on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "BBB listing; Restaurantji; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php)",
+   "source_url": "https://www.restaurantji.com/va/pulaski/tha-dawg-house-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Pulaski County tourism page lists the address as 934 E Main St; the Town of Pulaski, BBB, and Restaurantji list 1060 E Main St.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK009",
+   "slug": "big-belly-pizza-subs",
+   "name": "Big Belly Pizza & Subs",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "subs",
+    "burgers",
+    "pasta"
+   ],
+   "address": "1048 Memorial Dr",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-0000",
+   "website": "https://www.bigbellypizzaandsubs.com/",
+   "hours_note": "",
+   "description": "Pizza, sub, and burger restaurant on Memorial Drive in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php)",
+   "source_url": "https://www.bigbellypizzaandsubs.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK010",
+   "slug": "compadres-mexican-restaurant",
+   "name": "Compadres Mexican Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "margaritas"
+   ],
+   "address": "1106 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-5557",
+   "website": "",
+   "hours_note": "",
+   "description": "Mexican restaurant on East Main Street in Pulaski serving fajitas, enchiladas, and margaritas.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php); Yelp and BBB listings",
+   "source_url": "https://www.visitpulaskiva.org/wine-dine",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK011",
+   "slug": "chang-hua-chinese-restaurant",
+   "name": "Chang Hua Chinese Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Chinese",
+    "takeout"
+   ],
+   "address": "1040 Memorial Dr",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-6363",
+   "website": "",
+   "hours_note": "",
+   "description": "Chinese restaurant in the Memorial Square Shopping Center on Memorial Drive in Pulaski, with takeout.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Town of Pulaski visit page; Restaurantji; places directory",
+   "source_url": "https://www.pulaskitown.org/departments/visit.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Pulaski County tourism page gives the address as 1000 Memorial Dr.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK012",
+   "slug": "ginza-asian-fusion",
+   "name": "Ginza Asian Fusion",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Asian fusion"
+   ],
+   "address": "1075 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-1055",
+   "website": "",
+   "hours_note": "",
+   "description": "Asian fusion restaurant on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Restaurantji",
+   "source_url": "https://www.visitpulaskiva.org/wine-dine",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK013",
+   "slug": "family-market-corner-deli",
+   "name": "Family Market & Corner Deli",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "deli",
+    "sandwiches",
+    "southern food",
+    "catering"
+   ],
+   "address": "825 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Locally owned market and deli on East Main Street in Pulaski serving deli sandwiches, soups, and salads, with a southern buffet and catering.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php); WDBJ Hometown Eats (Jan 2025)",
+   "source_url": "https://www.visitpulaskiva.org/wine-dine",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone numbers differ between sources, so none is given.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK014",
+   "slug": "mcdonalds-pulaski",
+   "name": "McDonald's (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "fast food",
+    "chain"
+   ],
+   "address": "925 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-8426",
+   "website": "",
+   "hours_note": "",
+   "description": "McDonald's restaurant on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Apple Maps, Restaurantji, and places directory listings",
+   "source_url": "https://www.restaurantji.com/va/pulaski/mcdonalds-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK015",
+   "slug": "sonic-drive-in-pulaski",
+   "name": "Sonic Drive-In (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "fast food",
+    "drive-in",
+    "chain"
+   ],
+   "address": "647 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-7039",
+   "website": "",
+   "hours_note": "",
+   "description": "Sonic Drive-In on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Restaurantji and places directory listings; Facebook page",
+   "source_url": "https://www.restaurantji.com/va/pulaski/sonic-drive-in-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "REAL-PK016",
+   "slug": "dustys-grill",
+   "name": "Dusty's Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "buffet",
+    "hot bar",
+    "salad bar",
+    "steaks",
+    "country cooking"
+   ],
+   "address": "248 W Main St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 307-5189",
+   "website": "https://dustysgrill.com/",
+   "hours_note": "",
+   "description": "Restaurant on West Main Street in downtown Dublin with a hot bar, salad bar, and dessert bar, serving grilled steaks and country cooking.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page",
+   "source_url": "https://dustysgrill.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Business site says Monday-Saturday 11 AM-8 PM.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK017",
+   "slug": "el-ranchero-dublin",
+   "name": "El Ranchero (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "Tex-Mex"
+   ],
+   "address": "5281 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-8639",
+   "website": "https://elrancheromexicanrestaurantbargrilldublinva.com/",
+   "hours_note": "",
+   "description": "Mexican restaurant and grill on Alexander Road in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; business website; Restaurantji",
+   "source_url": "https://elrancheromexicanrestaurantbargrilldublinva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK018",
+   "slug": "happy-cinco-de-mayo",
+   "name": "Happy Cinco De Mayo",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "buffet"
+   ],
+   "address": "4426 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 418-0510",
+   "website": "https://cincodemayodublinva.com/",
+   "hours_note": "",
+   "description": "Mexican restaurant on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Restaurantji",
+   "source_url": "https://cincodemayodublinva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK019",
+   "slug": "fazolis-dublin",
+   "name": "Fazoli's (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Italian",
+    "chain",
+    "pasta"
+   ],
+   "address": "4416 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 307-5079",
+   "website": "https://fazolis.com/locations/virginia/dublin/4416-cleburne-boulevard/",
+   "hours_note": "Daily 10:30 AM-10 PM",
+   "description": "Fazoli's Italian quick-service restaurant on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Fazoli's location page; Pulaski County tourism Wine & Dine page",
+   "source_url": "https://fazolis.com/locations/virginia/dublin/4416-cleburne-boulevard/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK020",
+   "slug": "momnems-eats-and-sweets",
+   "name": "Mom'n'ems Eats and Sweets",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "southern food",
+    "comfort food",
+    "desserts"
+   ],
+   "address": "703 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 307-5159",
+   "website": "",
+   "hours_note": "",
+   "description": "Locally owned restaurant on Broad Street in Dublin serving homemade comfort food, sandwiches, soups, salads, and desserts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Visit NRV list",
+   "source_url": "https://mom-n-ems.square.site/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK021",
+   "slug": "pattys-kitchen",
+   "name": "Patty's Kitchen",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "home cooking",
+    "breakfast",
+    "lunch specials"
+   ],
+   "address": "793 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4952",
+   "website": "",
+   "hours_note": "",
+   "description": "Country kitchen on Broad Street in Dublin serving homemade meals, with breakfast and lunch specials.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Restaurantji; Menupix",
+   "source_url": "https://www.visitpulaskiva.org/wine-dine",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK022",
+   "slug": "twins-pizza",
+   "name": "Twins Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "Italian"
+   ],
+   "address": "125 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-0000",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizza and Italian restaurant on Broad Street in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Yelp; Restaurantji",
+   "source_url": "https://www.twinspizzamenu.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK023",
+   "slug": "veronas-pizzeria-italian",
+   "name": "Verona's Pizzeria & Italian",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "Italian",
+    "subs"
+   ],
+   "address": "222 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4441",
+   "website": "",
+   "hours_note": "",
+   "description": "Pizzeria and Italian restaurant on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Visit Southwest Virginia; Restaurantji",
+   "source_url": "https://visitswva.org/eat/veronas-pizzeria-and-italian-cuisine-dublin/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK024",
+   "slug": "asahi-fusion-steakhouse-and-sushi-bar",
+   "name": "Asahi Fusion - Steakhouse and Sushi Bar",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sushi",
+    "steakhouse",
+    "Asian"
+   ],
+   "address": "5239 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 307-5946",
+   "website": "https://www.asahifusiondublinva.com/",
+   "hours_note": "",
+   "description": "Steakhouse and sushi bar on Alexander Road in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page",
+   "source_url": "https://www.asahifusiondublinva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK025",
+   "slug": "tjs-place",
+   "name": "TJ's Place",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "brick oven",
+    "prime rib"
+   ],
+   "address": "4538 State Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1313",
+   "website": "",
+   "hours_note": "",
+   "description": "Restaurant on State Park Road near Claytor Lake serving brick-oven pizza and a Thursday prime rib special.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Restaurantji; Menupix",
+   "source_url": "https://www.restaurantji.com/va/dublin/tjs-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed as TJ's Restaurant on the Visit NRV list.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK026",
+   "slug": "the-mason-jar-at-claytor-lake",
+   "name": "The Mason Jar at Claytor Lake",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "sports bar",
+    "crab",
+    "burgers"
+   ],
+   "address": "4941 State Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 307-5834",
+   "website": "https://www.masonjarrestaurant.com/",
+   "hours_note": "",
+   "description": "Restaurant and sports bar on State Park Road near Claytor Lake, open since 2015, with crab dishes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BarOrPub",
+   "source": "Business website; Pulaski County tourism Wine & Dine page",
+   "source_url": "https://www.masonjarrestaurant.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK027",
+   "slug": "shamrock-cafe",
+   "name": "Shamrock Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "cafe",
+    "southern food",
+    "breakfast"
+   ],
+   "address": "4925 State Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-3519",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned cafe on State Park Road about a mile from Claytor Lake State Park, serving country comfort food.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Visit Southwest Virginia; Restaurantji",
+   "source_url": "https://visitswva.org/attractions/shamrock-cafe-claytor-lake/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK028",
+   "slug": "buzz-mug-cafe",
+   "name": "Buzz Mug Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Bakeries"
+   ],
+   "tags": [
+    "coffee",
+    "bubble tea",
+    "bakery"
+   ],
+   "address": "233 Broad St Ste 3",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.buzzmugcafe.com/",
+   "hours_note": "",
+   "description": "Coffee and bubble tea cafe with bakery items on Broad Street in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Apple Maps",
+   "source_url": "https://www.buzzmugcafe.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK029",
+   "slug": "waffle-house-dublin",
+   "name": "Waffle House (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "breakfast",
+    "diner",
+    "chain"
+   ],
+   "address": "4614 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-2902",
+   "website": "",
+   "hours_note": "",
+   "description": "Waffle House restaurant on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Waffle House website; Apple Maps",
+   "source_url": "https://locations.wafflehouse.com/dublin-va-833/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK030",
+   "slug": "arbys-dublin",
+   "name": "Arby's (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "fast food",
+    "chain",
+    "sandwiches"
+   ],
+   "address": "4675 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-6144",
+   "website": "",
+   "hours_note": "",
+   "description": "Arby's restaurant on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Arby's location page; Restaurantji",
+   "source_url": "https://www.arbys.com/locations/us/va/dublin/4675-cleburne-blvd/store-7947/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK031",
+   "slug": "bojangles-dublin",
+   "name": "Bojangles (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "chicken",
+    "biscuits",
+    "chain"
+   ],
+   "address": "4396 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-6794",
+   "website": "",
+   "hours_note": "",
+   "description": "Bojangles chicken and biscuits restaurant on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Bojangles location page; Restaurantji",
+   "source_url": "https://bojangles.com/locations/va/dublin/bojangles-776-dublin-va-fz-24703871",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-PK032",
+   "slug": "the-river-company-restaurant-brewery",
+   "name": "The River Company Restaurant & Brewery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Breweries, wineries & cideries"
+   ],
+   "tags": [
+    "brewery",
+    "steaks",
+    "river view",
+    "event venue"
+   ],
+   "address": "6633 Viscoe Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-3940",
+   "website": "https://therivercompanyrestaurant.com/",
+   "hours_note": "",
+   "description": "Family-owned restaurant, brewery, and event venue on Viscoe Road in Pulaski County, across the New River from Radford, with a patio overlooking the river.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page",
+   "source_url": "https://therivercompanyrestaurant.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Open Friday and Saturday only, per the business website. The mailing address uses Radford, but the location is in Pulaski County (New River Valley regional partnership, newrivervalleyva.org).",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK033",
+   "slug": "prestons-at-the-river-course",
+   "name": "Preston's at the River Course",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "golf course restaurant",
+    "river view",
+    "brunch"
+   ],
+   "address": "8400 River Course Dr",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-2667",
+   "website": "",
+   "hours_note": "",
+   "description": "Restaurant at the Pete Dye River Course clubhouse overlooking the New River, open to the public.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pete Dye River Course website; Pulaski County tourism Wine & Dine page; The Crooked Road",
+   "source_url": "https://petedyerivercourse.com/dining",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The mailing address uses Radford; the golf course is in Fairlawn, Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK034",
+   "slug": "new-river-vineyard-winery",
+   "name": "New River Vineyard & Winery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries"
+   ],
+   "tags": [
+    "winery",
+    "farm winery",
+    "tastings"
+   ],
+   "address": "6750 Falling Branch Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-0033",
+   "website": "https://nrvwine.com/",
+   "hours_note": "",
+   "description": "Family-owned farm winery on Falling Branch Road in Fairlawn, above the New River.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Winery",
+   "source": "Pulaski County tourism Wine & Dine page; business website; Virginia Wine",
+   "source_url": "https://nrvwine.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK035",
+   "slug": "fu-lin-restaurant",
+   "name": "Fu Lin Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Chinese",
+    "takeout",
+    "delivery"
+   ],
+   "address": "7440 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-0322",
+   "website": "https://www.fulinradford.com/",
+   "hours_note": "",
+   "description": "Chinese restaurant on Lee Highway in Fairlawn with dine-in, takeout, and delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Restaurantji",
+   "source_url": "https://www.fulinradford.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Pulaski County tourism page gives the address as 7740 Lee Hwy; the business website and Restaurantji give 7440.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK036",
+   "slug": "hanks-drive-in",
+   "name": "Hank's Drive-In",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "drive-in",
+    "burgers",
+    "hot dogs"
+   ],
+   "address": "7431 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-1579",
+   "website": "",
+   "hours_note": "",
+   "description": "Drive-in on Lee Highway in Fairlawn serving burgers and hot dogs, in business for over 50 years.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; WDBJ Hometown Eats (Jan 2025); Restaurantji",
+   "source_url": "https://www.restaurantji.com/va/fairlawn/hanks-drive-in-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK037",
+   "slug": "king-buffet",
+   "name": "King Buffet",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Chinese",
+    "buffet",
+    "seafood"
+   ],
+   "address": "7387 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-5065",
+   "website": "",
+   "hours_note": "",
+   "description": "Chinese buffet on Peppers Ferry Boulevard in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pulaski County tourism Wine & Dine page; Restaurantji; Apple Maps",
+   "source_url": "https://www.restaurantji.com/va/fairlawn/king-buffet-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK038",
+   "slug": "sals-jr-pizzeria-italian-restaurant",
+   "name": "Sal's Jr. Pizzeria & Italian Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Italian",
+    "pizza",
+    "pasta"
+   ],
+   "address": "7401 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-2600",
+   "website": "https://salsjr.com/",
+   "hours_note": "",
+   "description": "Full-service Italian restaurant and pizzeria on Peppers Ferry Boulevard in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page",
+   "source_url": "https://salsjr.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address is often written as Radford; the business is in Fairlawn, Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK039",
+   "slug": "troys-steak-subs-pizza",
+   "name": "Troy's Steak Subs & Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "subs",
+    "cheesesteaks",
+    "pizza",
+    "takeout"
+   ],
+   "address": "7339 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4611",
+   "website": "https://www.troyssteaksubspizza.com/",
+   "hours_note": "",
+   "description": "Takeout-focused shop on Peppers Ferry Boulevard in Fairlawn serving steak subs, subs, and pizza.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; BBB listing",
+   "source_url": "https://www.troyssteaksubspizza.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK040",
+   "slug": "rocas-mexican-grill-fairlawn",
+   "name": "Rocas Mexican Grill (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican"
+   ],
+   "address": "7523 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4111",
+   "website": "http://rocasgrill.com",
+   "hours_note": "",
+   "description": "Mexican restaurant on Lee Highway in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website locations page; Pulaski County tourism Wine & Dine page; BBB listing",
+   "source_url": "https://www.restaurantji.com/va/fairlawn/rocas-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Pulaski County tourism page lists the phone as (540) 980-1488, which is the Rockhouse Marina number; the business site and BBB give (540) 731-4111.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK041",
+   "slug": "homesa-restaurant",
+   "name": "Homesa Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Honduran",
+    "Salvadoran",
+    "Mexican"
+   ],
+   "address": "7337 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2020",
+   "website": "",
+   "hours_note": "",
+   "description": "Restaurant on Peppers Ferry Boulevard in Fairlawn serving Honduran, Mexican, and Salvadoran dishes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business ordering site; Restaurantji",
+   "source_url": "https://homesarestaurant.toast.site/contact-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK042",
+   "slug": "pycone-creamery",
+   "name": "Pycone Creamery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "ice cream",
+    "custard",
+    "frozen lemonade",
+    "cash only"
+   ],
+   "address": "7195 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 314-2659",
+   "website": "https://pyconecreamery.wixsite.com/pyconecreamery",
+   "hours_note": "Open daily noon-7 PM",
+   "description": "Ice cream shop on Lee Highway in Fairlawn serving custard ice cream and frozen lemonade; cash only.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Visit NRV list; Visit Southwest Virginia",
+   "source_url": "https://pyconecreamery.wixsite.com/pyconecreamery",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK043",
+   "slug": "chipotle-mexican-grill-fairlawn",
+   "name": "Chipotle Mexican Grill (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "chain",
+    "fast casual"
+   ],
+   "address": "7406 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-3856",
+   "website": "",
+   "hours_note": "",
+   "description": "Chipotle restaurant on Lee Highway in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Chipotle location page; Restaurantji",
+   "source_url": "https://locations.chipotle.com/va/fairlawn/7406-lee-hwy",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK044",
+   "slug": "mcdonalds-fairlawn",
+   "name": "McDonald's (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "fast food",
+    "chain"
+   ],
+   "address": "7484 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-6354",
+   "website": "",
+   "hours_note": "",
+   "description": "McDonald's restaurant on Lee Highway in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "McDonald's location page; Apple Maps and Restaurantji listings",
+   "source_url": "https://www.mcdonalds.com/us/en-us/location/va/fairlawn/7484-lee-hwy/3761.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK045",
+   "slug": "starbucks-fairlawn",
+   "name": "Starbucks (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee",
+    "chain"
+   ],
+   "address": "7438 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 322-3944",
+   "website": "",
+   "hours_note": "",
+   "description": "Starbucks coffee shop on Lee Highway in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Pulaski County tourism Wine & Dine page; Restaurantji",
+   "source_url": "https://www.visitpulaskiva.org/wine-dine",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-PK046",
+   "slug": "the-draper-mercantile-merc-cafe",
+   "name": "The Draper Mercantile (Merc Cafe)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "cafe",
+    "southern food",
+    "coffee",
+    "brunch"
+   ],
+   "address": "3054 Greenbriar Rd",
+   "town": "Draper",
+   "zip": "24324",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-5659",
+   "website": "https://draperisfordreamers.com/",
+   "hours_note": "",
+   "description": "Cafe in Thee Draper Village on Greenbriar Road serving American and Southern comfort food and locally roasted coffee, with dinner Thursday to Saturday and weekend brunch.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Restaurantji",
+   "source_url": "https://draperisfordreamers.com/dine/merc-cafe/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurantji also lists The Village Coffee Shoppe at the same address; the village site describes both in the same words, so they may be the same cafe.",
+   "lat": 36.9741,
+   "lon": -80.7765
+  },
+  {
+   "id": "REAL-PK047",
+   "slug": "draper-blooms-tea-garden",
+   "name": "Draper Blooms Tea Garden",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "tea",
+    "tea service",
+    "pastries"
+   ],
+   "address": "3066 Greenbriar Rd",
+   "town": "Draper",
+   "zip": "24324",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-5659",
+   "website": "https://draperisfordreamers.com/",
+   "hours_note": "Wednesday-Sunday from 10 AM, last seating 2 PM; closed Monday-Tuesday",
+   "description": "Tea garden on Greenbriar Road in Draper serving tea services, with reservations encouraged.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Business website; Pulaski County tourism Wine & Dine page",
+   "source_url": "https://draperisfordreamers.com/dine/draper-blooms-tea-garden/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the village's main number, extension 2.",
+   "lat": 36.9741,
+   "lon": -80.7765
+  },
+  {
+   "id": "REAL-PK048",
+   "slug": "iron-heart-winery",
+   "name": "Iron Heart Winery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries"
+   ],
+   "tags": [
+    "winery",
+    "tastings",
+    "weekend hours"
+   ],
+   "address": "3742 Boone Furnace Rd",
+   "town": "Allisonia",
+   "zip": "24347",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 320-0203",
+   "website": "https://iheartvirginiawine.com/",
+   "hours_note": "Saturday 12-5 PM, Sunday 1-5 PM",
+   "description": "Estate winery on Boone Furnace Road in Allisonia, open for tastings on weekends.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Winery",
+   "source": "Business website; Pulaski County tourism Wine & Dine page; Visit NRV list",
+   "source_url": "https://iheartvirginiawine.com/contact-iron-heart-winery/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9609,
+   "lon": -80.6525
+  },
+  {
+   "id": "REAL-PK049",
+   "slug": "jbr-vineyards-winery-radford-location",
+   "name": "JBR Vineyards & Winery (Radford location)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries"
+   ],
+   "tags": [
+    "winery",
+    "wine tasting"
+   ],
+   "address": "8205 Little River Dam Rd",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 250-7291",
+   "website": "",
+   "hours_note": "",
+   "description": "JBR Vineyards tasting location on Little River Dam Road, listed by Pulaski County tourism.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Winery",
+   "source": "Pulaski County tourism Wine & Dine page; JBR Vineyards event page",
+   "source_url": "https://www.jbrvineyards.com/events/pulaski-county-restaurant-week",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "JBR also has a Giles County listing (1360 Springdale Rd, Pearisburg). The mailing address uses Radford. Confirm which county this site is in.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-PK050",
+   "slug": "the-barn-cafe",
+   "name": "The Barn Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "914 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the Town of Pulaski visit page (https://www.pulaskitown.org/departments/visit.php) marks it 'Coming Soon!', and the Pulaski County tourism page gives a phone that looks mistyped (4504408355). May not be open yet.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-PK051",
+   "slug": "rockhouse-marina-dockside-grill",
+   "name": "Rockhouse Marina Dockside Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "3776 Rockhouse Rd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-1488",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed on the Pulaski County tourism Wine & Dine page (https://www.visitpulaskiva.org/wine-dine); the marina site (https://rockhousemarina.com/) could not be fetched, and a food trailer called Dockside 2 Curbside posts from the same address, so current status is unclear.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-PK052",
+   "slug": "the-conery",
+   "name": "The Conery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "3163 Greenbriar Rd",
+   "town": "Draper",
+   "zip": "24324",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 274-6457",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: seasonal ice cream shop in the old Draper High School; its page (https://draperisfordreamers.com/dine/the-conery/) says it is closed for the season November 1, 2026 to March 2027.",
+   "lat": 36.9741,
+   "lon": -80.7765
+  },
+  {
+   "id": "UNVERIFIED-PK053",
+   "slug": "nobbys-kitchen",
+   "name": "Nobby's Kitchen",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1700 1st St",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4100",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: small kitchen inside a gas station, seen on Restaurantji (https://www.restaurantji.com/va/fairlawn/nobbys-kitchen-/), Yelp, and Menupix; may not fit the restaurant category.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-PK054",
+   "slug": "tha-dawg-house-dublin",
+   "name": "Tha Dawg House (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "5726 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/dublin/).",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "UNVERIFIED-PK055",
+   "slug": "hardees-pulaski",
+   "name": "Hardee's (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1032 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-PK056",
+   "slug": "wendys-pulaski",
+   "name": "Wendy's (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "660 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-PK057",
+   "slug": "little-caesars-pizza-pulaski",
+   "name": "Little Caesars Pizza (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1006 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-PK058",
+   "slug": "kfc-taco-bell-pulaski",
+   "name": "KFC / Taco Bell (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1991 Memorial Dr",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-PK059",
+   "slug": "china-wok-pulaski",
+   "name": "China Wok (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1200 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/), 4 reviews.",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-PK060",
+   "slug": "starbucks-pulaski",
+   "name": "Starbucks (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "1201 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/pulaski/).",
+   "lat": 37.065,
+   "lon": -80.8183
+  },
+  {
+   "id": "UNVERIFIED-PK061",
+   "slug": "papa-johns-pizza-dublin",
+   "name": "Papa Johns Pizza (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "4622 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/dublin/).",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "UNVERIFIED-PK062",
+   "slug": "long-john-silvers-fairlawn",
+   "name": "Long John Silver's (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "7420 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/fairlawn/).",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-PK063",
+   "slug": "little-caesars-pizza-fairlawn",
+   "name": "Little Caesars Pizza (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "7414 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/fairlawn/).",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-PK064",
+   "slug": "dunkin-fairlawn",
+   "name": "Dunkin' (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "7357 Round House St",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: chain location seen only on Restaurantji (https://www.restaurantji.com/va/fairlawn/).",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-PK065",
+   "slug": "salty-stash-distillery",
+   "name": "Salty Stash Distillery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [],
+   "tags": [],
+   "address": "3742 Boone Furnace Rd",
+   "town": "Allisonia",
+   "zip": "24347",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 320-0203",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: distillery at the same address as Iron Heart Winery, listed on the Pulaski County tourism Wine & Dine page (https://www.visitpulaskiva.org/wine-dine); may be covered by the winery listing and may not fit the category.",
+   "lat": 36.9609,
+   "lon": -80.6525
   }
  ]
 }
