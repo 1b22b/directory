@@ -15442,6 +15442,382 @@
    "note": "Unverified: listed only on Radford University's student health page as an urgent-care option ((866) 389-2727). No second source or own site checked.",
    "lat": 37.1072,
    "lon": -80.5619
+  },
+  {
+   "id": "REAL-SP001",
+   "slug": "relax-blacksburg",
+   "name": "Relax Blacksburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "massage",
+    "facials",
+    "spa"
+   ],
+   "address": "2001 S Main St, Suite 106",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 315-6844",
+   "website": "https://www.relaxblacksburg.com/",
+   "hours_note": "",
+   "description": "Boutique studio offering therapeutic massage, organic facials and a dry-hydrotherapy Thermal Wave Lounge, by appointment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "Business website; Montgomery County Chamber of Commerce directory",
+   "source_url": "https://www.relaxblacksburg.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone from the Montgomery County Chamber listing; hours differ between sources so none listed. Located in Colony Park.",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-SP002",
+   "slug": "allure-aesthetics-medspa-wellness",
+   "name": "Allure Aesthetics MedSpa & Wellness",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "medspa",
+    "facials"
+   ],
+   "address": "200 Country Club Dr SW, Building E",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 553-0510",
+   "website": "https://allurespaskinhealth.com/",
+   "hours_note": "Monday 10 a.m.-4 p.m.; Tuesday-Friday 9:30 a.m.-6 p.m.; Saturday 10 a.m.-2 p.m.; closed Sunday",
+   "description": "Medspa and wellness studio offering facials, BBL photofacials and MOXI laser treatments, by appointment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "Business website",
+   "source_url": "https://allurespaskinhealth.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Website domain is allurespaskinhealth.com; a separate review-site listing for 'Allure Spa and Skin Health Boutique' in Pearisburg may be an earlier location (see unverified entry).",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-SP003",
+   "slug": "pampered-healing-massage-day-spa",
+   "name": "Pampered Healing Massage & Day Spa",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "massage",
+    "skin care",
+    "spa"
+   ],
+   "address": "100 Arbor Dr NE, Suite 108B",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 641-0152",
+   "website": "http://www.pamperedhealing.com/",
+   "hours_note": "",
+   "description": "Massage, skin care and day spa services in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "Better Business Bureau profile; Yellow Pages listing",
+   "source_url": "https://www.bbb.org/us/va/christiansburg/profile/massage-therapist/pampered-healing-massage-therapy-0613-12000571",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Own site (pamperedhealing.com) did not render text. BBB and Yellow Pages agree on 100 Arbor Dr; an older directory lists 207 W Main St Suite 3. Hours not confirmed.",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-SP004",
+   "slug": "parclair-esthetics",
+   "name": "ParClair Esthetics",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "facials",
+    "esthetics",
+    "day spa"
+   ],
+   "address": "623 S Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 235-7012",
+   "website": "",
+   "hours_note": "",
+   "description": "Day spa and skin care boutique offering facials, by appointment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "Giles County Chamber of Commerce member directory; Town of Pearisburg announcement; business listings",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Business has a Facebook page and takes messages or texts at (540) 235-7012; no standalone website found. Hours not confirmed.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "REAL-SP005",
+   "slug": "sittin-pretty-beauty-lounge",
+   "name": "Sittin' Pretty Beauty Lounge",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "salon",
+    "spa"
+   ],
+   "address": "5217 Dominion Dr",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 616-8583",
+   "website": "https://sittinprettybeautylounge.com/",
+   "hours_note": "Monday closed; Tuesday 8:30 a.m.-6 p.m.; Wednesday-Thursday 8:30 a.m.-8 p.m.; Friday 8:30 a.m.-6 p.m.; Saturday 9 a.m.-4 p.m.; Sunday closed",
+   "description": "Hair salon and spa in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BeautySalon",
+   "source": "Business website",
+   "source_url": "https://sittinprettybeautylounge.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed once, here; also a hair salon.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-SP006",
+   "slug": "the-whole-you-massage-yoga",
+   "name": "The Whole You Massage & Yoga",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "massage",
+    "facials",
+    "yoga"
+   ],
+   "address": "644 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 998-4600",
+   "website": "https://www.thewholeyouradford.com/",
+   "hours_note": "",
+   "description": "Massage and yoga studio with facials, body scrubs, foot soaks, lymphatic drainage and Reiki.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "Business website",
+   "source_url": "https://www.thewholeyouradford.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Parking and entrance are behind the building.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "REAL-SP007",
+   "slug": "bodyworks-massage-therapy",
+   "name": "BODYWORKS Massage Therapy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "massage"
+   ],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 449-2432",
+   "website": "https://radfordmassage.com/",
+   "hours_note": "Monday-Friday 8:30 a.m.-6:30 p.m., Saturday 8:30 a.m.-4 p.m., by appointment",
+   "description": "Licensed massage therapy by appointment: deep tissue, Swedish, pressure point and hand-and-foot massage.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website",
+   "source_url": "https://radfordmassage.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address withheld: site describes a private lower-level studio at what may be a residence (519 Second St, Radford). Town and ZIP only.",
+   "lat": 37.1072,
+   "lon": -80.5619
+  },
+  {
+   "id": "UNVERIFIED-SP008",
+   "slug": "allure-spa-and-skin-health-boutique-pearisburg",
+   "name": "Allure Spa and Skin Health Boutique (Pearisburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [],
+   "address": "602 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "",
+   "source_url": "https://reviews.birdeye.com/allure-spa-and-skin-health-boutique-149144706600864",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only a review-site listing (602 Wenonah Ave). Its name matches the Blacksburg Allure website, so it may have moved or closed. No own site for Pearisburg location.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-SP009",
+   "slug": "bronze-impressions",
+   "name": "Bronze Impressions",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [],
+   "address": "703 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "",
+   "source_url": "https://gileschamber.net/members/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Giles Chamber member list (Beauty/Spa/Tanning), (540) 921-4428. Single source; services (tanning) and current status not confirmed.",
+   "lat": 37.2479,
+   "lon": -80.7776
+  },
+  {
+   "id": "UNVERIFIED-SP010",
+   "slug": "esthetics-by-kasey",
+   "name": "Esthetics by Kasey",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "",
+   "source_url": "https://www.estheticsbykasey.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: website describes lash extensions, brow shaping and facials in Dublin but gave no address, phone or hours in the page text; possibly home-based.",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "UNVERIFIED-SP011",
+   "slug": "luxe-lineage-esthetics",
+   "name": "Luxe Lineage Esthetics",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "DaySpa",
+   "source": "",
+   "source_url": "https://luxelineagesthetics.glossgenius.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: booking page lists facials and waxing in Christiansburg; no address or second source seen.",
+   "lat": 37.1347,
+   "lon": -80.4231
   }
  ]
 }
