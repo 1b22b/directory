@@ -53711,6 +53711,402 @@
    "lon": -81.8498,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in directories and delivery listings (Restaurantji, Uber Eats)"
+  },
+  {
+   "id": "REAL-TZ3001",
+   "slug": "tazewell-mall",
+   "name": "Tazewell Mall",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "Magic Mart",
+    "Fiesta Jalisco"
+   ],
+   "address": "Tazewell Mall Cir",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Open-air shopping center on Tazewell Mall Circle in Tazewell with Magic Mart, Fiesta Jalisco, Welcome Back Kollectables, M & E Antiques and More, Mountain Mamas outlet and Country Variety Consignment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Google Maps listing data (via Exa Places) for the Tazewell Mall Circle tenants; Heart of Appalachia and Visit Tazewell County dining lists (Fiesta Jalisco, 230 Tazewell Mall Circle); Tazewell comprehensive plan (Magic Mart)",
+   "source_url": "https://www.cartogiraffe.com/united+states/virginia/tazewell+county/tazewell/tazewell+mall/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "MapQuest places a 'Tazewell Mall' at 621 Tazewell Avenue (the McDonald's address); tenants and Google data use the Tazewell Mall Circle addresses, 168-262 Tazewell Mall Circle.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories, property listings and map data"
+  },
+  {
+   "id": "REAL-TZ3002",
+   "slug": "cumberland-plaza-north-tazewell",
+   "name": "Cumberland Plaza Shopping Center",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "Dollar General"
+   ],
+   "address": "629 E Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Neighborhood shopping center on East Riverside Drive in North Tazewell; Dollar General is a tenant.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Google Maps listing data (via Exa Places); Brandmarch retail database (Cumberland Plaza Shopping Center, 629 E Riverside Dr)",
+   "source_url": "https://www.brandmarch.com/shopping-center/cumberland-plaza-shopping-center-tazewell-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories, property listings and map data"
+  },
+  {
+   "id": "REAL-TZ3003",
+   "slug": "ridgeview-plaza-bluefield-va",
+   "name": "Ridgeview Plaza",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "Walmart",
+    "Bealls",
+    "Dollar Tree"
+   ],
+   "address": "4001 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Shopping center on College Avenue (US 460) in Bluefield, Virginia, anchored by Walmart Supercenter and Bealls, with Dollar Tree, MedExpress Urgent Care, Shoe Show, Cato, Subway and Wingstop; built in 2001.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Rivercrest Realty leasing page for Ridgeview Plaza; Malls in America (Ridgeview Plaza, Bluefield, VA); Brandmarch retail database",
+   "source_url": "https://rivercrest.propertycapsule.com/web/property/49562478de4c54fafd4ec46fdb297de5-78cb7fa4cd7b891a867134cf4885e1f5",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Jersey Mike's at 4035 College Avenue is listed by Apple Maps as part of Ridgeview Plaza.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories, property listings and map data"
+  },
+  {
+   "id": "REAL-TZ3004",
+   "slug": "bluefield-shopping-center-leatherwood-lane",
+   "name": "Bluefield Shopping Center (Food City)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "Food City"
+   ],
+   "address": "1000 Leatherwood Ln",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.ira-realty.com/featured-development/bluefield-shopping-center/",
+   "hours_note": "",
+   "description": "Shopping center at US 460 and Leatherwood Lane in Bluefield, Virginia, anchored by Food City with Food City fuel pumps; built in 1999.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Interstate Realty Management (IRA Realty) property page; Food City store page (1000 Leatherwood Crossing); LoopNet listing",
+   "source_url": "https://www.ira-realty.com/featured-development/bluefield-shopping-center/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Owner's property page on ira-realty.com"
+  },
+  {
+   "id": "REAL-TZ3005",
+   "slug": "college-plaza-bluefield-va",
+   "name": "College Plaza",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "Commerce Drive"
+   ],
+   "address": "519-533 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Retail center of about 62,000 square feet on Commerce Drive in Bluefield, Virginia, near Bluefield University; El Patio Mexican Grille (523) and Joe's Pizza & Subs (527) are among its tenants.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Cushman & Wakefield | Thalhimer leasing announcement (Jan. 3, 2017); CompStak property record (519-533 Commerce Drive)",
+   "source_url": "https://archive.cij.world/c-w-chosen-to-manage-retail-center-in-bluefield-va/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories, property listings and map data"
+  },
+  {
+   "id": "REAL-TZ3006",
+   "slug": "claypool-hill-mall",
+   "name": "Claypool Hill Mall",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "enclosed mall",
+    "Food City",
+    "Starbucks"
+   ],
+   "address": "1051 Claypool Hill Mall Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Enclosed 1982 mall of about 258,000 square feet at the US 19 and US 460 corridor near Cedar Bluff, with Food City, Anytime Fitness and Starbucks among its tenants; many of its older storefronts are vacant.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "LoopNet and CityFeet property records; Brandmarch retail database; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.cityfeet.com/cont/listing/1-claypool-hill-mall-cedar-bluff-va-24609/cs13430731",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Italian Village restaurant moved out of the mall in November 2020.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories, property listings and map data"
+  },
+  {
+   "id": "REAL-TZ3007",
+   "slug": "richlands-mall",
+   "name": "Richlands Mall",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "Roses",
+    "CVS",
+    "Subway"
+   ],
+   "address": "2940 Clinch St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Small enclosed shopping center opened in 1980 on Clinch Street in Richlands, with Grant's/IGA grocery, Roses discount store, CVS and a Subway.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Marcus & Millichap listing (CVS & IGA Grocer Center, 2940 Clinch Street); Subway store locator (Richlands Mall); Brandmarch retail database",
+   "source_url": "https://rimarketplace.com/auction/1473/retail/richlands/va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories, property listings and map data"
+  },
+  {
+   "id": "REAL-TZ3008",
+   "slug": "brickyard-shopping-center-richlands",
+   "name": "Brickyard Shopping Center",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "Food Lion",
+    "Goodwill"
+   ],
+   "address": "118-180 Kents Ridge Rd",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Neighborhood shopping center of about 86,000 square feet on Kents Ridge Road in Richlands, with Food Lion, Goodwill and Red Flower Chinese Restaurant as tenants; sold for $4.4 million in 2023.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Marcus & Millichap sale announcement (Nov. 1, 2023); CompStak property record (118-180 Kents Ridge Road); Brandmarch retail database",
+   "source_url": "https://rebusinessonline.com/marcus-millichap-arranges-4-4m-sale-of-brickyard-shopping-center-in-richlands-virginia/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Big Lots at 180 Kents Ridge Road is shown permanently closed by MapQuest.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories, property listings and map data"
+  },
+  {
+   "id": "REAL-TZ3009",
+   "slug": "gateway-shopping-center-richlands",
+   "name": "Gateway Shopping Center",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "Dollar General",
+    "Italian Village"
+   ],
+   "address": "3100 block of Cedar Valley Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Shopping center on Cedar Valley Drive next to Richlands High School; Italian Village, Dollar General, Medicine Shoppe and Gateway Hallmark are tenants.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Italian Village website (located in the Gateway Shopping Center); Cylex and Retail-US business listings for 3124-3141 Cedar Valley Drive",
+   "source_url": "https://richlandsitalianvillage.com/about/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories, property listings and map data"
+  },
+  {
+   "id": "UNVERIFIED-TZ3010",
+   "slug": "4-way-shopping-center-tazewell",
+   "name": "4 Way Shopping Center",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [],
+   "address": "E Riverside Dr and Valley St area",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "",
+   "source_url": "https://www.wvva.com/2025/03/14/grants-supermarket-announces-closure-its-tazewell-location/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: known only as the address of Grant's Supermarket, which WVVA reported closing its Tazewell store in March 2025; no current tenant list found.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TZ3011",
+   "slug": "tractor-supply-center-pounding-mill",
+   "name": "Tractor Supply shopping center (Pounding Mill)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [],
+   "address": "12964 Gov G C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "",
+   "source_url": "https://www.brandmarch.com/shopping-center/tractor-supply-pounding-mill-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: a single retail-database record (Tractor Supply, Advance Auto Parts, Dollar Tree and others); no property page or second source found.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   }
  ]
 }
