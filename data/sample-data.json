@@ -43730,6 +43730,1419 @@
    "lon": -81.2812,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MC2001",
+   "slug": "sheetz-456-princeton-oakvale",
+   "name": "Sheetz #456 (Oakvale Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Sheetz",
+    "convenience store"
+   ],
+   "address": "751 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(681) 228-2938",
+   "website": "https://orders.sheetz.com/",
+   "hours_note": "Open 24 hours",
+   "description": "Sheetz convenience store and gas station on Oakvale Road in Princeton, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sheetz store listings; USDA SNAP retailer list via gov.house (read Dec 14, 2026); GasBuddy; WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://sheetzmenunearme.us/near-me/west-virginia/princeton/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Sheetz chain store listing"
+  },
+  {
+   "id": "REAL-MC2002",
+   "slug": "sheetz-458-princeton-courthouse",
+   "name": "Sheetz #458 (Courthouse Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Sheetz",
+    "convenience store",
+    "drive-thru"
+   ],
+   "address": "151 Courthouse Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(681) 229-8609",
+   "website": "https://orders.sheetz.com/findASheetz/store/458",
+   "hours_note": "Open 24 hours",
+   "description": "Sheetz convenience store and gas station with drive-thru on Courthouse Road in Princeton, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sheetz store page (orders.sheetz.com); Sheetz store listings; USDA SNAP retailer list via gov.house (read Dec 14, 2026); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://orders.sheetz.com/findASheetz/store/458",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Sheetz chain store page"
+  },
+  {
+   "id": "REAL-MC2003",
+   "slug": "little-general-2240-princeton-stafford",
+   "name": "Little General #2240 (Stafford Drive, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Little General",
+    "bp",
+    "Dunkin'"
+   ],
+   "address": "918 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2509",
+   "website": "",
+   "hours_note": "Mon-Thu 6-11, Fri-Sat 6-12, Sun 7-11",
+   "description": "Little General convenience store and bp gas station on Stafford Drive in Princeton, with a Dunkin' inside.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Little General store listings; USDA SNAP retailer list via gov.house (read Dec 14, 2026); Google Maps listing data (via Exa Places); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.hoursofoperations.com/little-general-stores-locations-hours/west-virginia/princeton/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Little General chain store listing; map data links bp.com"
+  },
+  {
+   "id": "REAL-MC2004",
+   "slug": "little-general-2255-princeton-athens-road",
+   "name": "Little General #2255 (Athens Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Little General",
+    "Marathon"
+   ],
+   "address": "830 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-6630",
+   "website": "",
+   "hours_note": "",
+   "description": "Little General convenience store and Marathon gas station on Athens Road in the Lilly Grove area of Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Little General store listings; USDA SNAP retailer list via gov.house (read Dec 14, 2026); Google Maps listing data (via Exa Places) (listed as Marathon); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.hoursofoperations.com/little-general-stores-locations-hours/west-virginia/princeton/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Little General chain store listing"
+  },
+  {
+   "id": "REAL-MC2005",
+   "slug": "little-general-2225-princeton-oakvale",
+   "name": "Little General #2225 (Oakvale Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Little General",
+    "Marathon"
+   ],
+   "address": "1000 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-8181",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Little General convenience store and Marathon gas station on Oakvale Road near I-77 in Princeton, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Little General store listings; USDA SNAP retailer list via gov.house (read Dec 14, 2026); Apple Maps and Roadtrippers (listed as Marathon and bp); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.hoursofoperations.com/little-general-stores-locations-hours/west-virginia/princeton/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Fuel brand differs by source: Apple Maps and Loc8NearMe list Marathon; Roadtrippers and a bp listing directory say bp. The SNAP list calls it Little General 2225.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Little General chain store listing"
+  },
+  {
+   "id": "REAL-MC2006",
+   "slug": "little-general-2265-princeton-meadowfield",
+   "name": "Little General #2265 (Meadowfield Lane, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Little General"
+   ],
+   "address": "236 Meadowfield Ln",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-9105",
+   "website": "",
+   "hours_note": "Daily 8-10",
+   "description": "Little General convenience store and gas station on Meadowfield Lane off Greasy Ridge Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Little General store listings; USDA SNAP retailer list via gov.house (read Dec 14, 2026); Loc8NearMe; MapQuest",
+   "source_url": "https://www.hoursofoperations.com/little-general-stores-locations-hours/west-virginia/princeton/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Little General chain store listing"
+  },
+  {
+   "id": "REAL-MC2007",
+   "slug": "little-general-2268-princeton-beckley-road",
+   "name": "Little General #2268 (Beckley Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Little General",
+    "Shell"
+   ],
+   "address": "4037 Beckley Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-5078",
+   "website": "",
+   "hours_note": "",
+   "description": "Little General convenience store and gas station on Beckley Road in the Lake Shawnee area northwest of Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "MapQuest and GasBuddy; USDA SNAP retailer list via gov.house (read Dec 14, 2026); Google Maps listing data (via Exa Places); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.mapquest.com/us/west-virginia/little-general-store-2268-269905622",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address conflicts: SNAP and GasBuddy give 4037 Beckley Rd, the tank list 4073, and Google-based data and Loc8NearMe 4032. Loc8NearMe marks its 4032 Beckley Rd listing closed, but the Nov 2026 Google-based listing and the Dec 2026 SNAP list show the store operating.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Little General chain store; map data links lgstoreswv.com"
+  },
+  {
+   "id": "REAL-MC2008",
+   "slug": "little-general-7760-big-laurel",
+   "name": "Little General #7760 (Big Laurel Highway)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Little General"
+   ],
+   "address": "9562 Big Laurel Hwy",
+   "town": "Green Valley",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Little General convenience store and gas station on Big Laurel Highway near I-77, across from Go-Mart #67.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); USDA SNAP retailer list via gov.house (read Dec 14, 2026); iExit interstate guide; Indeed job listing",
+   "source_url": "https://exa.ai/library/place/yp5t8wpnj6t",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing town varies: the SNAP list and map data use Bluefield or Princeton 24701/24739; GasBuddy-style listings use Green Valley.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Little General chain store"
+  },
+  {
+   "id": "REAL-MC2009",
+   "slug": "kroger-fuel-center-princeton",
+   "name": "Kroger Fuel Center (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Kroger",
+    "fuel points"
+   ],
+   "address": "1229 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-5839",
+   "website": "https://www.kroger.com/stores/fuel/wv/princeton",
+   "hours_note": "Daily 6-11",
+   "description": "Kroger fuel center at the Kroger supermarket on Stafford Drive in Princeton, where Kroger fuel points can be redeemed.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Kroger fuel station page; Google Maps listing data (via Exa Places); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.kroger.com/stores/fuel/wv/princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares the address of the Kroger supermarket, which is listed separately under Grocery stores.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain fuel station page on kroger.com"
+  },
+  {
+   "id": "REAL-MC2010",
+   "slug": "walmart-fuel-station-princeton",
+   "name": "Walmart Fuel Station (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Walmart",
+    "propane"
+   ],
+   "address": "201 Greasy Ridge Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-2100",
+   "website": "https://www.walmart.com/store/2933-princeton-wv",
+   "hours_note": "Daily 5-11 or 6-11 depending on source",
+   "description": "Walmart fuel station and convenience kiosk at the Walmart Supercenter on Greasy Ridge Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Roadtrippers; Loc8NearMe; WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.gasbuddy.com/station/177110",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares the address of the Walmart Supercenter, which is listed separately under Grocery stores.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Chain fuel station listing"
+  },
+  {
+   "id": "REAL-MC2011",
+   "slug": "go-mart-67-big-laurel",
+   "name": "Go-Mart #67 (Big Laurel Highway)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Go-Mart"
+   ],
+   "address": "9563 Big Laurel Hwy",
+   "town": "Green Valley",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-6800",
+   "website": "",
+   "hours_note": "Open 24 hours (Loc8NearMe: 3 AM-2 AM)",
+   "description": "Go-Mart convenience store and gas station on Big Laurel Highway near I-77, open nearly around the clock.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; MapQuest; Loc8NearMe; USDA SNAP retailer list via gov.house (read Dec 14, 2026); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.gasbuddy.com/station/84623",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "GasBuddy files it under Green Valley; other directories use Princeton.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Go-Mart chain store listing"
+  },
+  {
+   "id": "REAL-MC2012",
+   "slug": "exxon-hop-n-go-2-princeton-new-hope",
+   "name": "Exxon Hop-N-Go #2 (New Hope Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Exxon",
+    "Hop-N-Go"
+   ],
+   "address": "4179 New Hope Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Exxon-branded Hop-N-Go convenience store and gas station on New Hope Road west of Princeton, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; MapQuest; USDA SNAP retailer list via gov.house (read Dec 14, 2026)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/mobil-riverview-mi-fortsibleyinc-200311129/princeton-wv-hopngo2-200325620",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Some directories give 4178 New Hope Rd; the tank list also says 4178.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Exxon station page"
+  },
+  {
+   "id": "REAL-MC2013",
+   "slug": "exxon-one-stop-princeton-ambrose",
+   "name": "Exxon One Stop #531 (Ambrose Lane, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Exxon",
+    "One Stop"
+   ],
+   "address": "191 Ambrose Ln",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-6322",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Exxon-branded One Stop convenience store and gas station on Ambrose Lane in Princeton, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; USDA SNAP retailer list via gov.house (read Dec 14, 2026) (One Stop 8531); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200314754",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Exxon station page"
+  },
+  {
+   "id": "REAL-MC2014",
+   "slug": "valero-corner-mart-7-princeton",
+   "name": "Valero Corner Mart #7 (Rogers Street, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Valero",
+    "Corner Mart"
+   ],
+   "address": "199 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(681) 282-5761",
+   "website": "",
+   "hours_note": "Mon-Thu 5-10, Fri 5-11, Sat-Sun 6-10",
+   "description": "Valero gas station and Corner Mart convenience store on Rogers Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Corner Mart 7); Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/199-ROGERS-STREET/0000032325",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Valero station page"
+  },
+  {
+   "id": "REAL-MC2015",
+   "slug": "fast-stop-princeton-walker",
+   "name": "Fast Stop (South Walker Street, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Fast Stop",
+    "Exxon"
+   ],
+   "address": "306 S Walker St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(681) 282-5500",
+   "website": "",
+   "hours_note": "Mon-Sat 7-10, Sun 8-10",
+   "description": "Fast Stop gas station and convenience store on South Walker Street in Princeton; the Exxon/Mobil locator lists it as an Exxon station.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon/Mobil station locator; USDA SNAP retailer list via gov.house (read Dec 14, 2026); Google Maps listing data (via Exa Places); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.exxonmobilfuels.com/en/mobil/mobilgas/find-gas-station/exxon-princeton-wv-princetonfaststop-200328739",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in chain, fuel or map directories"
+  },
+  {
+   "id": "REAL-MC2016",
+   "slug": "liberty-princeton-rogers",
+   "name": "Liberty (Rogers Street, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Liberty",
+    "convenience store"
+   ],
+   "address": "605 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2505",
+   "website": "",
+   "hours_note": "Mon-Fri 6-10, Sat 7-10, Sun closed",
+   "description": "Liberty-branded gas station and convenience store on Rogers Street in Princeton, with diesel and propane exchange.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Loc8NearMe; Google Maps listing data (via Exa Places); WV DEP underground-storage-tank facility list (Mercer County) (as Princeton Mart)",
+   "source_url": "https://www.gasbuddy.com/station/155185",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in chain, fuel or map directories"
+  },
+  {
+   "id": "REAL-MC2017",
+   "slug": "sunoco-princeton-mercer-street",
+   "name": "Sunoco (Mercer Street, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Sunoco"
+   ],
+   "address": "702 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 432-0011",
+   "website": "",
+   "hours_note": "Mon-Thu 7-11, Fri-Sat 7-12, Sun 7-11",
+   "description": "Sunoco gas station and convenience store on Mercer Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sunoco listing; Google Maps listing data (via Exa Places); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Wilcoat LLC); WV DEP underground-storage-tank facility list (Mercer County) (as Oasis Food Store)",
+   "source_url": "https://exa.ai/library/places?ids=1g8z8xwpy7t%2Cwv3bpmjfwjs%2C6c26cdhzjsz%2C87fxwwtd0s6%2Cr2cdkpjyvwy%2C52rzp54mg48%2Cmc5qhs96cys%2Cyvvdvgbzr4d%2C0lsv7699114%2Cwpjnx8yjv0t",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Earlier names at this address: Oasis Food Store (tank list) and Wilcoat LLC (SNAP list).",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Sunoco brand station listing"
+  },
+  {
+   "id": "REAL-MC2018",
+   "slug": "sunoco-glenwood-country-store",
+   "name": "Sunoco Glenwood Country Store (Maple Acres Road)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Sunoco",
+    "country store"
+   ],
+   "address": "869 Maple Acres Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-2009",
+   "website": "",
+   "hours_note": "Mon-Fri 6-11, Sat-Sun 8-10",
+   "description": "Sunoco gas station and country convenience store on Maple Acres Road in the Glenwood area west of Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sunoco station page; MapQuest; Loc8NearMe; USDA SNAP retailer list via gov.house (read Dec 14, 2026); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.sunoco.com/locations/store/869-maple-acres-rd-princeton-wv-0922781000",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data classifies it as a grocery store and older apartment guides list it as Glenwood Country Store; treated as a convenience store with fuel.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Sunoco station page"
+  },
+  {
+   "id": "REAL-MC2019",
+   "slug": "village-store-princeton-low-gap",
+   "name": "Village Store (Low Gap Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "independent",
+    "convenience store"
+   ],
+   "address": "1016 Low Gap Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-9076",
+   "website": "",
+   "hours_note": "",
+   "description": "Gas station and store on Low Gap Road in Princeton; reviewers describe it as a gas station and grocery store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Localitybiz; USDA SNAP retailer list via gov.house (read Dec 14, 2026); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.gasbuddy.com/station/93042",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Older directories list it among Princeton grocery stores; kept under Gas stations only because it is mainly a fuel stop.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in chain, fuel or map directories"
+  },
+  {
+   "id": "REAL-MC2020",
+   "slug": "liberty-melrose-square-princeton",
+   "name": "Liberty Melrose Square (Athens Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Liberty",
+    "Citgo",
+    "Melrose Square"
+   ],
+   "address": "2027 Athens Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-3982",
+   "website": "",
+   "hours_note": "",
+   "description": "Liberty/Citgo gas station and convenience shop on Athens Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi; Roadtrippers; USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Melrose Square); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.gasbuddy.com/station/78904",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Older listings call it Melrose Square Grocery (304-425-8409); GasBuddy lists it as Liberty with Citgo branding.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in chain, fuel or map directories"
+  },
+  {
+   "id": "REAL-MC2021",
+   "slug": "route-20-kwik-stop-princeton",
+   "name": "Route 20 Kwik Stop (New Hope Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Shell",
+    "deli"
+   ],
+   "address": "218 1/2 New Hope Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-1561",
+   "website": "",
+   "hours_note": "",
+   "description": "Shell-branded convenience store and deli on New Hope Road (Route 20) in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Dun & Bradstreet; WV Secretary of State entity records (Route 20 Kwik Stop, Kwik Stop LLC); Sluurpy menu listing (updated 2025); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.dandb.com/businessdirectory/rt20kwikstopinc-princeton-wv-19289191.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address conflict: directories give 218 1/2 New Hope Rd, while MapQuest and the Kwik Stop LLC registration give 742 New Hope Rd, which the SNAP list files under A&D Ameer Inc.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in chain, fuel or map directories"
+  },
+  {
+   "id": "REAL-MC2022",
+   "slug": "sunoco-fast-stop-bluefield-cumberland",
+   "name": "Sunoco Fast Stop (East Cumberland Road, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Sunoco",
+    "Fast Stop"
+   ],
+   "address": "3214 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-7721",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Sunoco gas station and Fast Stop convenience store on East Cumberland Road in Bluefield, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sunoco station page; Google Maps listing data (via Exa Places); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Fast Stop); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.sunoco.com/locations/store/3214-cumberland-rd-bluefield-wv-0108740200",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Sunoco station page"
+  },
+  {
+   "id": "REAL-MC2023",
+   "slug": "sunoco-joy-food-store-bluefield",
+   "name": "Sunoco Joy Food Store (Bluefield Avenue, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Sunoco",
+    "Joy Food Store"
+   ],
+   "address": "2001 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 323-2699",
+   "website": "",
+   "hours_note": "Mon-Sat 7-12, Sun 8-12",
+   "description": "Sunoco gas station and Joy Food Store convenience store on Bluefield Avenue in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sunoco station page; Google Maps listing data (via Exa Places); USDA SNAP retailer list via gov.house (read Dec 14, 2026); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.sunoco.com/locations/store/2001-bluefield-ave-bluefield-wv-8002335601",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Sunoco station page"
+  },
+  {
+   "id": "REAL-MC2024",
+   "slug": "hot-stop-bluefield-bland",
+   "name": "Hot Stop (Bland Street, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "independent",
+    "hot food"
+   ],
+   "address": "1319 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-6038",
+   "website": "",
+   "hours_note": "Mon-Thu 7-1, Fri-Sat 7-2, Sun 7-1",
+   "description": "Independent gas station and convenience store on Bland Street in Bluefield, known for hot wings.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Loc8NearMe; Dun & Bradstreet; USDA SNAP retailer list via gov.house (read Dec 14, 2026); Google Maps listing data (via Exa Places) (also listed as Blue Flash); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.loc8nearme.com/west-virginia/bluefield/hot-stop/2298270/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in chain, fuel or map directories"
+  },
+  {
+   "id": "REAL-MC2025",
+   "slug": "arrowhead-deli-bluefield",
+   "name": "Arrowhead Deli (Coal Heritage Road, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "deli",
+    "convenience store"
+   ],
+   "address": "1831 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-5321",
+   "website": "",
+   "hours_note": "Daily from 4:30 or 5:30 AM to 1 or 2 AM",
+   "description": "Deli, convenience store and gas station on Coal Heritage Road (US 52) in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Loc8NearMe; USDA SNAP retailer list via gov.house (read Dec 14, 2026); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.gasbuddy.com/station/209401",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in chain, fuel or map directories"
+  },
+  {
+   "id": "REAL-MC2026",
+   "slug": "exxon-hop-n-go-bluefield-coal-heritage",
+   "name": "Exxon Hop-N-Go (Coal Heritage Road, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Exxon",
+    "Hop-N-Go"
+   ],
+   "address": "4372 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Exxon-branded Hop-N-Go convenience store and gas station on Coal Heritage Road in Bluefield, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; MapQuest; Mapdoor; WV DEP underground-storage-tank facility list (Mercer County) (as S & S Express #2)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/exxon-grapevine-tx-tigermart78-200313902/bluefield-wv-hopngo1-200325619",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list gives 4237 Coal Heritage Rd for Hop-n-go #1; the Exxon locator and MapQuest give 4372.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Exxon station page"
+  },
+  {
+   "id": "REAL-MC2027",
+   "slug": "exxon-hop-n-go-3-bluefield-mercer-mall",
+   "name": "Exxon Hop-N-Go #3 (Mercer Mall Road, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Exxon",
+    "Hop-N-Go"
+   ],
+   "address": "1100 Mercer Mall Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Daily 6:30-9:30",
+   "description": "Exxon-branded Hop-N-Go convenience store and gas station on Mercer Mall Road in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; Mapdoor; iExit interstate guide; USDA SNAP retailer list via gov.house (read Dec 14, 2026)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/bluefield-wv-hopngo3-200325622",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Exxon station page"
+  },
+  {
+   "id": "REAL-MC2028",
+   "slug": "hop-n-go-4-cargo-bluewell",
+   "name": "Hop-N-Go #4 / Cargo (Coal Heritage Road, Bluewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Hop-N-Go",
+    "Cargo Oil"
+   ],
+   "address": "3875 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-7939",
+   "website": "",
+   "hours_note": "",
+   "description": "Convenience store and gas station on Coal Heritage Road in Bluewell, operated by Cargo Oil.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy (as Cargo); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Hop N Go #4); Mercer County property record (convenience store); WV DEP underground-storage-tank facility list (Mercer County) (Cargo Oil Co., Bluewell station)",
+   "source_url": "https://www.gasbuddy.com/station/169110",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in chain, fuel or map directories"
+  },
+  {
+   "id": "REAL-MC2029",
+   "slug": "par-mar-69-athens",
+   "name": "Par Mar Store #69 (Athens Road, Athens)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Par Mar",
+    "Sunoco"
+   ],
+   "address": "5851 Athens Rd",
+   "town": "Athens",
+   "zip": "24712",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 384-9057",
+   "website": "",
+   "hours_note": "",
+   "description": "Par Mar convenience store and Sunoco gas station on Athens Road in Athens, with a beer cave and hand-scooped ice cream.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sunoco station page; USDA SNAP retailer list via gov.house (read Dec 14, 2026); Loc8NearMe; Google Maps listing data (via Exa Places); WV DEP underground-storage-tank facility list (Mercer County)",
+   "source_url": "https://www.sunoco.com/locations/store/5851-athens-rd-athens-wv-0326256500",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Older listings call it Deli-Mart (same phone).",
+   "lat": 37.4796,
+   "lon": -81.0347,
+   "web_presence": "chain",
+   "web_presence_note": "Sunoco station page for a Par Mar store"
+  },
+  {
+   "id": "REAL-MC2030",
+   "slug": "pipestem-one-stop-athens",
+   "name": "Pipestem One Stop (Hinton Road, Athens)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Liberty",
+    "convenience store"
+   ],
+   "address": "3450 Hinton Rd",
+   "town": "Athens",
+   "zip": "24712",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 384-8150",
+   "website": "https://pipestem-one-stop.edan.io/",
+   "hours_note": "Daily 6-9",
+   "description": "Convenience store and Liberty-branded gas station on Hinton Road north of Athens, toward Pipestem.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; GasWiser; USDA SNAP retailer list via gov.house (read Dec 14, 2026)",
+   "source_url": "https://exa.ai/library/place/b031dpnnqn2",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4796,
+   "lon": -81.0347,
+   "web_presence": "unknown",
+   "web_presence_note": "Directory lists a template site (pipestem-one-stop.edan.io); not checked or confirmed"
+  },
+  {
+   "id": "REAL-MC2031",
+   "slug": "pop-shop-freeman-bramwell",
+   "name": "The Pop Shop (Simmons Avenue, Freeman/Bramwell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "non-ethanol",
+    "ATV",
+    "convenience store"
+   ],
+   "address": "408 Simmons Ave",
+   "town": "Bramwell",
+   "zip": "24724",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(681) 284-2052",
+   "website": "https://trail10mountain.com/the-pop-shop-1",
+   "hours_note": "",
+   "description": "Convenience store and gas station on Simmons Avenue in Freeman, near Bramwell, selling non-ethanol fuel for ATVs and Hatfield-McCoy trail passes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; MapQuest; Trail 10 / Emanon WV listing; Google Maps listing data (via Exa Places); WV DEP underground-storage-tank facility list (Mercer County) (as Bramwell Outpost)",
+   "source_url": "https://www.gasbuddy.com/station/166707",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed under Freeman or Bramwell; also called Riverside Pop Shop and, in the tank list, Bramwell Outpost.",
+   "lat": 37.3375,
+   "lon": -81.318,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site seen; trail-organization listing and fuel directories"
+  },
+  {
+   "id": "REAL-MC2032",
+   "slug": "bluestone-travel-plaza-camp-creek",
+   "name": "Bluestone Travel Plaza (Exxon, I-77 milepost 18)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Exxon",
+    "travel plaza",
+    "turnpike"
+   ],
+   "address": "I-77 milepost 18 northbound",
+   "town": "Camp Creek",
+   "zip": "25820",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 384-7109",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "West Virginia Turnpike travel plaza on northbound I-77 near Camp Creek, with Exxon fuel, diesel and a convenience store; northbound access only.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "WV Parkways Authority travel plazas page; Exxon station locator (Whiting-Jamison #712); GasBuddy; truck-stop directory",
+   "source_url": "https://turnpike.wv.gov/photo-call-out/visit-travel-plazas-welcome-centers",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Milepost conflict: the Parkways Authority and GasBuddy say milepost 18; the Exxon locator says milepost 17.",
+   "lat": 37.5152,
+   "lon": -81.1638,
+   "web_presence": "chain",
+   "web_presence_note": "Turnpike authority and Exxon station pages"
+  },
+  {
+   "id": "REAL-MC2033",
+   "slug": "camp-creek-shell",
+   "name": "Camp Creek Shell (Beckley Road, Camp Creek)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Shell",
+    "truck stop"
+   ],
+   "address": "16394 Beckley Rd",
+   "town": "Camp Creek",
+   "zip": "25820",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Shell gas station and small truck stop on Beckley Road (US 19) at Camp Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; Apple Maps; Google Maps listing data (via Exa Places); WV DEP underground-storage-tank facility list (Mercer County) (as C & L Country Corner)",
+   "source_url": "https://find.shell.com/us/fuel/13177033-16394-beckley-rd/en_US",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Only 3 ratings on the map listing; the tank list names the site C & L Country Corner.",
+   "lat": 37.5152,
+   "lon": -81.1638,
+   "web_presence": "chain",
+   "web_presence_note": "Shell station page"
+  },
+  {
+   "id": "REAL-MC2034",
+   "slug": "sunoco-c-and-j-market-rock",
+   "name": "Sunoco C & J Market (Matoaka Road, Rock)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Sunoco",
+    "market"
+   ],
+   "address": "1049 Matoaka Rd",
+   "town": "Rock",
+   "zip": "24747",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2867",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Sunoco gas station and market on Matoaka Road in Rock, near Lake Shawnee.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; GasWiser; US-Locations; Yellow Pages (C & J Market, same phone)",
+   "source_url": "https://www.gasbuddy.com/station/160489",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Older listings call it C & J Market; the tank list names Shawnee Pizza 2 at 1175 Matoaka Rd nearby.",
+   "lat": 37.4115,
+   "lon": -81.2165,
+   "web_presence": "chain",
+   "web_presence_note": "Sunoco brand station listing"
+  },
+  {
+   "id": "UNVERIFIED-MC2035",
+   "slug": "midway-market-lerona",
+   "name": "Midway Market",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "Rt 20 & Old Lerona Rd",
+   "town": "Lerona",
+   "zip": "25971",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://www.yelp.com/biz/midway-market-mercer",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: convenience store and gas station with a cafe, featured by the Princeton Times in 2016; Yelp shows an update in 2026 but only one review, and no second current source confirms it is open.",
+   "lat": 37.4774,
+   "lon": -80.9774,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC2036",
+   "slug": "liberty-sunrise-market-lerona",
+   "name": "Liberty / Sunrise Market (Lerona)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "6812 Hinton Rd",
+   "town": "Lerona",
+   "zip": "25971",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://www.gasbuddy.com/station/172247",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: GasBuddy lists a Liberty station here and map data lists a Sunrise Market fuel station in Lerona; it is unclear whether they are the same store or currently open.",
+   "lat": 37.4774,
+   "lon": -80.9774,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC2037",
+   "slug": "js-grocery-kegley",
+   "name": "J's Grocery (Citgo, Kegley)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "3377 Beckley Rd",
+   "town": "Kegley",
+   "zip": "24731",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://www.gasbuddy.com/station/140494",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Citgo station listed by GasBuddy and an old tank list as J's Grocery; latest review seen is from 2018.",
+   "lat": 37.3974,
+   "lon": -81.1516,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC2038",
+   "slug": "jims-service-station-princeton",
+   "name": "Jim's Service Station",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "1401 Honaker Ave",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://exa.ai/library/places?ids=1g8z8xwpy7t%2Cwv3bpmjfwjs%2C6c26cdhzjsz%2C87fxwwtd0s6%2Cr2cdkpjyvwy%2C52rzp54mg48%2Cmc5qhs96cys%2Cyvvdvgbzr4d%2C0lsv7699114%2Cwpjnx8yjv0t",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified as a gas station: listed as an auto repair shop that also sells fuel; better suited to Auto repair in a later round.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC2039",
+   "slug": "a-and-d-ameer-princeton",
+   "name": "A&D Ameer Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "742 New Hope Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://gov.house/snap/stores/west-virginia/princeton/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: SNAP convenience retailer at an address also used by Route 20 Kwik Stop; map data classifies the business as construction. Possibly the same store as Route 20 Kwik Stop.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
