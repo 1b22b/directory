@@ -25,7 +25,7 @@ CATS = [
  ("pro","Professional & Financial Services","#4a4a6a",'<path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/>',
   ["Legal","Accounting & tax","Tax preparation","Insurance","Real estate","Banks","Credit unions","IT & web","Newspapers & media","Printing","Marketing & advertising","Graphic & logo design","Web design","Signs & promotional products","Business services & consulting","Staffing","Copy, print & shipping","Coworking spaces"]),
  ("health","Health & Wellness","#a23b4a",'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
-  ["Clinics & doctors","Dentists","Pharmacies","Mental health","Fitness","Salons & barbers"]),
+  ["Clinics & doctors","Dentists","Pharmacies","Mental health","Fitness","Salons & barbers", "Tattoo & piercing"]),
  ("farms","Farms & Markets","#4f7a2f",'<path d="M12 21v-9M12 12c0-4 3-6 7-6 0 4-3 6-7 6zM12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/>',
   ["Farmers markets","Farm stands","CSAs","Orchards","Meat & dairy","Nurseries"]),
  ("arts","Arts & Cultural Resources","#6e4a8a",'<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2-.5-1 0-2 1.5-2h2a3 3 0 0 0 3-3c0-5-4-11-8-11z"/><circle cx="8" cy="11" r="1"/><circle cx="11" cy="7.5" r="1"/><circle cx="15.5" cy="8.5" r="1"/>',

@@ -102,7 +102,8 @@
     "Pharmacies",
     "Mental health",
     "Fitness",
-    "Salons & barbers"
+    "Salons & barbers",
+    "Tattoo & piercing"
    ]
   },
   {
@@ -61993,6 +61994,1467 @@
    "lon": -81.3749,
    "web_presence": "chain",
    "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "REAL-TT001",
+   "slug": "live-wire-tattoo-piercing",
+   "name": "Live Wire Tattoo & Piercing",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo",
+    "piercing"
+   ],
+   "address": "117 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 739-3097",
+   "website": "https://livewirenrv.com/",
+   "hours_note": "",
+   "description": "Tattoo and body piercing studio on North Main Street in downtown Blacksburg. Artists include Gill (Gill Tattoos Inc), which holds its own tattoo and piercing licenses at this address.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; Virginia DPOR tattoo parlor and body piercing salon regulant lists (Gill Tattoos Inc, 117 N Main St)",
+   "source_url": "https://livewirenrv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT002",
+   "slug": "hot-rod-tattoo",
+   "name": "Hot Rod Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "1805 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-4278",
+   "website": "https://hotrodtat2.com/",
+   "hours_note": "",
+   "description": "Long-running custom tattoo shop on South Main Street in Blacksburg; licensed by Virginia DPOR since 2005. Tattoos only, no piercing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; Virginia DPOR tattoo parlor regulant list (Hot Rod Tattoo, 1805 S Main)",
+   "source_url": "https://hotrodtat2.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT003",
+   "slug": "morph-body-arts-tattoo-piercing",
+   "name": "Morph Body Arts Tattoo & Piercing",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo",
+    "piercing"
+   ],
+   "address": "424 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 418-4971",
+   "website": "https://www.morphbodyarts.com/",
+   "hours_note": "",
+   "description": "Tattoo and piercing studio on North Main Street in Blacksburg. The studio is licensed as Blue Ridge Tattoo Company LLC, which holds tattoo parlor and body piercing salon licenses at this address.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; Virginia DPOR tattoo parlor and body piercing salon regulant lists (Blue Ridge Tattoo Company LLC, 424 N Main St)",
+   "source_url": "https://www.morphbodyarts.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Indigo Bethany Tattoo is an artist working at Morph, not a separate studio.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT004",
+   "slug": "adornment-body-piercing-studio",
+   "name": "Adornment Body Piercing Studio",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "piercing",
+    "tattoo"
+   ],
+   "address": "116 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 315-3775",
+   "website": "https://adornmentbb.com/",
+   "hours_note": "",
+   "description": "Body piercing studio on North Main Street in Blacksburg that also offers tattoos.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; map and directory listings",
+   "source_url": "https://adornmentbb.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT005",
+   "slug": "sweet-appalachia-tattoo",
+   "name": "Sweet Appalachia Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "139 Jackson St NE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.sweet-appalachia.com/",
+   "hours_note": "",
+   "description": "Private, appointment-only tattoo studio on Jackson Street NE in Blacksburg; licensed by Virginia DPOR.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; Virginia DPOR tattoo parlor regulant list (Sweet Appalachia Tattoo LTD, 139 Jackson St NE)",
+   "source_url": "https://www.sweet-appalachia.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Appointment-only private studio with a published business address.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT006",
+   "slug": "arcane-art-collective",
+   "name": "Arcane Art Collective",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "3956 S Main St, Suites 1 & 2",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 824-8430",
+   "website": "https://arcaneartcollective.com/",
+   "hours_note": "",
+   "description": "Tattoo studio in suites 1 and 2 at 3956 S Main Street in Blacksburg; licensed by Virginia DPOR in July 2026.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; Virginia DPOR tattoo parlor regulant list (Arcane Art Collective LLC, 3956 S Main St)",
+   "source_url": "https://arcaneartcollective.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT007",
+   "slug": "sub-rosa-studios",
+   "name": "Sub Rosa Studios",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo",
+    "piercing"
+   ],
+   "address": "41 W Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-7975",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo and body piercing studio on West Main Street in Christiansburg; licensed by Virginia DPOR for both tattooing and piercing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Virginia DPOR tattoo parlor and body piercing salon regulant lists (Sub Rosa Studios LLC, 41 W Main St); map listings",
+   "source_url": "https://www.dpor.virginia.gov/sites/default/files/Records%20and%20Documents/Regulant%20List/1242__crnt.txt",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "broken",
+   "web_presence_note": "Linked site subrosastudios.art now redirects to a Google sign-in page (private Google Site); the studio uses Facebook"
+  },
+  {
+   "id": "REAL-TT008",
+   "slug": "heritage-arts-tattoo-piercing",
+   "name": "Heritage Arts Tattoo & Piercing",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo",
+    "piercing"
+   ],
+   "address": "302 Radford St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 944-8942",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo and piercing shop on Radford Street in Christiansburg. Its listed website vatattoos.com returns a 404.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Map listings (Google place data, tattooshops.net, newrivervalleybest.com)",
+   "source_url": "https://www.tattooshops.net/tattoo-shop/heritage-arts-tattoo-and-piercing-christiansburg-va/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/Instagram; listed site vatattoos.com returns 404"
+  },
+  {
+   "id": "REAL-TT009",
+   "slug": "inkhaus",
+   "name": "Inkhaus",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "3225 N Franklin St, Unit 8",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.inkhaustattoo.com/",
+   "hours_note": "",
+   "description": "Private, appointment-only tattoo studio on North Franklin Street in Christiansburg; licensed by Virginia DPOR as Inkhaus LLC. Formerly Elysium Tattoo, which announced in January 2026 that it had closed and rolled into Inkhaus.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; Virginia DPOR tattoo parlor regulant list (Inkhaus LLC, 3225 N Franklin St #8)",
+   "source_url": "https://www.inkhaustattoo.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT010",
+   "slug": "old-dominion-ink",
+   "name": "Old Dominion Ink",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "302 W Main St, Suite A",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo shop on West Main Street in Christiansburg, listed by the Town of Christiansburg as a new business in April 2025; the tattoo license at this address is held by artist Robert (Michael) Agnew.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Town of Christiansburg new business list; Virginia DPOR tattoo parlor regulant list (Robert Michael Agnew, 302 W Main St Ste A)",
+   "source_url": "https://www.christiansburg.org/1037/New-Businesses",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Reviews are mixed (2 Google reviews, 1 star).",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "social_only",
+   "web_presence_note": "Artist's Threads/Instagram; no shop website found"
+  },
+  {
+   "id": "UNVERIFIED-TT011",
+   "slug": "ancient-art-tattoo-blacksburg",
+   "name": "Ancient Art Tattoo (Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "106 W Roanoke St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.tattooshops.net/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed as permanently closed (Ancient Art / Danny's Ancient Art).",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-TT012",
+   "slug": "rendezvous-tattoo-body-piercing",
+   "name": "Rendezvous Tattoo & Body Piercing",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.tattooshops.net/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: reported closed since 2018.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "REAL-TT013",
+   "slug": "black-diamond-tattoo-studios",
+   "name": "Black Diamond Tattoo Studios",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo",
+    "piercing"
+   ],
+   "address": "1069 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3030",
+   "website": "https://blackdiamondtattoostudio.com/",
+   "hours_note": "",
+   "description": "Tattoo studio on East Main Street in Radford with piercing available. The business is licensed by Virginia DPOR as The Usual Suspectz LLC, which holds tattoo parlor and body piercing salon licenses at this address.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; Virginia DPOR tattoo parlor and body piercing salon regulant lists (The Usual Suspectz LLC, 1069 E Main St)",
+   "source_url": "https://www.dpor.virginia.gov/sites/default/files/Records%20and%20Documents/Regulant%20List/1232__crnt.txt",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT014",
+   "slug": "let-them-tattoo-piercing",
+   "name": "Let Them Tattoo & Piercing",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo",
+    "piercing"
+   ],
+   "address": "92 Harvey St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 505-8655",
+   "website": "https://tattoothenrv.com/",
+   "hours_note": "",
+   "description": "Artist-owned tattoo and piercing studio on Harvey Street in Radford, founded in 2024. Older listings place it at 7331 Peppers Ferry Blvd in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; map listings (Fresha, newrivervalleybest.com)",
+   "source_url": "https://tattoothenrv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Current map listings give 92 Harvey St, Radford; the earlier Fairlawn address is now licensed to LLK Collective LLC.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT015",
+   "slug": "soulsign-gallery-tattoo",
+   "name": "Soulsign Gallery Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "1104 Grove Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-2377",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo studio on Grove Avenue in Radford; walk-ins accepted according to reviews.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "BBB profile; map listings (tattooshops.net, chamberofcommerce.com)",
+   "source_url": "https://www.bbb.org/us/va/radford/profile/tattoos/soulsign-gallery-0613-90015541",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook; listed hub.biz page returned a 403 challenge"
+  },
+  {
+   "id": "REAL-TT016",
+   "slug": "mana-studios",
+   "name": "Mana Studios",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "94 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 509-5065",
+   "website": "",
+   "hours_note": "",
+   "description": "Locally owned tattoo studio on West Main Street in downtown Pulaski, listed by the Town of Pulaski; licensed by Virginia DPOR as Mana Studios LLC.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Town of Pulaski visit page; Virginia DPOR tattoo parlor regulant list (Mana Studios LLC, 94 W Main St); Facebook",
+   "source_url": "https://pulaskitown.org/departments/visit.php",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only; the listed domain manastudios.biz now belongs to an unrelated 3D-printing business"
+  },
+  {
+   "id": "UNVERIFIED-TT017",
+   "slug": "llk-collective-fairlawn",
+   "name": "LLK Collective (Fairlawn)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "7331 Peppers Ferry Blvd, Suite C",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.dpor.virginia.gov/sites/default/files/Records%20and%20Documents/Regulant%20List/1242__crnt.txt",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: holds current Virginia DPOR tattoo parlor and body piercing salon licenses at the former Let Them Tattoo Fairlawn address, but no public shop name or listing was found.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TT018",
+   "slug": "dragons-breath-tattoo",
+   "name": "Dragon's Breath Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "813 Bland St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.tattooshops.net/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in directory listings with no reviews or recent activity.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-TT019",
+   "slug": "cari-tats",
+   "name": "Cari Tats",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.tattooshops.net/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: apprentice/online-booking artist; addresses conflict (1 W Main St and 143 16th St NW) and a studio could not be confirmed.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TT020",
+   "slug": "under-the-sun-tattoo",
+   "name": "Under The Sun Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "209 N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3080",
+   "website": "https://www.underthesuntattoo.com/",
+   "hours_note": "",
+   "description": "All-female tattoo studio on North Locust Street in downtown Floyd, formerly Floyd Tattoo and Art Gallery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; map listings",
+   "source_url": "https://www.underthesuntattoo.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-TT021",
+   "slug": "monica-moses-private-studio",
+   "name": "Monica Moses private studio",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "203 S Locust St, Suite E",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://tattoocloud.com/monicamoses",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: portfolio page is old; the artist now works at Electric Eye Custom Tattoos in Roanoke, and her DPOR tattoo license lists a Roanoke address.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TT022",
+   "slug": "rock-n-roll-tattoos",
+   "name": "Rock-N-Roll Tattoo's",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.facebook.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only old Facebook-mirror listings from 2012-2013; no current evidence.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-TT023",
+   "slug": "c-j-s-tattoos",
+   "name": "C J S Tattoos",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.facebook.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: old directory/Facebook listing only; no current evidence.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-TT024",
+   "slug": "tats-r-us",
+   "name": "Tats~R~Us",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Glen Lyn",
+   "zip": "24093",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.facebook.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: old Facebook-mirror listings from 2013-2015; no current evidence.",
+   "lat": 37.3851,
+   "lon": -80.8687,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "REAL-TT025",
+   "slug": "moncove-tattoo",
+   "name": "Moncove Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "323 S Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 667-0419",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo shop on South Main Street in Union. Listings give both 323 and 385A S Main St.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Map listings (Google place data, BestProsInTown, Roadtrippers)",
+   "source_url": "https://www.bestprosintown.com/wv/union/moncove-tattoo-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Roadtrippers lists 385A S Main St instead.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "REAL-TT026",
+   "slug": "wolfman-tattoos-piercings",
+   "name": "Wolfman Tattoos & Piercings",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo",
+    "piercing"
+   ],
+   "address": "1269 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-8288",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo and piercing shop on Stafford Drive in Princeton, one of the Wolfman Tattoos locations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Wolfman Tattoos locations page; map listings",
+   "source_url": "https://www.wolfmantattoos.com/locations.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "An older page on the same site gives 1285 Stafford Dr.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "wolfmantattoos.com did not load from the checking machine on 2026-12-14"
+  },
+  {
+   "id": "REAL-TT027",
+   "slug": "appalachian-tattoo-company",
+   "name": "Appalachian Tattoo Company",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "600 Thorn St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 442-2622",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo shop on Thorn Street in Princeton, started by Jesse James in 2012.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Facebook page; map listings (Waze, BestProsInTown, Loc8NearMe)",
+   "source_url": "https://www.bestprosintown.com/wv/princeton/appalachian-tattoo-company-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook (post Oct 31, 2026); the mystictattoo.net site linked in some listings belongs to a Charlottesville shop"
+  },
+  {
+   "id": "REAL-TT028",
+   "slug": "east-west-tattoo-company",
+   "name": "East West Tattoo Company",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "809 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(681) 282-5189",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo shop at 809 Mercer Street in Princeton; walk-ins available. WV LLC formed August 2024.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Facebook page (posts Oct 2026); map listings (tattooshoplocator.com)",
+   "source_url": "https://tattooshoplocator.com/shop/east-west-tattoo-company-princeton-west-virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "REAL-TT029",
+   "slug": "custom-dreams-tattooing-and-body-piercing",
+   "name": "Custom Dreams Tattooing and Body Piercing",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo",
+    "piercing"
+   ],
+   "address": "222 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 910-2212",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo and body piercing shop on Mercer Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Map listings (Birdeye, BestProsInTown, Fresha)",
+   "source_url": "https://www.bestprosintown.com/wv/princeton/custom-dreams-tattooing-and-body-piercing-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; Fresha booking page"
+  },
+  {
+   "id": "REAL-TT030",
+   "slug": "the-asylum-tattoos-fine-art",
+   "name": "The Asylum Tattoos & Fine Art",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "100 Straley Ave",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 809-6837",
+   "website": "https://www.asylumtattoo.com/",
+   "hours_note": "",
+   "description": "Tattoo studio and fine art shop on Straley Avenue in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; map listings",
+   "source_url": "https://www.asylumtattoo.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT031",
+   "slug": "bella-morte-tattoo",
+   "name": "Bella Morte Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "1405 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 809-8980",
+   "website": "https://bella-morte-tattoo.amp.pr/",
+   "hours_note": "",
+   "description": "Tattoo studio on Athens Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; map listings",
+   "source_url": "https://bella-morte-tattoo.amp.pr/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Platform-hosted site (amp.pr)"
+  },
+  {
+   "id": "REAL-TT032",
+   "slug": "selah-fine-line-tattoo-studio-salon",
+   "name": "SELAH Fine Line Tattoo Studio & Salon",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 716-6814",
+   "website": "",
+   "hours_note": "",
+   "description": "Fine-line tattoo studio in Princeton, active on Facebook in November 2026; has also tattooed at pop-up events at Allure Salon. Listed address appears to be a private studio, so only the town and ZIP are shown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Facebook page (post Nov 5, 2026); directory mirrors",
+   "source_url": "https://www.healthandbeauty1.com/US/Princeton/1107296762467350/SELAH-fine-line-tattoo-studio-%26-salon",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Town and ZIP only because the listed address (160 Undercliff Ter) appears residential.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "REAL-TT033",
+   "slug": "beneath-the-surface-tattoo-studio",
+   "name": "Beneath The Surface Tattoo Studio",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "3140 E Cumberland Rd, Suite 103",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(276) 970-3531",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo studio in suite 103 at 3140 E Cumberland Road in Bluefield, WV, with online booking.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Square booking page; map listings (MapQuest, tattooed.co)",
+   "source_url": "https://book.squareup.com/appointments/92np371qrnlp0u/location/L8J2DR6CC72NM/services",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Square online booking page; listed domain beneathtattoo.top redirects to a directory"
+  },
+  {
+   "id": "REAL-TT034",
+   "slug": "wufu-tattoos",
+   "name": "WuFu Tattoos",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "1703 Jefferson St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-1112",
+   "website": "",
+   "hours_note": "",
+   "description": "Tattoo shop on Jefferson Street in Bluefield, WV.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Facebook page; map listings (Roadtrippers, tattooshoplocator.com)",
+   "source_url": "https://tattooshoplocator.com/shop/wufu-tattoos-bluefield-west-virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "REAL-TT035",
+   "slug": "electric-black-tattoo",
+   "name": "Electric Black Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "1607 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 716-2081",
+   "website": "https://electricblacktattoo.com/",
+   "hours_note": "",
+   "description": "Tattoo studio on Bland Street in Bluefield, WV.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; map listings",
+   "source_url": "https://electricblacktattoo.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT036",
+   "slug": "outlaws-and-saints-tattoo-company",
+   "name": "Outlaws and Saints Tattoo Company",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "1900 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://outlawsandsaintstattoo.com/",
+   "hours_note": "",
+   "description": "Custom tattoo studio on Coal Heritage Road in Bluefield, WV (Bluewell area); walk-ins welcome, with Friday flash specials.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Business website; BBB; November 2026 event listing",
+   "source_url": "https://outlawsandsaintstattoo.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The WV LLC was formed in 2025 with a registered address in North Tazewell, VA; the studio itself is in Bluefield, WV.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-TT037",
+   "slug": "hats-more-piercing",
+   "name": "Hats & More (piercing)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "piercing"
+   ],
+   "address": "261 Mercer Mall Rd, Suite 520",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 324-4287",
+   "website": "",
+   "hours_note": "",
+   "description": "Piercing shop inside Mercer Mall in Bluefield, WV, piercing in Mercer County for about 15 years.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Facebook page; Wolfman Tattoos locations page; directory listings",
+   "source_url": "https://www.wolfmantattoos.com/locations.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "UNVERIFIED-TT038",
+   "slug": "custom-dream-arts",
+   "name": "Custom Dream Arts",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "100 North St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.tupalo.co/bluefield-virginia/custom-dream-arts",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: old directory listing only (labeled Bluefield, VA but with the WV ZIP 24701); no current evidence.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TT039",
+   "slug": "black-mountain-tattoo",
+   "name": "Black Mountain Tattoo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [
+    "tattoo"
+   ],
+   "address": "2677 Steelsburg Hwy, Suite 4",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Private, appointment-only tattoo studio in suite 4 at 2677 Steelsburg Highway in Cedar Bluff; its page describes it as the only licensed tattoo studio in the area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Facebook page (post June 17, 2026); directory mirrors",
+   "source_url": "https://www.travelagents10.com/US/Cedar-Bluff/654327114926139/Black-Mountain-Tattoo",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook; a square.site booking page exists but was not confirmed as this studio's"
+  },
+  {
+   "id": "UNVERIFIED-TT040",
+   "slug": "perforated-soul-tattoo-body-piercing",
+   "name": "Perforated Soul Tattoo & Body Piercing",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "2409 W Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://maps.roadtrippers.com/us/richlands-va/shopping/perforated-soul-tattoo-body-piercing",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the owner's profile says he ran it 2013-2016; later listings conflict between Richlands and Cedar Bluff, and Black Mountain Tattoo now occupies the Cedar Bluff suite. No Virginia DPOR tattoo license found.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TT041",
+   "slug": "charles-leftwich-jail-house-arts",
+   "name": "Charles Leftwich Jail House Arts",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "646 Steeles Ln",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.google.com/maps",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: map listing only.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TT042",
+   "slug": "inkslayer-brody",
+   "name": "Inkslayer Brody",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Tattoo & piercing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "",
+   "source_url": "https://www.glartent.com/US/Bluefield/176511295540903/Inkslayer-Brody",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed in Bluefield, VA with no street address; may be an individual artist.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
