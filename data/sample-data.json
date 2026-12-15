@@ -57877,6 +57877,2622 @@
    "lon": -81.2049,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TA001",
+   "slug": "united-exhaust-auto-repair",
+   "name": "United Exhaust & Auto Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "exhaust",
+    "muffler",
+    "auto repair",
+    "state inspection"
+   ],
+   "address": "2324 Virginia Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-2121",
+   "website": "https://united-exhaust.edan.io/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Muffler, exhaust and auto repair shop on Virginia Avenue in Bluefield, Virginia, locally owned since 1972.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "United Exhaust website; BBB; Loc8NearMe; Google Maps listing data (via Exa Places)",
+   "source_url": "https://united-exhaust.edan.io/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own page on the edan.io platform loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA002",
+   "slug": "hometown-service-center",
+   "name": "Hometown Service Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "2110 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1929",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto repair and service center at the Shell station on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; AutoRepairDirectories.com Bluefield VA",
+   "source_url": "https://www.loc8nearme.com/virginia/bluefield/auto-repair/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares 2110 College Ave with the Shell fuel station. Listed website hometownshell.com did not load from the box.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the box on 2026-12-14"
+  },
+  {
+   "id": "REAL-TA003",
+   "slug": "new-road-garage",
+   "name": "New Road Garage",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "1931 Pauley Rd",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 945-2400",
+   "website": "",
+   "hours_note": "9-6",
+   "description": "Auto repair garage on Pauley Road in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "AutoRepairDirectories.com Bluefield VA; Loc8NearMe",
+   "source_url": "https://www.loc8nearme.com/virginia/bluefield/auto-repair/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA004",
+   "slug": "joes-fleet-service",
+   "name": "Joe's Fleet Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair",
+    "truck repair"
+   ],
+   "address": "80 Tower St",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(304) 887-2220",
+   "website": "",
+   "hours_note": "",
+   "description": "Repair shop on Tower Street in Bluefield, Virginia, working on trucks and cars.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Loc8NearMe Bluefield VA auto repair list",
+   "source_url": "https://www.loc8nearme.com/virginia/bluefield/auto-repair/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA005",
+   "slug": "walmart-auto-care-center-bluefield-va",
+   "name": "Walmart Auto Care Center (Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [
+    "oil change",
+    "tires",
+    "auto repair"
+   ],
+   "address": "4001 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-0228",
+   "website": "",
+   "hours_note": "Daily 7-7",
+   "description": "Walmart auto care center at the Bluefield, Virginia Supercenter, offering oil changes, tires and light service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; oil change directory listing",
+   "source_url": "https://oilchange-usa.nears.me/business/united-states/virginia/bluefield-1/walmart-auto-care-center-retail-auto-center-in-bluefield-va/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares the address of the Walmart Supercenter.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location"
+  },
+  {
+   "id": "REAL-TA006",
+   "slug": "tims-auto-repair",
+   "name": "Tim's Auto Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair",
+    "state inspection"
+   ],
+   "address": "35609 Gov George C. Peery Hwy",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-5527",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto repair and inspection shop on Governor G. C. Peery Highway in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Openbay listing",
+   "source_url": "https://app.openbay.com/s/tim-s-repair-north-tazewell-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-TA007",
+   "slug": "don-criggers-repair-services-inc",
+   "name": "Don Crigger's Repair Services Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "1653 E Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-5472",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair shop on East Riverside Drive in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); BBB; Openbay; Conprofi",
+   "source_url": "https://www.bbb.org/us/va/north-tazewell/profile/auto-repair/don-criggers-repair-service-inc-0613-9005619",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address conflict: map data and BBB give 1653 E Riverside Dr (or 1653 Riverside Dr); Openbay, Conprofi and the Virginia business registry give 222 E Riverside Dr.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA008",
+   "slug": "peery-repair-services-inc",
+   "name": "Peery Repair Services Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair",
+    "truck repair"
+   ],
+   "address": "523 Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-4533",
+   "website": "",
+   "hours_note": "",
+   "description": "Repair shop on Riverside Drive in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); CarHQ listing",
+   "source_url": "https://carhq.org/car-repair-near-me/peery-repair-services-inc/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "CarHQ lists it as a truck repair shop at 523 W Riverside Dr.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA009",
+   "slug": "j-m-automotive-llc",
+   "name": "J&M Automotive LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto body",
+    "collision repair",
+    "restoration"
+   ],
+   "address": "171 Carline Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 465-9744",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto body repair, paint and classic car and truck restoration shop on Carline Avenue in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Southwest Virginia Best business listing; Yahoo Local",
+   "source_url": "https://southwestvabest.com/business/ChIJCU52tB_TT4gRB6pejOSCppg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA010",
+   "slug": "pruett-body-shop",
+   "name": "Pruett Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto body",
+    "collision repair"
+   ],
+   "address": "375 Pruett Hollow Rd",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-3579",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30-5",
+   "description": "Body shop on Pruett Hollow Road near Tazewell, listed with 46 years in business.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Google Maps listing data (via Exa Places); Yellow Pages",
+   "source_url": "https://www.yellowpages.com/tazewell-va/mip/pruett-body-shop-15890963",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA011",
+   "slug": "kidd-tire-auto-parts-north-tazewell",
+   "name": "Kidd Tire & Auto Parts (North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service",
+    "Auto parts"
+   ],
+   "tags": [
+    "tires",
+    "auto repair",
+    "auto parts",
+    "state inspection"
+   ],
+   "address": "155 Walnut St",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-6583",
+   "website": "https://www.kiddtire.com/",
+   "hours_note": "Mon-Fri 8-5:30",
+   "description": "Family-owned tire, auto parts and auto repair shop on Walnut Street in North Tazewell, with Virginia state inspection.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Kidd Tire & Auto Parts website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kiddtire.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA012",
+   "slug": "kidd-tire-auto-parts-richlands",
+   "name": "Kidd Tire & Auto Parts (Richlands)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service",
+    "Auto parts"
+   ],
+   "tags": [
+    "tires",
+    "auto repair",
+    "auto parts",
+    "state inspection"
+   ],
+   "address": "2525 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-1700",
+   "website": "https://www.kiddtire.com/",
+   "hours_note": "Mon-Fri 8-5:30",
+   "description": "Richlands location of Kidd Tire & Auto Parts on Front Street, offering tires, parts, repair and Virginia state inspection.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Kidd Tire & Auto Parts website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kiddtire.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data gives the address as 2525 S Front St; the company site says 2525 Front St.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA013",
+   "slug": "whites-muffler-tire",
+   "name": "White's Muffler & Tire",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "muffler",
+    "exhaust",
+    "tires"
+   ],
+   "address": "801 Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-2101",
+   "website": "",
+   "hours_note": "Mon-Fri 8-4",
+   "description": "Muffler and tire shop on Riverside Drive in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA014",
+   "slug": "jims-precision-bodyworks-inc",
+   "name": "Jim's Precision Bodyworks, Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto body",
+    "collision repair"
+   ],
+   "address": "225 Sayers Ave",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-5504",
+   "website": "https://www.jimsprecisionbodyworks.com/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto body repair shop on Sayers Avenue in Richlands, in business for over 40 years.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Jim's Precision Bodyworks website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.jimsprecisionbodyworks.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA015",
+   "slug": "interstate-exhaust-tire",
+   "name": "Interstate Exhaust & Tire",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "exhaust",
+    "tires"
+   ],
+   "address": "2920 Page St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-6073",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Exhaust and tire shop on Page Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-TA016",
+   "slug": "altizer-tire-automotive",
+   "name": "Altizer Tire & Automotive",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "auto repair"
+   ],
+   "address": "2111 3rd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-9898",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5, Sat 8-1",
+   "description": "Tire and auto service shop on 3rd Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data also lists 'Frazier Tire & Auto' at the same address and phone; treated as the same shop, possibly under a newer name.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA017",
+   "slug": "jbs-auto-repair",
+   "name": "JBs Auto Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing"
+   ],
+   "tags": [
+    "auto repair",
+    "towing"
+   ],
+   "address": "140 Laramie Rd",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 971-0774",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair and towing shop on Laramie Road in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Loc8NearMe; Birdeye; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.loc8nearme.com/virginia/richlands/jbs-auto-repair/8551112/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data places it in the Doran area; listings use Richlands.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA018",
+   "slug": "virginia-tire-and-auto-repair-claypool-hill",
+   "name": "Virginia Tire and Auto Repair (Claypool Hill)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "auto repair"
+   ],
+   "address": "1142 Claypool Hill Mall Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-4061",
+   "website": "https://www.vatire1.com/",
+   "hours_note": "Mon-Fri 7-5",
+   "description": "Tire and auto repair shop on Claypool Hill Mall Road in Cedar Bluff, serving the area since 1989.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Virginia Tire website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.vatire1.com/Location/Tazewell-VA",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA019",
+   "slug": "speedy-lube",
+   "name": "Speedy Lube",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "oil change",
+    "quick lube"
+   ],
+   "address": "1148 Cedar Valley Dr",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0078",
+   "website": "",
+   "hours_note": "Mon-Fri 8-6, Sat 8-12",
+   "description": "Oil change and auto service shop on Cedar Valley Drive in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed site speedy-lube-cedar-bluff.edan.io did not load from the box.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the box on 2026-12-14"
+  },
+  {
+   "id": "REAL-TA020",
+   "slug": "cedar-bluff-mechanical",
+   "name": "Cedar Bluff Mechanical",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "113 Clinch St",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 245-3891",
+   "website": "",
+   "hours_note": "Mon-Fri 8-6",
+   "description": "Family-run auto repair shop on Clinch Street in Cedar Bluff doing motor work, body repairs and maintenance.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-TA021",
+   "slug": "thunderbolt-mufflers-inc",
+   "name": "Thunderbolt Mufflers Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "muffler",
+    "exhaust"
+   ],
+   "address": "149 College Hill Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 701-6937",
+   "website": "",
+   "hours_note": "Mon-Fri 8-4",
+   "description": "Muffler and auto repair shop on College Hill Road in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-TA022",
+   "slug": "aamco-transmissions-total-car-care-cedar-bluff",
+   "name": "AAMCO Transmissions & Total Car Care (Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "transmission",
+    "brakes",
+    "auto repair"
+   ],
+   "address": "11102 Gov George C. Peery Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-8726",
+   "website": "https://www.aamco.com/Auto-Repair-Center/VA/Cedar-Bluff/Gov-George-C-Peery-Hwy",
+   "hours_note": "",
+   "description": "AAMCO transmission, brake and auto repair center on Governor G. C. Peery Highway in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "AAMCO location page",
+   "source_url": "https://www.aamco.com/Auto-Repair-Center/VA/Cedar-Bluff/Gov-George-C-Peery-Hwy",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location page on aamco.com"
+  },
+  {
+   "id": "REAL-TA023",
+   "slug": "thomas-body-shop-llc",
+   "name": "Thomas Body Shop, LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body",
+    "24-hour towing"
+   ],
+   "address": "188 Ashby Dr",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 880-9008",
+   "website": "https://www.thomasbodyshop.com/",
+   "hours_note": "Body shop Mon-Fri 9-5; towing 24 hours",
+   "description": "Family-owned collision repair and paint shop on Ashby Drive in Cedar Bluff since 1974, with 24-hour towing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Thomas Body Shop website; BBB; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.thomasbodyshop.com/contact.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site contact page loaded when checked 2026-12-14 (home page did not respond to the box fetch)"
+  },
+  {
+   "id": "REAL-TA024",
+   "slug": "leonard-automotive-group-cedar-bluff",
+   "name": "Leonard Automotive Group (Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing",
+    "Dealers"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body",
+    "24-hour towing",
+    "used cars"
+   ],
+   "address": "2685 Steelsburg Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-9999",
+   "website": "https://leonardautomotivegroup.com/",
+   "hours_note": "Mon-Fri 8:30-6",
+   "description": "Collision repair shop on Steelsburg Highway at Claypool Hill in Cedar Bluff, with 24-hour towing and auto sales.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Leonard Automotive Group website (contact page); Leonard Auto Sales website",
+   "source_url": "https://leonardautomotivegroup.com/contact-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Leonard Auto Sales uses the same address. Other Leonard locations in Lebanon and Oakwood are outside Tazewell County.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA025",
+   "slug": "streets-auto-center",
+   "name": "Streets Auto Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "5451 Gov George C. Peery Hwy",
+   "town": "Raven",
+   "zip": "24639",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-9391",
+   "website": "",
+   "hours_note": "Mon-Thu 8-6, Fri 8-5",
+   "description": "Auto repair shop on Governor G. C. Peery Highway in Raven.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1742,
+   "lon": -81.9024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA026",
+   "slug": "leedys-garage",
+   "name": "Leedy's Garage",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "2751 Falls Mills Rd",
+   "town": "Falls Mills",
+   "zip": "24613",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-4077",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30-5",
+   "description": "Auto repair garage on Falls Mills Road in Falls Mills.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "BBB; Loc8NearMe",
+   "source_url": "https://www.loc8nearme.com/virginia/falls-mills/leedys-garage/4484068/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2652,
+   "lon": -81.3369,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA027",
+   "slug": "t-a-auto-glass",
+   "name": "T & A Auto Glass",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto glass",
+    "windshields"
+   ],
+   "address": "158 Halifax St",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 945-9909",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto glass shop in Bluefield, Virginia, listed with 22 years in business.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Yellow Pages; Loc8NearMe",
+   "source_url": "https://www.yellowpages.com/bluefield-va/mip/t-a-auto-glass-6689955",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address conflict: map data and Loc8NearMe give 158 Halifax Street; Yellow Pages gives 158 Halifax Rd.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA028",
+   "slug": "cole-auto-outlet",
+   "name": "Cole Auto Outlet",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "3085 Stadium Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1300",
+   "website": "https://coleautooutlet.com/",
+   "hours_note": "Mon-Fri 9-6, Sat 9-2",
+   "description": "Buy-here-pay-here used car dealership on Stadium Drive in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Cole Auto Outlet website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://coleautooutlet.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA029",
+   "slug": "muncy-motors-llc",
+   "name": "Muncy Motors LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "37900 Gov G C Peery Hwy",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 222-6544",
+   "website": "https://www.muncymotors.com/",
+   "hours_note": "",
+   "description": "Family car dealer on Governor G. C. Peery Highway in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Muncy Motors website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.muncymotors.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA030",
+   "slug": "family-auto",
+   "name": "Family Auto",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "2113 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-7948",
+   "website": "",
+   "hours_note": "Mon-Fri 9:30-6",
+   "description": "Used car dealer on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA031",
+   "slug": "ramey-chevrolet-chrysler-dodge-jeep-ram-north-tazewell",
+   "name": "Ramey Chevrolet Chrysler Dodge Jeep Ram (North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Chevrolet",
+    "Jeep",
+    "Ram",
+    "used cars"
+   ],
+   "address": "27992 Gov George C. Peery Hwy",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-6526",
+   "website": "https://chevytazewell.rameycars.com/",
+   "hours_note": "Mon-Fri 9-7, Sat 9-6",
+   "description": "Chevrolet, Chrysler, Dodge, Jeep and Ram dealership on Governor G. C. Peery Highway in North Tazewell, part of Ramey Auto Group.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Ramey Tazewell website; Ramey Auto Group contact page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://chevytazewell.rameycars.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA032",
+   "slug": "mint-motors-corp",
+   "name": "Mint Motors Corp",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "2807 Fincastle Tnpke",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 276-1028",
+   "website": "https://www.mintmotorsnow.com/",
+   "hours_note": "",
+   "description": "Car dealer on Fincastle Turnpike in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Mint Motors website",
+   "source_url": "https://www.mintmotorsnow.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA033",
+   "slug": "ramey-chevrolet-gmc-richlands",
+   "name": "Ramey Chevrolet GMC (Richlands)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Chevrolet",
+    "GMC",
+    "used cars"
+   ],
+   "address": "2850 Clinch St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-2511",
+   "website": "https://www.richlands.rameycars.com/",
+   "hours_note": "Mon-Fri 9-7, Sat 9-6",
+   "description": "Chevrolet and GMC dealership on Clinch Street in Richlands, part of Ramey Auto Group.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Ramey Chevrolet GMC Richlands website; Ramey Auto Group contact page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.richlands.rameycars.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA034",
+   "slug": "dons-auto-exchange-inc",
+   "name": "Don's Auto Exchange Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "1016 Cedar Valley Dr",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-0574",
+   "website": "https://www.donsautos.com/",
+   "hours_note": "Mon-Fri 9-6, Sat 9-1",
+   "description": "Used car dealer on Cedar Valley Drive in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Don's Auto Exchange website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.donsautos.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA035",
+   "slug": "lee-dye-sales-and-service-llc",
+   "name": "Lee Dye Sales and Service, LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "11056 Gov George C. Peery Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 971-5679",
+   "website": "https://www.leedyecars.com/",
+   "hours_note": "",
+   "description": "Used car dealer on Governor G. C. Peery Highway in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Lee Dye Sales and Service website (seen in search results); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.leedyecars.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "unknown",
+   "web_presence_note": "Dealer site returned a Cloudflare challenge (403) to the box fetch on 2026-12-14"
+  },
+  {
+   "id": "REAL-TA036",
+   "slug": "family-auto-ii",
+   "name": "Family Auto II",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "13274 Gov George C. Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-4252",
+   "website": "https://www.familyauto2.com/",
+   "hours_note": "Mon-Fri 9-6, Sat 9-3",
+   "description": "Used car dealer on Governor G. C. Peery Highway in Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Family Auto II website (seen in search results); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.familyauto2.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The dealer site gives phone (276) 663-9365; map data gives (276) 345-4252.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the box on 2026-12-14"
+  },
+  {
+   "id": "REAL-TA037",
+   "slug": "freedom-ford-of-claypool-hill",
+   "name": "Freedom Ford of Claypool Hill",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Ford",
+    "used cars"
+   ],
+   "address": "12764 George C. Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 598-0081",
+   "website": "https://www.freedomfordclaypool.com/",
+   "hours_note": "",
+   "description": "Ford dealership on Governor G. C. Peery Highway at Claypool Hill in Pounding Mill, with sales, service and parts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Freedom Ford of Claypool Hill website (seen in search results); Freedom Automotive service page",
+   "source_url": "https://www.freedomfordclaypool.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "CarDealership.com still lists the older name Pounding Mill Ford at 12062 Governor G C Peery Hwy.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "unknown",
+   "web_presence_note": "Dealer site returned 403 to the box fetch on 2026-12-14"
+  },
+  {
+   "id": "REAL-TA038",
+   "slug": "advance-auto-parts-market-street-north-tazewell",
+   "name": "Advance Auto Parts (Market Street, North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "131 Market St",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-6372",
+   "website": "https://stores.advanceautoparts.com/va/north-tazewell/131-market-st",
+   "hours_note": "",
+   "description": "Advance Auto Parts store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Advance Auto Parts store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://stores.advanceautoparts.com/va/north-tazewell/131-market-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-TA039",
+   "slug": "advance-auto-parts-2nd-street-richlands",
+   "name": "Advance Auto Parts (2nd Street, Richlands)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "2000 2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-9143",
+   "website": "https://stores.advanceautoparts.com/va/richlands/2000-2nd-st",
+   "hours_note": "",
+   "description": "Advance Auto Parts store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Advance Auto Parts store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://stores.advanceautoparts.com/va/richlands/2000-2nd-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-TA040",
+   "slug": "advance-auto-parts-peery-highway-pounding-mill",
+   "name": "Advance Auto Parts (Peery Highway, Pounding Mill)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "12960 Governor G C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://stores.advanceautoparts.com/va/pounding-mill/12960-governor-g-c-peery-hwy",
+   "hours_note": "",
+   "description": "Advance Auto Parts store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Advance Auto Parts store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://stores.advanceautoparts.com/va/pounding-mill/12960-governor-g-c-peery-hwy",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-TA041",
+   "slug": "autozone-capital-plaza-cedar-bluff",
+   "name": "AutoZone (Capital Plaza, Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "160 Capital Plz",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0104",
+   "website": "",
+   "hours_note": "",
+   "description": "AutoZone auto parts store at Capital Plaza in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "AutoZone store page (seen in search results); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.autozone.com/locations/va/cedar-bluff/160-capital-plz.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-TA042",
+   "slug": "napa-auto-parts-arringtons-tazewell",
+   "name": "NAPA Auto Parts - Arrington's Inc (Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "NAPA"
+   ],
+   "address": "2278 Crab Orchard Rd",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-5246",
+   "website": "",
+   "hours_note": "Mon-Fri 7-6",
+   "description": "NAPA auto parts store run by Arrington's Inc on Crab Orchard Road in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "NAPA store page (seen in search results); Loc8NearMe; MapQuest",
+   "source_url": "https://www.napaonline.com/en/va/tazewell/store/341815",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Also listed as Arrington Truck Repair / NAPA Truck Service Center.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-TA043",
+   "slug": "a-j-towing-recovery-llc",
+   "name": "A & J Towing & Recovery LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "recovery",
+    "24-hour towing"
+   ],
+   "address": "4327 Wittens Mill Rd",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 970-4719",
+   "website": "",
+   "hours_note": "",
+   "description": "24-hour towing and recovery company on Wittens Mill Road in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); BBB; Yellow Pages; USDOT record",
+   "source_url": "https://www.bbb.org/us/va/north-tazewell/profile/towing-company/a-j-towing-recovery-0613-90012351",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "RigExit lists its headquarters as Springville, VA.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA044",
+   "slug": "auto-wash-saunders-lane-bluefield-va",
+   "name": "Auto Wash (Saunders Lane, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash"
+   ],
+   "address": "104 Saunders Ln",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3434",
+   "website": "",
+   "hours_note": "",
+   "description": "Car wash on Saunders Lane in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA045",
+   "slug": "bluefield-laserwash",
+   "name": "Bluefield Laserwash",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash"
+   ],
+   "address": "1000 Leatherwood Ln",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-7102",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "24-hour automatic car wash on Leatherwood Lane in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places); WshCar listing",
+   "source_url": "https://wshcar.com/carwash/location/bluefield-laserwash-bluefield-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed site lasergirlwash.com did not load from the box. One directory describes the listing as detailing by appointment.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the box on 2026-12-14"
+  },
+  {
+   "id": "REAL-TA046",
+   "slug": "elite-auto-spa",
+   "name": "Elite Auto Spa",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "detailing",
+    "car wash"
+   ],
+   "address": "3190 E Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 794-1391",
+   "website": "",
+   "hours_note": "Daily 9-5",
+   "description": "Car wash and detailing business on East Riverside Drive in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA047",
+   "slug": "towne-center-laser-wash",
+   "name": "Towne Center Laser Wash",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash"
+   ],
+   "address": "2018 2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "24-hour automatic car wash on 2nd Street at Richlands Towne Center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TA048",
+   "slug": "brickyard-car-wash",
+   "name": "Brickyard Car Wash",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash"
+   ],
+   "address": "2590 S Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-1157",
+   "website": "",
+   "hours_note": "",
+   "description": "Car wash on South Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-TA049",
+   "slug": "pristine-auto-spa-of-richlands",
+   "name": "Pristine Auto Spa of Richlands",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "detailing"
+   ],
+   "address": "2200 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://pristinecarspaofrichlands.com/",
+   "hours_note": "",
+   "description": "Auto detailing shop on Front Street in Richlands offering interior detailing, paint correction and ceramic coating.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Pristine Auto Spa of Richlands website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://pristinecarspaofrichlands.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The site gives both 2200 and 2202 Front Street.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TA050",
+   "slug": "enterprise-rent-a-car-north-tazewell",
+   "name": "Enterprise Rent-A-Car (North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car rentals"
+   ],
+   "tags": [
+    "car rental"
+   ],
+   "address": "27992 Governor G C Peery Hwy",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-0636",
+   "website": "",
+   "hours_note": "8-5:30",
+   "description": "Enterprise car rental branch at the Ramey dealership on Governor G. C. Peery Highway in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRental",
+   "source": "Yellow Pages listing",
+   "source_url": "https://www.yellowpages.com/north-tazewell-va/mip/enterprise-rent-a-car-15565001",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location"
+  },
+  {
+   "id": "REAL-TA051",
+   "slug": "enterprise-rent-a-car-cedar-bluff",
+   "name": "Enterprise Rent-A-Car (Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car rentals"
+   ],
+   "tags": [
+    "car rental"
+   ],
+   "address": "3781 Steelsburg Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-3345",
+   "website": "",
+   "hours_note": "",
+   "description": "Enterprise car rental branch on Steelsburg Highway in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRental",
+   "source": "Enterprise location page (seen in search results); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.enterprise.com/en/car-rental-locations/us/va/cedar-bluff-21g7.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location page"
+  },
+  {
+   "id": "UNVERIFIED-TA052",
+   "slug": "garage-460",
+   "name": "Garage 460",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "37306 Gov George C. Peery Hwy H",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://autorepairdirectories.com/virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory entry with 3 reviews.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA053",
+   "slug": "east-river-glass-llc",
+   "name": "East River Glass LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "109 Olney Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://southwestvabest.com/business/ChIJ327xgGY5TogRWcRc0hhIsd0",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Virginia SCC record shows East River Glass LLC dissolved on 2026-10-01, though map listings still show reviews.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA054",
+   "slug": "diamond-triumph-auto-glass",
+   "name": "Diamond Triumph Auto Glass",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "103 Academy St",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://diamond-triumph-auto-glass-va.hub.biz/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory listing only.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-TA055",
+   "slug": "mccann-body-shop",
+   "name": "McCann Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "400 Walker St",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "",
+   "source_url": "https://www.yellowpages.com/north-tazewell-va/mip/mccann-body-shop-458818750",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: body shop listed by directories with no reviews; current operation not confirmed.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA056",
+   "slug": "jerrys-auto-services",
+   "name": "Jerry's Auto Services",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "419 Railroad Ave",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: map listing with 5 ratings; no second source.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA057",
+   "slug": "redhead-auto-repair",
+   "name": "Redhead Auto Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "1077 Middle Creek Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://carhq.org/car-repair-near-me/redhead-auto-repair/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: single directory source.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA058",
+   "slug": "creweys-repair-service-inc",
+   "name": "Creweys Repair Service Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "915 Brushfork Rd",
+   "town": "Falls Mills",
+   "zip": "24613",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://creweysrepairsvcinc.localsearch.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory listing only.",
+   "lat": 37.2652,
+   "lon": -81.3369,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-TA059",
+   "slug": "poor-man-auto",
+   "name": "Poor Man Auto",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "192 Waited Rd",
+   "town": "Raven",
+   "zip": "24639",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: map listing only.",
+   "lat": 37.1742,
+   "lon": -81.9024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA060",
+   "slug": "peaks-garage",
+   "name": "Peak's Garage",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "Hwy 609",
+   "town": "Jewell Ridge",
+   "zip": "24622",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://www.merchantcircle.com/peaks-garage-jewell-ridge-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: unclaimed directory listing with no reviews.",
+   "lat": 37.2147,
+   "lon": -81.7899,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA061",
+   "slug": "the-collision-center",
+   "name": "The Collision Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "800 Claypool Hill Mall Road",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "",
+   "source_url": "https://www.carwise.com/auto-body-shops/the-collision-center-cedar-bluff-va-24609/464541",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory listing with no rating.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA062",
+   "slug": "c-w-motors",
+   "name": "C W Motors",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "4450 Baptist Valley Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealers/city/cedar-bluff-va/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used car dealer listed only by CarDealership.com; current operation not confirmed.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA063",
+   "slug": "curtis-automotive-inc",
+   "name": "Curtis Automotive Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "11958 Governor G C Peery Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealers/city/cedar-bluff-va/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used car dealer listed only by CarDealership.com; current operation not confirmed.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA064",
+   "slug": "dandees-inc",
+   "name": "Dandee's Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "1521 Indian Creek Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealers/city/cedar-bluff-va/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used car dealer listed only by CarDealership.com; current operation not confirmed.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA065",
+   "slug": "drips-used-auto-sales",
+   "name": "Drip's Used Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "244 Brown Bottom Lane",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealers/city/cedar-bluff-va/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used car dealer listed only by CarDealership.com; current operation not confirmed.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA066",
+   "slug": "jasons-auto-self-storage",
+   "name": "Jason's Auto & Self Storage",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "U.S. 19",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealers/city/cedar-bluff-va/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used car dealer listed only by CarDealership.com; current operation not confirmed.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA067",
+   "slug": "quality-auto-sales",
+   "name": "Quality Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "Middle Creek Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealers/city/cedar-bluff-va/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used car dealer listed only by CarDealership.com; current operation not confirmed.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA068",
+   "slug": "rays-used-cars-incorporated",
+   "name": "Ray's Used Cars Incorporated",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "761 Claypool Hill Mall Road",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealers/city/cedar-bluff-va/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used car dealer listed only by CarDealership.com; current operation not confirmed.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA069",
+   "slug": "t-t-cars-incorporated",
+   "name": "T & T Cars Incorporated",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "36809 Governor G C Peery Hwy",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealer/t-t-cars-incorporated-bluefield-va/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used car dealer listed only by CarDealership.com.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA070",
+   "slug": "ktc-towing",
+   "name": "KTC Towing",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [],
+   "address": "228 Industrial Park Rd",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://highwaysource.com/biz/ktc-towing-bluefield-120786/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: heavy towing listing from a single directory.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA071",
+   "slug": "sheets-towing-and-service",
+   "name": "Sheets Towing and Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [],
+   "address": "133 Patriot Wy",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://rigexit.com/provider/sheets-towing-and-service-tazewell-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: towing listing from a single directory.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA072",
+   "slug": "lloyds-rollback-services",
+   "name": "Lloyd's Rollback Services",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [],
+   "address": "301 Laramie Rd",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://rigexit.com/provider/lloyd-s-rollback-services-raven-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: rollback towing listing from a single directory; headquarters given as Raven.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TA073",
+   "slug": "elkins-wrecker-service",
+   "name": "Elkins Wrecker Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://www.mccog.com/Richlands/VA/towing-wrecking-services/directory-436554.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: wrecker service known from a directory listing only.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }

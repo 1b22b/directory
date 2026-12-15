@@ -20,7 +20,7 @@ top category,Auto,,"Pulaski County, Virginia",25
 top category,Auto,,"Montgomery County, Virginia",50
 top category,Auto,,"Floyd County, Virginia",14
 top category,Auto,,"City of Radford, Virginia",6
-top category,Auto,,"Tazewell County, Virginia",0
+top category,Auto,,"Tazewell County, Virginia",51
 top category,Auto,,"Mercer County, West Virginia",113
 top category,Auto,,"Monroe County, West Virginia",13
 top category,"Home, Building & Trades",,"Giles County, Virginia",11
@@ -228,7 +228,7 @@ subcategory,Auto,Repair & service,"Pulaski County, Virginia",0
 subcategory,Auto,Repair & service,"Montgomery County, Virginia",10
 subcategory,Auto,Repair & service,"Floyd County, Virginia",5
 subcategory,Auto,Repair & service,"City of Radford, Virginia",0
-subcategory,Auto,Repair & service,"Tazewell County, Virginia",0
+subcategory,Auto,Repair & service,"Tazewell County, Virginia",27
 subcategory,Auto,Repair & service,"Mercer County, West Virginia",34
 subcategory,Auto,Repair & service,"Monroe County, West Virginia",5
 subcategory,Auto,Dealers,"Giles County, Virginia",1
@@ -236,7 +236,7 @@ subcategory,Auto,Dealers,"Pulaski County, Virginia",0
 subcategory,Auto,Dealers,"Montgomery County, Virginia",4
 subcategory,Auto,Dealers,"Floyd County, Virginia",2
 subcategory,Auto,Dealers,"City of Radford, Virginia",0
-subcategory,Auto,Dealers,"Tazewell County, Virginia",0
+subcategory,Auto,Dealers,"Tazewell County, Virginia",11
 subcategory,Auto,Dealers,"Mercer County, West Virginia",19
 subcategory,Auto,Dealers,"Monroe County, West Virginia",0
 subcategory,Auto,Auto parts,"Giles County, Virginia",1
@@ -244,7 +244,7 @@ subcategory,Auto,Auto parts,"Pulaski County, Virginia",0
 subcategory,Auto,Auto parts,"Montgomery County, Virginia",4
 subcategory,Auto,Auto parts,"Floyd County, Virginia",1
 subcategory,Auto,Auto parts,"City of Radford, Virginia",0
-subcategory,Auto,Auto parts,"Tazewell County, Virginia",0
+subcategory,Auto,Auto parts,"Tazewell County, Virginia",7
 subcategory,Auto,Auto parts,"Mercer County, West Virginia",9
 subcategory,Auto,Auto parts,"Monroe County, West Virginia",1
 subcategory,Auto,Tires,"Giles County, Virginia",2
@@ -252,7 +252,7 @@ subcategory,Auto,Tires,"Pulaski County, Virginia",0
 subcategory,Auto,Tires,"Montgomery County, Virginia",3
 subcategory,Auto,Tires,"Floyd County, Virginia",2
 subcategory,Auto,Tires,"City of Radford, Virginia",0
-subcategory,Auto,Tires,"Tazewell County, Virginia",0
+subcategory,Auto,Tires,"Tazewell County, Virginia",7
 subcategory,Auto,Tires,"Mercer County, West Virginia",10
 subcategory,Auto,Tires,"Monroe County, West Virginia",1
 subcategory,Auto,Towing,"Giles County, Virginia",2
@@ -260,7 +260,7 @@ subcategory,Auto,Towing,"Pulaski County, Virginia",0
 subcategory,Auto,Towing,"Montgomery County, Virginia",3
 subcategory,Auto,Towing,"Floyd County, Virginia",1
 subcategory,Auto,Towing,"City of Radford, Virginia",0
-subcategory,Auto,Towing,"Tazewell County, Virginia",0
+subcategory,Auto,Towing,"Tazewell County, Virginia",4
 subcategory,Auto,Towing,"Mercer County, West Virginia",7
 subcategory,Auto,Towing,"Monroe County, West Virginia",2
 subcategory,Auto,Car washes,"Giles County, Virginia",2
@@ -268,7 +268,7 @@ subcategory,Auto,Car washes,"Pulaski County, Virginia",0
 subcategory,Auto,Car washes,"Montgomery County, Virginia",0
 subcategory,Auto,Car washes,"Floyd County, Virginia",0
 subcategory,Auto,Car washes,"City of Radford, Virginia",0
-subcategory,Auto,Car washes,"Tazewell County, Virginia",0
+subcategory,Auto,Car washes,"Tazewell County, Virginia",6
 subcategory,Auto,Car washes,"Mercer County, West Virginia",9
 subcategory,Auto,Car washes,"Monroe County, West Virginia",0
 subcategory,Auto,Gas stations,"Giles County, Virginia",17
@@ -284,7 +284,7 @@ subcategory,Auto,Car rentals,"Pulaski County, Virginia",0
 subcategory,Auto,Car rentals,"Montgomery County, Virginia",0
 subcategory,Auto,Car rentals,"Floyd County, Virginia",0
 subcategory,Auto,Car rentals,"City of Radford, Virginia",0
-subcategory,Auto,Car rentals,"Tazewell County, Virginia",0
+subcategory,Auto,Car rentals,"Tazewell County, Virginia",2
 subcategory,Auto,Car rentals,"Mercer County, West Virginia",3
 subcategory,Auto,Car rentals,"Monroe County, West Virginia",0
 subcategory,"Home, Building & Trades",Plumbing,"Giles County, Virginia",2
