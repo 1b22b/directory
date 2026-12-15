@@ -39727,6 +39727,1177 @@
    "lon": -80.5065,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW2001",
+   "slug": "kalico-kitchen-union",
+   "name": "Kalico Kitchen",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "country cooking",
+    "breakfast",
+    "catering"
+   ],
+   "address": "305 S Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3104",
+   "website": "http://kalico-kitchen.edan.io/",
+   "hours_note": "Mon, Wed-Sat 6:30-8, Sun 11-4",
+   "description": "Country-cooking restaurant on Main Street in Union serving breakfast, lunch and dinner, with Saturday rib nights, homemade biscuits and blackberry cobbler.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; West Virginia Tourism listing; Google Maps listing data (via Exa Places)",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Directories also list a cookies site (cookiesfromkalicokitchen.com). Closed Tuesdays per a review site.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "Directory lists a template site (kalico-kitchen.edan.io); it did not load from here when checked 2026-12-14, so its status is unconfirmed"
+  },
+  {
+   "id": "REAL-MW2002",
+   "slug": "moco-diner-union",
+   "name": "MoCo Diner",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "diner",
+    "breakfast"
+   ],
+   "address": "375 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3834",
+   "website": "",
+   "hours_note": "Mon & Sat 7-2, Tue-Fri 7-7, closed Sun",
+   "description": "Diner on Main Street in Union serving American breakfast and lunch, with outdoor seating and takeout.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Union WV visitor guide; Google Maps listing data (via Exa Places)",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page (posts updates there); only a template listing page otherwise"
+  },
+  {
+   "id": "REAL-MW2003",
+   "slug": "queens-pizza-subs-union",
+   "name": "Queen's Pizza & Subs",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "subs"
+   ],
+   "address": "282 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4800",
+   "website": "http://www.queenspizzaandsubs.com",
+   "hours_note": "Sun-Thu 11-10, Fri-Sat 11-11",
+   "description": "Pizza, calzones, stromboli, subs and salads on Main Street in Union, with dine-in, takeout and local delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Union WV visitor guide; Roadtrippers",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed site did not load from here when checked 2026-12-14; not confirmed broken (site queenspizzaandsubs.com; also has a Facebook page)"
+  },
+  {
+   "id": "REAL-MW2004",
+   "slug": "chicos-mexican-restaurant-union",
+   "name": "Chico's Mexican Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican"
+   ],
+   "address": "285 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4441",
+   "website": "",
+   "hours_note": "Mon-Thu 11-9, Fri-Sat 11-10, Sun 12-9",
+   "description": "Mexican restaurant on Main Street in Union with an extensive menu, kids menu, drinks and alcohol.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Union WV visitor guide; Zmenu and Google Maps listing data (as Chico's Mexican Restaurant II)",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Tourism and visitor guides give only 'Main Street' and phone 304-772-4441; Zmenu and map data list 285 Main St with phone 304-772-3051.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in tourism and menu directories"
+  },
+  {
+   "id": "REAL-MW2005",
+   "slug": "c-and-c-diner-lindside",
+   "name": "C & C Diner",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "diner",
+    "breakfast"
+   ],
+   "address": "7919 Seneca Trl S",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-5972",
+   "website": "",
+   "hours_note": "Mon-Sat 6:30-8",
+   "description": "Diner on Route 219 across from the Lindside volunteer fire department, serving breakfast, lunch and dinner including burgers, pizza, sandwiches and seafood.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; C & C Diner Facebook page; Restaurantji",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurantji files it under Peterstown; the Facebook page and Travel Monroe say Lindside.",
+   "lat": 37.4952,
+   "lon": -80.6241,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-MW2006",
+   "slug": "hometown-restaurant-peterstown",
+   "name": "Hometown Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "buffet",
+    "home cooking"
+   ],
+   "address": "141 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-4788",
+   "website": "",
+   "hours_note": "Mon-Fri 7-7:30, Sat 8-7:30, Sun 11-3:30",
+   "description": "Home-cooking restaurant on Market Street in Peterstown with a hot buffet, salad bar and daily yeast rolls; reopened in August 2026 under new ownership.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; WVVA news report (Aug 1, 2026); Restaurantji",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurantji lists 137 Market St; Travel Monroe lists 141 Market St.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in tourism and review directories"
+  },
+  {
+   "id": "REAL-MW2007",
+   "slug": "fiesta-mexicana-peterstown",
+   "name": "Fiesta Mexicana (Fiesta Mex Grill & Bar)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "bar"
+   ],
+   "address": "1816 Seneca Trl S",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-4000",
+   "website": "",
+   "hours_note": "Tue-Thu 11-9, Fri 11-10, Sat 12-10, Sun 12-8:30",
+   "description": "Mexican grill and bar on Seneca Trail South in Peterstown with a large menu and takeout.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Facebook page; Restaurantji and MapQuest",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page (Fiesta Mex Grill & Bar)"
+  },
+  {
+   "id": "REAL-MW2008",
+   "slug": "nances-pizzaria-peterstown",
+   "name": "Nances Pizzaria",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza"
+   ],
+   "address": "21 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-5200",
+   "website": "",
+   "hours_note": "Tue-Thu 3-8, Fri-Sat 3-9, Sun 3-8, closed Mon",
+   "description": "Family-run pizzeria on Market Street in Peterstown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Zmenu; Roadtrippers; Google Maps listing data",
+   "source_url": "https://www.zmenu.com/nances-pizzaria-peterstown-online-menu/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Not on the Travel Monroe dining page; the hours listing was last updated in June 2025.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in menu directories"
+  },
+  {
+   "id": "REAL-MW2009",
+   "slug": "pickaway-pickins-restaurant",
+   "name": "Pickaway Pickins Restaurant, Antiques & More",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "buffet",
+    "antiques"
+   ],
+   "address": "3556 Seneca Trl N",
+   "town": "Pickaway",
+   "zip": "24976",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4500",
+   "website": "",
+   "hours_note": "Mon-Sat 6:30-9, Sun 11-7",
+   "description": "Restaurant on Route 219 in Pickaway with a buffet and full menu, thick local steaks and an antiques shop reached through the dining room.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Facebook page; Restaurantji",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Pickaway is an unincorporated community with a Sinks Grove mailing address (ZIP 24976).",
+   "lat": 37.5733,
+   "lon": -80.4986,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page (about 6,300 followers)"
+  },
+  {
+   "id": "REAL-MW2010",
+   "slug": "sandtrap-cafe-peterstown",
+   "name": "The Sandtrap Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "cafe",
+    "golf course"
+   ],
+   "address": "93 Fountain Springs Dr",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-4653",
+   "website": "https://www.fountainspringsgolf.com/",
+   "hours_note": "Breakfast Sat-Sun 8; lunch Wed-Sun from 11; dinner Fri-Sat",
+   "description": "Golf course cafe at Fountain Springs Golf Course serving burgers, sandwiches and daily specials; breakfast on weekends.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining and attractions pages; Fountain Springs Golf Course website",
+   "source_url": "https://www.fountainspringsgolf.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "own_site",
+   "web_presence_note": "Shares the golf course's own website"
+  },
+  {
+   "id": "REAL-MW2011",
+   "slug": "way-up-marketplace-cafe-gap-mills",
+   "name": "Way Up Marketplace and Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "cafe",
+    "ice cream",
+    "antiques"
+   ],
+   "address": "9807 Sweet Springs Valley Rd",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5145",
+   "website": "",
+   "hours_note": "Mon-Sat 9-5 or 7 (sources differ), closed Sun",
+   "description": "Cafe, ice cream and antiques marketplace in Gap Mills serving an American menu and milkshakes; part of Way Up Acres Marketplace and Lodging.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Zmenu; Google Maps listing data (as Way Up Acres Marketplace and Lodging)",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Travel Monroe gives Mon-Sat 9-7; other listings give 9-5 or 8-5:30.",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in tourism and menu directories"
+  },
+  {
+   "id": "REAL-MW2012",
+   "slug": "cheese-n-more-store-gap-mills",
+   "name": "Cheese N' More Store",
+   "categories": [
+    "food",
+    "shopping"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Specialty stores"
+   ],
+   "tags": [
+    "deli",
+    "cheese",
+    "general store"
+   ],
+   "address": "5521 Sweet Springs Valley Rd",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5211",
+   "website": "",
+   "hours_note": "Mon-Sat 9-5:30; Fri to 7 Apr-Oct (shopping page)",
+   "description": "Old-style general store in Gap Mills with deli sandwiches and a large selection of cheeses, meats, candy, spices and jams, beside Kitchen Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining and shopping pages; Union WV visitor guide",
+   "source_url": "https://travelmonroe.com/shopping/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The dining page lists weekday hours 8-4; the shopping page lists Mon-Sat 9-5:30.",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in tourism and visitor guides"
+  },
+  {
+   "id": "REAL-MW2013",
+   "slug": "linden-deli-more-lindside",
+   "name": "Linden Deli + More",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "deli",
+    "catering"
+   ],
+   "address": "8541 Seneca Trl S",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-9300",
+   "website": "",
+   "hours_note": "Mon-Fri 9-5 or 6, Sat 9-3, closed Sun",
+   "description": "Deli on Seneca Trail in Lindside with sandwiches and wraps, sliced Amish meats and cheeses, soups, salads, catering and gifts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Roadtrippers; Google Maps listing data (via Exa Places)",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4952,
+   "lon": -80.6241,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in tourism and map directories"
+  },
+  {
+   "id": "REAL-MW2014",
+   "slug": "sun-fresh-market-peterstown",
+   "name": "Sun Fresh Market",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "deli",
+    "sandwiches"
+   ],
+   "address": "216 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-6003",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Sandwich shop and market on Market Street in Peterstown with signature sandwiches, salads, desserts and snacks.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Restaurantji; Google Maps listing data (via Exa Places)",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in tourism and review directories"
+  },
+  {
+   "id": "REAL-MW2015",
+   "slug": "dough-ball-bakery-gap-mills",
+   "name": "The Dough Ball Bakery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "bakery",
+    "pepperoni rolls",
+    "doughnuts"
+   ],
+   "address": "8941 Sweet Springs Valley Rd",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4253",
+   "website": "",
+   "hours_note": "Mon 9-3, Wed-Sat 9-5, closed Tue and Sun",
+   "description": "Mother-and-daughter bakery in Gap Mills making breads, rolls, pepperoni rolls, pies, cupcakes and cookies, with doughnuts on Fridays and Saturdays.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Travel Monroe (Monroe County Tourism) dining page; Facebook page (as The Dough Ball LLC); Google Maps listing data (via Exa Places)",
+   "source_url": "https://travelmonroe.com/dining/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Uses recipes from the former Kitchen Creek Bakery, which has the same phone number.",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page (takes holiday orders there)"
+  },
+  {
+   "id": "REAL-MW2016",
+   "slug": "old-world-libations-union",
+   "name": "Old World Libations",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries"
+   ],
+   "tags": [
+    "winery",
+    "mead",
+    "cider"
+   ],
+   "address": "3493 Greenville Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 992-8424",
+   "website": "https://www.oldworldwv.com/",
+   "hours_note": "",
+   "description": "Family-owned farm winery on Indian Creek near Union making wine, mead, cider and beer, with a creekside tasting setting.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Winery",
+   "source": "Winery website; Visit Southern West Virginia partner page; Travel Monroe (Monroe County Tourism) attractions page",
+   "source_url": "https://www.oldworldwv.com/the-winery",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Travel Monroe gives 3483 Greenville Road; the winery and Visit Southern WV give 3493.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Winery website oldworldwv.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "UNVERIFIED-MW2017",
+   "slug": "shale-bank-restaurant-lindside",
+   "name": "Shale Bank Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "Route 219 (8309 Seneca Trl S)",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "https://restaurantguru.com/Audreas-Shale-Bank-Restaraunt-Lindside",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: an older Monroe County website and business directories list it on Route 219 in Lindside, but a review site marks Audrea's Shale Bank Restaurant as permanently closed.",
+   "lat": 37.4952,
+   "lon": -80.6241,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW2018",
+   "slug": "bettys-korner-cafe-pickaway",
+   "name": "Betty's Korner Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "US Route 219",
+   "town": "Sinks Grove",
+   "zip": "24976",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "https://www.menupix.com/westvirginia/restaurants/4800132/Bettys-Korner-Cafe-Sinks-Grove-WV",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed by an older Monroe County website and one menu directory on US 219 near Pickaway, with no current evidence it is open.",
+   "lat": 37.5733,
+   "lon": -80.4986,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW2019",
+   "slug": "kitchen-creek-bakery-gap-mills",
+   "name": "Kitchen Creek Bakery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [],
+   "address": "5510 Sweet Springs Valley Rd",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "",
+   "source_url": "https://travelmonroe.com/shopping/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Travel Monroe's shopping page still lists it (new management in 2020, same phone as The Dough Ball Bakery), but the bakery now operates as The Dough Ball Bakery at 8941 Sweet Springs Valley Rd.",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW2020",
+   "slug": "moncove-lake-state-park",
+   "name": "Moncove Lake State Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "River & lake access",
+    "Trails",
+    "Campgrounds"
+   ],
+   "tags": [
+    "state park",
+    "fishing",
+    "camping",
+    "hiking"
+   ],
+   "address": "695 Moncove Lake Access Rd",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3450",
+   "website": "https://wvstateparks.com/parks/moncove-lake-state-park/",
+   "hours_note": "Park 9-6:30; camping April 1-end of October",
+   "description": "State park around 144-acre Moncove Lake with fishing, boating, swimming, hiking trails, picnic areas and a campground of 58 sites (25 electric).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "West Virginia State Parks; Visit Southern West Virginia; Travel Monroe (Monroe County Tourism)",
+   "source_url": "https://wvstateparks.com/parks/moncove-lake-state-park/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "own_site",
+   "web_presence_note": "Official West Virginia State Parks page (blocked automated fetching with a Cloudflare check; not bypassed)"
+  },
+  {
+   "id": "REAL-MW2021",
+   "slug": "fountain-springs-golf-course",
+   "name": "Fountain Springs Golf Course",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "golf"
+   ],
+   "address": "93 Fountain Springs Dr",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-4653",
+   "website": "https://www.fountainspringsgolf.com/",
+   "hours_note": "Pro shop daily 8-5",
+   "description": "Public 18-hole, par 71 golf course of about 6,500 yards with putting greens, driving range, pro shop and the Sandtrap Cafe, open year-round.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GolfCourse",
+   "source": "Golf course website; Travel Monroe (Monroe County Tourism) attractions and trails pages",
+   "source_url": "https://www.fountainspringsgolf.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "own_site",
+   "web_presence_note": "Golf course website loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MW2022",
+   "slug": "hanging-rock-raptor-observatory",
+   "name": "Hanging Rock Raptor Observatory and Trailhead",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "hiking",
+    "hawk watching",
+    "Allegheny Trail"
+   ],
+   "address": "Limestone Hill Rd",
+   "town": "Waiteville",
+   "zip": "24984",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Hawk-watching lookout atop Peters Mountain on the Allegheny Trail, reached by a hike of about a mile from the trailhead parking lot on Limestone Hill Road.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Visit Southern West Virginia partner page; Travel Monroe (Monroe County Tourism) trails page; Roadside America",
+   "source_url": "https://visitwv.com/partners/hanging-rock-raptor-observatory/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listings say the observation deck is temporarily closed while the trail stays open.",
+   "lat": 37.4939,
+   "lon": -80.4077,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from tourism directories; an observatory website is referenced but was not checked"
+  },
+  {
+   "id": "REAL-MW2023",
+   "slug": "mountain-meadow-hunting-preserve",
+   "name": "Mountain Meadow Hunting Preserve",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Outfitters & rentals"
+   ],
+   "tags": [
+    "hunting",
+    "lodging"
+   ],
+   "address": "364 Mountain Meadow Ln",
+   "town": "Greenville",
+   "zip": "24945",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 832-6635",
+   "website": "https://mountainmeadowhunting.com/",
+   "hours_note": "",
+   "description": "Privately owned hunting preserve of about 600 acres offering guided big-game hunts, with lodging on the property.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Preserve website (contact page); Travel Monroe (Monroe County Tourism) hunting and fishing page",
+   "source_url": "https://mountainmeadowhunting.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5164,
+   "lon": -80.7032,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-MW2024",
+   "slug": "hans-creek-outfitters",
+   "name": "Hans Creek Outfitters",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Outfitters & rentals"
+   ],
+   "tags": [
+    "hunting",
+    "fishing",
+    "shooting range"
+   ],
+   "address": "1179 Hans Creek Rd",
+   "town": "Greenville",
+   "zip": "24945",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 832-6552",
+   "website": "https://www.hanscreekoutfitterswv.com/",
+   "hours_note": "",
+   "description": "Hunting outfitter on private farms near Greenville offering free-range deer, turkey, boar and pheasant hunts, a shooting range and a 13-acre fishing lake.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Outfitter website (contact page); West Virginia Tourism listing; Travel Monroe (Monroe County Tourism) hunting and fishing page",
+   "source_url": "https://www.hanscreekoutfitterswv.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "A second phone, 304-646-2145, appears on the contact page.",
+   "lat": 37.5164,
+   "lon": -80.7032,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-MW2025",
+   "slug": "monroe-county-historical-society-museum",
+   "name": "Monroe County Historical Society Museum (Caperton Museum)",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "history",
+    "genealogy",
+    "museum"
+   ],
+   "address": "275 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4449",
+   "website": "http://www.monroewvhistory.org/",
+   "hours_note": "Seasonal, June-September, Tue-Fri 10-4",
+   "description": "Volunteer-run museum in the 1820 Caperton law office and former Bank of Union, with exhibits, archives and a genealogy research library; the society also keeps the adjoining Clark-Wiseman and Neel log houses and a carriage house museum.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "West Virginia Secretary of State record (registered office); Visit Southern West Virginia partner page; Union WV visitor guide; Travel Monroe (Monroe County Tourism) attractions page",
+   "source_url": "https://visitwv.com/partners/monroe-county-historical-society-and-museum/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 465, Union, WV 24983.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed site monroewvhistory.org did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MW2026",
+   "slug": "old-rehoboth-church-museum",
+   "name": "Old Rehoboth Church and Museum",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Museums"
+   ],
+   "tags": [
+    "history",
+    "church",
+    "museum"
+   ],
+   "address": "186 Old Rehoboth Church Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3518",
+   "website": "",
+   "hours_note": "April-October, Thu-Sat 11-5, Sun 2-5",
+   "description": "Log church built in 1786 and dedicated by Bishop Francis Asbury, the oldest Protestant church building west of the Alleghenies, with a museum, picnic shelter and caretaker guided tours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Museum",
+   "source": "General Commission on Archives and History (UMC Heritage Landmark); WVVA news (Dec 2025); Travel Monroe (Monroe County Tourism) Rehoboth page",
+   "source_url": "https://gcah.org/landmarks/rehoboth-church-and-museum/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone is the caretaker's number from Travel Monroe; the landmarks page gives 186 Old Rehoboth Church Rd as the address.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from the UMC heritage landmarks page and tourism pages; no own site seen"
+  },
+  {
+   "id": "REAL-MW2027",
+   "slug": "ames-clair-hall-union",
+   "name": "Ames Clair Hall",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Theaters & venues"
+   ],
+   "tags": [
+    "event venue",
+    "concerts"
+   ],
+   "address": "65 North St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Restored 1845 board-and-batten church owned by the Monroe County Historical Society, used for concerts, lectures, meetings and weddings and available for rental.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EventVenue",
+   "source": "Travel Monroe (Monroe County Tourism) attractions page; Union WV visitor guide; Google Maps listing data (via Exa Places)",
+   "source_url": "https://travelmonroe.com/attractions/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Travel Monroe dates the building to 1857 as a restored African-American church; the Union visitor guide says it was built in 1845 and sold to a Black congregation in the 1890s.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from tourism pages; no own site seen"
+  },
+  {
+   "id": "REAL-MW2028",
+   "slug": "monroe-arts-alliance",
+   "name": "Monroe Arts Alliance",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Cultural centers & festivals"
+   ],
+   "tags": [
+    "arts",
+    "nonprofit"
+   ],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5203",
+   "website": "http://www.monroeartsalliance.org/",
+   "hours_note": "",
+   "description": "Nonprofit arts organization founded in 2002 that presents music, dance, drama and art classes in Monroe County and offers scholarships for students in the arts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsGroup",
+   "source": "Monroe Arts Alliance website; Travel Monroe (Monroe County Tourism) attractions page",
+   "source_url": "https://travelmonroe.com/attractions/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 456, Union, WV 24983; no street address published.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed site monroeartsalliance.org did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MW2029",
+   "slug": "barn-swallow-circle-k-farm",
+   "name": "Barn Swallow at Circle K Farm",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Theaters & venues"
+   ],
+   "tags": [
+    "wedding venue",
+    "event venue",
+    "barn"
+   ],
+   "address": "4227 Pine Grove Rd",
+   "town": "Ballard",
+   "zip": "24918",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 646-6709",
+   "website": "",
+   "hours_note": "",
+   "description": "Two-story barn event venue on a working farm near Ballard for weddings, receptions and parties, home of the annual Christmas at the Barn craft event.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EventVenue",
+   "source": "Travel Monroe (Monroe County Tourism) attractions page; BarnVenues listing",
+   "source_url": "https://www.barnvenues.com/venue/barn-swallow-ballard-wv/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5223,
+   "lon": -80.7455,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from tourism and venue directories; no own site seen"
+  },
+  {
+   "id": "UNVERIFIED-MW2030",
+   "slug": "monroe-farm-market-union",
+   "name": "Monroe Farm Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [],
+   "address": "Rt 3 East & Pump St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "",
+   "source_url": "http://www.farmsandmarkets.com/west-virginia/union/farmers-markets/monroe-farm-market/1004845",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: an online farm-market aggregator (monroefarmmarket.com) with pickup stops in Union; only 2015-era directory listings found, its site did not load, and Travel Monroe does not list it.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW2031",
+   "slug": "town-of-alderson-wv",
+   "name": "Town of Alderson",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Town, county & city offices"
+   ],
+   "tags": [],
+   "address": "311 Monroe St S",
+   "town": "Alderson",
+   "zip": "24910",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 445-2916",
+   "website": "https://www.aldersonwv.org/",
+   "hours_note": "Mon-Fri 8-4",
+   "description": "Town hall of Alderson, a river town split between Greenbrier and Monroe counties; this office is on the Monroe County (south) side of the Greenbrier River.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Alderson website (contact page)",
+   "source_url": "https://www.aldersonwv.org/contactus",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street geocodes to Monroe County. Mailing address P.O. Box 179. Police station phone 304-445-2355; fire station 304-445-7420.",
+   "lat": 37.7371,
+   "lon": -80.661,
+   "web_presence": "own_site",
+   "web_presence_note": "Town website aldersonwv.org"
+  },
+  {
+   "id": "REAL-MW2032",
+   "slug": "alderson-post-office-wv",
+   "name": "Alderson Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [],
+   "address": "111 Railroad Ave",
+   "town": "Alderson",
+   "zip": "24910",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 445-2841",
+   "website": "",
+   "hours_note": "",
+   "description": "U.S. Post Office in Alderson on Railroad Avenue, on the Monroe County side of the Greenbrier River.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "USPS post office directories (postofficeshours.com, mailboxlocate)",
+   "source_url": "https://postofficeshours.com/wv/alderson/alderson",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street geocodes to Monroe County, south of the river; Alderson's library and several businesses are on the Greenbrier side and are not listed.",
+   "lat": 37.7371,
+   "lon": -80.661,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
   }
  ]
 }

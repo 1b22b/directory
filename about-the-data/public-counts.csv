@@ -4,13 +4,13 @@ top category,Food & Drink,,"Pulaski County, Virginia",53
 top category,Food & Drink,,"Montgomery County, Virginia",54
 top category,Food & Drink,,"Floyd County, Virginia",18
 top category,Food & Drink,,"City of Radford, Virginia",32
-top category,Food & Drink,,"Monroe County, West Virginia",0
+top category,Food & Drink,,"Monroe County, West Virginia",16
 top category,Shopping & Retail,,"Giles County, Virginia",11
 top category,Shopping & Retail,,"Pulaski County, Virginia",11
 top category,Shopping & Retail,,"Montgomery County, Virginia",25
 top category,Shopping & Retail,,"Floyd County, Virginia",11
 top category,Shopping & Retail,,"City of Radford, Virginia",4
-top category,Shopping & Retail,,"Monroe County, West Virginia",0
+top category,Shopping & Retail,,"Monroe County, West Virginia",1
 top category,Auto,,"Giles County, Virginia",26
 top category,Auto,,"Pulaski County, Virginia",25
 top category,Auto,,"Montgomery County, Virginia",50
@@ -46,13 +46,13 @@ top category,Arts & Cultural Resources,,"Pulaski County, Virginia",7
 top category,Arts & Cultural Resources,,"Montgomery County, Virginia",11
 top category,Arts & Cultural Resources,,"Floyd County, Virginia",6
 top category,Arts & Cultural Resources,,"City of Radford, Virginia",3
-top category,Arts & Cultural Resources,,"Monroe County, West Virginia",2
+top category,Arts & Cultural Resources,,"Monroe County, West Virginia",7
 top category,Recreation,,"Giles County, Virginia",13
 top category,Recreation,,"Pulaski County, Virginia",11
 top category,Recreation,,"Montgomery County, Virginia",14
 top category,Recreation,,"Floyd County, Virginia",5
 top category,Recreation,,"City of Radford, Virginia",4
-top category,Recreation,,"Monroe County, West Virginia",0
+top category,Recreation,,"Monroe County, West Virginia",5
 top category,Lodging & Visitor Services,,"Giles County, Virginia",0
 top category,Lodging & Visitor Services,,"Pulaski County, Virginia",0
 top category,Lodging & Visitor Services,,"Montgomery County, Virginia",0
@@ -64,7 +64,7 @@ top category,Government Offices & Services,,"Pulaski County, Virginia",11
 top category,Government Offices & Services,,"Montgomery County, Virginia",14
 top category,Government Offices & Services,,"Floyd County, Virginia",12
 top category,Government Offices & Services,,"City of Radford, Virginia",8
-top category,Government Offices & Services,,"Monroe County, West Virginia",23
+top category,Government Offices & Services,,"Monroe County, West Virginia",25
 top category,Community & Education,,"Giles County, Virginia",10
 top category,Community & Education,,"Pulaski County, Virginia",9
 top category,Community & Education,,"Montgomery County, Virginia",21
@@ -76,25 +76,25 @@ subcategory,Food & Drink,Restaurants,"Pulaski County, Virginia",46
 subcategory,Food & Drink,Restaurants,"Montgomery County, Virginia",46
 subcategory,Food & Drink,Restaurants,"Floyd County, Virginia",14
 subcategory,Food & Drink,Restaurants,"City of Radford, Virginia",25
-subcategory,Food & Drink,Restaurants,"Monroe County, West Virginia",0
+subcategory,Food & Drink,Restaurants,"Monroe County, West Virginia",14
 subcategory,Food & Drink,Cafes & coffee,"Giles County, Virginia",2
 subcategory,Food & Drink,Cafes & coffee,"Pulaski County, Virginia",6
 subcategory,Food & Drink,Cafes & coffee,"Montgomery County, Virginia",4
 subcategory,Food & Drink,Cafes & coffee,"Floyd County, Virginia",3
 subcategory,Food & Drink,Cafes & coffee,"City of Radford, Virginia",7
-subcategory,Food & Drink,Cafes & coffee,"Monroe County, West Virginia",0
+subcategory,Food & Drink,Cafes & coffee,"Monroe County, West Virginia",2
 subcategory,Food & Drink,Bakeries,"Giles County, Virginia",1
 subcategory,Food & Drink,Bakeries,"Pulaski County, Virginia",2
 subcategory,Food & Drink,Bakeries,"Montgomery County, Virginia",5
 subcategory,Food & Drink,Bakeries,"Floyd County, Virginia",3
 subcategory,Food & Drink,Bakeries,"City of Radford, Virginia",4
-subcategory,Food & Drink,Bakeries,"Monroe County, West Virginia",0
+subcategory,Food & Drink,Bakeries,"Monroe County, West Virginia",1
 subcategory,Food & Drink,"Breweries, wineries & cideries","Giles County, Virginia",1
 subcategory,Food & Drink,"Breweries, wineries & cideries","Pulaski County, Virginia",5
 subcategory,Food & Drink,"Breweries, wineries & cideries","Montgomery County, Virginia",8
 subcategory,Food & Drink,"Breweries, wineries & cideries","Floyd County, Virginia",3
 subcategory,Food & Drink,"Breweries, wineries & cideries","City of Radford, Virginia",1
-subcategory,Food & Drink,"Breweries, wineries & cideries","Monroe County, West Virginia",0
+subcategory,Food & Drink,"Breweries, wineries & cideries","Monroe County, West Virginia",1
 subcategory,Food & Drink,Bars,"Giles County, Virginia",4
 subcategory,Food & Drink,Bars,"Pulaski County, Virginia",2
 subcategory,Food & Drink,Bars,"Montgomery County, Virginia",15
@@ -148,7 +148,7 @@ subcategory,Shopping & Retail,Specialty stores,"Pulaski County, Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"Montgomery County, Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"Floyd County, Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"City of Radford, Virginia",0
-subcategory,Shopping & Retail,Specialty stores,"Monroe County, West Virginia",0
+subcategory,Shopping & Retail,Specialty stores,"Monroe County, West Virginia",1
 subcategory,Shopping & Retail,Grocery stores,"Giles County, Virginia",6
 subcategory,Shopping & Retail,Grocery stores,"Pulaski County, Virginia",6
 subcategory,Shopping & Retail,Grocery stores,"Montgomery County, Virginia",15
@@ -460,13 +460,13 @@ subcategory,Arts & Cultural Resources,Theaters & venues,"Pulaski County, Virgini
 subcategory,Arts & Cultural Resources,Theaters & venues,"Montgomery County, Virginia",2
 subcategory,Arts & Cultural Resources,Theaters & venues,"Floyd County, Virginia",2
 subcategory,Arts & Cultural Resources,Theaters & venues,"City of Radford, Virginia",0
-subcategory,Arts & Cultural Resources,Theaters & venues,"Monroe County, West Virginia",0
+subcategory,Arts & Cultural Resources,Theaters & venues,"Monroe County, West Virginia",2
 subcategory,Arts & Cultural Resources,Museums,"Giles County, Virginia",1
 subcategory,Arts & Cultural Resources,Museums,"Pulaski County, Virginia",3
 subcategory,Arts & Cultural Resources,Museums,"Montgomery County, Virginia",6
 subcategory,Arts & Cultural Resources,Museums,"Floyd County, Virginia",1
 subcategory,Arts & Cultural Resources,Museums,"City of Radford, Virginia",2
-subcategory,Arts & Cultural Resources,Museums,"Monroe County, West Virginia",0
+subcategory,Arts & Cultural Resources,Museums,"Monroe County, West Virginia",2
 subcategory,Arts & Cultural Resources,Libraries,"Giles County, Virginia",3
 subcategory,Arts & Cultural Resources,Libraries,"Pulaski County, Virginia",2
 subcategory,Arts & Cultural Resources,Libraries,"Montgomery County, Virginia",3
@@ -478,43 +478,43 @@ subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Pulaski Coun
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Montgomery County, Virginia",1
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Floyd County, Virginia",1
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"City of Radford, Virginia",0
-subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Monroe County, West Virginia",0
+subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Monroe County, West Virginia",1
 subcategory,Recreation,Parks,"Giles County, Virginia",10
 subcategory,Recreation,Parks,"Pulaski County, Virginia",8
 subcategory,Recreation,Parks,"Montgomery County, Virginia",11
 subcategory,Recreation,Parks,"Floyd County, Virginia",3
 subcategory,Recreation,Parks,"City of Radford, Virginia",3
-subcategory,Recreation,Parks,"Monroe County, West Virginia",0
+subcategory,Recreation,Parks,"Monroe County, West Virginia",2
 subcategory,Recreation,Trails,"Giles County, Virginia",3
 subcategory,Recreation,Trails,"Pulaski County, Virginia",3
 subcategory,Recreation,Trails,"Montgomery County, Virginia",3
 subcategory,Recreation,Trails,"Floyd County, Virginia",2
 subcategory,Recreation,Trails,"City of Radford, Virginia",1
-subcategory,Recreation,Trails,"Monroe County, West Virginia",0
+subcategory,Recreation,Trails,"Monroe County, West Virginia",2
 subcategory,Recreation,River & lake access,"Giles County, Virginia",4
 subcategory,Recreation,River & lake access,"Pulaski County, Virginia",2
 subcategory,Recreation,River & lake access,"Montgomery County, Virginia",0
 subcategory,Recreation,River & lake access,"Floyd County, Virginia",0
 subcategory,Recreation,River & lake access,"City of Radford, Virginia",0
-subcategory,Recreation,River & lake access,"Monroe County, West Virginia",0
+subcategory,Recreation,River & lake access,"Monroe County, West Virginia",1
 subcategory,Recreation,Campgrounds,"Giles County, Virginia",2
 subcategory,Recreation,Campgrounds,"Pulaski County, Virginia",2
 subcategory,Recreation,Campgrounds,"Montgomery County, Virginia",0
 subcategory,Recreation,Campgrounds,"Floyd County, Virginia",1
 subcategory,Recreation,Campgrounds,"City of Radford, Virginia",0
-subcategory,Recreation,Campgrounds,"Monroe County, West Virginia",0
+subcategory,Recreation,Campgrounds,"Monroe County, West Virginia",1
 subcategory,Recreation,Sports & recreation centers,"Giles County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"Pulaski County, Virginia",0
 subcategory,Recreation,Sports & recreation centers,"Montgomery County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"Floyd County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"City of Radford, Virginia",1
-subcategory,Recreation,Sports & recreation centers,"Monroe County, West Virginia",0
+subcategory,Recreation,Sports & recreation centers,"Monroe County, West Virginia",1
 subcategory,Recreation,Outfitters & rentals,"Giles County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Pulaski County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Montgomery County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Floyd County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"City of Radford, Virginia",0
-subcategory,Recreation,Outfitters & rentals,"Monroe County, West Virginia",0
+subcategory,Recreation,Outfitters & rentals,"Monroe County, West Virginia",2
 subcategory,Lodging & Visitor Services,Hotels & motels,"Giles County, Virginia",0
 subcategory,Lodging & Visitor Services,Hotels & motels,"Pulaski County, Virginia",0
 subcategory,Lodging & Visitor Services,Hotels & motels,"Montgomery County, Virginia",0
@@ -550,7 +550,7 @@ subcategory,Government Offices & Services,"Town, county & city offices","Pulaski
 subcategory,Government Offices & Services,"Town, county & city offices","Montgomery County, Virginia",3
 subcategory,Government Offices & Services,"Town, county & city offices","Floyd County, Virginia",2
 subcategory,Government Offices & Services,"Town, county & city offices","City of Radford, Virginia",1
-subcategory,Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",4
+subcategory,Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",5
 subcategory,Government Offices & Services,Courts & clerks,"Giles County, Virginia",2
 subcategory,Government Offices & Services,Courts & clerks,"Pulaski County, Virginia",1
 subcategory,Government Offices & Services,Courts & clerks,"Montgomery County, Virginia",1
@@ -586,7 +586,7 @@ subcategory,Government Offices & Services,Post offices,"Pulaski County, Virginia
 subcategory,Government Offices & Services,Post offices,"Montgomery County, Virginia",1
 subcategory,Government Offices & Services,Post offices,"Floyd County, Virginia",5
 subcategory,Government Offices & Services,Post offices,"City of Radford, Virginia",0
-subcategory,Government Offices & Services,Post offices,"Monroe County, West Virginia",9
+subcategory,Government Offices & Services,Post offices,"Monroe County, West Virginia",10
 subcategory,Government Offices & Services,Libraries,"Giles County, Virginia",3
 subcategory,Government Offices & Services,Libraries,"Pulaski County, Virginia",2
 subcategory,Government Offices & Services,Libraries,"Montgomery County, Virginia",3
