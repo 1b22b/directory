@@ -71854,6 +71854,502 @@
    "lon": -81.9024,
    "web_presence": "own_site",
    "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "REAL-TD001",
+   "slug": "lutz-family-dentistry",
+   "name": "Lutz Family Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "244 N Central Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-4549",
+   "website": "http://www.lutzfamilydentistry.com",
+   "hours_note": "",
+   "description": "General dentist office of Dr. Steven Lutz on North Central Avenue in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data via southwestvabest.com and exa.ai places (Nov 2026); VDH dental directory",
+   "source_url": "https://southwestvabest.com/business/ChIJ4Ys_8CvTT4gRnRkPSTi5YL0",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "broken",
+   "web_presence_note": "lutzfamilydentistry.com, the site linked from the Google listing, is now a parked domain for sale (prospect); the practice also has a Facebook page"
+  },
+  {
+   "id": "REAL-TD002",
+   "slug": "ronald-w-householder-dds",
+   "name": "Ronald W. Householder, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "316 Ben Bolt Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 286-2683",
+   "website": "https://www.ronaldwhouseholderdds.com/",
+   "hours_note": "",
+   "description": "General and aesthetic dentistry office on Ben Bolt Avenue in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://www.ronaldwhouseholderdds.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-TD003",
+   "slug": "tazewell-dental-group-ra-may-dds",
+   "name": "Tazewell Dental Group - R. A. May, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "235 Campbell Ln",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-5554",
+   "website": "https://tazewelldentalgroup.com/",
+   "hours_note": "",
+   "description": "General, cosmetic and implant dentistry office of Dr. R. Alan May on Campbell Lane in Tazewell; the VDH directory lists the earlier Dr. Glenn Catron practice at the same phone number.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website (search results); Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://tazewelldentalgroup.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "unknown",
+   "web_presence_note": "tazewelldentalgroup.com did not load from the checking machine, though it appears in search results; mayddstazewell.com returned an empty response"
+  },
+  {
+   "id": "REAL-TD004",
+   "slug": "tazewell-community-health-center-dental",
+   "name": "Tazewell Community Health Center - Dental",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "386 Ben Bolt Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-9899",
+   "website": "https://www.svchs.com/locations/southwest-virginia-regional-dental-center/",
+   "hours_note": "",
+   "description": "Dental clinic inside the Southwest Virginia Community Health Systems health center on Ben Bolt Avenue: exams, x-rays, cleanings, fillings, crowns, extractions and urgent dental care.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Southwest Virginia Community Health Systems dental services page",
+   "source_url": "https://www.svchs.com/locations/southwest-virginia-regional-dental-center/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Health system's own site (svchs.com) loads"
+  },
+  {
+   "id": "UNVERIFIED-TD005",
+   "slug": "rodney-r-abrahams-dds",
+   "name": "Rodney R. Abrahams, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "990 Ben Bolt Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=TAZEWELL",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in the VDH dental directory and a Google-derived listing with 2 reviews; no website or current source found.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TD006",
+   "slug": "peter-m-francisco-dds",
+   "name": "Peter M. Francisco, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "215 Central Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=TAZEWELL",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory entry only; Lutz Family Dentistry is now at 244 N Central Ave and no current source for this address was found.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TD007",
+   "slug": "richlands-family-dentistry",
+   "name": "Richlands Family Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "107 Tazewell Ave",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-7418",
+   "website": "https://www.richlandsfamilydentistry.com/",
+   "hours_note": "",
+   "description": "Family and cosmetic dentistry office on Tazewell Avenue in Richlands (Dr. Lori Musick; the VDH directory lists Dr. Marvin Harman at the same address).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://www.richlandsfamilydentistry.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-TD008",
+   "slug": "westfall-orthodontics-richlands",
+   "name": "Westfall Orthodontics - Richlands",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "6719 Gov G C Peery Hwy, Suite 3500",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0332",
+   "website": "https://westfallorthodontics.com/",
+   "hours_note": "",
+   "description": "Richlands office of Westfall Orthodontics, in the medical offices on Governor G. C. Peery Highway; the group also has offices in Abingdon and Bristol.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://westfallorthodontics.com/location/orthodontist-in-richlands-va/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Multi-office practice site loads"
+  },
+  {
+   "id": "REAL-TD009",
+   "slug": "pillion-smith-pediatric-dental-richlands",
+   "name": "Pillion & Smith Pediatric Dental Associates - Richlands",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "2951 W Front St, Suite 3500",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-8633",
+   "website": "https://www.tinymolars.com/",
+   "hours_note": "",
+   "description": "Richlands office of Drs. Todd Pillion and Jayson Smith, a pediatric dental practice that also has offices in Bristol, Johnson City and Knoxville.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; VDH dental directory; exa.ai place record (Nov 2026)",
+   "source_url": "https://www.tinymolars.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Multi-office practice site loads (small, older-style site)"
+  },
+  {
+   "id": "REAL-TD010",
+   "slug": "buskill-bays-dentistry-richlands",
+   "name": "Marcus B. Buskill, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "200 Allegheny St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-3705",
+   "website": "",
+   "hours_note": "",
+   "description": "General dentist on Allegheny Street in Richlands (VDH lists Dr. Thomas Bays at the same address and phone).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "VDH dental directory; Google Business data via southwestvabest.com; Healthgrades (Dr. Bays, verified Oct 29, 2026)",
+   "source_url": "https://southwestvabest.com/business/ChIJj756_5_eT4gR4Hr9mDmve9Y",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "social_only",
+   "web_presence_note": "Google listing links only to a Facebook page; no website found"
+  },
+  {
+   "id": "UNVERIFIED-TD011",
+   "slug": "harrison-dds-oral-surgery-richlands",
+   "name": "Glenn A. Harrison, DDS (oral surgery)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "2951 W Front St, Suite 3800",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=RICHLANDS",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory oral surgery entry only; no current source found.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TD012",
+   "slug": "cline-family-dentistry-bluefield-va",
+   "name": "Cline Family Dentistry (517 Tazewell Ave)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "517 Tazewell Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-7568",
+   "website": "",
+   "hours_note": "",
+   "description": "General dental practice on Tazewell Avenue in Bluefield, Virginia, at the address the VDH directory lists for David A. Kovach, DDS, PC.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data via southwestvabest.com and exa.ai places (Nov 2026); VDH dental directory",
+   "source_url": "https://exa.ai/library/place/krs1j235dmp",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "social_only",
+   "web_presence_note": "Google listing links only to a Facebook page; another listing site (toprankdental.com) shows the older Kovach practice name at the same address"
+  },
+  {
+   "id": "REAL-TD013",
+   "slug": "crowe-company-orthodontics",
+   "name": "Crowe & Company Orthodontics",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "439 Bullet Bill Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-2212",
+   "website": "https://croweandcompanyortho.com/",
+   "hours_note": "",
+   "description": "Orthodontic practice on Bullet Bill Drive in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data via southwestvabest.com",
+   "source_url": "https://croweandcompanyortho.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "UNVERIFIED-TD014",
+   "slug": "adam-c-plaster-dds",
+   "name": "Adam C. Plaster, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "134 S College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=BLUEFIELD",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory entry only; no current source or website found.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
