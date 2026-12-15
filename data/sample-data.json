@@ -805,43 +805,6 @@
    "web_presence_note": "Sample data (invented)"
   },
   {
-   "id": "SAMPLE-0047",
-   "slug": "sample-springs-b-b",
-   "name": "Sample Springs B&B",
-   "categories": [
-    "lodging"
-   ],
-   "subcategories": [
-    "Bed & breakfasts"
-   ],
-   "tags": [
-    "breakfast",
-    "quiet",
-    "weekends"
-   ],
-   "address": "429 Sample Street",
-   "town": "Lindside",
-   "zip": "24951",
-   "county": "Monroe",
-   "state": "WV",
-   "lat": 37.4792,
-   "lon": -80.6241,
-   "online_only": false,
-   "phone": "(540) 555-0147",
-   "website": "https://example.com/sample-springs-b-b",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a country bed and breakfast. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "BedAndBreakfast",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
    "id": "REAL-0001",
    "slug": "expert-auto-repair-calibration",
    "name": "Expert Auto Repair & Calibration",
@@ -39858,11 +39821,13 @@
    "slug": "way-up-marketplace-cafe-gap-mills",
    "name": "Way Up Marketplace and Cafe",
    "categories": [
-    "food"
+    "food",
+    "lodging"
    ],
    "subcategories": [
     "Restaurants",
-    "Cafes & coffee"
+    "Cafes & coffee",
+    "Cabins & rentals"
    ],
    "tags": [
     "cafe",
@@ -40187,13 +40152,15 @@
    "slug": "moncove-lake-state-park",
    "name": "Moncove Lake State Park",
    "categories": [
-    "recreation"
+    "recreation",
+    "lodging"
    ],
    "subcategories": [
     "Parks",
     "River & lake access",
     "Trails",
-    "Campgrounds"
+    "Campgrounds",
+    "Campgrounds (lodging)"
    ],
    "tags": [
     "state park",
@@ -40302,10 +40269,12 @@
    "slug": "mountain-meadow-hunting-preserve",
    "name": "Mountain Meadow Hunting Preserve",
    "categories": [
-    "recreation"
+    "recreation",
+    "lodging"
    ],
    "subcategories": [
-    "Outfitters & rentals"
+    "Outfitters & rentals",
+    "Cabins & rentals"
    ],
    "tags": [
     "hunting",
@@ -74749,6 +74718,2041 @@
    "lon": -80.7585,
    "web_presence": "unknown",
    "web_presence_note": "The listed site lawsonfamilydentistry.com did not load from the checking machine; the practice's lfdwv.com site currently shows only the Princeton office"
+  },
+  {
+   "id": "REAL-ML001",
+   "slug": "quality-hotel-conference-center-bluefield-wv",
+   "name": "Quality Hotel and Conference Center Bluefield",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "3350 Big Laurel Hwy",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-6170",
+   "website": "https://www.choicehotels.com/west-virginia/bluefield/quality-inn-hotels/wv106",
+   "hours_note": "",
+   "description": "Hotel at 3350 Big Laurel Hwy in Bluefield, WV. Conference center with indoor and outdoor pools and free breakfast.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels)",
+   "source_url": "https://www.choicehotels.com/west-virginia/bluefield/quality-inn-hotels/wv106",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML002",
+   "slug": "econo-lodge-bluefield-wv",
+   "name": "Econo Lodge Near Bluefield University",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "3400 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-8171",
+   "website": "https://www.choicehotels.com/west-virginia/bluefield/econo-lodge-hotels/wv025",
+   "hours_note": "",
+   "description": "Hotel at 3400 E Cumberland Rd in Bluefield, WV. Budget hotel with free continental breakfast.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels)",
+   "source_url": "https://www.choicehotels.com/west-virginia/bluefield/econo-lodge-hotels/wv025",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML003",
+   "slug": "economy-inn-bluefield-wv",
+   "name": "Economy Inn - Bluefield, WV",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "3206 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-9111",
+   "website": "https://economyinnbluefield.us/",
+   "hours_note": "",
+   "description": "Independent motel on East Cumberland Road in Bluefield, WV, with free Wi-Fi and parking.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Visit Mercer County lodging directory; business website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://visitmercercounty.com/company/economy-inn/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site (economyinnbluefield.us) loads; the tourism directory lists economyinnblfdwv.com, which did not load"
+  },
+  {
+   "id": "REAL-ML004",
+   "slug": "tru-by-hilton-princeton",
+   "name": "Tru by Hilton Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "103 Halls Ridge Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 716-4532",
+   "website": "https://www.hilton.com/en/hotels/bkwprru-tru-princeton/",
+   "hours_note": "",
+   "description": "Hotel at 103 Halls Ridge Rd in Princeton, WV. Modern hotel just off I-77.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "https://www.hilton.com/en/hotels/bkwprru-tru-princeton/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML005",
+   "slug": "fairfield-inn-suites-princeton-wv",
+   "name": "Fairfield Inn & Suites by Marriott Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "107 Halls Ridge Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 913-5101",
+   "website": "https://www.marriott.com/en-us/hotels/blffp-fairfield-inn-and-suites-princeton/overview/",
+   "hours_note": "",
+   "description": "Hotel at 107 Halls Ridge Rd in Princeton, WV. Indoor pool, fitness center and breakfast.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "https://www.marriott.com/en-us/hotels/blffp-fairfield-inn-and-suites-princeton/overview/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML006",
+   "slug": "country-inn-suites-princeton-wv",
+   "name": "Country Inn & Suites by Radisson, Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "111 Halls Ridge Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2200",
+   "website": "http://www.countryinns.com/princeton-hotel-wv-24740/wvprince",
+   "hours_note": "",
+   "description": "Hotel at 111 Halls Ridge Rd in Princeton, WV. Heated indoor pool, with access to I-77.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "http://www.countryinns.com/princeton-hotel-wv-24740/wvprince",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML007",
+   "slug": "hampton-inn-princeton-wv",
+   "name": "Hampton Inn Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "277 Meadowfield Ln",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-2580",
+   "website": "http://hamptoninn3.hilton.com/en/hotels/west-virginia/hampton-inn-princeton-PRIWVHX/index.html",
+   "hours_note": "",
+   "description": "Hotel at 277 Meadowfield Ln in Princeton, WV. Indoor pool, breakfast and pet-friendly rooms.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "http://hamptoninn3.hilton.com/en/hotels/west-virginia/hampton-inn-princeton-PRIWVHX/index.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML008",
+   "slug": "days-inn-princeton-wv",
+   "name": "Days Inn Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "347 Meadowfield Ln",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 716-4173",
+   "website": "http://www.daysinn.com/hotels/west-virginia/princeton/days-inn-princeton-wv/hotel-overview",
+   "hours_note": "",
+   "description": "Hotel at 347 Meadowfield Ln in Princeton, WV. Hotel with a pool; pets welcome.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "http://www.daysinn.com/hotels/west-virginia/princeton/days-inn-princeton-wv/hotel-overview",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML009",
+   "slug": "sleep-inn-suites-princeton-wv",
+   "name": "Sleep Inn & Suites Princeton I-77",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "1015 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-2800",
+   "website": "https://www.choicehotels.com/west-virginia/princeton/sleep-inn-hotels/wv414",
+   "hours_note": "",
+   "description": "Hotel at 1015 Oakvale Rd in Princeton, WV. Breakfast and pet-friendly lodging near I-77.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "https://www.choicehotels.com/west-virginia/princeton/sleep-inn-hotels/wv414",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML010",
+   "slug": "holiday-inn-express-princeton-wv",
+   "name": "Holiday Inn Express Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "805 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 913-4720",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/princeton/priwv/hoteldetail",
+   "hours_note": "",
+   "description": "Hotel at 805 Oakvale Rd in Princeton, WV.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/princeton/priwv/hoteldetail",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML011",
+   "slug": "microtel-inn-suites-princeton-wv",
+   "name": "Microtel Inn & Suites by Wyndham Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "250 Ambrose Ln",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-3885",
+   "website": "https://www.wyndhamhotels.com/microtel",
+   "hours_note": "",
+   "description": "Hotel at 250 Ambrose Ln in Princeton, WV. Indoor pool and interstate access.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "https://www.wyndhamhotels.com/microtel",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML012",
+   "slug": "quality-inn-princeton-wv",
+   "name": "Quality Inn Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "136 Ambrose Ln",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-6101",
+   "website": "http://www.comfortinn.com/hotel-princeton-west_virginia-WV402",
+   "hours_note": "",
+   "description": "Hotel at 136 Ambrose Ln in Princeton, WV.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Mercer County lodging directory (hotels); City of Princeton places-to-stay page",
+   "source_url": "http://www.comfortinn.com/hotel-princeton-west_virginia-WV402",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown (chain sites often block automated fetches)"
+  },
+  {
+   "id": "REAL-ML013",
+   "slug": "turnpike-motel-princeton",
+   "name": "Turnpike Motel",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "815 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2268",
+   "website": "",
+   "hours_note": "",
+   "description": "Independent motel on Oakvale Road in Princeton offering short and longer stays.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Visit Mercer County lodging directory; City of Princeton places-to-stay page",
+   "source_url": "https://visitmercercounty.com/company/turnpike-motel/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No website listed by the tourism directory"
+  },
+  {
+   "id": "REAL-ML014",
+   "slug": "budget-inn-princeton-wv",
+   "name": "Budget Inn - Princeton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "409 Thorn St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-3585",
+   "website": "",
+   "hours_note": "",
+   "description": "Low-rise motel on Thorn Street in Princeton with free Wi-Fi, microwaves and refrigerators.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Visit Mercer County lodging directory; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://visitmercercounty.com/company/budget-inn/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "broken",
+   "web_presence_note": "The tourism directory lists budgetinnmotel.webs.com and the Google listing links a business.site page that returns 404; neither works (prospect)"
+  },
+  {
+   "id": "REAL-ML015",
+   "slug": "bakers-hill-inn",
+   "name": "Baker's Hill Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "inn"
+   ],
+   "address": "1900 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 308-2732",
+   "website": "https://bakershillinn.com/",
+   "hours_note": "",
+   "description": "Bed and breakfast on Bland Street in Bluefield, WV, with individually styled rooms, a lounge and a porch.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Visit Mercer County lodging directory (bed & breakfasts); business website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://visitmercercounty.com/company/bakers-hill-inn/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML016",
+   "slug": "camp-creek-state-park-and-forest",
+   "name": "Camp Creek State Park and Forest",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground",
+    "state park",
+    "cabins"
+   ],
+   "address": "2390 Camp Creek Rd",
+   "town": "Camp Creek",
+   "zip": "25820",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-9481",
+   "website": "https://wvstateparks.com/parks/camp-creek-state-park-and-forest/",
+   "hours_note": "",
+   "description": "West Virginia state park and forest on Camp Creek Road with camping, cabins, fishing and hiking trails.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Mercer County lodging directory (campgrounds); West Virginia State Parks",
+   "source_url": "https://visitmercercounty.com/company/camp-creek-state-park-and-forest-2/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5152,
+   "lon": -81.1638,
+   "web_presence": "own_site",
+   "web_presence_note": "State parks site loads"
+  },
+  {
+   "id": "REAL-ML017",
+   "slug": "lakeview-campground-bluefield-wv",
+   "name": "Lakeview Campground",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground"
+   ],
+   "address": "375 Sportsman Dr",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 952-5034",
+   "website": "https://lakeviewcampgroundwv.com/",
+   "hours_note": "",
+   "description": "Campground on Sportsman Drive in the Bluefield, WV area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Mercer County lodging directory (campgrounds)",
+   "source_url": "https://visitmercercounty.com/company/lakeview-campground/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "lakeviewcampgroundwv.com returned an empty response from the checking machine"
+  },
+  {
+   "id": "REAL-ML018",
+   "slug": "twin-springs-atv-park-and-campground",
+   "name": "Twin Springs ATV Park and Campground",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)",
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "campground",
+    "ATV",
+    "cabins"
+   ],
+   "address": "5485 Simmons River Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 409-5127",
+   "website": "https://twinspringsatvcamp.com/",
+   "hours_note": "",
+   "description": "ATV park and campground on Simmons River Road with cabins and a lodge, near the Hatfield-McCoy trails.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Mercer County lodging directory (campgrounds); business website",
+   "source_url": "https://visitmercercounty.com/company/twin-springs-atv-park-and-campground/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads (GoDaddy builder site)"
+  },
+  {
+   "id": "REAL-ML019",
+   "slug": "appalachian-rv-resort-and-campground",
+   "name": "Appalachian RV Resort and Campground",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground",
+    "RV"
+   ],
+   "address": "1188 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 324-0220",
+   "website": "https://appalachianrvresortwv.com/",
+   "hours_note": "",
+   "description": "RV resort and campground on Coal Heritage Road in the Bluefield, WV area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Mercer County lodging directory (campgrounds)",
+   "source_url": "https://visitmercercounty.com/company/appalachian-rv-resort/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "appalachianrvresortwv.com returned a 522 error from the checking machine"
+  },
+  {
+   "id": "REAL-ML020",
+   "slug": "brushcreek-falls-rv-resort-and-campground",
+   "name": "Brushcreek Falls RV Resort and Campground",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground",
+    "RV",
+    "ATV"
+   ],
+   "address": "5127 Eads Mill Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-1950",
+   "website": "https://www.brushcreekfalls.com/",
+   "hours_note": "",
+   "description": "RV resort and campground on Eads Mill Road near Princeton, by Brush Creek Falls.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Mercer County lodging directory (campgrounds); business website",
+   "source_url": "https://visitmercercounty.com/company/brushcreek-falls-atv-resort/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML021",
+   "slug": "rock-bottom-cabins",
+   "name": "Rock Bottom Cabins",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "321 Sauls Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 320-4271",
+   "website": "https://www.rockbottomcabins.com/",
+   "hours_note": "",
+   "description": "Cabin rental on Sauls Road in the Bluefield area with a hot tub and fire pit, popular with trail riders.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/rock-bottom-cabins/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "broken",
+   "web_presence_note": "rockbottomcabins.com returns a Wix 'ConnectYourDomain' error page, so the domain is no longer connected to a site (prospect)"
+  },
+  {
+   "id": "REAL-ML022",
+   "slug": "coppola-cabin-rentals",
+   "name": "Coppola Cabin Rentals",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "2531 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 320-7200",
+   "website": "https://coppolarentals.com/",
+   "hours_note": "",
+   "description": "Cabins along the Bluestone River on Coal Heritage Road, a base for riders on the Hatfield-McCoy trail system.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/coppola-cabin-rentals/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML023",
+   "slug": "river-road-atv-resort",
+   "name": "River Road ATV Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "2470 Simmons River Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 910-0813",
+   "website": "https://www.riverroadatvresort.com/",
+   "hours_note": "",
+   "description": "ATV resort on Simmons River Road, about 1.5 miles from the Pocahontas Trail 10 trailhead.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/river-road-atv-resort/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML024",
+   "slug": "riverfront-atv-resort",
+   "name": "Riverfront ATV Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "3331 Simmons River Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(828) 755-8091",
+   "website": "https://www.riverfrontatvresort.com/",
+   "hours_note": "",
+   "description": "ATV resort on Simmons River Road in the Bluefield, WV area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/riverfront-atv-resort/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML025",
+   "slug": "the-mud-pit-atv-resort",
+   "name": "The Mud Pit ATV Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "5038 Simmons River Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-1208",
+   "website": "https://mudpitatvresort.com/",
+   "hours_note": "",
+   "description": "ATV resort on Simmons River Road in the Bluefield, WV area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/mud-pit-atv-resort/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML026",
+   "slug": "hillbilly-hideaway-atv-resort",
+   "name": "Hillbilly Hideaway ATV Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "1321 Simmons River Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 248-7308",
+   "website": "http://hillbillyhideawayatvresort.com/",
+   "hours_note": "",
+   "description": "ATV resort lodging on Simmons River Road in the Bluefield, WV area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/hillbilly-hideaway/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Site did not load from the checking machine"
+  },
+  {
+   "id": "REAL-ML027",
+   "slug": "coal-miners-hideout",
+   "name": "Coal Miners Hideout",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "2506 Simmons River Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(843) 251-8418",
+   "website": "https://www.coalminershideout.com/",
+   "hours_note": "",
+   "description": "Vacation rental on Simmons River Road in the Bluefield, WV area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/coal-miners-hideout/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML028",
+   "slug": "buffalo-trail-cabins-cottages-and-campground",
+   "name": "Buffalo Trail Cabins, Cottages and Campground",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals",
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "cabins",
+    "campground",
+    "ATV lodging"
+   ],
+   "address": "190 Buffalo Trail",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 324-3204",
+   "website": "https://buffalotrailcabins.com/",
+   "hours_note": "",
+   "description": "Cabins, treehouses, cottages and campground on Buffalo Trail in the Bluefield, WV area, with an ATV headquarters and restaurant.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/buffalo-trail-properties/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML029",
+   "slug": "rest-ride-atv-lodge",
+   "name": "Rest & Ride ATV Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "10065 New Hope Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 920-7283",
+   "website": "https://wvatvlodging.com/",
+   "hours_note": "",
+   "description": "ATV lodge on New Hope Road in the Bluefield, WV area, one of the WV ATV Lodging properties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/rest-ride-atv-lodge/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed on the wvatvlodging.com group site, which returned an empty response from the checking machine"
+  },
+  {
+   "id": "REAL-ML030",
+   "slug": "pinnacle-place-atv-lodge",
+   "name": "Pinnacle Place ATV Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "5804 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 920-7283",
+   "website": "https://wvatvlodging.com/",
+   "hours_note": "",
+   "description": "ATV lodge on Coal Heritage Road in the Bluefield, WV area, one of the WV ATV Lodging properties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/pinnacle-place-atv-lodge/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed on the wvatvlodging.com group site, which returned an empty response from the checking machine"
+  },
+  {
+   "id": "REAL-ML031",
+   "slug": "bluewell-atv-lodge",
+   "name": "Bluewell ATV Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "4358 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 920-7283",
+   "website": "https://wvatvlodging.com/",
+   "hours_note": "",
+   "description": "ATV lodge on Coal Heritage Road in Bluewell, one of the WV ATV Lodging properties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/bluewell-atv-lodge/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed on the wvatvlodging.com group site, which returned an empty response from the checking machine"
+  },
+  {
+   "id": "REAL-ML032",
+   "slug": "gold-and-blue-cabins-bluefield-wv",
+   "name": "Gold and Blue Cabins (Ridgeway Trail Lodging)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 320-7514",
+   "website": "https://goldandbluecabins.com/",
+   "hours_note": "",
+   "description": "Cabin and lodging rentals of the Gold and Blue / Ridgeway Trail Lodging company, with properties around Bluefield, Bramwell and other trail towns.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Google Business data (exa.ai places, Nov 2026); business website",
+   "source_url": "https://exa.ai/library/places?ids=fc838c9z6f5%2C12h6h5t24kj%2C4d1z76l09zd%2C82t7z5xyp3y%2Cndsty8smxzr%2Cdgkvdkgl9m2%2Cpt1rfsxpvmf%2Cvxx7kyrmtth%2C71y7gb2n7vj%2Cml4s35bmtjs",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Company site loads (multi-property rental company)"
+  },
+  {
+   "id": "REAL-ML033",
+   "slug": "corner-suites",
+   "name": "Corner Suites",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "vacation rental",
+    "suites"
+   ],
+   "address": "171 Main St",
+   "town": "Bramwell",
+   "zip": "24715",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(980) 429-0514",
+   "website": "https://www.thewestvirginiaway.com/",
+   "hours_note": "",
+   "description": "Three-bedroom apartment lodging upstairs on Main Street in historic Bramwell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/corner-suites/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3352,
+   "lon": -81.3334,
+   "web_presence": "own_site",
+   "web_presence_note": "Listed through The West Virginia Way rental company site, which loads"
+  },
+  {
+   "id": "REAL-ML034",
+   "slug": "atv-trailcamp",
+   "name": "ATV TrailCamp",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "11138 Coal Heritage Rd",
+   "town": "Bramwell",
+   "zip": "24715",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 888-7047",
+   "website": "https://www.atvtrailcamp.com",
+   "hours_note": "",
+   "description": "ATV lodging on Coal Heritage Road near Bramwell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/atv-trail-camp/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3352,
+   "lon": -81.3334,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML035",
+   "slug": "busted-atv-resort",
+   "name": "Busted ATV Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "7661 Coal Heritage Rd",
+   "town": "Bramwell",
+   "zip": "24715",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(386) 527-8881",
+   "website": "https://bustedatvresort.com/",
+   "hours_note": "",
+   "description": "ATV resort on Coal Heritage Road near Bramwell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/busted-atv-resort/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3352,
+   "lon": -81.3334,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML036",
+   "slug": "four-wheeler-heaven",
+   "name": "Four Wheeler Heaven",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "11197 Coal Heritage Rd",
+   "town": "Bramwell",
+   "zip": "24715",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(855) 587-2457",
+   "website": "https://fourwheelerheaven.com/",
+   "hours_note": "",
+   "description": "Trailside ATV lodging on Coal Heritage Road near Bramwell, on the Hatfield-McCoy trails.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/four-wheeler-heaven/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3352,
+   "lon": -81.3334,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML037",
+   "slug": "pocahontas-atv-resort",
+   "name": "Pocahontas ATV Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals",
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "1749 Pocahontas Ave",
+   "town": "Bramwell",
+   "zip": "24715",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 449-4683",
+   "website": "http://www.pocahontasatvresort.com",
+   "hours_note": "",
+   "description": "ATV resort and campground on Pocahontas Avenue near Bramwell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/pocahontas-atv-resort/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3352,
+   "lon": -81.3334,
+   "web_presence": "unknown",
+   "web_presence_note": "Site did not load from the checking machine"
+  },
+  {
+   "id": "REAL-ML038",
+   "slug": "river-view-inn",
+   "name": "River View Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "lodging"
+   ],
+   "address": "124 Bramwell Hill Rd",
+   "town": "Bramwell",
+   "zip": "24715",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(681) 621-8830",
+   "website": "http://www.riverviewinnllc.com",
+   "hours_note": "",
+   "description": "Lodging on Bramwell Hill Road in Bramwell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/bramwell-hill-manor/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3352,
+   "lon": -81.3334,
+   "web_presence": "unknown",
+   "web_presence_note": "Site did not load from the checking machine"
+  },
+  {
+   "id": "REAL-ML039",
+   "slug": "pappys-trail-house",
+   "name": "Pappy's Trail House",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "1015 Rock Rd",
+   "town": "Rock",
+   "zip": "24747",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 887-4036",
+   "website": "https://pappysth.com/",
+   "hours_note": "",
+   "description": "Four-bedroom rental house by the Bluestone River on Rock Road, used as a base camp for ATV riders.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/pappys-trail-house/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4115,
+   "lon": -81.2165,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML040",
+   "slug": "mountain-to-trails-crane-creek-cabins",
+   "name": "Mountain To Trails (formerly Crane Creek Cabins)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "217 Crane Creek Rd",
+   "town": "Rock",
+   "zip": "24747",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 921-8534",
+   "website": "https://mountaintotrails.com/",
+   "hours_note": "",
+   "description": "Cabin, tiny home and trail house rentals with direct access to the Hatfield-McCoy and Outlaw trails; the tourism directory lists it as Crane Creek Cabins on Crane Creek Road.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/crane-creek-cabins/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4115,
+   "lon": -81.2165,
+   "web_presence": "own_site",
+   "web_presence_note": "cranecreekcabins.com redirects to the Mountain To Trails site, which loads"
+  },
+  {
+   "id": "REAL-ML041",
+   "slug": "ridge-top-atv-hideaway",
+   "name": "Ridge Top ATV Hideaway",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "3827 Windmill Gap Rd",
+   "town": "Rock",
+   "zip": "24747",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 320-5935",
+   "website": "https://www.ridgetopatvhideaway.com",
+   "hours_note": "",
+   "description": "ATV lodging on Windmill Gap Road in Rock.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/ridge-top-atv-hideaway/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4115,
+   "lon": -81.2165,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML042",
+   "slug": "trailhead-inn",
+   "name": "Trailhead Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "269 Prosperity School Rd",
+   "town": "Rock",
+   "zip": "24747",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 566-8044",
+   "website": "https://www.trailheadinn.net/",
+   "hours_note": "",
+   "description": "Hatfield-McCoy trail lodging on Prosperity School Road in Rock.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/trailhead-inn/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4115,
+   "lon": -81.2165,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML043",
+   "slug": "browning-lambert-atv-resort",
+   "name": "Browning Lambert ATV Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "ATV lodging",
+    "cabins"
+   ],
+   "address": "1911 Browning School Rd",
+   "town": "Rock",
+   "zip": "24747",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(336) 964-6699",
+   "website": "",
+   "hours_note": "",
+   "description": "ATV resort on Browning School Road in Rock.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/browning-lambert-atv-resort/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4115,
+   "lon": -81.2165,
+   "web_presence": "social_only",
+   "web_presence_note": "Tourism directory links only to a Facebook page; no website"
+  },
+  {
+   "id": "REAL-ML044",
+   "slug": "lake-mountain-manor",
+   "name": "Lake Mountain Manor",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "vacation rental"
+   ],
+   "address": "",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(757) 478-3259",
+   "website": "https://www.lakemountainmanor.com/",
+   "hours_note": "",
+   "description": "Vacation rental on Imperial Drive near Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/lake-mountain-manor/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "lakemountainmanor.com returned an empty response from the checking machine"
+  },
+  {
+   "id": "REAL-ML045",
+   "slug": "the-country-cabin-farm-retreat",
+   "name": "The Country Cabin Farm Retreat",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "vacation rental",
+    "farm stay"
+   ],
+   "address": "7380 Beckley Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.wvfarmretreat.com/",
+   "hours_note": "",
+   "description": "Vacation farmhouse rental on Beckley Road near Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/the-country-cabin-farm-retreat/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site (wvfarmretreat.com) loads"
+  },
+  {
+   "id": "REAL-ML046",
+   "slug": "the-farmhouse-at-more-acres",
+   "name": "The Farmhouse at More Acres",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "vacation rental",
+    "farm stay"
+   ],
+   "address": "",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Three-bedroom farmhouse dating from the late 1800s, rented to trail riders and other visitors.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Mercer County lodging directory (vacation rentals and resorts)",
+   "source_url": "https://visitmercercounty.com/company/the-farmhouse-at-more-acres/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No website or phone listed by the tourism directory"
+  },
+  {
+   "id": "UNVERIFIED-ML047",
+   "slug": "hidden-hollow-atv-ranch",
+   "name": "Hidden Hollow ATV Ranch",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Rock",
+   "zip": "24747",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "",
+   "source_url": "https://visitmercercounty.com/company/hidden-hollow-atv-ranch/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the business website says Hidden Hollow ATV is closing at the end of the riding season after six seasons.",
+   "lat": 37.4115,
+   "lon": -81.2165,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-ML048",
+   "slug": "four-fillies-lodge",
+   "name": "Four Fillies Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins",
+    "lodge",
+    "glamping"
+   ],
+   "address": "219 Clyde Rule St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 913-2727",
+   "website": "https://www.fourfillieslodge.com/",
+   "hours_note": "",
+   "description": "Lodge and cabin resort on about 80 to 100 acres near Peterstown, with log cabins, glass cabins, safari treehouses, gypsy wagons and glamping pods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Travel Monroe lodging page; Google Business data (exa.ai places, Nov 2026); Visit Southern West Virginia",
+   "source_url": "https://travelmonroe.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads (returned 202 to one check, fine in search)"
+  },
+  {
+   "id": "REAL-ML049",
+   "slug": "grandview-cottages",
+   "name": "Grandview Cottages",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins"
+   ],
+   "address": "63 Grandview Ln",
+   "town": "Greenville",
+   "zip": "24945",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 832-6552",
+   "website": "https://www.grandviewcottageswv.com/",
+   "hours_note": "",
+   "description": "Luxury cabin rentals on a ridge in Monroe County, with an outdoor event venue called The View.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Travel Monroe lodging page; business website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://travelmonroe.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5164,
+   "lon": -80.7032,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-ML050",
+   "slug": "larew-cottage",
+   "name": "Larew Cottage",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cottage",
+    "vacation rental"
+   ],
+   "address": "",
+   "town": "Greenville",
+   "zip": "24945",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 832-6827",
+   "website": "https://www.larewcottage.com/",
+   "hours_note": "",
+   "description": "Updated 1920 Arts and Crafts home on Hans Creek Road that sleeps 13, in a private rural setting.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Travel Monroe lodging page",
+   "source_url": "https://travelmonroe.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5164,
+   "lon": -80.7032,
+   "web_presence": "unknown",
+   "web_presence_note": "larewcottage.com returned a server error (500) from the checking machine"
+  },
+  {
+   "id": "REAL-ML051",
+   "slug": "the-ranch-house-at-elmwood",
+   "name": "The Ranch House at Elmwood",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "vacation rental"
+   ],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(434) 422-0258",
+   "website": "https://www.elmwoodestate.com/",
+   "hours_note": "",
+   "description": "Single-floor ranch house that sleeps six, on the grounds of the 19th-century Elmwood estate near Union.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Travel Monroe lodging page",
+   "source_url": "https://travelmonroe.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "Site did not load from the checking machine"
+  },
+  {
+   "id": "REAL-ML052",
+   "slug": "willow-bend-bed-and-breakfast",
+   "name": "Willow Bend Bed and Breakfast",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast"
+   ],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3454",
+   "website": "http://yoorlife.com/wb/",
+   "hours_note": "",
+   "description": "Renovated 1890s farmhouse bed and breakfast on Buster Brown Road outside Union, with five bedrooms, each with a private bath and fireplace.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Travel Monroe lodging page; Google Business data (exa.ai places, Nov 2026); inn website",
+   "source_url": "https://travelmonroe.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "willowbendbedandbreakfast.com and its yoorlife.com page did not load from the checking machine"
+  },
+  {
+   "id": "REAL-ML053",
+   "slug": "old-victorian-inn-alderson",
+   "name": "The Old Victorian Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "historic"
+   ],
+   "address": "301 Railroad Ave",
+   "town": "Alderson",
+   "zip": "24910",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 646-9199",
+   "website": "https://www.oldvictorianinn.com/",
+   "hours_note": "",
+   "description": "Bed and breakfast in a 1903 Victorian house at 301 Railroad Avenue in Alderson, across from the 1896 depot and near the Greenbrier River, with four guest rooms.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Travel Monroe lodging page; West Virginia Tourism listing",
+   "source_url": "https://travelmonroe.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.7371,
+   "lon": -80.661,
+   "web_presence": "broken",
+   "web_presence_note": "oldvictorianinn.com did not load, and theoldvictorianinn.com now shows an unrelated Indonesian site (prospect)"
+  },
+  {
+   "id": "REAL-ML054",
+   "slug": "bearfoot-cubs-farm-campground",
+   "name": "Bearfoot Cubs Farm Campground",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground",
+    "farm stay",
+    "RV"
+   ],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Drive-in farm campground outside Union with RV sites with full hookups, electric, water and Wi-Fi, set across forested and open ground near a creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Hipcamp listing; The Dyrt campground listing",
+   "source_url": "https://thedyrt.com/camping/west-virginia/bearfoot-cubs-farm-wv-2",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Booked through Hipcamp; no website of its own found"
+  },
+  {
+   "id": "REAL-ML055",
+   "slug": "sweet-springs-resort-park-lewis-house-bnb",
+   "name": "Sweet Springs Resort Park - Lewis House B&B",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "historic"
+   ],
+   "address": "19540 Sweet Springs Valley Rd",
+   "town": "Sweet Springs",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 536-4743",
+   "website": "",
+   "hours_note": "",
+   "description": "Room rentals in the historic Lewis House (about 1789), run as a bed and breakfast by the Sweet Springs Resort Park Foundation at the old springs resort.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Sweet Springs Resort Park Foundation listing on Alignable; Roadtrippers",
+   "source_url": "https://www.alignable.com/gap-mills-wv/sweet-springs-resort-park-foundation",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "unknown",
+   "web_presence_note": "sweetspringsresortpark.org returned a server error; oldsweetsprings.com loads but was not checked for content"
+  },
+  {
+   "id": "UNVERIFIED-ML056",
+   "slug": "creekside-resort",
+   "name": "Creekside Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Greenville",
+   "zip": "24945",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "",
+   "source_url": "https://www.monroecountywv.net/Local/Lodging/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed on an undated Monroe County community lodging page; the resort website did not load and no current listing was found.",
+   "lat": 37.5164,
+   "lon": -80.7032,
+   "web_presence": "broken",
+   "web_presence_note": "Site did not load, shows unrelated content, or is for sale when checked 2026-12-14"
+  },
+  {
+   "id": "UNVERIFIED-ML057",
+   "slug": "high-meadow-farm-lodge",
+   "name": "High Meadow Farm Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Wolfcreek",
+   "zip": "24993",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "",
+   "source_url": "https://www.monroecountywv.net/Local/Lodging/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed on an undated Monroe County community lodging page; no current listing or working website found.",
+   "lat": 37.541,
+   "lon": -80.58,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
