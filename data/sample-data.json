@@ -54107,6 +54107,372 @@
    "lon": -81.7139,
    "web_presence": "chain",
    "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "REAL-LB001",
+   "slug": "tazewell-county-public-library-tazewell",
+   "name": "Tazewell County Public Library (Tazewell)",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "129 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-2541",
+   "website": "https://tcplweb.org/",
+   "hours_note": "Mon-Wed 9-5:30, Thu 9-8, Fri 9-5:30, Sat 9-1",
+   "description": "Main library of the Tazewell County Public Library system, on Main Street in downtown Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Tazewell County Public Library website (tcplweb.org); Library of Virginia directory",
+   "source_url": "https://tcplweb.org/locations-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site tcplweb.org loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-LB002",
+   "slug": "tazewell-county-public-library-bluefield-branch",
+   "name": "Tazewell County Public Library (Bluefield Branch)",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "108 Huffard Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1577",
+   "website": "https://tcplweb.org/",
+   "hours_note": "Mon, Wed-Fri 9-5:30, Tue 11-8, Sat 9-1",
+   "description": "Bluefield, Virginia branch of the Tazewell County Public Library system.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Tazewell County Public Library website (tcplweb.org); 1000 Books Before Kindergarten Virginia library list",
+   "source_url": "https://tcplweb.org/locations-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site tcplweb.org loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-LB003",
+   "slug": "tazewell-county-public-library-richlands-branch",
+   "name": "Tazewell County Public Library (Richlands Branch)",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "102 Suffolk Ave",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-5282",
+   "website": "https://tcplweb.org/",
+   "hours_note": "Mon 11-8, Tue-Fri 9-5:30, Sat 9-1",
+   "description": "Richlands branch of the Tazewell County Public Library system.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Tazewell County Public Library website (tcplweb.org)",
+   "source_url": "https://tcplweb.org/locations-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site tcplweb.org loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-LB004",
+   "slug": "tazewell-county-public-library-pocahontas-branch",
+   "name": "Tazewell County Public Library (Pocahontas Branch)",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library"
+   ],
+   "address": "179 Centre St",
+   "town": "Pocahontas",
+   "zip": "24635",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 288-6138",
+   "website": "https://tcplweb.org/",
+   "hours_note": "Tue-Fri 12-5, Sat 10-2",
+   "description": "Pocahontas branch of the Tazewell County Public Library system.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Tazewell County Public Library website (tcplweb.org); 1000 Books Before Kindergarten Virginia library list",
+   "source_url": "https://tcplweb.org/locations-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3079,
+   "lon": -81.3488,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site tcplweb.org loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-LB005",
+   "slug": "easley-library-bluefield-university",
+   "name": "Easley Library (Bluefield University)",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library",
+    "university"
+   ],
+   "address": "3000 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.bluefield.edu/academics/easley-library/",
+   "hours_note": "Fall and spring Mon-Thu 8-10, Fri 8-5; see site for Sunday",
+   "description": "Library of Bluefield University in Bluefield, Virginia; its checkout policy includes community patrons.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "Bluefield University Easley Library page; Bluefield University undergraduate catalog 2026-2027",
+   "source_url": "https://www.bluefield.edu/academics/easley-library/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Public access is inferred from the library's checkout policy table, which lists a 'Community Patron' category; confirm borrowing eligibility with the library. The university is in Bluefield, Virginia (Tazewell County).",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site bluefield.edu loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-LB006",
+   "slug": "craft-memorial-library-bluefield",
+   "name": "Craft Memorial Library",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library",
+    "public library"
+   ],
+   "address": "600 Commerce St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-3943",
+   "website": "https://craftmemorial.lib.wv.us/",
+   "hours_note": "Mon-Thu 9:30-7, Fri-Sat 9:30-5, closed Sun",
+   "description": "Public library of Bluefield, West Virginia, in its own building since 1974 and serving Bluefield and Mercer County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "West Virginia Library Commission library directory (librarycommission.wv.gov); Craft Memorial Library website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://librarycommission.wv.gov/library_map/Pages/LibraryDetails.aspx?Title=Craft+Memorial+Library",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site craftmemorial.lib.wv.us did not load from the box on 2026-12-14 but its content was read through search results"
+  },
+  {
+   "id": "REAL-LB007",
+   "slug": "princeton-public-library-wv",
+   "name": "Princeton Public Library",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library",
+    "public library"
+   ],
+   "address": "920 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-5045",
+   "website": "https://princetonlibrarywv.com/",
+   "hours_note": "",
+   "description": "Public library in the old Princeton Post Office on Mercer Street, opened in its present building in 2010.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "West Virginia Library Commission library directory (librarycommission.wv.gov); Princeton Public Library website",
+   "source_url": "https://librarycommission.wv.gov/library_map/Pages/LibraryDetails.aspx?Title=Princeton+Public+Library",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site princetonlibrarywv.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-LB008",
+   "slug": "marsh-library-concord-university",
+   "name": "J. Frank Marsh Memorial Library (Concord University)",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library",
+    "university"
+   ],
+   "address": "1000 Vermillion St",
+   "town": "Athens",
+   "zip": "24712",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 384-5371",
+   "website": "https://www.concord.edu/about/important-offices-centers/library",
+   "hours_note": "Semester Mon-Thu 7:45-10, Fri 7:45-4, Sat-Sun noon-4",
+   "description": "Library of Concord University in Athens, Mercer County; library space is open to card holders and the general public, and residents of nearby West Virginia and Virginia counties can get a community library card.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "West Virginia Library Commission library directory (librarycommission.wv.gov); Concord University library page",
+   "source_url": "https://www.concord.edu/about/important-offices-centers/library",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Concord University's Athens campus is in Mercer County, WV.",
+   "lat": 37.4796,
+   "lon": -81.0347,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site concord.edu loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-LB009",
+   "slug": "robertson-library-bluefield-state-university",
+   "name": "William B. Robertson Library (Bluefield State University)",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [
+    "library",
+    "university"
+   ],
+   "address": "219 Rock St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-4054",
+   "website": "https://bluefieldstate.edu/library/",
+   "hours_note": "Mon-Thu 8-5, Fri 8-4, Sun 12-6 (varies during finals and breaks)",
+   "description": "Library of Bluefield State University in Bluefield, West Virginia, open to students, alumni and employees as well as residents of the community and citizens of the state.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "West Virginia Library Commission library directory (librarycommission.wv.gov); Bluefield State University library page",
+   "source_url": "https://bluefieldstate.edu/library/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site bluefieldstate.edu loaded when checked 2026-12-14"
+  },
+  {
+   "id": "UNVERIFIED-LB010",
+   "slug": "princeton-community-hospital-medical-library",
+   "name": "Princeton Community Hospital Medical Library",
+   "categories": [
+    "gov",
+    "arts"
+   ],
+   "subcategories": [
+    "Libraries"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Library",
+   "source": "",
+   "source_url": "https://librarycommission.wv.gov/library_map/Pages/county-details.aspx?County=mercer",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Not public: the West Virginia Library Commission lists it under 'Other Libraries' as a hospital medical library; no public access found.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Public place; official page used as source"
   }
  ]
 }
