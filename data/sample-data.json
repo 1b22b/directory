@@ -72350,6 +72350,786 @@
    "lon": -81.3749,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TL001",
+   "slug": "comfort-inn-bluefield",
+   "name": "Comfort Inn Bluefield",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "38769 Gov G C Peery Hwy",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-3688",
+   "website": "https://www.choicehotels.com/virginia/bluefield/comfort-inn-hotels/va447",
+   "hours_note": "",
+   "description": "Hotel at 38769 Gov G C Peery Hwy in Bluefield. Free breakfast, heated outdoor pool and hot tub. This is the Virginia side of Bluefield, in Tazewell County..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Tazewell County lodging page; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://www.choicehotels.com/virginia/bluefield/comfort-inn-hotels/va447",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-TL002",
+   "slug": "super-8-richlands-claypool-hill",
+   "name": "Super 8 by Wyndham Richlands/Claypool Hill Area",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "12367 Gov G C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-9888",
+   "website": "https://www.wyndhamhotels.com/super-8/pounding-mill-virginia/super-8-richlands-claypool-hill-area/overview",
+   "hours_note": "",
+   "description": "Hotel at 12367 Gov G C Peery Hwy in Pounding Mill. Budget hotel in Claypool Hill with free continental breakfast and Wi-Fi..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Tazewell County lodging page; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://www.wyndhamhotels.com/super-8/pounding-mill-virginia/super-8-richlands-claypool-hill-area/overview",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-TL003",
+   "slug": "holiday-inn-express-claypool-hill",
+   "name": "Holiday Inn Express & Suites Claypool Hill (Richlands Area)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "180 Clay Dr",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 596-9063",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/pounding-mill/clpva/hoteldetail",
+   "hours_note": "",
+   "description": "Hotel at 180 Clay Dr in Pounding Mill. Hotel with an indoor pool, fitness center and breakfast buffet; the Visit Tazewell County page lists it among the county's hotels..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Tazewell County lodging page; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/pounding-mill/clpva/hoteldetail",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-TL004",
+   "slug": "budget-inn-cedar-bluff-tazewell",
+   "name": "Budget Inn - Cedar Bluff",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "11965 Gov G C Peery Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-7227",
+   "website": "http://www.budgetinntc.com/",
+   "hours_note": "",
+   "description": "Roadside motel on Gov G C Peery Highway near Claypool Hill with free Wi-Fi and guest laundry.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://exa.ai/library/places?ids=j01n9kk1dmd%2Cx7n2t3cymkj%2Cq3wf6545fv0%2C4wvzwr1bn9q%2C26xy8x9cxmm%2Cjb4htr0jvrm%2Cpzbrlqczh2r%2Crryygx33ghg%2Ckww3y1vbkn3%2Ckgh3fc1kxz5",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "unknown",
+   "web_presence_note": "budgetinntc.com did not load from the checking machine; Facebook page also listed"
+  },
+  {
+   "id": "REAL-TL005",
+   "slug": "fincastle-motor-inn",
+   "name": "Fincastle Motor Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "1690 E Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-2531",
+   "website": "https://www.fincastlemotorinn.com/",
+   "hours_note": "",
+   "description": "Small motel on East Fincastle Turnpike with 40 rooms, free Wi-Fi, cable TV and free coffee.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Business website; Visit Tazewell County lodging listing; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://visittazewellcounty.org/stay/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads (JavaScript app, minimal text)"
+  },
+  {
+   "id": "REAL-TL006",
+   "slug": "tazewell-motel",
+   "name": "Tazewell Motel",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "27635 Gov G C Peery Hwy",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-5531",
+   "website": "https://www.tazewellmotel.com/",
+   "hours_note": "",
+   "description": "Family-run motel just off U.S. 460 in North Tazewell, open 24 hours, with a pool.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Business website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://exa.ai/library/places?ids=j01n9kk1dmd%2Cx7n2t3cymkj%2Cq3wf6545fv0%2C4wvzwr1bn9q%2C26xy8x9cxmm%2Cjb4htr0jvrm%2Cpzbrlqczh2r%2Crryygx33ghg%2Ckww3y1vbkn3%2Ckgh3fc1kxz5",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads; page says it was published in 2014 on a template site builder (prospect for a refresh)"
+  },
+  {
+   "id": "REAL-TL007",
+   "slug": "bluefield-motor-lodge",
+   "name": "Bluefield Motor Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "38176 Gov G C Peery Hwy",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-3355",
+   "website": "",
+   "hours_note": "",
+   "description": "Motel on Gov G C Peery Highway on the Virginia side of Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://exa.ai/library/places?ids=j01n9kk1dmd%2Cx7n2t3cymkj%2Cq3wf6545fv0%2C4wvzwr1bn9q%2C26xy8x9cxmm%2Cjb4htr0jvrm%2Cpzbrlqczh2r%2Crryygx33ghg%2Ckww3y1vbkn3%2Ckgh3fc1kxz5",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "No website of its own found; the Google listing links only to a reputation-directory page (prospect)"
+  },
+  {
+   "id": "REAL-TL008",
+   "slug": "the-traveler-on-main",
+   "name": "The Traveler on Main",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "suites",
+    "vacation rentals"
+   ],
+   "address": "465 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 250-1052",
+   "website": "https://www.thetraveleronmain.com/",
+   "hours_note": "",
+   "description": "Vacation suites in downtown Tazewell, near the Back of the Dragon motorcycle route; kitchen in every unit.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Business website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://exa.ai/library/places?ids=j01n9kk1dmd%2Cx7n2t3cymkj%2Cq3wf6545fv0%2C4wvzwr1bn9q%2C26xy8x9cxmm%2Cjb4htr0jvrm%2Cpzbrlqczh2r%2Crryygx33ghg%2Ckww3y1vbkn3%2Ckgh3fc1kxz5",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-TL009",
+   "slug": "the-dragons-den",
+   "name": "The Dragon's Den",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "vacation rentals"
+   ],
+   "address": "",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 208-4321",
+   "website": "https://explorethedragon.bookeddirectly.com/",
+   "hours_note": "",
+   "description": "Vacation lodging in Tazewell with Wi-Fi, a pool and kitchens in some rooms; same operator as Riverside Retreat and Arcade (Explore the Dragon).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://exa.ai/library/places?ids=j01n9kk1dmd%2Cx7n2t3cymkj%2Cq3wf6545fv0%2C4wvzwr1bn9q%2C26xy8x9cxmm%2Cjb4htr0jvrm%2Cpzbrlqczh2r%2Crryygx33ghg%2Ckww3y1vbkn3%2Ckgh3fc1kxz5",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "unknown",
+   "web_presence_note": "Booking page did not load from the checking machine; Facebook page listed"
+  },
+  {
+   "id": "REAL-TL010",
+   "slug": "riverside-retreat-and-arcade",
+   "name": "Riverside Retreat and Arcade",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "vacation rentals"
+   ],
+   "address": "",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 208-4321",
+   "website": "http://www.explorethedragon.com/",
+   "hours_note": "",
+   "description": "Vacation rental with kitchens in some units, listed by Heart of Appalachia as Explore the Dragon - Riverside Retreat.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Heart of Appalachia lodging list; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://heartofappalachia.com/places/explore-the-dragon-riverside-retreat/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "unknown",
+   "web_presence_note": "explorethedragon.com did not load from the checking machine; Facebook page listed"
+  },
+  {
+   "id": "REAL-TL011",
+   "slug": "real-mccoy-cabins-pocahontas",
+   "name": "Real McCoy Cabins and Trailhead ATV Resort",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals",
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "cabins",
+    "ATV",
+    "RV"
+   ],
+   "address": "",
+   "town": "Pocahontas",
+   "zip": "24635",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 945-3106",
+   "website": "https://realmccoycabins.com/",
+   "hours_note": "",
+   "description": "Cabin rentals, RV slips and group lodging in Pocahontas with direct access to Spearhead Trails and nearby Hatfield-McCoy trails.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Business website; Visit Tazewell County lodging page",
+   "source_url": "https://visittazewellcounty.org/stay/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3079,
+   "lon": -81.3488,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-TL012",
+   "slug": "foxtail-orchards",
+   "name": "Foxtail Orchards",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins"
+   ],
+   "address": "",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 200-4176",
+   "website": "",
+   "hours_note": "",
+   "description": "Cabin lodging along the Back of the Dragon route, including an arched cabin with fire pit and grill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Heart of Appalachia lodging list; Visit Tazewell County lodging page",
+   "source_url": "https://heartofappalachia.com/places/hangar-22-foxtail-orchards/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "unknown",
+   "web_presence_note": "Website link on the Heart of Appalachia page not confirmed"
+  },
+  {
+   "id": "REAL-TL013",
+   "slug": "rudys-roost-at-plum-creek-winery",
+   "name": "Rudy's Roost at Plum Creek Winery",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabin",
+    "winery"
+   ],
+   "address": "5418 Thompson Valley Rd",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Cabin on a working farm at Plum Creek Winery in Thompson Valley, with porch views and complimentary wine tastings for guests.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Heart of Appalachia lodging list; Visit Tazewell County lodging page",
+   "source_url": "https://heartofappalachia.com/places/rudys-roost-tazewell/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "unknown",
+   "web_presence_note": "Website link on the Heart of Appalachia page not confirmed; the plumcreekwinery.com domain now redirects to an unrelated Colorado winery site (prospect)"
+  },
+  {
+   "id": "REAL-TL014",
+   "slug": "cottage-at-crab-orchard",
+   "name": "Cottage at Crab Orchard",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cottage"
+   ],
+   "address": "3663 Crab Orchard Rd",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-6755",
+   "website": "https://craborchardmuseum.com/",
+   "hours_note": "",
+   "description": "860-square-foot rental cottage for four guests on the Crab Orchard Museum grounds; includes a free self-guided tour of the museum and Pioneer Park.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Heart of Appalachia lodging list; Crab Orchard Museum website",
+   "source_url": "https://heartofappalachia.com/places/cottage-at-crab-orchard/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Museum site loads (the cottage is a page on it)"
+  },
+  {
+   "id": "REAL-TL015",
+   "slug": "parsonage-guest-house-burkes-garden",
+   "name": "Parsonage Guest House in Burke's Garden",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "guest house",
+    "group lodging"
+   ],
+   "address": "",
+   "town": "Burke's Garden",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 970-6862",
+   "website": "http://VRBO.com/749443",
+   "hours_note": "",
+   "description": "Five-bedroom restored 1900s parsonage in Burke's Garden for groups of 10 to 11, about two miles from the Appalachian Trail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Heart of Appalachia lodging list",
+   "source_url": "https://heartofappalachia.com/places/parsonage-guest-house-in-burkes-garden/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Listed through a VRBO page only"
+  },
+  {
+   "id": "REAL-TL016",
+   "slug": "the-lofts-on-main",
+   "name": "The Lofts on Main",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "lofts",
+    "vacation rentals"
+   ],
+   "address": "",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Renovated downtown Tazewell loft lodging within walking distance of Main Street shops and restaurants.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Tazewell County lodging page; Heart of Appalachia lodging list",
+   "source_url": "https://visittazewellcounty.org/stay/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "unknown",
+   "web_presence_note": "No website or phone confirmed"
+  },
+  {
+   "id": "REAL-TL017",
+   "slug": "the-old-jail-tazewell",
+   "name": "The Old Jail",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "historic",
+    "inn"
+   ],
+   "address": "194 Central Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 210-4878",
+   "website": "",
+   "hours_note": "",
+   "description": "Renovated 1832 Tazewell town jail with three guest rooms, private baths, a shared kitchen and meeting rooms, near Main Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Heart of Appalachia lodging list; Visit Tazewell County lodging page",
+   "source_url": "https://heartofappalachia.com/places/the-old-jail/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "social_only",
+   "web_presence_note": "Only a Facebook page (The Old Jail LLC) linked; no website found"
+  },
+  {
+   "id": "REAL-TL018",
+   "slug": "the-buston-house-bed-breakfast",
+   "name": "The Buston House Bed & Breakfast",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast"
+   ],
+   "address": "269 Pine St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(704) 577-1665",
+   "website": "",
+   "hours_note": "",
+   "description": "Bed and breakfast on Pine Street in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Heart of Appalachia lodging list; Visit Tazewell County lodging listing",
+   "source_url": "https://heartofappalachia.com/places/the-buston-house-bed-breakfast/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "unknown",
+   "web_presence_note": "Website not confirmed (source page blocked from the checking machine)"
+  },
+  {
+   "id": "REAL-TL019",
+   "slug": "burkes-garden-hostel",
+   "name": "Burke's Garden Hostel",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "hostel",
+    "hikers",
+    "Appalachian Trail"
+   ],
+   "address": "",
+   "town": "Burke's Garden",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 722-2343",
+   "website": "https://www.burkesgardenhostel.com/",
+   "hours_note": "",
+   "description": "Hiker and cyclist hostel on a Burke's Garden farm: 10 beds in a renovated barn, private rooms, showers, Wi-Fi, laundry and shuttles to and from Walker Gap.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hostel",
+   "source": "Business website; Heart of Appalachia lodging list",
+   "source_url": "https://heartofappalachia.com/places/burkes-garden-hostel/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-TL020",
+   "slug": "cavitts-creek-park-lake-jack-witten",
+   "name": "Cavitt's Creek Park and Lake Jack Witten Campground",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground",
+    "lake",
+    "fishing"
+   ],
+   "address": "750 Recreation Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-7250",
+   "website": "",
+   "hours_note": "",
+   "description": "Tazewell County park campground on 54-acre Lake Jack Witten, open May through September with about 20 RV and tent sites with hookups.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Virginia Campground Association member listing; RV Life and Campendium-style campground directories",
+   "source_url": "https://www.virginiacamper.com/15107.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "unknown",
+   "web_presence_note": "County park website link not confirmed"
+  },
+  {
+   "id": "UNVERIFIED-TL021",
+   "slug": "sleepin-dog-loft",
+   "name": "Sleepin' Dog Loft",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [],
+   "address": "168 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "",
+   "source_url": "https://heartofappalachia.com/places/sleepin-dog-loft-tazewell/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Heart of Appalachia page was blocked from the checking machine; may be the same property as The Lofts on Main.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TL022",
+   "slug": "litz-mansion",
+   "name": "Litz Mansion",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "",
+   "source_url": "https://visittazewellcounty.org/stay/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Visit Tazewell County lists it as a short-term rental for up to 16 guests; no business name, phone or website found.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
