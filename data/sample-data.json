@@ -73925,6 +73925,830 @@
    "lon": -80.7585,
    "web_presence": "directory_only",
    "web_presence_note": "Listings link only to the Good Neighbor Pharmacy network page (mygnp.com) and a Facebook page; no website of its own found (prospect)"
+  },
+  {
+   "id": "REAL-MD001",
+   "slug": "bluefield-dental-care-honaker-patel",
+   "name": "Bluefield Dental Care (Honaker and Patel)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1717 Jefferson St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-2471",
+   "website": "https://bluefielddentalcare.com/",
+   "hours_note": "",
+   "description": "General dental office on Jefferson Street in Bluefield, WV, of Dr. Thomas Honaker and Dr. Aagna Patel.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; American Dental Association listing; Healthgrades; Google Business data (exa.ai places, Nov 2026); NPPES",
+   "source_url": "https://bluefielddentalcare.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MD002",
+   "slug": "shady-spring-dental-care-bluefield-wv",
+   "name": "Shady Spring Dental Care - Bluefield",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "2010 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-2155",
+   "website": "https://www.shadyspringdentalcare.com/",
+   "hours_note": "",
+   "description": "Bluefield, WV office of Shady Spring Dental Care on Bland Street, at the address and phone long listed for Dr. Jack Schwarz Jr.; the group also has offices in Shady Spring and Oak Hill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://www.shadyspringdentalcare.com/our-location-Bluefield-wv/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Multi-office practice site loads"
+  },
+  {
+   "id": "REAL-MD003",
+   "slug": "dynamic-dental-bluefield-wv",
+   "name": "Dynamic Dental (Dr. Ethan Lafferty)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1321 Stadium Dr",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-7135",
+   "website": "https://www.dynamicdentalonline.com/",
+   "hours_note": "",
+   "description": "General dental office of Dr. Ethan Lafferty on Stadium Drive in Bluefield, WV, offering orthodontics and oral surgery; the office address and phone were earlier listed under Dr. Harold Goforth.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Two Virginias Chamber of Commerce listing; Google Business data (exa.ai places, Nov 2026); NPPES",
+   "source_url": "https://www.dynamicdentalonline.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MD004",
+   "slug": "tlc-dental-care-bluefield-wv",
+   "name": "TLC Dental Care - Bluefield",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1609 Maryland Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-5506",
+   "website": "https://www.tlc-dentalcare.com/",
+   "hours_note": "",
+   "description": "Dental office on Maryland Avenue in Bluefield, WV; TLC Dental Care also has offices in Princeton and Welch, and the neighboring office at 1607 Maryland Avenue is listed as Bluefield Dental Associates.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data (exa.ai places, Nov 2026); NPPES",
+   "source_url": "https://www.tlc-dentalcare.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Multi-office practice site loads (small, older-style site)"
+  },
+  {
+   "id": "REAL-MD005",
+   "slug": "bluefield-dental-associates-conklin-doersch",
+   "name": "Bluefield Dental Associates (Conklin & Doersch)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1607 Maryland Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 324-8703",
+   "website": "",
+   "hours_note": "",
+   "description": "Dental office on Maryland Avenue in Bluefield, WV, listed by TLC Dental Care as the office for Medicaid, pre-employment and CHIP patients.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "TLC Dental Care contact page; Google Business data (exa.ai places, Nov 2026); NPPES",
+   "source_url": "https://www.tlc-dentalcare.com/Contact.htm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Listed on the TLC Dental Care practice site, which loads"
+  },
+  {
+   "id": "REAL-MD006",
+   "slug": "robert-r-stevens-dds-bluefield-wv",
+   "name": "Robert R. Stevens, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "116 North St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-7186",
+   "website": "",
+   "hours_note": "",
+   "description": "General dental office on North Street in Bluefield, WV.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data (exa.ai places, Nov 2026); Healthgrades; NPPES",
+   "source_url": "https://exa.ai/library/places?ids=384xtzpxtgz%2C8xnv6t79nws%2C8fqtzhlk5yn%2Cxr83w2v1mdz%2Cxpt09739j64%2Czvzx6r3l513%2Cgjptv4s4wkj%2Ccxbbzsd2whj%2C38p5yww54ry%2Cltzvtccvhm1",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Google listing links only to a Facebook page; no website found"
+  },
+  {
+   "id": "REAL-MD007",
+   "slug": "harold-d-linkous-dds-bluefield-wv",
+   "name": "Harold D. Linkous, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "2020 Washington St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-8211",
+   "website": "",
+   "hours_note": "",
+   "description": "Dental office of Dr. Harold Linkous in Bluefield, WV, listed at 2020 Washington Street (the NPPES registry gives Green Valley Business Center, Suite 206).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data (exa.ai places, Nov 2026); Guide.MD; NPPES",
+   "source_url": "https://exa.ai/library/places?ids=384xtzpxtgz%2C8xnv6t79nws%2C8fqtzhlk5yn%2Cxr83w2v1mdz%2Cxpt09739j64%2Czvzx6r3l513%2Cgjptv4s4wkj%2Ccxbbzsd2whj%2C38p5yww54ry%2Cltzvtccvhm1",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "No website found"
+  },
+  {
+   "id": "UNVERIFIED-MD008",
+   "slug": "jack-schwarz-jr-dds-bluefield-wv",
+   "name": "Jack Schwarz Jr., DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "2010 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://exa.ai/library/places?ids=384xtzpxtgz%2C8xnv6t79nws%2C8fqtzhlk5yn%2Cxr83w2v1mdz%2Cxpt09739j64%2Czvzx6r3l513%2Cgjptv4s4wkj%2Ccxbbzsd2whj%2C38p5yww54ry%2Cltzvtccvhm1",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the address and phone are now used by Shady Spring Dental Care - Bluefield; the linked site jackschwarzdds.net returns a site-not-found page.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MD009",
+   "slug": "benjamin-e-lamb-dentistry-athens",
+   "name": "Benjamin E. Lamb Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "5233 Athens Rd",
+   "town": "Athens",
+   "zip": "24712",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 384-9805",
+   "website": "",
+   "hours_note": "",
+   "description": "Dental office on Athens Road in Athens, at the address and phone earlier listed for Dr. Charles Lane.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data (exa.ai places, Nov 2026); The Health Plan 2026 dental provider directory (Nov 2026); NPPES",
+   "source_url": "https://exa.ai/library/place/7ll09pkl111",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4796,
+   "lon": -81.0347,
+   "web_presence": "directory_only",
+   "web_presence_note": "No website found"
+  },
+  {
+   "id": "REAL-MD010",
+   "slug": "david-a-najar-dds-princeton",
+   "name": "David A. Najar, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1514 N Walker St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-3711",
+   "website": "https://www.davidanajardds.com/",
+   "hours_note": "",
+   "description": "General dental office on North Walker Street in Princeton; Dr. Christopher Morabito is also listed at this office.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data (exa.ai places, Nov 2026); NPPES",
+   "source_url": "https://www.davidanajardds.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MD011",
+   "slug": "lawson-family-dentistry-princeton",
+   "name": "Lawson Family Dentistry - Princeton",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1308 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-8177",
+   "website": "https://lfdwv.com/",
+   "hours_note": "",
+   "description": "Family dental practice on Stafford Drive in Princeton, established in 1980; the practice's website gives this as its new location, and MapQuest marks the former Bluefield office on North Street closed.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://lfdwv.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MD012",
+   "slug": "branson-family-dentistry",
+   "name": "Branson Family Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "313 Courthouse Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-3050",
+   "website": "https://bfdwv.com/",
+   "hours_note": "",
+   "description": "Family, cosmetic and implant dentistry office on Courthouse Road in Princeton (Dr. Jarrod Branson).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website (search results); Google Business data (exa.ai places, Nov 2026); chamber and Yellow Pages listings",
+   "source_url": "https://bfdwv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "bfdwv.com and bransonfamilydentistrywv.com returned empty or no response from the checking machine, though they appear in search results"
+  },
+  {
+   "id": "REAL-MD013",
+   "slug": "martin-dental-associates-princeton",
+   "name": "Martin Dental Associates",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1613 Honaker Ave",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-4964",
+   "website": "",
+   "hours_note": "",
+   "description": "Dental office on Honaker Avenue in Princeton (Dr. James Martin and Dr. J. Kevin Martin).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data (exa.ai places, Nov 2026); Healthgrades; WebMD; NPPES",
+   "source_url": "https://exa.ai/library/place/zdxrhwx5jmh",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Google listing links to a Facebook page and a newspaper article; no website of its own found"
+  },
+  {
+   "id": "REAL-MD014",
+   "slug": "princeton-dental-center-veneri",
+   "name": "Princeton Dental Center - Dr. Edward Veneri",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "100 Morrison Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-8886",
+   "website": "",
+   "hours_note": "",
+   "description": "General dental office on Morrison Drive in Princeton (Dr. Edward Veneri).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data (exa.ai places, Nov 2026); Healthgrades; Yelp (updated Oct 2026); NPPES",
+   "source_url": "https://exa.ai/library/place/n1bqgcng8g9",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "broken",
+   "web_presence_note": "The Google listing links to a business.site page that returns 404 (Google shut down business.site pages); no replacement site found (prospect)"
+  },
+  {
+   "id": "REAL-MD015",
+   "slug": "jon-m-lovern-dds-princeton",
+   "name": "Jon M. Lovern, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "120 S 7th St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-9519",
+   "website": "",
+   "hours_note": "",
+   "description": "General dental office on South Seventh Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data (exa.ai places, Nov 2026); NPPES",
+   "source_url": "https://exa.ai/library/places?ids=0c4lfd82zz9%2Cb9b23x1vj0s%2Chq6nyz1kh7g%2Cn1bqgcng8g9%2Czdxrhwx5jmh%2C9v3zt3gbf5n%2C18cr2ly393w%2C9vqjynz2pb5%2Czct4b69nf42%2Ch0y2535jlvn",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Google listing links only to a Facebook page; no website found"
+  },
+  {
+   "id": "REAL-MD016",
+   "slug": "tlc-dental-care-princeton",
+   "name": "TLC Dental Care - Princeton",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "201 Locust St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-5605",
+   "website": "https://www.tlc-dentalcare.com/",
+   "hours_note": "",
+   "description": "Princeton office of TLC Dental Care on Locust Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; CareCredit listing; WebMD",
+   "source_url": "https://www.tlc-dentalcare.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Multi-office practice site loads (small, older-style site)"
+  },
+  {
+   "id": "REAL-MD017",
+   "slug": "reynolds-oral-maxillofacial-surgery",
+   "name": "Reynolds Oral & Maxillofacial Surgery",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "104 Vine St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 250-1214",
+   "website": "https://www.reynoldsoms.com/",
+   "hours_note": "",
+   "description": "Oral and maxillofacial surgery office of Dr. Kristopher Reynolds on Vine Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Healthgrades; BBB; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://www.reynoldsoms.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MD018",
+   "slug": "mountain-state-oral-facial-surgery-princeton",
+   "name": "Mountain State Oral & Facial Surgery - Princeton",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "220 Locust St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-8220",
+   "website": "https://mtstateoms.com/",
+   "hours_note": "",
+   "description": "Princeton office of Mountain State Oral & Facial Surgery on Locust Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; The Health Plan 2026 dental provider directory (Nov 2026); NPPES; Healthgrades; Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://mtstateoms.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Multi-office practice site loads"
+  },
+  {
+   "id": "REAL-MD019",
+   "slug": "bluestone-dental",
+   "name": "Bluestone Dental",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "3997 Beckley Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-4585",
+   "website": "https://bluestonehealth.net/",
+   "hours_note": "",
+   "description": "Dental clinic of Bluestone Health Association on Beckley Road in Princeton (Dr. Krystin Austin).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Bluestone Health locations page (search results); The Health Plan 2026 dental provider directory (Nov 2026); NPPES",
+   "source_url": "https://bluestonehealth.net/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "bluestonehealth.net did not load from the checking machine, though its pages appear in search results"
+  },
+  {
+   "id": "REAL-MD020",
+   "slug": "david-a-wallace-dds-princeton",
+   "name": "David A. Wallace, DDS (oral surgery)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "206 S Walker St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2611",
+   "website": "",
+   "hours_note": "",
+   "description": "Oral and maxillofacial surgery office on South Walker Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data (exa.ai places, Nov 2026); Healthgrades; Guide.MD; Mercer County community resource directory (2023)",
+   "source_url": "https://exa.ai/library/place/zs7q3jg46qs",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No website found"
+  },
+  {
+   "id": "UNVERIFIED-MD021",
+   "slug": "hubert-byron-jr-dmd-princeton",
+   "name": "Hubert H. Byron Jr., DMD",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "202 S Walker St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://exa.ai/library/places?ids=0c4lfd82zz9%2Cb9b23x1vj0s%2Chq6nyz1kh7g%2Cn1bqgcng8g9%2Czdxrhwx5jmh%2C9v3zt3gbf5n%2C18cr2ly393w%2C9vqjynz2pb5%2Czct4b69nf42%2Ch0y2535jlvn",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Google place listing exists, but a provider directory notes an expired license; no website or current source confirming the office is open.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MD022",
+   "slug": "farming-smiles-by-panucci-orthodontics",
+   "name": "Farming Smiles by Panucci Orthodontics",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "5800 Willow Bend Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3707",
+   "website": "https://farmingsmiles.com/",
+   "hours_note": "",
+   "description": "Orthodontic practice of Dr. Donna Panucci on a farm on Willow Bend Road in Union.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; American Association of Orthodontists locator; NPPES",
+   "source_url": "https://farmingsmiles.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MD023",
+   "slug": "lawson-family-dentistry-peterstown",
+   "name": "Lawson Family Dentistry - Peterstown",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "102 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-5400",
+   "website": "",
+   "hours_note": "",
+   "description": "Peterstown office of Lawson Family Dentistry on Market Street (Dr. Gary Lawson).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Google Business data (exa.ai places, Nov 2026); practice about page; Guide.MD; NPPES",
+   "source_url": "https://exa.ai/library/place/xjvxj5cd2qt",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "unknown",
+   "web_presence_note": "The listed site lawsonfamilydentistry.com did not load from the checking machine; the practice's lfdwv.com site currently shows only the Princeton office"
   }
  ]
 }
