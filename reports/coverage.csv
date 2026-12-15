@@ -54,7 +54,7 @@ Shopping & Retail,Malls & shopping centers,"Montgomery County, Virginia",2,0,0,2
 Shopping & Retail,Malls & shopping centers,"Floyd County, Virginia",1,0,0,2026-12-14
 Shopping & Retail,Malls & shopping centers,"City of Radford, Virginia",0,0,0,
 Shopping & Retail,Malls & shopping centers,"Mercer County, West Virginia",0,0,0,
-Shopping & Retail,Malls & shopping centers,"Monroe County, West Virginia",0,0,0,
+Shopping & Retail,Malls & shopping centers,"Monroe County, West Virginia",0,1,0,
 Shopping & Retail,Gifts & crafts,"Giles County, Virginia",0,0,1,
 Shopping & Retail,Gifts & crafts,"Pulaski County, Virginia",0,0,1,
 Shopping & Retail,Gifts & crafts,"Montgomery County, Virginia",0,0,1,
@@ -89,21 +89,28 @@ Shopping & Retail,Specialty stores,"Montgomery County, Virginia",0,0,0,
 Shopping & Retail,Specialty stores,"Floyd County, Virginia",0,0,0,
 Shopping & Retail,Specialty stores,"City of Radford, Virginia",0,0,0,
 Shopping & Retail,Specialty stores,"Mercer County, West Virginia",0,0,0,
-Shopping & Retail,Specialty stores,"Monroe County, West Virginia",1,0,1,2026-12-14
+Shopping & Retail,Specialty stores,"Monroe County, West Virginia",1,0,0,2026-12-14
 Shopping & Retail,Grocery stores,"Giles County, Virginia",6,1,0,2026-12-14
 Shopping & Retail,Grocery stores,"Pulaski County, Virginia",6,1,0,2026-12-14
 Shopping & Retail,Grocery stores,"Montgomery County, Virginia",15,2,0,2026-12-14
 Shopping & Retail,Grocery stores,"Floyd County, Virginia",7,1,0,2026-12-14
 Shopping & Retail,Grocery stores,"City of Radford, Virginia",3,1,0,2026-12-14
 Shopping & Retail,Grocery stores,"Mercer County, West Virginia",0,0,0,
-Shopping & Retail,Grocery stores,"Monroe County, West Virginia",0,0,0,
+Shopping & Retail,Grocery stores,"Monroe County, West Virginia",5,2,0,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Giles County, Virginia",5,0,0,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Pulaski County, Virginia",4,1,0,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Montgomery County, Virginia",8,1,0,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Floyd County, Virginia",4,0,0,2026-12-14
 Shopping & Retail,Hardware & home improvement,"City of Radford, Virginia",1,0,0,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Mercer County, West Virginia",0,0,0,
-Shopping & Retail,Hardware & home improvement,"Monroe County, West Virginia",0,0,0,
+Shopping & Retail,Hardware & home improvement,"Monroe County, West Virginia",2,0,0,2026-12-14
+Shopping & Retail,(no subcategory),"Giles County, Virginia",0,0,0,
+Shopping & Retail,(no subcategory),"Pulaski County, Virginia",0,0,0,
+Shopping & Retail,(no subcategory),"Montgomery County, Virginia",0,0,0,
+Shopping & Retail,(no subcategory),"Floyd County, Virginia",0,0,0,
+Shopping & Retail,(no subcategory),"City of Radford, Virginia",0,0,0,
+Shopping & Retail,(no subcategory),"Mercer County, West Virginia",0,0,0,
+Shopping & Retail,(no subcategory),"Monroe County, West Virginia",2,0,0,2026-12-14
 Auto,Repair & service,"Giles County, Virginia",6,0,0,2026-12-14
 Auto,Repair & service,"Pulaski County, Virginia",0,0,0,
 Auto,Repair & service,"Montgomery County, Virginia",10,0,0,2026-12-14
@@ -152,7 +159,7 @@ Auto,Gas stations,"Montgomery County, Virginia",33,2,0,2026-12-14
 Auto,Gas stations,"Floyd County, Virginia",7,0,0,2026-12-14
 Auto,Gas stations,"City of Radford, Virginia",6,1,0,2026-12-14
 Auto,Gas stations,"Mercer County, West Virginia",0,0,0,
-Auto,Gas stations,"Monroe County, West Virginia",0,0,0,
+Auto,Gas stations,"Monroe County, West Virginia",6,2,0,2026-12-14
 "Home, Building & Trades",Plumbing,"Giles County, Virginia",2,3,0,2026-12-14
 "Home, Building & Trades",Plumbing,"Pulaski County, Virginia",0,0,0,
 "Home, Building & Trades",Plumbing,"Montgomery County, Virginia",6,2,0,2026-12-14
@@ -383,7 +390,7 @@ Health & Wellness,Salons & barbers,"Montgomery County, Virginia",7,2,0,2026-12-1
 Health & Wellness,Salons & barbers,"Floyd County, Virginia",4,1,0,2026-12-14
 Health & Wellness,Salons & barbers,"City of Radford, Virginia",3,1,0,2026-12-14
 Health & Wellness,Salons & barbers,"Mercer County, West Virginia",0,0,0,
-Health & Wellness,Salons & barbers,"Monroe County, West Virginia",4,1,0,2026-12-14
+Health & Wellness,Salons & barbers,"Monroe County, West Virginia",5,1,0,2026-12-14
 Farms & Markets,Farmers markets,"Giles County, Virginia",2,0,0,2026-12-14
 Farms & Markets,Farmers markets,"Pulaski County, Virginia",1,0,0,2026-12-14
 Farms & Markets,Farmers markets,"Montgomery County, Virginia",2,0,0,2026-12-14

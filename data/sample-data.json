@@ -1023,43 +1023,6 @@
    "web_presence_note": "Sample data (invented)"
   },
   {
-   "id": "SAMPLE-0046",
-   "slug": "sample-hardware-feed",
-   "name": "Sample Hardware & Feed",
-   "categories": [
-    "shopping"
-   ],
-   "subcategories": [
-    "Specialty stores"
-   ],
-   "tags": [
-    "hardware",
-    "animal feed",
-    "garden"
-   ],
-   "address": "422 Sample Street",
-   "town": "Union",
-   "zip": "24983",
-   "county": "Monroe",
-   "state": "WV",
-   "lat": 37.6081,
-   "lon": -80.4985,
-   "online_only": false,
-   "phone": "(540) 555-0146",
-   "website": "https://example.com/sample-hardware-feed",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a hardware and feed store. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "HardwareStore",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
    "id": "SAMPLE-0047",
    "slug": "sample-springs-b-b",
    "name": "Sample Springs B&B",
@@ -42567,6 +42530,630 @@
    "lon": -80.7585,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW5001",
+   "slug": "jewells-iga-union",
+   "name": "Jewell's IGA",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "IGA",
+    "deli",
+    "supermarket"
+   ],
+   "address": "198 North St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5904",
+   "website": "",
+   "hours_note": "Mon-Sat 8-8, Sun 9-6",
+   "description": "Independent IGA supermarket on North Street in Union with deli, produce and full grocery departments.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Monroe County WV community directory (listed as Ashley's IGA, same phone); Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places?ids=z844hnp925x%2C0wbzvf92j1h%2C43wvzqksxz0%2Cysqy1893ngl%2C41063nmjdhj%2C4lb33tbq67x%2C85k16vnjnz8%2Cdqcsjr9s861%2C7xwnqjb0br1%2C57xx8xzrrd2",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The old county directory lists Ashley's IGA with this same phone number, so Ashley's is probably the former name.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; county directory and map/review directories"
+  },
+  {
+   "id": "REAL-MW5002",
+   "slug": "jewells-country-store-lindside",
+   "name": "Jewell's Country Store",
+   "categories": [
+    "shopping",
+    "auto"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Gas stations"
+   ],
+   "tags": [
+    "Exxon",
+    "groceries",
+    "pizza",
+    "diesel"
+   ],
+   "address": "8524 Seneca Trail S",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-4331",
+   "website": "",
+   "hours_note": "Mon-Sat 6-9, Sun 7-6",
+   "description": "Exxon gas station and country store on US 219 in Lindside with groceries, hardware items and a Hunt Brothers Pizza counter inside.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Exxon station locator; WV DEP underground-tank facility list (Monroe County); Travel Monroe dining page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/exxon-lindside-wv-exxon-200313103",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Also listed as Jewell's IGA Express (219 Dunkard Church Rd, same phone) and, in the old county directory, as Bob's Grocery (same phone). Hunt Brothers Pizza inside: 304-753-9595.",
+   "lat": 37.4952,
+   "lon": -80.6241,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; Exxon locator and map directories"
+  },
+  {
+   "id": "REAL-MW5003",
+   "slug": "old-country-store-greenville",
+   "name": "Old Country Store",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "country store",
+    "groceries"
+   ],
+   "address": "4990 Greenville Rd",
+   "town": "Greenville",
+   "zip": "24945",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 832-6804",
+   "website": "",
+   "hours_note": "Mon-Thu 7-9, Fri-Sat 7-10, Sun 10-8",
+   "description": "Country grocery store on Greenville Road in Greenville, open evenings and weekends.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Facebook page",
+   "source_url": "https://www.loc8nearme.com/west-virginia/greenville/old-country-store/2429245/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5164,
+   "lon": -80.7032,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-MW5004",
+   "slug": "appalachian-country-store-peterstown",
+   "name": "The Appalachian Country Store",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "bulk foods",
+    "deli",
+    "Amish",
+    "local products"
+   ],
+   "address": "3397 Seneca Trail S",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 994-4545",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30-5, Sat 8:30-3",
+   "description": "General store opened in November 2025 off US 219 near Peterstown by a New Order Amish community: bulk foods, deli sandwiches, baked goods, local dairy and meat, produce, soaps and furniture.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "West Virginia Daily News, Nov 9, 2026; The Real WV, Jan 13, 2026; Loc8NearMe",
+   "source_url": "https://wvdn.com/208268/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address geocodes to Monroe County; one map dataset wrongly files it under Gray Sulphur Springs, Virginia.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site seen; local news coverage and business directories"
+  },
+  {
+   "id": "REAL-MW5005",
+   "slug": "barn-store-gap-mills",
+   "name": "The Barn Store",
+   "categories": [
+    "shopping",
+    "auto"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Gas stations"
+   ],
+   "tags": [
+    "convenience store",
+    "fuel",
+    "diesel"
+   ],
+   "address": "8075 Sweet Springs Valley Rd",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3188",
+   "website": "",
+   "hours_note": "Mon-Fri 5:30-10, Sat 7-10, Sun 8-10",
+   "description": "Convenience store and gas station on Sweet Springs Valley Road in Gap Mills with snacks, basic groceries and diesel.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Google Maps listing data (via Exa Places, listed as Barn Store and The Barn Store); Yelp",
+   "source_url": "https://www.yelp.com/biz/the-barn-store-gap-mills",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; map and review directories"
+  },
+  {
+   "id": "UNVERIFIED-MW5006",
+   "slug": "mcbrides-general-store-ballard",
+   "name": "McBride's General Store",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Ballard",
+   "zip": "24918",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://exa.ai/library/places?ids=0zv070mp8zl%2Cm0kqxnkq2mc%2Ckxb538dv906%2C59279tffvwr%2Chpy74z57nkc%2Cxk5md267mkq%2Cw10hdhgs0wd%2Cw7m4fyq54c8%2C5lmx94938v7%2C64sl3q3wf1r",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: one map listing with 3 ratings (304-753-4642); no second source. It may be the same store as Ballard Food Center in the old county directory (304-753-4751).",
+   "lat": 37.5223,
+   "lon": -80.7455,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW5007",
+   "slug": "ballard-food-center-ballard",
+   "name": "Ballard Food Center",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Ballard",
+   "zip": "24918",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://www.monroecountywv.net/Local/Special/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed only in the old Monroe County community directory (Pat & Nora Lee Broyles, 304-753-4751); no current source found.",
+   "lat": 37.5223,
+   "lon": -80.7455,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW5008",
+   "slug": "kittles-hardware-supply-union",
+   "name": "Kittle's Hardware & Supply",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "feed",
+    "Stihl",
+    "paint",
+    "antiques"
+   ],
+   "address": "405 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3009",
+   "website": "",
+   "hours_note": "Mon-Sat 8-6, Sun 12-6",
+   "description": "Historic 14,000-square-foot hardware and feed store on Main Street in Union, reopened as a general store with tools, paint, farm supplies, local products and an antiques floor upstairs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "The Real WV, Apr 24, 2023; West Virginia Daily News, Apr 21, 2026; Google Maps listing data (via Exa Places)",
+   "source_url": "https://therealwv.com/2023/04/24/kittles-hardware-feels-like-the-past-represents-the-future/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed as Kittle Feed & Supply in the old county directory.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-MW5009",
+   "slug": "aj-reece-hardware-supply-peterstown",
+   "name": "AJ Reece Hardware & Supply Inc.",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm supply"
+   ],
+   "address": "80 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-9502",
+   "website": "http://aj-reece-hardware.edan.io/",
+   "hours_note": "Mon-Fri 7:30-6, Sat 7:30-4",
+   "description": "Local hardware and supply store on Market Street in Peterstown stocking home, farm and project supplies; named one of West Virginia's top ten local hardware stores in a 2025 Real WV poll.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "The Real WV hardware-store poll, May 21, 2025; Google Maps listing data (via Exa Places)",
+   "source_url": "https://therealwv.com/2025/05/21/the-top-10-local-hardware-stores-in-west-virginia/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "unknown",
+   "web_presence_note": "Directory lists a template site (aj-reece-hardware.edan.io); it did not load from here when checked 2026-12-14, so its status is unconfirmed"
+  },
+  {
+   "id": "REAL-MW5010",
+   "slug": "main-street-exxon-union",
+   "name": "Main Street Exxon",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Exxon",
+    "diesel"
+   ],
+   "address": "440 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4600",
+   "website": "",
+   "hours_note": "",
+   "description": "Exxon gas station with diesel on Main Street in Union.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "WV DEP underground-tank facility list (Monroe County); Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places?ids=z844hnp925x%2C0wbzvf92j1h%2C43wvzqksxz0%2Cysqy1893ngl%2C41063nmjdhj%2C4lb33tbq67x%2C85k16vnjnz8%2Cdqcsjr9s861%2C7xwnqjb0br1%2C57xx8xzrrd2",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site seen; state tank registry and map directories"
+  },
+  {
+   "id": "REAL-MW5011",
+   "slug": "sunoco-union",
+   "name": "Sunoco - Union",
+   "categories": [
+    "auto",
+    "shopping"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Sunoco",
+    "convenience store",
+    "diesel"
+   ],
+   "address": "312 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3730",
+   "website": "https://www.sunoco.com/",
+   "hours_note": "Mon-Sat 6-10, Sun 7-10",
+   "description": "Sunoco gas station and convenience store on Main Street in Union with diesel.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sunoco station listing; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.sunoco.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "chain",
+   "web_presence_note": "Sunoco brand station listing"
+  },
+  {
+   "id": "REAL-MW5012",
+   "slug": "peterstown-exxon",
+   "name": "Peterstown Exxon",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "Exxon",
+    "convenience store"
+   ],
+   "address": "Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-5311",
+   "website": "",
+   "hours_note": "",
+   "description": "Exxon gas station and convenience store on Market Street in Peterstown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Roadtrippers; USBizs business directory; Yellow List directory",
+   "source_url": "https://maps.roadtrippers.com/us/peterstown-wv/services/peterstown-exxon",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "A Peterstown Convenience Store Inc. (WV SOS #609115, 51 Market St, formed Nov 2025) may be the current operator; not confirmed.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; business directories only"
+  },
+  {
+   "id": "REAL-MW5013",
+   "slug": "new-pickaway-store",
+   "name": "New Pickaway Store",
+   "categories": [
+    "auto",
+    "shopping"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "convenience store",
+    "deli",
+    "diesel"
+   ],
+   "address": "US-219 & Route 3 W",
+   "town": "Pickaway",
+   "zip": "24976",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3030",
+   "website": "",
+   "hours_note": "",
+   "description": "Convenience store and gas station at US 219 and Route 3 West in Pickaway with gasoline, diesel, basic groceries, a small deli, pizza and hot dogs, and indoor seating.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); PlacesGuru; local business directory",
+   "source_url": "https://exa.ai/library/place/d6mqkm3rqwx",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Some directories file the store under Ronceverte 24970; it is on US 219 at Pickaway in Monroe County.",
+   "lat": 37.5733,
+   "lon": -80.4986,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; map and business directories"
+  },
+  {
+   "id": "UNVERIFIED-MW5014",
+   "slug": "maverick-xpress-lindside",
+   "name": "Maverick Xpress",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "10770 Seneca Trail S",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://opengovus.com/west-virginia-business/249970",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed in gas-station directories, but the WV Secretary of State shows Maverick Xpress, Inc. dissolved in 2021 and the property is listed for sale; likely closed.",
+   "lat": 37.4952,
+   "lon": -80.6241,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW5015",
+   "slug": "union-county-store-union",
+   "name": "Union County Store",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://www.monroecountywv.net/Local/Special/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed only in the old county directory (gas and convenience, 304-772-5205); no current source found.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW5016",
+   "slug": "maple-leaf-plaza-union",
+   "name": "Maple Leaf Plaza",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "",
+   "source_url": "https://www.wellness.com/dir/2551375/salon/bambram-s-fashion-flair/union/wv",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only as the address of a salon listing; no street address, tenant list or other source found.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW5017",
+   "slug": "country-roads-barbershop-peterstown",
+   "name": "Country Roads Barbershop",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "barber"
+   ],
+   "address": "95 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 994-2361",
+   "website": "",
+   "hours_note": "Tue-Fri 9-6, Sat 9-1",
+   "description": "Barbershop on Market Street in Peterstown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BarberShop",
+   "source": "Google Maps listing data (via Exa Places); Facebook page",
+   "source_url": "https://exa.ai/library/places?ids=1dpmbh7xtj9%2C0hcfbkqxgcq%2Cg1g7h03xpzn%2C9zndtgstk00%2Cvhq659kf86m%2Cbdc19lp4jvp%2C2xxfpr6ygs0%2C7rjvhd0np65%2Cblzr8sx9g1t%2Chrhs9s4608g",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
   }
  ]
 }
