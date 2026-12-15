@@ -133,7 +133,7 @@ Auto,Repair & service,"Montgomery County, Virginia",10,0,0,2026-12-14
 Auto,Repair & service,"Floyd County, Virginia",5,7,0,2026-12-14
 Auto,Repair & service,"City of Radford, Virginia",0,0,0,
 Auto,Repair & service,"Tazewell County, Virginia",0,0,0,
-Auto,Repair & service,"Mercer County, West Virginia",0,0,1,
+Auto,Repair & service,"Mercer County, West Virginia",34,16,0,2026-12-14
 Auto,Repair & service,"Monroe County, West Virginia",5,1,0,2026-12-14
 Auto,Dealers,"Giles County, Virginia",1,0,0,2026-12-14
 Auto,Dealers,"Pulaski County, Virginia",0,0,0,
@@ -141,7 +141,7 @@ Auto,Dealers,"Montgomery County, Virginia",4,0,0,2026-12-14
 Auto,Dealers,"Floyd County, Virginia",2,0,0,2026-12-14
 Auto,Dealers,"City of Radford, Virginia",0,0,0,
 Auto,Dealers,"Tazewell County, Virginia",0,0,0,
-Auto,Dealers,"Mercer County, West Virginia",0,0,0,
+Auto,Dealers,"Mercer County, West Virginia",19,1,0,2026-12-14
 Auto,Dealers,"Monroe County, West Virginia",0,4,0,
 Auto,Auto parts,"Giles County, Virginia",1,0,0,2026-12-14
 Auto,Auto parts,"Pulaski County, Virginia",0,0,0,
@@ -149,7 +149,7 @@ Auto,Auto parts,"Montgomery County, Virginia",4,0,0,2026-12-14
 Auto,Auto parts,"Floyd County, Virginia",1,0,0,2026-12-14
 Auto,Auto parts,"City of Radford, Virginia",0,0,0,
 Auto,Auto parts,"Tazewell County, Virginia",0,0,0,
-Auto,Auto parts,"Mercer County, West Virginia",0,0,0,
+Auto,Auto parts,"Mercer County, West Virginia",9,0,0,2026-12-14
 Auto,Auto parts,"Monroe County, West Virginia",1,1,0,2026-12-14
 Auto,Tires,"Giles County, Virginia",2,0,0,2026-12-14
 Auto,Tires,"Pulaski County, Virginia",0,0,1,
@@ -157,7 +157,7 @@ Auto,Tires,"Montgomery County, Virginia",3,0,0,2026-12-14
 Auto,Tires,"Floyd County, Virginia",2,0,0,2026-12-14
 Auto,Tires,"City of Radford, Virginia",0,0,0,
 Auto,Tires,"Tazewell County, Virginia",0,0,0,
-Auto,Tires,"Mercer County, West Virginia",0,0,0,
+Auto,Tires,"Mercer County, West Virginia",10,2,0,2026-12-14
 Auto,Tires,"Monroe County, West Virginia",1,0,0,2026-12-14
 Auto,Towing,"Giles County, Virginia",2,0,0,2026-12-14
 Auto,Towing,"Pulaski County, Virginia",0,0,1,
@@ -165,7 +165,7 @@ Auto,Towing,"Montgomery County, Virginia",3,0,0,2026-12-14
 Auto,Towing,"Floyd County, Virginia",1,0,0,2026-12-14
 Auto,Towing,"City of Radford, Virginia",0,0,0,
 Auto,Towing,"Tazewell County, Virginia",0,0,0,
-Auto,Towing,"Mercer County, West Virginia",0,0,0,
+Auto,Towing,"Mercer County, West Virginia",7,0,0,2026-12-14
 Auto,Towing,"Monroe County, West Virginia",2,1,0,2026-12-14
 Auto,Car washes,"Giles County, Virginia",2,0,0,2026-12-14
 Auto,Car washes,"Pulaski County, Virginia",0,0,0,
@@ -173,7 +173,7 @@ Auto,Car washes,"Montgomery County, Virginia",0,0,0,
 Auto,Car washes,"Floyd County, Virginia",0,0,0,
 Auto,Car washes,"City of Radford, Virginia",0,0,1,
 Auto,Car washes,"Tazewell County, Virginia",0,0,0,
-Auto,Car washes,"Mercer County, West Virginia",0,0,0,
+Auto,Car washes,"Mercer County, West Virginia",9,0,0,2026-12-14
 Auto,Car washes,"Monroe County, West Virginia",0,0,0,
 Auto,Gas stations,"Giles County, Virginia",17,0,0,2026-12-14
 Auto,Gas stations,"Pulaski County, Virginia",25,4,0,2026-12-14
@@ -181,8 +181,16 @@ Auto,Gas stations,"Montgomery County, Virginia",33,2,0,2026-12-14
 Auto,Gas stations,"Floyd County, Virginia",7,0,0,2026-12-14
 Auto,Gas stations,"City of Radford, Virginia",6,1,0,2026-12-14
 Auto,Gas stations,"Tazewell County, Virginia",0,0,0,
-Auto,Gas stations,"Mercer County, West Virginia",34,5,0,2026-12-14
+Auto,Gas stations,"Mercer County, West Virginia",34,4,0,2026-12-14
 Auto,Gas stations,"Monroe County, West Virginia",6,2,0,2026-12-14
+Auto,Car rentals,"Giles County, Virginia",0,0,0,
+Auto,Car rentals,"Pulaski County, Virginia",0,0,0,
+Auto,Car rentals,"Montgomery County, Virginia",0,0,0,
+Auto,Car rentals,"Floyd County, Virginia",0,0,0,
+Auto,Car rentals,"City of Radford, Virginia",0,0,0,
+Auto,Car rentals,"Tazewell County, Virginia",0,0,0,
+Auto,Car rentals,"Mercer County, West Virginia",3,0,0,2026-12-14
+Auto,Car rentals,"Monroe County, West Virginia",0,0,0,
 "Home, Building & Trades",Plumbing,"Giles County, Virginia",2,3,0,2026-12-14
 "Home, Building & Trades",Plumbing,"Pulaski County, Virginia",0,0,0,
 "Home, Building & Trades",Plumbing,"Montgomery County, Virginia",6,2,0,2026-12-14

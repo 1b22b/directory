@@ -44,7 +44,8 @@
     "Tires",
     "Towing",
     "Car washes",
-    "Gas stations"
+    "Gas stations",
+    "Car rentals"
    ]
   },
   {
@@ -829,43 +830,6 @@
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "LocalBusiness",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
-   "id": "SAMPLE-0042",
-   "slug": "sample-auto-glass-repair",
-   "name": "Sample Auto Glass & Repair",
-   "categories": [
-    "auto"
-   ],
-   "subcategories": [
-    "Repair & service"
-   ],
-   "tags": [
-    "windshields",
-    "brakes",
-    "inspection"
-   ],
-   "address": "394 Sample Street",
-   "town": "Bluefield",
-   "zip": "24701",
-   "county": "Mercer",
-   "state": "WV",
-   "lat": 37.298,
-   "lon": -81.2089,
-   "online_only": false,
-   "phone": "(540) 555-0142",
-   "website": "https://example.com/sample-auto-glass-repair",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for an auto glass and repair shop. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "AutoRepair",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
@@ -45040,40 +45004,6 @@
    "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
-   "id": "UNVERIFIED-MC2038",
-   "slug": "jims-service-station-princeton",
-   "name": "Jim's Service Station",
-   "categories": [
-    "auto"
-   ],
-   "subcategories": [
-    "Gas stations"
-   ],
-   "tags": [],
-   "address": "1401 Honaker Ave",
-   "town": "Princeton",
-   "zip": "24740",
-   "county": "Mercer",
-   "state": "WV",
-   "online_only": false,
-   "phone": "",
-   "website": "",
-   "hours_note": "",
-   "description": "",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "GasStation",
-   "source": "",
-   "source_url": "https://exa.ai/library/places?ids=1g8z8xwpy7t%2Cwv3bpmjfwjs%2C6c26cdhzjsz%2C87fxwwtd0s6%2Cr2cdkpjyvwy%2C52rzp54mg48%2Cmc5qhs96cys%2Cyvvdvgbzr4d%2C0lsv7699114%2Cwpjnx8yjv0t",
-   "date_verified": "",
-   "status": "unverified",
-   "note": "Unverified as a gas station: listed as an auto repair shop that also sells fuel; better suited to Auto repair in a later round.",
-   "lat": 37.4034,
-   "lon": -81.1065,
-   "web_presence": "directory_only",
-   "web_presence_note": "Seen only in a list, directory or search result"
-  },
-  {
    "id": "UNVERIFIED-MC2039",
    "slug": "a-and-d-ameer-princeton",
    "name": "A&D Ameer Inc.",
@@ -54473,6 +54403,3480 @@
    "lon": -81.1065,
    "web_presence": "own_site",
    "web_presence_note": "Public place; official page used as source"
+  },
+  {
+   "id": "REAL-MA001",
+   "slug": "bland-street-auto-center",
+   "name": "Bland Street Auto Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires",
+    "Towing"
+   ],
+   "tags": [
+    "auto repair",
+    "tires",
+    "towing",
+    "WV inspection",
+    "detailing"
+   ],
+   "address": "1810 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-5025",
+   "website": "https://blandstreetautocenterwv.com/",
+   "hours_note": "Mon-Fri 8-5:30, Sat 8-12",
+   "description": "Auto repair, tire, towing and WV inspection shop on Bland Street in Bluefield, serving the area since 2003.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Bland Street Auto Center website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://blandstreetautocenterwv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map listings link an older domain, blandstreetauto.com, which did not load on 2026-12-14; the current site is blandstreetautocenterwv.com.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA002",
+   "slug": "goins-garage-towing",
+   "name": "Goins Garage & Towing",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires",
+    "Towing"
+   ],
+   "tags": [
+    "auto repair",
+    "tires",
+    "24-hour towing",
+    "NAPA AutoCare"
+   ],
+   "address": "2320 Princeton Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 323-2503",
+   "website": "https://www.goinsgarageandtowing.com/",
+   "hours_note": "Mon-Fri 8-5; towing 24 hours",
+   "description": "NAPA AutoCare repair shop on Princeton Avenue in Bluefield offering brakes, tires, batteries and front-end work, with 24-hour towing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Goins Garage & Towing website; Google Maps listing data (via Exa Places); AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://www.goinsgarageandtowing.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data also tags it as a fuel station (gas, diesel and kerosene). A separate site, goinstowing.com ('Goings Towing'), lists the same address and the 24-hour towing number.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA003",
+   "slug": "estep-tire-auto-center",
+   "name": "Estep Tire & Auto Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [
+    "auto repair",
+    "tires",
+    "alignment",
+    "oil change"
+   ],
+   "address": "716 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-9134",
+   "website": "https://www.esteptireandautocenter.com/",
+   "hours_note": "Mon-Fri 8-5, Sat 8-12",
+   "description": "Family-owned tire and auto repair shop on Bluefield Avenue since 1990, offering alignments, brakes, suspension, oil changes and tire service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Estep Tire & Auto Center website; AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://www.esteptireandautocenter.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA004",
+   "slug": "k-b-performance",
+   "name": "K & B Performance",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "1207 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-5783",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5, Sat 9-1",
+   "description": "Auto repair shop on Bland Street in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA005",
+   "slug": "k-m-performance-auto-plus-llc",
+   "name": "K & M Performance Auto Plus LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "1014 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 323-2886",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair shop on Bluefield Avenue in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA006",
+   "slug": "wristons-repair-services",
+   "name": "Wristons Repair Services",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair",
+    "small engine"
+   ],
+   "address": "1180 Mercer Mall Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-3864",
+   "website": "",
+   "hours_note": "",
+   "description": "Repair shop on Mercer Mall Road in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "AutoRepairDirectories.com Bluefield WV; Birdeye; Loc8NearMe",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map review summaries mention lawnmower and small-engine repairs as well as auto work.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA007",
+   "slug": "brians-custom-exhaust-auto",
+   "name": "Brian's Custom Exhaust & Auto",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "exhaust",
+    "muffler",
+    "auto repair"
+   ],
+   "address": "146 Mercer Mall Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 324-2886",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30-5",
+   "description": "Exhaust and auto repair shop on Mercer Mall Road in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Birdeye",
+   "source_url": "https://www.loc8nearme.com/west-virginia/bluefield/brians-custom-exhaust-and-auto/4375667/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "A directory listing gives the address as 146 West Mercer Mall Road.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA008",
+   "slug": "steves-radiator-shop",
+   "name": "Steve's Radiator Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "radiator",
+    "auto repair"
+   ],
+   "address": "2819 Grassy Branch Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-7373",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Radiator and auto repair shop on Grassy Branch Road in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA009",
+   "slug": "millers-garage",
+   "name": "Millers Garage",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "3601 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-5277",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair garage on Coal Heritage Road in Bluewell, also associated with Coal Heritage Customs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); BBB profile for Coal Heritage Customs LLC; Birdeye; Roadtrippers",
+   "source_url": "https://reviews.birdeye.com/millers-garage-156045344455658",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Name conflict: map listings use Millers Garage, while BBB and a MapQuest description use Coal Heritage Customs LLC at the same address and phone.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA010",
+   "slug": "underwoods-transmission",
+   "name": "Underwood's Transmission",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "transmission",
+    "auto repair",
+    "WV inspection"
+   ],
+   "address": "2687 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 320-2569",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5, Sat 8-12",
+   "description": "Transmission and auto repair shop on Route 52 (Coal Heritage Road) in Bluewell, also a WV inspection station.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Loc8NearMe; Birdeye; MerchantCircle; us-locations",
+   "source_url": "https://www.loc8nearme.com/west-virginia/bluewell/underwoods-transmission/4484065/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Phone conflict: Loc8NearMe gives (304) 320-2569; MerchantCircle and a LocalSearch page give (304) 589-6678.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA011",
+   "slug": "cumberlands-finest",
+   "name": "Cumberland's Finest",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "oil change",
+    "quick lube"
+   ],
+   "address": "323 W Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-5823",
+   "website": "",
+   "hours_note": "Mon-Fri 9:30-5",
+   "description": "Oil change and light service shop on West Cumberland Road in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data links a Google business.site page that now returns 404.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "broken",
+   "web_presence_note": "Linked Google business.site page returned 404 when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA012",
+   "slug": "mikes-mobile-mechanic-llc",
+   "name": "Mike's Mobile Mechanic LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "mobile mechanic",
+    "auto repair"
+   ],
+   "address": "",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(276) 245-9476",
+   "website": "",
+   "hours_note": "",
+   "description": "Mobile mechanic serving Bluefield, listed as open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mobile service with no street address; listed by town and ZIP only.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA013",
+   "slug": "frontline-automotive-repair",
+   "name": "Frontline Automotive Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "100 S Walker St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-3344",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5, Sat 8-12",
+   "description": "Auto repair shop on South Walker Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA014",
+   "slug": "d-d-ds-automotive-inc",
+   "name": "D D D's Automotive Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [
+    "auto repair",
+    "WV inspection",
+    "oil change",
+    "tires"
+   ],
+   "address": "414 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-6229",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair, inspection, oil change and tire shop on Athens Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA015",
+   "slug": "midtown-auto-repair-and-exhaust",
+   "name": "Midtown Auto Repair and Exhaust",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [
+    "auto repair",
+    "exhaust",
+    "tires"
+   ],
+   "address": "527 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-1100",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair, exhaust and tire shop on Mercer Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://www.loc8nearme.com/west-virginia/princeton/gradys-tire-and-auto-care/4375677/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Earlier names at this address and phone: Mufflerman Tire and Auto Care (still shown by MapQuest, Yelp and Roadtrippers) and, in the Loc8NearMe URL, Grady's Tire and Auto Care.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA016",
+   "slug": "jims-service-station-honaker-ave-princeton",
+   "name": "Jim's Service Station",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair",
+    "service station"
+   ],
+   "address": "1401 Honaker Ave",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-4680",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair shop and service station on Honaker Avenue in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Birdeye; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://www.loc8nearme.com/west-virginia/princeton/jims-service-station/2298289/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Re-checked from the gas-station round, where it was hidden as a fuel seller. Map data lists it as an automotive repair shop (also a fuel station), with 29 ratings and a June 2026 review on Loc8NearMe, so it is listed under Repair & service.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA017",
+   "slug": "links-service-center",
+   "name": "Link's Service Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "1600 N Walker St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-8327",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto repair shop on North Walker Street in Princeton, offering oil changes, brakes and tire repairs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); MapQuest; Birdeye; D&B (founded 1994)",
+   "source_url": "https://www.mapquest.com/us/west-virginia/links-service-center-3015107",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA018",
+   "slug": "aamco-transmissions-total-car-care-princeton",
+   "name": "AAMCO Transmissions & Total Car Care (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "transmission",
+    "brakes",
+    "auto repair"
+   ],
+   "address": "281 Courthouse Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2153",
+   "website": "https://www.aamco.com/Auto-Repair-Center/WV/Princeton/Courthouse-Road",
+   "hours_note": "Mon-Fri 8-5, Sat 8-12",
+   "description": "AAMCO transmission, brake and auto repair center on Courthouse Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "AAMCO location page; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://www.aamco.com/Auto-Repair-Center/WV/Princeton/Courthouse-Road",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location page on aamco.com"
+  },
+  {
+   "id": "REAL-MA019",
+   "slug": "strickland-brothers-10-minute-oil-change-princeton",
+   "name": "Strickland Brothers 10 Minute Oil Change (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "oil change",
+    "quick lube"
+   ],
+   "address": "198 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.sboilchange.com/",
+   "hours_note": "Mon-Fri 8-7, Sat 8-6, Sun 10-5",
+   "description": "Quick oil change shop on Rogers Street in Princeton, also offering inspections.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Strickland Brothers website; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://www.sboilchange.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data gives phone +1 681-201-4487.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location; brand site sboilchange.com"
+  },
+  {
+   "id": "REAL-MA020",
+   "slug": "riggs-transmission",
+   "name": "Riggs Transmission",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "transmission",
+    "auto repair"
+   ],
+   "address": "4662 Kellysville Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 898-7001",
+   "website": "",
+   "hours_note": "Mon-Fri 8-4",
+   "description": "Transmission repair and rebuild shop on Kellysville Road near Princeton, also doing general auto repair.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Loc8NearMe; The Blue Book; Birdeye; search-indexed copy of riggstransmission.com",
+   "source_url": "https://www.loc8nearme.com/west-virginia/princeton/riggs-transmission/4662314/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Some listings file it under Oakvale. The site riggstransmission.com returned a 'site not found' page on 2026-12-14, though search still shows its content. Phone conflict: the site gives (304) 898-7001 and The Blue Book (304) 898-7007.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "unknown",
+   "web_presence_note": "Own site riggstransmission.com returned 'site not found' from the box on 2026-12-14; search still shows its content"
+  },
+  {
+   "id": "REAL-MA021",
+   "slug": "the-shop-automotive-repairs",
+   "name": "The Shop Automotive Repairs",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "871 Twelvemile Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 809-2854",
+   "website": "https://the-shop-automotive-repairs.ueniweb.com/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair shop on Twelve Mile Road near Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "The Shop Automotive Repairs website; BBB; Loc8NearMe; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://the-shop-automotive-repairs.ueniweb.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "own_site",
+   "web_presence_note": "Own page on the UENI platform loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA022",
+   "slug": "donleys-repair-service",
+   "name": "Donley's Repair Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair"
+   ],
+   "address": "191 Rocky Hollow Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-2583",
+   "website": "",
+   "hours_note": "Mon-Fri 7-4",
+   "description": "Auto repair shop on Rocky Hollow Road near Princeton, in business since 1981.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "AutoRepairDirectories.com Princeton WV; D&B; Loc8NearMe; Birdeye",
+   "source_url": "https://www.loc8nearme.com/west-virginia/princeton/donleys-repair-service/4375692/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA023",
+   "slug": "hatchers-repair",
+   "name": "Hatcher's Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing"
+   ],
+   "tags": [
+    "truck repair",
+    "roadside assistance",
+    "auto repair"
+   ],
+   "address": "3060 Gardner Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 910-3068",
+   "website": "https://hatchersrepair.com/",
+   "hours_note": "",
+   "description": "Repair shop near Princeton offering 24/7 emergency roadside and truck repair for trucks, trailers, heavy equipment and passenger vehicles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Hatcher's Repair website; AutoRepairDirectories.com Princeton WV; MechanicRank",
+   "source_url": "https://hatchersrepair.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "MechanicRank files it under Camp Creek; the directory lists 3060 Gardner Rd, Princeton. The site also mentions trucks and cars for sale.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA024",
+   "slug": "mountaineer-brake-specialist",
+   "name": "Mountaineer Brake Specialist",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "brakes"
+   ],
+   "address": "593 Co Hwy 19/33",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-3840",
+   "website": "",
+   "hours_note": "",
+   "description": "Brake shop near Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "AutoRepairDirectories.com Princeton WV; Birdeye",
+   "source_url": "https://autorepairdirectories.com/west-virginia/princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA025",
+   "slug": "bostics-small-engine-and-auto-repair",
+   "name": "Bostic's Small Engine and Auto Repair",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair",
+    "small engine"
+   ],
+   "address": "394 City Vw Hts Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 994-1438",
+   "website": "",
+   "hours_note": "",
+   "description": "Small engine and auto repair shop on City View Heights Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA026",
+   "slug": "cole-collision-center",
+   "name": "Cole Collision Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body"
+   ],
+   "address": "1156 Big Laurel Hwy",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-8116",
+   "website": "https://www.colechevy.com/body-shop/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Collision repair center of Cole Chevrolet GMC on Big Laurel Highway in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Google Maps listing data (via Exa Places); Cole Chevrolet body shop page; AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://www.colechevy.com/body-shop/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed separately from the Cole Chevrolet GMC dealership at the same address.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Dealer site page loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA027",
+   "slug": "bodyworks-inc",
+   "name": "Bodyworks, Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body"
+   ],
+   "address": "372 Co Hwy 19/39",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2795",
+   "website": "https://bodyworkinc.net/",
+   "hours_note": "",
+   "description": "Collision repair shop near Princeton, trading as Bodyworks for more than twenty years; the business dates to 1948.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Bodyworks Inc website; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://bodyworkinc.net/about-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The directory also gives the location as Old Pepsi Plant Road.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA028",
+   "slug": "mooneys-collision-center",
+   "name": "Mooney's Collision Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body"
+   ],
+   "address": "2923 Maple Acres Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-2991",
+   "website": "",
+   "hours_note": "Mon-Thu 9-5, Fri 9-4",
+   "description": "Collision repair shop on Maple Acres Road near Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA029",
+   "slug": "safelite-autoglass-bluefield",
+   "name": "Safelite AutoGlass (Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto glass",
+    "windshields"
+   ],
+   "address": "4200 Big Laurel Hwy",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 800-2694",
+   "website": "https://www.safelite.com/stores/bluefield",
+   "hours_note": "Mon-Sat 8-5",
+   "description": "Safelite auto glass shop on Big Laurel Highway in Bluefield, offering windshield repair and replacement and safety-system recalibration.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Safelite store page; Safelite West Virginia locations; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.safelite.com/stores/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location page on safelite.com"
+  },
+  {
+   "id": "REAL-MA030",
+   "slug": "barlows-window-tinting-llc",
+   "name": "Barlow's Window Tinting LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "window tinting"
+   ],
+   "address": "200 Straley Ave A",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 920-7727",
+   "website": "",
+   "hours_note": "Mon-Sat 9-5",
+   "description": "Automotive, commercial and residential window tinting shop on Straley Avenue in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Birdeye",
+   "source_url": "https://www.loc8nearme.com/west-virginia/princeton/barlow-s-window-tinting-llc/9998581/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address conflict: map data and Loc8NearMe give 200 Straley Ave A; Birdeye and a Facebook-based page give 210 Straley Ave A. Its listed website did not load from the box.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website barlowwindowtinting.com did not load from the box on 2026-12-14"
+  },
+  {
+   "id": "REAL-MA031",
+   "slug": "blake-tire-service",
+   "name": "Blake Tire Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires"
+   ],
+   "tags": [
+    "tires"
+   ],
+   "address": "2900 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-8718",
+   "website": "",
+   "hours_note": "",
+   "description": "Tire shop on Bluefield Avenue in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "AutoRepairDirectories.com Bluefield WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA032",
+   "slug": "barkers-muffler-tire-city",
+   "name": "Barker's Muffler & Tire City",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "muffler",
+    "exhaust"
+   ],
+   "address": "725 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2826",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5:30",
+   "description": "Tire, muffler and auto service shop on Rogers Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Its former website barkertirepros.com now redirects to an expired-domain page; its Facebook page is the remaining web presence.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page; former site barkertirepros.com now redirects to an expired-domain page"
+  },
+  {
+   "id": "REAL-MA033",
+   "slug": "king-tire-service-bluewell",
+   "name": "King Tire Service (Bluewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "auto repair"
+   ],
+   "address": "4052 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-3756",
+   "website": "https://www.kingtireservice.com/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Tire and auto service location of King Tire Service, a regional tire dealer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "King Tire Service website (contact and locations); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kingtireservice.com/Contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Regional tire chain location page"
+  },
+  {
+   "id": "REAL-MA034",
+   "slug": "king-tire-service-airport-road-bluefield",
+   "name": "King Tire Service (Airport Road, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "auto repair"
+   ],
+   "address": "6242 Airport Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-0575",
+   "website": "https://www.kingtireservice.com/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Tire and auto service location of King Tire Service, a regional tire dealer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "King Tire Service website (contact and locations); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kingtireservice.com/Contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Regional tire chain location page"
+  },
+  {
+   "id": "REAL-MA035",
+   "slug": "kings-tire-service-ingleside-princeton",
+   "name": "Kings Tire Service (Ingleside, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "auto repair"
+   ],
+   "address": "324 Ingleside Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-6313",
+   "website": "https://www.kingtireservice.com/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Tire and auto service location of King Tire Service, a regional tire dealer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "TireShop",
+   "source": "King Tire Service website (contact and locations); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kingtireservice.com/Contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Regional tire chain location page"
+  },
+  {
+   "id": "REAL-MA036",
+   "slug": "mercer-wrecker-services",
+   "name": "Mercer Wrecker Services",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "roadside assistance"
+   ],
+   "address": "210 Co Hwy 24/1",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-1100",
+   "website": "https://www.mercerwreckerservices.com/",
+   "hours_note": "",
+   "description": "Wrecker and roadside service in Princeton, in business since 1979.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Mercer Wrecker Services website; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://www.mercerwreckerservices.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA037",
+   "slug": "danieley-wrecker-llc",
+   "name": "Danieley Wrecker LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "roadside assistance",
+    "heavy-duty towing"
+   ],
+   "address": "1454 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-8880",
+   "website": "https://danieleywrecker.net/",
+   "hours_note": "",
+   "description": "Towing and roadside assistance company on Athens Road in Princeton, including heavy-duty towing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Danieley Wrecker website; WV Secretary of State record; USDOT record",
+   "source_url": "https://danieleywrecker.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "24/7 towing line (304) 425-6368.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA038",
+   "slug": "mikes-towing-service",
+   "name": "Mike's Towing Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "roadside assistance",
+    "24-hour towing"
+   ],
+   "address": "2915 Brickyard Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-8186",
+   "website": "",
+   "hours_note": "",
+   "description": "24-hour local and long-distance towing and roadside service on Brickyard Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Yelp; AllPages; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://www.yelp.com/biz/mikes-towing-princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA039",
+   "slug": "twin-states-towing-fleet-services-llc",
+   "name": "Twin States Towing & Fleet Services LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "roadside assistance",
+    "heavy-duty towing"
+   ],
+   "address": "706 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(276) 245-5147",
+   "website": "https://twinstatestowing.com/",
+   "hours_note": "",
+   "description": "24/7 light, medium and heavy-duty towing and roadside service on Rogers Street in Princeton, serving Mercer County and Southwest Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places); Twin States Towing website",
+   "source_url": "https://twinstatestowing.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data links a Google Sites page that redirected to a sign-in page from the box; twinstatestowing.com loaded.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA040",
+   "slug": "cole-chevrolet-gmc",
+   "name": "Cole Chevrolet GMC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Chevrolet",
+    "GMC",
+    "used cars"
+   ],
+   "address": "1156 Big Laurel Hwy",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(800) 491-8361",
+   "website": "https://www.colechevy.com/",
+   "hours_note": "Mon-Fri 8-7, Sat 8-6",
+   "description": "Chevrolet and GMC dealership on Big Laurel Highway in Bluefield, family-owned since 1984, with sales, service and parts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Cole Chevrolet GMC website; Google Maps listing data (via Exa Places); CARFAX dealer listing",
+   "source_url": "https://www.colechevy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Cole Chevy Pre-Owned uses the same address.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA041",
+   "slug": "bill-cole-automall-bluefield",
+   "name": "Bill Cole Automall Bluefield",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Honda",
+    "Nissan",
+    "Subaru",
+    "Kia",
+    "used cars"
+   ],
+   "address": "Route 460 Green Valley",
+   "town": "Green Valley",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 407-7263",
+   "website": "https://www.billcoleautomallbluefield.com/",
+   "hours_note": "",
+   "description": "Multi-brand auto mall on US 460 in Green Valley selling new and used Honda, Nissan, Subaru and Kia vehicles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places); Cars.com dealer page; DealerRater; CarEdge",
+   "source_url": "https://www.cars.com/dealers/9187/bill-cole-automall/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The automall site returned 403 to the box fetch. A directory also lists 'Bill Cole Collision Center, Rt 460 Green Valley'.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Dealer site returned 403 to the box fetch on 2026-12-14"
+  },
+  {
+   "id": "REAL-MA042",
+   "slug": "ramey-ford-princeton",
+   "name": "Ramey Ford Princeton",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Ford",
+    "used cars"
+   ],
+   "address": "498 Courthouse Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 716-4594",
+   "website": "https://www.rameyfordprinceton.com/",
+   "hours_note": "Mon-Fri 9-7, Sat 9-6",
+   "description": "Ford dealership on Courthouse Road in Princeton with sales, service and used vehicles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places); Ramey Ford website; CARFAX dealer listing",
+   "source_url": "https://www.rameyfordprinceton.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA043",
+   "slug": "ramey-chevrolet-gmc-princeton",
+   "name": "Ramey Chevrolet GMC (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Chevrolet",
+    "GMC",
+    "Buick",
+    "collision repair"
+   ],
+   "address": "135 Fairmont Dr",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2134",
+   "website": "https://www.rameychevroletprinceton.com/",
+   "hours_note": "",
+   "description": "Chevrolet, Buick and GMC dealership on Fairmont Drive in Princeton, part of Ramey Auto Group, with a collision body shop.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Ramey Auto Group contact page; Ramey Chevrolet Princeton website; CARFAX dealer listing",
+   "source_url": "https://www.rameycars.com/contact.htm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA044",
+   "slug": "ramey-chrysler-dodge-jeep-ram-princeton",
+   "name": "Ramey Chrysler Dodge Jeep Ram (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Chrysler",
+    "Jeep",
+    "Ram",
+    "Dodge"
+   ],
+   "address": "127 Frazier Dr",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-2151",
+   "website": "",
+   "hours_note": "",
+   "description": "Chrysler, Dodge, Jeep, Ram and Fiat dealership on Frazier Drive in Princeton, part of Ramey Auto Group.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Ramey Auto Group contact page; CARFAX dealer listing; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://www.rameycars.com/contact.htm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "own_site",
+   "web_presence_note": "Dealer group site rameycars.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA045",
+   "slug": "ramey-toyota-princeton",
+   "name": "Ramey Toyota (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Toyota"
+   ],
+   "address": "135 Frazier Dr",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-2279",
+   "website": "https://www.rameytoyota.com/",
+   "hours_note": "",
+   "description": "Toyota dealership on Frazier Drive in Princeton, part of Ramey Auto Group.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Ramey Toyota website; Toyota dealer listing; Ramey Auto Group contact page",
+   "source_url": "https://www.rameytoyota.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA046",
+   "slug": "friendship-hyundai-of-princeton",
+   "name": "Friendship Hyundai of Princeton",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "Hyundai",
+    "used cars"
+   ],
+   "address": "720 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 398-8273",
+   "website": "https://www.hyundaiwv.com/",
+   "hours_note": "",
+   "description": "Hyundai dealership on Oakvale Road in Princeton with sales, service and parts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Friendship Hyundai of Princeton website (seen in search results); search listings",
+   "source_url": "https://www.hyundaiwv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "Dealer site returned a challenge page (403) to the box fetch on 2026-12-14; content seen in search results"
+  },
+  {
+   "id": "REAL-MA047",
+   "slug": "princeton-pre-owned",
+   "name": "Princeton Pre-Owned",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "1229 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 324-4444",
+   "website": "https://www.princetonpreowned.com/",
+   "hours_note": "Mon-Fri 8:30-7, Sat 9-7, Sun 1-6",
+   "description": "Used car dealership on Stafford Drive in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Princeton Pre-Owned website (seen in search results); Loc8NearMe; Localmint; AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://www.princetonpreowned.com/contactus",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "Dealer site returned 403 to the box fetch on 2026-12-14"
+  },
+  {
+   "id": "REAL-MA048",
+   "slug": "liberty-pre-owned-autos",
+   "name": "Liberty Pre-Owned Autos",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "111 Courthouse Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-3737",
+   "website": "https://www.libertyautoswv.com/",
+   "hours_note": "Mon-Fri 9-6",
+   "description": "Used car dealership on Courthouse Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Liberty Pre-Owned Autos website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.libertyautoswv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA049",
+   "slug": "top-choice-used-cars-llc",
+   "name": "Top Choice Used Cars, LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "306 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-0001",
+   "website": "https://topchoiceusedcars.net/",
+   "hours_note": "Mon-Fri 9-6",
+   "description": "Used car dealer on Rogers Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places); AutoRepairDirectories.com Princeton WV",
+   "source_url": "https://autorepairdirectories.com/west-virginia/princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "Dealer site returned a challenge page (403) to the box fetch on 2026-12-14"
+  },
+  {
+   "id": "REAL-MA050",
+   "slug": "direct-pre-owned-auto-sales",
+   "name": "Direct Pre Owned Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "508 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(681) 282-5594",
+   "website": "",
+   "hours_note": "Mon-Fri 9-5, Sat 10-2",
+   "description": "Used car dealer on Oakvale Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed website directpreownedautos.com did not load from the box.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the box on 2026-12-14"
+  },
+  {
+   "id": "REAL-MA051",
+   "slug": "car-lot-llc",
+   "name": "Car Lot LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "336 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-9204",
+   "website": "",
+   "hours_note": "Mon-Fri 9-6, Sat 9-2",
+   "description": "Used car dealer on Oakvale Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA052",
+   "slug": "east-coast-auto-sales",
+   "name": "East Coast Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "452 Old Bluefield Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-8393",
+   "website": "",
+   "hours_note": "Mon-Fri 9-6, Sat 9-3:30",
+   "description": "Used car dealer on Old Bluefield Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA053",
+   "slug": "princeton-motors-sales-inc",
+   "name": "Princeton Motors Sales Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "car dealer",
+    "used cars"
+   ],
+   "address": "1986 Athens Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-6636",
+   "website": "",
+   "hours_note": "Mon-Fri 8-6",
+   "description": "Car dealer on Athens Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places); Yellow Pages",
+   "source_url": "https://www.yellowpages.com/princeton-wv/mip/princeton-motors-485848997",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA054",
+   "slug": "in-out-used-auto-sales",
+   "name": "In & Out Used Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "370 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 427-6281",
+   "website": "https://www.inandoutusedautosales.com/",
+   "hours_note": "",
+   "description": "Used car dealer on Bluefield Avenue in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "In & Out Used Auto Sales website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.inandoutusedautosales.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA055",
+   "slug": "farmers-auto-sales",
+   "name": "Farmer's Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "2601 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-3228",
+   "website": "",
+   "hours_note": "Mon-Fri 9-5:30",
+   "description": "Used car dealer on Bluefield Avenue in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed website FarmersAutoSales.com did not load from the box.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the box on 2026-12-14"
+  },
+  {
+   "id": "REAL-MA056",
+   "slug": "frostys-used-cars",
+   "name": "Frosty's Used Cars",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "1471 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-7061",
+   "website": "",
+   "hours_note": "Mon-Sat 12-7",
+   "description": "Used car dealer on Coal Heritage Road in the Brushfork area of Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data places it in the Brush Fork area. Listed site frostys-used-cars.lany.io did not load from the box.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA057",
+   "slug": "460-auto-sales",
+   "name": "460 Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "4805 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 800-5400",
+   "website": "",
+   "hours_note": "Mon-Fri 9-6, Sat 9-3",
+   "description": "Car dealer on East Cumberland Road in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA058",
+   "slug": "brushfork-used-auto-mart",
+   "name": "Brushfork Used Auto Mart",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "used cars",
+    "car dealer"
+   ],
+   "address": "3621 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-7165",
+   "website": "",
+   "hours_note": "Mon-Fri 10-5",
+   "description": "Used car dealer on Coal Heritage Road in Bluewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA059",
+   "slug": "advance-auto-parts-east-cumberland-road-bluefield",
+   "name": "Advance Auto Parts (East Cumberland Road, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "3160 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-6940",
+   "website": "https://stores.advanceautoparts.com/wv/bluefield/3160-e-cumberland-rd",
+   "hours_note": "",
+   "description": "Auto parts store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Advance Auto Parts store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://stores.advanceautoparts.com/wv/bluefield/3160-e-cumberland-rd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-MA060",
+   "slug": "advance-auto-parts-coal-heritage-road-bluewell",
+   "name": "Advance Auto Parts (Coal Heritage Road, Bluewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "3890 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-6312",
+   "website": "https://stores.advanceautoparts.com/wv/bluefield/3890-coal-heritage-rd",
+   "hours_note": "",
+   "description": "Auto parts store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Advance Auto Parts store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://stores.advanceautoparts.com/wv/bluefield/3890-coal-heritage-rd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-MA061",
+   "slug": "advance-auto-parts-stafford-drive-princeton",
+   "name": "Advance Auto Parts (Stafford Drive, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "1116 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-1163",
+   "website": "https://stores.advanceautoparts.com/wv/princeton/1116-stafford-dr",
+   "hours_note": "",
+   "description": "Auto parts store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Advance Auto Parts store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://stores.advanceautoparts.com/wv/princeton/1116-stafford-dr",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-MA062",
+   "slug": "oreilly-auto-parts-bluefield-avenue-bluefield",
+   "name": "O'Reilly Auto Parts (Bluefield Avenue, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "500 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 960-4218",
+   "website": "https://locations.oreillyauto.com/en-us/wv/bluefield/autoparts-4897.html",
+   "hours_note": "",
+   "description": "Auto parts store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "O'Reilly Auto Parts store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.oreillyauto.com/en-us/wv/bluefield/autoparts-4897.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-MA063",
+   "slug": "oreilly-auto-parts-courthouse-road-princeton",
+   "name": "O'Reilly Auto Parts (Courthouse Road, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "155 Courthouse Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-1162",
+   "website": "https://locations.oreillyauto.com/en-us/wv/princeton/autoparts-3946.html",
+   "hours_note": "",
+   "description": "Auto parts store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "O'Reilly Auto Parts store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.oreillyauto.com/en-us/wv/princeton/autoparts-3946.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-MA064",
+   "slug": "autozone-bluefield-avenue-bluefield",
+   "name": "AutoZone (Bluefield Avenue, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "711 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 324-8281",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto parts store on Bluefield Avenue in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "AutoZone store page (seen in search results); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.autozone.com/locations/wv/bluefield/711-bluefield-ave.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-MA065",
+   "slug": "autozone-stafford-drive-princeton",
+   "name": "AutoZone (Stafford Drive, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts"
+   ],
+   "address": "915 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-0096",
+   "website": "",
+   "hours_note": "",
+   "description": "Auto parts store on Stafford Drive in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "AutoZone store page (seen in search results); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.autozone.com/locations/wv/princeton/915-stafford-dr.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-MA066",
+   "slug": "napa-auto-parts-princeton-avenue-bluefield",
+   "name": "NAPA Auto Parts - Wilson's Auto Parts & Supply (Princeton Avenue, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "NAPA"
+   ],
+   "address": "214 Princeton Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-9600",
+   "website": "",
+   "hours_note": "",
+   "description": "NAPA auto parts store on Princeton Avenue in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Roadtrippers",
+   "source_url": "https://www.loc8nearme.com/west-virginia/bluefield/napa-auto-parts/353914/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store; NAPA store page"
+  },
+  {
+   "id": "REAL-MA067",
+   "slug": "napa-auto-parts-mercer-street-princeton",
+   "name": "NAPA Auto Parts - Wilson's Auto Parts & Supply (Mercer Street, Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "NAPA"
+   ],
+   "address": "601 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-2300",
+   "website": "https://www.napaonline.com/en/wv/princeton/store/22303",
+   "hours_note": "Mon-Fri 7:30-5:30, Sat 8-1",
+   "description": "NAPA auto parts store on Mercer Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "NAPA store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.napaonline.com/en/wv/princeton/store/22303",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-MA068",
+   "slug": "tidal-wave-auto-spa-princeton",
+   "name": "Tidal Wave Auto Spa (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash"
+   ],
+   "address": "285 Greasy Ridge Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.tidalwaveautospa.com/location/princeton-wv/",
+   "hours_note": "Daily 8-8",
+   "description": "Express car wash with vacuums on Greasy Ridge Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Tidal Wave Auto Spa location page",
+   "source_url": "https://www.tidalwaveautospa.com/location/princeton-wv/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location page"
+  },
+  {
+   "id": "REAL-MA069",
+   "slug": "city-auto-wash",
+   "name": "City Auto Wash",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash",
+    "self-serve bays"
+   ],
+   "address": "301 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2808",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "24-hour self-serve and automatic car wash on Rogers Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA070",
+   "slug": "ultimate-shine-express",
+   "name": "Ultimate Shine Express",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash",
+    "detailing"
+   ],
+   "address": "102 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 921-2689",
+   "website": "",
+   "hours_note": "Daily 7-7",
+   "description": "Car wash and detailing business on Oakvale Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA071",
+   "slug": "princeton-laserwash",
+   "name": "Princeton Laserwash",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash"
+   ],
+   "address": "1299 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Automatic car wash on Stafford Drive in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA072",
+   "slug": "finishline-carwash-and-detail-center",
+   "name": "Finishline Carwash and Detail Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash",
+    "detailing"
+   ],
+   "address": "2432 Princeton Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 952-7072",
+   "website": "",
+   "hours_note": "",
+   "description": "Car wash and detailing center on Princeton Avenue in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places); WshCar listing",
+   "source_url": "https://wshcar.com/carwash/location/finishline-carwash-and-detail-center-bluefield-wv",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA073",
+   "slug": "scrubbies-car-wash-coal-heritage-road-bluewell",
+   "name": "Scrubbies Car Wash (Coal Heritage Road, Bluewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash",
+    "self-serve bays"
+   ],
+   "address": "3621 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-7627",
+   "website": "",
+   "hours_note": "",
+   "description": "Self-serve and automatic car wash on Coal Heritage Road in Bluewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places); Find My Car Wash listing",
+   "source_url": "https://findmycarwash.com/wash/scrubbies-car-wash-bluefield-wv/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed site scrubbies-wash-bluefield.keeq.io did not load from the box.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website did not load from the box on 2026-12-14"
+  },
+  {
+   "id": "REAL-MA074",
+   "slug": "bluewell-car-atv-wash",
+   "name": "Bluewell Car & ATV Wash",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "car wash",
+    "self-serve bays",
+    "ATV wash"
+   ],
+   "address": "3349 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Self-serve wash bays for cars, ATVs and UTVs on Coal Heritage Road in Bluewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Find My Car Wash listing; CornerCarWash listing",
+   "source_url": "https://findmycarwash.com/wash/bluewell-car-atv-wash-bluefield-wv/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-MA075",
+   "slug": "four-sons-detailing-llc",
+   "name": "Four Sons Detailing LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "detailing"
+   ],
+   "address": "880 Mercer Mall Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 320-5288",
+   "website": "https://four-sons-detailing-llc.square.site/",
+   "hours_note": "",
+   "description": "Auto detailing shop on Mercer Mall Road in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Four Sons Detailing booking page",
+   "source_url": "https://four-sons-detailing-llc.square.site/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Booking page on Square loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MA076",
+   "slug": "platinum-mobile-detailing-llc",
+   "name": "Platinum Mobile Detailing LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car washes"
+   ],
+   "tags": [
+    "detailing",
+    "mobile detailing"
+   ],
+   "address": "100 Straley Ave",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 887-0401",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5, Sat 10-5",
+   "description": "Mobile detailing business in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoWash",
+   "source": "Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mobile service; street address as listed on map data.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-MA077",
+   "slug": "enterprise-rent-a-car-princeton",
+   "name": "Enterprise Rent-A-Car (Princeton)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car rentals"
+   ],
+   "tags": [
+    "car rental"
+   ],
+   "address": "464 Old Bluefield Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-3030",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5:30",
+   "description": "Enterprise car rental branch on Old Bluefield Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRental",
+   "source": "Enterprise location page (seen in search results)",
+   "source_url": "https://www.enterprise.com/en/car-rental-locations/us/wv/princeton-403b.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location page"
+  },
+  {
+   "id": "REAL-MA078",
+   "slug": "enterprise-rent-a-car-bluefield",
+   "name": "Enterprise Rent-A-Car (Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car rentals"
+   ],
+   "tags": [
+    "car rental"
+   ],
+   "address": "1156 Big Laurel Hwy",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Enterprise car rental branch at Cole Chevrolet on Big Laurel Highway in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRental",
+   "source": "Enterprise location page (seen in search results)",
+   "source_url": "https://www.enterprise.fr/en/car-hire-locations/us/wv/bluefield-68bf.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Located at the Cole Chevrolet GMC dealership.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location page"
+  },
+  {
+   "id": "REAL-MA079",
+   "slug": "hertz-mercer-county-airport-bluefield",
+   "name": "Hertz (Mercer County Airport, Bluefield)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Car rentals"
+   ],
+   "tags": [
+    "car rental",
+    "airport"
+   ],
+   "address": "300 Markell Dr Suite 101",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-3388",
+   "website": "",
+   "hours_note": "",
+   "description": "Hertz car rental counter at Mercer County Airport in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRental",
+   "source": "Roadtrippers; Mapdoor",
+   "source_url": "https://maps.roadtrippers.com/us/bluefield-wv/services/hertz-bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location"
+  },
+  {
+   "id": "UNVERIFIED-MA080",
+   "slug": "taylors-garage",
+   "name": "Taylors Garage",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://www.yelp.com/biz/taylors-garage-princeton",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: garage on Oakvale Road with no street number; latest review seen is from August 2023.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA081",
+   "slug": "wicked-wrenches-automotive",
+   "name": "wicked wrenches automotive",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "1228 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: 3 ratings averaging 3.0 and unusual listed hours; no second source.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA082",
+   "slug": "freds-auto-repair-maintenance",
+   "name": "Fred's Auto Repair & Maintenance",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "1120 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory entry with no phone or reviews.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-MA083",
+   "slug": "s-r-t-ified-auto-care",
+   "name": "s.r.t.ified Auto care",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "1001 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory entry with no reviews; same address as Walker's Xplicit Diesel.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA084",
+   "slug": "walkers-xplicit-diesel-llc",
+   "name": "Walker's Xplicit Diesel LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "1001 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: diesel repair listing with 5 reviews; current operation not confirmed by a second source.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA085",
+   "slug": "belchers-alignment",
+   "name": "Belcher's Alignment",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: no street address or phone listed; 2 reviews.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA086",
+   "slug": "lorton-lick-truck-service",
+   "name": "Lorton Lick Truck Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "2465 Lorton Lick Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://autorepairdirectories.com/west-virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: truck repair shop; not confirmed as serving passenger cars or currently operating.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA087",
+   "slug": "buddys-body-shop",
+   "name": "Buddy's Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "1300 Princeton Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "",
+   "source_url": "https://citytocitymarket.com/buddys-body-shop-bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: body shop listed by directories with 4 reviews; no current confirmation found.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA088",
+   "slug": "princeton-collision-center-llc",
+   "name": "Princeton Collision Center LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "114 Fuss Creek Ln",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "",
+   "source_url": "https://theautobodydirectory.com/shop/princeton-collision-center-llc-ob_53716b1d-7198-4b0d-a9a8-2b849b5cf1ff",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: MapQuest titles a listing at this address 'Collision Princeton - CLOSED', though a Facebook-based page shows an April 2026 post.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook/social page only"
+  },
+  {
+   "id": "UNVERIFIED-MA089",
+   "slug": "kirbys-paint-and-body-shop",
+   "name": "Kirby's Paint and Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "138 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoBodyShop",
+   "source": "",
+   "source_url": "https://www.yellowpages.com/princeton-wv/mip/kirbys-paint-and-body-shop-4967312",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: body shop listed by directories with no reviews; current operation not confirmed.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA090",
+   "slug": "chips-b-gone-windshield-repair-headlight-restoration",
+   "name": "Chips-B-Gone Windshield Repair & Headlight Restoration",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "340 Damson Ave",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://chipsbgonewindshieldrepair.localsearch.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: windshield repair business with 3 reviews and a Wix page; address may be a residence and current operation is unconfirmed.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-MA091",
+   "slug": "j-docs-express-oil-change-lube",
+   "name": "J Doc's Express Oil Change & Lube",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "3621 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://www.mapquest.com/us/west-virginia/j-docs-express-oil-change-lube-410798697",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: oil change shop known from older directories only.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA092",
+   "slug": "monro-firestone-complete-auto-care-oakvale-road",
+   "name": "Monro / Firestone Complete Auto Care (Oakvale Road)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [],
+   "address": "329 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://www.2findlocal.com/b/4622295/monro-muffler-brake-amp-service-princeton-wv",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: 2findlocal lists both Monro and Firestone at 329 Oakvale Rd; no current store page found.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "UNVERIFIED-MA093",
+   "slug": "2-guys-repair-and-service",
+   "name": "2 Guys Repair and Service",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Tires"
+   ],
+   "tags": [],
+   "address": "201 Henry St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://www.autos1000.com/US/Spanishburg/829572553814156/2-guys-repair-and-service",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed in Spanishburg by one source and at 201 Henry St, Bluefield by another; current operation unconfirmed.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA094",
+   "slug": "mikes-auto-repair-athens",
+   "name": "Mike's Auto Repair (Athens)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "506 S State St",
+   "town": "Athens",
+   "zip": "24712",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://carhq.org/car-repair-near-me/mikes-auto-repair-on-south-state-street/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: single directory source.",
+   "lat": 37.4796,
+   "lon": -81.0347,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA095",
+   "slug": "tims-auto-service-athens",
+   "name": "Tim's Auto Service (Athens)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "3949 Hinton Rd",
+   "town": "Athens",
+   "zip": "24712",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://autorepairdirectories.com/west-virginia/athens",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory entry with 1 review.",
+   "lat": 37.4796,
+   "lon": -81.0347,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MA096",
+   "slug": "belcher-auto-sales",
+   "name": "Belcher Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "3580 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://used-car-dealers.cmac.ws/belcher-auto-sales/88970/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: older directory listing whose website field points to ezpawn.com.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }

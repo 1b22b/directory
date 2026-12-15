@@ -19,7 +19,7 @@ CATS = [
  ("shopping","Shopping & Retail","#8a3f6b",'<path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2"/>',
   ["Downtown shops","Malls & shopping centers","Gifts & crafts","Antiques & thrift","Clothing","Books","Specialty stores","Grocery stores","Hardware & home improvement"]),
  ("auto","Auto","#3b5a7a",'<path d="M3 15v-3l2-5h14l2 5v3M3 15h18M3 15v3h3v-3M18 15v3h3v-3"/><circle cx="7.5" cy="12.3" r=".8"/><circle cx="16.5" cy="12.3" r=".8"/>',
-  ["Repair & service","Dealers","Auto parts","Tires","Towing","Car washes","Gas stations"]),
+  ["Repair & service","Dealers","Auto parts","Tires","Towing","Car washes","Gas stations","Car rentals"]),
  ("home","Home, Building & Trades","#8a6a1f",'<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>',
   ["Plumbing","Handyman","Roofing","Electrical","HVAC","Carpentry & remodeling","Landscaping","Tree service","Pest control"]),
  ("pro","Professional & Financial Services","#4a4a6a",'<path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/>',
