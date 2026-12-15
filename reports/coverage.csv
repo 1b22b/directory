@@ -348,7 +348,7 @@ Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",5,3,0,2026-12-
 Health & Wellness,Clinics & doctors,"Floyd County, Virginia",4,0,0,2026-12-14
 Health & Wellness,Clinics & doctors,"City of Radford, Virginia",3,1,0,2026-12-14
 Health & Wellness,Clinics & doctors,"Mercer County, West Virginia",0,0,1,
-Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",0,0,0,
+Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",1,0,0,2026-12-14
 Health & Wellness,Dentists,"Giles County, Virginia",0,0,0,
 Health & Wellness,Dentists,"Pulaski County, Virginia",0,0,1,
 Health & Wellness,Dentists,"Montgomery County, Virginia",0,0,0,
@@ -467,7 +467,7 @@ Arts & Cultural Resources,Libraries,"Montgomery County, Virginia",3,0,0,2026-12-
 Arts & Cultural Resources,Libraries,"Floyd County, Virginia",1,0,0,2026-12-14
 Arts & Cultural Resources,Libraries,"City of Radford, Virginia",1,0,0,2026-12-14
 Arts & Cultural Resources,Libraries,"Mercer County, West Virginia",0,0,0,
-Arts & Cultural Resources,Libraries,"Monroe County, West Virginia",0,0,1,
+Arts & Cultural Resources,Libraries,"Monroe County, West Virginia",2,0,0,2026-12-14
 Arts & Cultural Resources,Cultural centers & festivals,"Giles County, Virginia",0,0,0,
 Arts & Cultural Resources,Cultural centers & festivals,"Pulaski County, Virginia",1,0,0,2026-12-14
 Arts & Cultural Resources,Cultural centers & festivals,"Montgomery County, Virginia",1,0,0,2026-12-14
@@ -558,14 +558,14 @@ Government Offices & Services,"Town, county & city offices","Montgomery County, 
 Government Offices & Services,"Town, county & city offices","Floyd County, Virginia",2,0,0,2026-12-14
 Government Offices & Services,"Town, county & city offices","City of Radford, Virginia",1,0,0,2026-12-14
 Government Offices & Services,"Town, county & city offices","Mercer County, West Virginia",0,0,0,
-Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",0,0,0,
+Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",4,0,0,2026-12-14
 Government Offices & Services,Courts & clerks,"Giles County, Virginia",2,0,0,2026-12-14
 Government Offices & Services,Courts & clerks,"Pulaski County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Courts & clerks,"Montgomery County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Courts & clerks,"Floyd County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Courts & clerks,"City of Radford, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Courts & clerks,"Mercer County, West Virginia",0,0,0,
-Government Offices & Services,Courts & clerks,"Monroe County, West Virginia",0,0,0,
+Government Offices & Services,Courts & clerks,"Monroe County, West Virginia",3,0,0,2026-12-14
 Government Offices & Services,DMV,"Giles County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,DMV,"Pulaski County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,DMV,"Montgomery County, Virginia",1,0,0,2026-12-14
@@ -579,42 +579,42 @@ Government Offices & Services,Social services,"Montgomery County, Virginia",1,0,
 Government Offices & Services,Social services,"Floyd County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Social services,"City of Radford, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Social services,"Mercer County, West Virginia",0,0,0,
-Government Offices & Services,Social services,"Monroe County, West Virginia",0,0,0,
+Government Offices & Services,Social services,"Monroe County, West Virginia",1,0,0,2026-12-14
 Government Offices & Services,Health departments,"Giles County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Health departments,"Pulaski County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Health departments,"Montgomery County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Health departments,"Floyd County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Health departments,"City of Radford, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Health departments,"Mercer County, West Virginia",0,0,0,
-Government Offices & Services,Health departments,"Monroe County, West Virginia",0,0,0,
+Government Offices & Services,Health departments,"Monroe County, West Virginia",1,0,0,2026-12-14
 Government Offices & Services,Law enforcement,"Giles County, Virginia",3,0,0,2026-12-14
 Government Offices & Services,Law enforcement,"Pulaski County, Virginia",2,0,0,2026-12-14
 Government Offices & Services,Law enforcement,"Montgomery County, Virginia",3,0,0,2026-12-14
 Government Offices & Services,Law enforcement,"Floyd County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Law enforcement,"City of Radford, Virginia",2,0,0,2026-12-14
 Government Offices & Services,Law enforcement,"Mercer County, West Virginia",0,0,0,
-Government Offices & Services,Law enforcement,"Monroe County, West Virginia",0,0,0,
+Government Offices & Services,Law enforcement,"Monroe County, West Virginia",2,0,0,2026-12-14
 Government Offices & Services,Post offices,"Giles County, Virginia",1,2,0,2026-12-14
 Government Offices & Services,Post offices,"Pulaski County, Virginia",0,2,0,
 Government Offices & Services,Post offices,"Montgomery County, Virginia",1,1,0,2026-12-14
 Government Offices & Services,Post offices,"Floyd County, Virginia",5,0,0,2026-12-14
 Government Offices & Services,Post offices,"City of Radford, Virginia",0,1,0,
 Government Offices & Services,Post offices,"Mercer County, West Virginia",0,0,0,
-Government Offices & Services,Post offices,"Monroe County, West Virginia",0,0,0,
+Government Offices & Services,Post offices,"Monroe County, West Virginia",9,1,0,2026-12-14
 Government Offices & Services,Libraries,"Giles County, Virginia",3,1,0,2026-12-14
 Government Offices & Services,Libraries,"Pulaski County, Virginia",2,0,0,2026-12-14
 Government Offices & Services,Libraries,"Montgomery County, Virginia",3,0,0,2026-12-14
 Government Offices & Services,Libraries,"Floyd County, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Libraries,"City of Radford, Virginia",1,0,0,2026-12-14
 Government Offices & Services,Libraries,"Mercer County, West Virginia",0,0,0,
-Government Offices & Services,Libraries,"Monroe County, West Virginia",0,0,0,
+Government Offices & Services,Libraries,"Monroe County, West Virginia",2,0,0,2026-12-14
 Government Offices & Services,Emergency services,"Giles County, Virginia",0,0,0,
 Government Offices & Services,Emergency services,"Pulaski County, Virginia",0,0,0,
 Government Offices & Services,Emergency services,"Montgomery County, Virginia",0,0,0,
 Government Offices & Services,Emergency services,"Floyd County, Virginia",0,0,0,
 Government Offices & Services,Emergency services,"City of Radford, Virginia",0,0,0,
 Government Offices & Services,Emergency services,"Mercer County, West Virginia",0,0,0,
-Government Offices & Services,Emergency services,"Monroe County, West Virginia",0,0,0,
+Government Offices & Services,Emergency services,"Monroe County, West Virginia",1,0,0,2026-12-14
 Community & Education,Nonprofits,"Giles County, Virginia",0,0,0,
 Community & Education,Nonprofits,"Pulaski County, Virginia",0,0,0,
 Community & Education,Nonprofits,"Montgomery County, Virginia",0,0,1,
@@ -642,7 +642,7 @@ Community & Education,Churches & faith groups,"Montgomery County, Virginia",18,3
 Community & Education,Churches & faith groups,"Floyd County, Virginia",18,8,0,2026-12-14
 Community & Education,Churches & faith groups,"City of Radford, Virginia",6,1,0,2026-12-14
 Community & Education,Churches & faith groups,"Mercer County, West Virginia",0,0,0,
-Community & Education,Churches & faith groups,"Monroe County, West Virginia",0,0,0,
+Community & Education,Churches & faith groups,"Monroe County, West Virginia",8,2,0,2026-12-14
 Community & Education,Schools & colleges,"Giles County, Virginia",1,0,0,2026-12-14
 Community & Education,Schools & colleges,"Pulaski County, Virginia",1,0,0,2026-12-14
 Community & Education,Schools & colleges,"Montgomery County, Virginia",3,0,0,2026-12-14
@@ -656,4 +656,4 @@ Community & Education,Youth & family,"Montgomery County, Virginia",0,0,0,
 Community & Education,Youth & family,"Floyd County, Virginia",0,0,0,
 Community & Education,Youth & family,"City of Radford, Virginia",0,0,0,
 Community & Education,Youth & family,"Mercer County, West Virginia",0,0,0,
-Community & Education,Youth & family,"Monroe County, West Virginia",0,0,1,
+Community & Education,Youth & family,"Monroe County, West Virginia",0,0,0,
