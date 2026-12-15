@@ -262,7 +262,7 @@ def landing_page(listings, loc=None):
 </section>
 <p class="status" id="status" aria-live="polite">%(status)s</p>
 <ul class="doc-list" id="results">%(items)s</ul>
-<p class="pitches">Prototype notes: ZIP distances use Census ZIP-area center points, so they are approximate. Sample listing positions are the town ZIP center plus a small offset; real entries would be geocoded once.</p>
+<p class="pitches">Prototype notes: ZIP distances use Census ZIP-area center points, so they are approximate. Listing positions come from the address where known, otherwise the town ZIP center.</p>
 </main>
 <footer class="footband">%(locales)s<p>New River Directory, prototype. Not live. Photos from Wikimedia Commons are credited in <a href="%(base)sphoto-credits.csv">photo-credits.csv</a>.</p><p class="data-link"><a href="%(base)sabout-the-data/">About the data</a></p></footer>
 %(scope)s<script src="%(base)sdata/sample-data.js"></script><script src="%(base)sdata/zips.js"></script>

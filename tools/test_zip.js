@@ -27,16 +27,19 @@ ok(r10.results.every(x=>x.distance<=10),'10-mile radius returns only listings wi
 const arts=S.search(data,zips,{zip:'24134',radius:0,category:'arts'});
 ok(arts.results.length>=6&&arts.results.every(x=>x.listing.categories.includes('arts')),'category filter arts: '+arts.results.length+' results');
 const shop=S.search(data,zips,{radius:0,category:'shopping'}).results.map(x=>x.listing.slug);
-ok(shop.includes('sample-riverside-pottery-gallery')&&S.search(data,zips,{radius:0,category:'arts'}).results.some(x=>x.listing.slug==='sample-riverside-pottery-gallery'),'multi-category listing appears under both arts and shopping');
+// a real listing that is in two top categories must appear under both
+const multi=data.listings.find(l=>l.categories.length>1);
+const inCat=c=>S.search(data,zips,{radius:0,category:c}).results.some(x=>x.listing.slug===multi.slug);
+ok(multi&&multi.categories.every(inCat),'multi-category listing ('+multi.slug+': '+multi.categories.join(', ')+') appears under each of its categories');
 // 6. online checkbox
 const off=S.search(data,zips,{zip:'24134',radius:10,includeOnline:false}), on=S.search(data,zips,{zip:'24134',radius:10,includeOnline:true});
-const fiddle='sample-fiddle-banjo-youtube-channel';
-ok(!off.results.some(x=>x.listing.slug===fiddle),'Floyd-based YouTube listing hidden from a 10-mile Pearisburg search when the box is unchecked');
-ok(on.results.some(x=>x.listing.slug===fiddle&&x.beyond),'same listing shown (flagged beyond radius) when "include online" is checked');
-ok(on.results.length===off.results.length+on.outside&&on.outside>=1,'checkbox adds only online listings ('+on.outside+')');
+const onlineSlugs=data.listings.filter(l=>l.online_only).map(l=>l.slug);   // online-only listings (none at present)
+ok(!off.results.some(x=>x.beyond),'no listing beyond the 10-mile radius is shown when the "include online" box is unchecked');
+ok(onlineSlugs.every(s=>on.results.some(x=>x.listing.slug===s))&&on.results.filter(x=>x.beyond).every(x=>x.listing.online_only),'every online-only listing ('+onlineSlugs.length+') is shown when "include online" is checked, and only online-only listings are flagged beyond the radius');
+ok(on.results.length===off.results.length+on.outside&&on.outside===on.results.filter(x=>x.beyond).length&&(onlineSlugs.length===0||on.outside>=1),'checkbox adds only online listings ('+on.outside+')');
 ok(!on.results.some(x=>!x.listing.online_only&&x.beyond),'checkbox never adds non-online listings beyond the radius');
 // 7. keyword/tag search, unknown zip, no zip
-ok(S.search(data,zips,{radius:0,q:'kayak'}).results.some(x=>x.listing.name==='Sample Outfitters'),'tag keyword "kayak" finds the outfitter');
+ok(S.search(data,zips,{radius:0,q:'fishing'}).results.some(x=>x.listing.slug==='mill-creek-nature-park'),'tag keyword "fishing" finds a park tagged fishing');
 ok(S.search(data,zips,{zip:'99999',radius:0}).error==='unknown-zip','unknown ZIP reports an error');
 const nz=S.search(data,zips,{radius:0}).results.map(x=>x.listing.name); ok(JSON.stringify(nz)===JSON.stringify(nz.slice().sort()),'no ZIP: sorted by name');
 // 8. West Virginia (Mercer, Monroe) and the state field
@@ -73,7 +76,8 @@ ok(real.every(l=>l.source_url&&/^https?:\/\//.test(l.source_url)&&l.date_verifie
 ok(!data.listings.some(l=>l.status==='sample'&&(l.categories.includes('auto')||l.categories[0]==='food')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto listings remain in Giles or Montgomery');
 ok(!data.listings.some(l=>l.status==='sample'&&l.categories[0]==='food'&&['Giles','Montgomery','Pulaski','Radford'].includes(l.county)),'no sample food listings remain in Giles, Montgomery, Pulaski, or Radford');
 const rf=c=>real.filter(l=>l.categories.includes('food')&&l.county===c).length; ok(rf('Giles')>=20&&rf('Montgomery')>=40,'real restaurant listings: '+rf('Giles')+' in Giles, '+rf('Montgomery')+' in Montgomery');
-ok(data.listings.every(l=>l.status==='real'||l.status==='sample'),'every listing is marked real or sample');
+ok(data.listings.every(l=>l.status==='real'),'every public listing is marked real');
+ok(!allListings.some(l=>l.status==='sample')&&!fs.readdirSync(path.join(root,'listing')).some(f=>f.startsWith('sample-')),'no sample listings remain in the data, and no sample listing pages remain');
 real.forEach(l=>{ if(!fs.existsSync(path.join(root,'listing',l.slug+'.html'))) throw new Error('no page for '+l.slug); }); ok(true,'every real listing has a listing page');
 // 11. unverified entries are kept in the data but hidden everywhere on the site
 const unv=allListings.filter(l=>l.status==='unverified');
@@ -95,7 +99,7 @@ ok(md.includes('## 1. Top category by locality')&&md.includes('## 2. Holes')&&md
 ok(!sitemap.includes('/reports/')&&fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /reports/'),'reports/ is out of the sitemap and disallowed in robots.txt');
 // 13. web_presence is set on every listing, valid, and not exposed in the browser copy
 const WPV=['own_site','chain','social_only','directory_only','broken','unknown'];
-ok(allListings.every(l=>WPV.includes(l.web_presence)),'every listing (real, unverified, sample) has a valid web_presence');
+ok(allListings.every(l=>WPV.includes(l.web_presence)),'every listing (real, unverified) has a valid web_presence');
 ok(!pub.includes('web_presence')&&!md.includes('undefined'),'web_presence stays out of data/sample-data.js; report has a Web presence section: '+md.includes('## 4. Web presence'));
 // 14. public data page: real counts only, no unverified names, no web_presence; footer link on the pages; header tagline removed
 const dp=fs.readFileSync(path.join(root,'about-the-data/index.html'),'utf8');

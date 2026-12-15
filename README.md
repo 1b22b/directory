@@ -1,6 +1,6 @@
-# NRV Directory: design prototype (sample data only)
+# NRV Directory: design prototype
 
-Nothing here is live and every listing is invented. Not on GitHub Pages, no domain attached.
+Nothing here is live. The listings are real businesses and places (plus hidden unverified entries); the invented sample listings that were used for design testing have been deleted. Not on GitHub Pages, no domain attached.
 
 ## Preview locally
 
@@ -23,16 +23,16 @@ Tests: `node tools/test_zip.js` (distance sorting, online checkbox, West Virgini
 
 ## Files
 
-- `data/sample-data.json` 48 sample listings (Giles 13, Montgomery 12, Pulaski 8, Radford 4, Mercer WV 4, Monroe WV 4, Floyd 3) and the 12 categories. Each listing has a `state` (VA or WV), `photos` (empty = show the placeholder) and `photo` (list thumbnail)
+- `data/sample-data.json` the listings (real and hidden unverified; no sample listings remain) and the 12 categories. Each listing has a `state` (VA or WV), `photos` (empty = show the placeholder) and `photo` (list thumbnail)
 - `data/zips.json` ZIP centroids for the region, including Mercer and Monroe counties, WV, and Tazewell County, VA (Census 2025 ZCTA gazetteer, public domain; Tazewell ZIPs chosen with the Census 2020 ZCTA-county relationship file); `data/*.js` copies so pages also work from disk
 - `data/listing-spreadsheet-template.{xlsx,csv}` the spreadsheet for gathering real listing data
 - `img/placeholder-nrv-business.{svg,png,webp}` 3:2 "NRV Business" placeholder (1200x800); `...-thumb.*` the 528x368 version for list thumbnails (same shape as the 132x92 thumbnail slot, so nothing is letterboxed)
 - `js/search.js` haversine and filtering; `js/app.js` page behaviour (county pages set `window.NRV_SCOPE`)
-- `tools/make_sample_data.py` dev tool that regenerates the sample data (needs the Census gazetteer text file, which is not in git). Not needed once real data exists
+- `tools/make_sample_data.py` old dev tool that regenerated the sample data (needs the Census gazetteer text file, which is not in git). Do not run it now: it would overwrite the real listings
 - `listing/pitch-a|b|c.html`, `pitches.html` the three Draft 3 design pitches, kept for reference (static, not rebuilt)
 - `photo-credits.csv` credits for the Wikimedia Commons photos
 
-Before launch: replace the sample data, set `NOINDEX = False` in `tools/build_pages.py`, rebuild, and geocode real addresses.
+Before launch: finish checking the unverified entries, set `NOINDEX = False` in `tools/build_pages.py`, rebuild, and geocode real addresses.
 Data-gathering rule: searches skip photos and only fill the spreadsheet; Brian adds photos later.
 
 ## Coverage report (`reports/`)
@@ -45,7 +45,7 @@ Every build (`python3 tools/build_pages.py`) rewrites two files that show where 
   Unverified entries that have no subcategory (most unverified restaurants and auto shops) are not in the CSV rows, but they are counted in the top-category grid and listed in part 3 of the Markdown report.
 - `reports/coverage.md`: a readable summary in three parts.
   1. **Top category by locality**: real/unverified counts per top category and locality, like a progress table.
-  2. **Holes**: each top category or subcategory that has 0 real listings in a locality, followed by every listing still on sample data, grouped by locality.
+  2. **Holes**: each top category or subcategory that has 0 real listings in a locality, followed by a "Still on sample data" part, which now says there are none (the sample listings were deleted).
   3. **Unverified entries**: the hidden entries grouped by locality, each with its name, category, town, and note, so they can be checked one by one.
 
   4. **Web presence**: counts of each listing's `web_presence` per locality, and a pitch list of non-chain listings that are `social_only`, `directory_only` or `broken`.
