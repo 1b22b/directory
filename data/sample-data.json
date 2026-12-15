@@ -28,7 +28,8 @@
     "Clothing",
     "Books",
     "Specialty stores",
-    "Grocery stores"
+    "Grocery stores",
+    "Hardware & home improvement"
    ]
   },
   {
@@ -31781,7 +31782,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Grocery stores"
+    "Grocery stores",
+    "Hardware & home improvement"
    ],
    "tags": [
     "grocery",
@@ -31805,7 +31807,7 @@
    "source_url": "https://www.loc8nearme.com/virginia/copper-hill/smith-grocery/2428616/",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "A Hunt Brothers Pizza counter inside was reported but not confirmed.",
+   "note": "A Hunt Brothers Pizza counter inside was reported but not confirmed. Also listed under Hardware & home improvement.",
    "lat": 37.0534,
    "lon": -80.1508,
    "web_presence": "directory_only",
@@ -31958,6 +31960,846 @@
    "lon": -80.3213,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-HW001",
+   "slug": "tractor-supply-pearisburg",
+   "name": "Tractor Supply Co. (Pearisburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm & feed"
+   ],
+   "address": "332 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1900",
+   "website": "https://www.tractorsupply.com/tsc/store-locations/virginia",
+   "hours_note": "",
+   "description": "Farm, feed, hardware and pet supply store on North Main Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Tractor Supply store list for Virginia; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.tractorsupply.com/tsc/store-locations/virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW002",
+   "slug": "84-lumber-narrows",
+   "name": "84 Lumber (Narrows)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "lumber",
+    "building supplies"
+   ],
+   "address": "3345 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2284",
+   "website": "http://84lumber.com/",
+   "hours_note": "Mon-Fri 7-6, Sat 8-4, Sun 9-4",
+   "description": "Building materials and lumber supplier on Virginia Avenue in Narrows, listed by 84 Lumber as its Pearisburg store (#1720).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Google Maps listing data (via Exa Places); MyStore411 store listing",
+   "source_url": "https://www.mystore411.com/store/view/25003718/84-Lumber-Narrows",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW003",
+   "slug": "reeces-building-supply-do-it-best",
+   "name": "Reece's Building Supply (Do it Best)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "Do it Best",
+    "building supplies"
+   ],
+   "address": "2683 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3562",
+   "website": "https://www.doitbest.com/find-a-store/virginia/1843-reeces-building-supply/",
+   "hours_note": "Mon-Fri 7:30-5, Sat 7:30-12, Sun closed",
+   "description": "Do it Best home center on Virginia Avenue in Narrows selling hardware, building materials and lawn and garden supplies, with delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Do it Best store locator page",
+   "source_url": "https://www.doitbest.com/find-a-store/virginia/1843-reeces-building-supply/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "chain",
+   "web_presence_note": "Do it Best dealer store page on the co-op's site"
+  },
+  {
+   "id": "REAL-HW004",
+   "slug": "mckenzie-lumber-true-value",
+   "name": "McKenzie Lumber (True Value)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "True Value",
+    "lumber"
+   ],
+   "address": "741 Federal St",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2351",
+   "website": "http://www.truevalue.com/mckenzielumber",
+   "hours_note": "Mon-Fri 7:30-5, Sat 7:30-12, Sun closed",
+   "description": "True Value lumber and hardware store on Federal Street in Rich Creek, with building supplies and paint.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Google Maps listing data (via Exa Places); BusinessPlaces411 True Value listing",
+   "source_url": "https://www.businessplaces411.com/Rich-Creek/VA/true-value/home%20improvement-435001151.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-HW005",
+   "slug": "giles-farm-bureau-cooperative",
+   "name": "Giles Farm Bureau Cooperative",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm & feed",
+    "co-op"
+   ],
+   "address": "3745 Virginia Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3853",
+   "website": "https://www.gilesfarmcoop.com/",
+   "hours_note": "",
+   "description": "Local farm cooperative on Virginia Avenue in Pearisburg selling feed, seed, fertilizer and fencing and farm supplies.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Co-op website; Yellow Pages; Google Maps listing data",
+   "source_url": "https://www.gilesfarmcoop.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "A MyStore411 page titles it 'Southern States Coop - Giles Farm Bureau Coop.'; the co-op's own site uses Giles Farm Bureau Cooperative.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-HW006",
+   "slug": "lowes-christiansburg",
+   "name": "Lowe's (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "home improvement"
+   ],
+   "address": "350 Peppers Ferry Rd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-1000",
+   "website": "https://www.lowes.com/store/VA-Christiansburg/0447",
+   "hours_note": "Mon-Sat 6-9, Sun 8-8",
+   "description": "Home improvement store on Peppers Ferry Road near North Franklin Street, with lumber, building supplies, appliances and a garden center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Lowe's store page (search excerpt)",
+   "source_url": "https://www.lowes.com/store/VA-Christiansburg/0447",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW007",
+   "slug": "home-depot-christiansburg",
+   "name": "The Home Depot (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "home improvement"
+   ],
+   "address": "200 Conston Ave",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0084",
+   "website": "https://www.homedepot.com/l/Christiansburg/VA/Christiansburg/24073/4634",
+   "hours_note": "Mon-Sat 6-10, Sun 8-8",
+   "description": "Home improvement store on Conston Avenue in Christiansburg with building materials, tools, appliances and a garden and rental center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Home Depot store page (search excerpt)",
+   "source_url": "https://www.homedepot.com/l/Christiansburg/VA/Christiansburg/24073/4634",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW008",
+   "slug": "northwest-ace-hardware-blacksburg",
+   "name": "Northwest Ace Hardware (Blacksburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "Ace"
+   ],
+   "address": "801 Kabrich St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 418-4913",
+   "website": "https://www.acehardware.com/store-details/18415",
+   "hours_note": "Mon-Sat 7:45-7:15, Sun 9:45-6:15",
+   "description": "Ace Hardware store on Kabrich Street in Blacksburg with hardware, tools, paint, plumbing, electrical and garden departments.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Ace Hardware store page (search excerpt)",
+   "source_url": "https://www.acehardware.com/store-details/18415",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW009",
+   "slug": "northwest-ace-hardware-christiansburg",
+   "name": "Northwest Ace Hardware (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "Ace"
+   ],
+   "address": "520 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 394-3311",
+   "website": "https://www.acehardware.com/store-details/16995",
+   "hours_note": "Mon-Wed and Fri-Sat 7:45-7:15, Sun 9:45-6:15; Thu closed (per store page)",
+   "description": "Ace Hardware store on Roanoke Street in Christiansburg with hardware, tools, paint and garden supplies.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Ace Hardware store page (search excerpt)",
+   "source_url": "https://www.acehardware.com/store-details/16995",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The store page lists Thursday as closed; confirm hours before visiting.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW010",
+   "slug": "tractor-supply-christiansburg",
+   "name": "Tractor Supply Co. (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm & feed"
+   ],
+   "address": "1542 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-7630",
+   "website": "https://www.tractorsupply.com/tsc/store_Christiansburg-VA-24073_475",
+   "hours_note": "",
+   "description": "Farm, feed, hardware and pet supply store on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Tractor Supply store page and Virginia store list",
+   "source_url": "https://www.tractorsupply.com/tsc/store-locations/virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW011",
+   "slug": "84-lumber-christiansburg",
+   "name": "84 Lumber (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "lumber",
+    "building supplies"
+   ],
+   "address": "2245 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-1417",
+   "website": "http://84lumber.com/",
+   "hours_note": "Mon-Fri 7-6, Sat 8-12",
+   "description": "Building materials and lumber supplier on Roanoke Street in Christiansburg (#1707).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "MyStore411 store listing; New River Valley Home Builders Association directory; Google Maps listing data",
+   "source_url": "https://www.mystore411.com/store/view/25003712/84-Lumber-Christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW012",
+   "slug": "southern-states-christiansburg",
+   "name": "Southern States (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm & feed",
+    "co-op"
+   ],
+   "address": "885 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2984",
+   "website": "https://southernstates.com/apps/pages/locations/southern-states-christiansburg-va",
+   "hours_note": "",
+   "description": "Southern States cooperative store on Roanoke Street in Christiansburg selling farm, feed, pet and hardware supplies.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Southern States store page (search excerpt)",
+   "source_url": "https://southernstates.com/apps/pages/locations/southern-states-christiansburg-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW013",
+   "slug": "blacksburg-feed-seed",
+   "name": "Blacksburg Feed & Seed",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm & feed",
+    "garden supplies"
+   ],
+   "address": "1212 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-1631",
+   "website": "",
+   "hours_note": "",
+   "description": "Feed and supply store on North Main Street in Blacksburg with gardening tools and materials and fishing and hunting supplies.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Step Into Blacksburg listing; BBB profile; Google Maps listing data",
+   "source_url": "https://stepintoblacksburg.org/listing/blacksburg-feed-seed/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No own website found.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-HW014",
+   "slug": "blacksburg-hardware",
+   "name": "Blacksburg Hardware (former Blacksburg True Value)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Blacksburg True Value (Heavener Hardware) announced it was closing in Sept 2024; the Step Into Blacksburg listing for 'Blacksburg Hardware' at 201 Church St Suite A gives the First & Main office address, so it is unclear whether a store still operates.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-HW015",
+   "slug": "lowes-fairlawn",
+   "name": "Lowe's (Pulaski County / Fairlawn)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "home improvement"
+   ],
+   "address": "6115 Lowes Dr",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-7000",
+   "website": "https://www.lowes.com/store/VA-Radford/2458",
+   "hours_note": "Mon-Sat 6-9, Sun 8-8",
+   "description": "Home improvement store on Lowes Drive in the Fairlawn area, with lumber, building supplies, appliances and a garden center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Lowe's store page (search excerpt)",
+   "source_url": "https://www.lowes.com/store/VA-Radford/2458",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Lowe's titles the store 'Pulaski County Lowe's' with a Radford mailing address; Fairlawn is in Pulaski County, so it is listed under Pulaski.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW016",
+   "slug": "northwest-ace-hardware-dublin",
+   "name": "Northwest Ace Hardware (Dublin)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "Ace"
+   ],
+   "address": "4697 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-5100",
+   "website": "https://www.acehardware.com/store-details/16997",
+   "hours_note": "Mon-Wed and Fri-Sat 7:45-7:15, Sun 9:45-6:15; Thu closed (per store page)",
+   "description": "Ace Hardware store on Cleburne Boulevard in Dublin with hardware, tools, paint and garden supplies.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Ace Hardware store page (search excerpt); Apple Maps",
+   "source_url": "https://www.acehardware.com/store-details/16997",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "A Nextdoor page calls it Northwest True Value Hardware at the same address; the Ace store page uses the Ace name.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW017",
+   "slug": "tractor-supply-pulaski",
+   "name": "Tractor Supply Co. (Pulaski)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm & feed"
+   ],
+   "address": "1050 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-1173",
+   "website": "https://www.tractorsupply.com/tsc/store_Pulaski-VA-24301_1227",
+   "hours_note": "",
+   "description": "Farm, feed, hardware and pet supply store on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Tractor Supply store page and Virginia store list",
+   "source_url": "https://www.tractorsupply.com/tsc/store-locations/virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "REAL-HW018",
+   "slug": "84-lumber-pulaski",
+   "name": "84 Lumber (Pulaski)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "lumber",
+    "building supplies"
+   ],
+   "address": "4348 Count Pulaski Dr",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-8474",
+   "website": "http://84lumber.com/",
+   "hours_note": "",
+   "description": "Building materials and lumber supplier on County Pulaski Drive in Pulaski (#1708).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "MyStore411 store listing; Google Maps listing data; Facebook page",
+   "source_url": "https://www.mystore411.com/store/view/25003713/84-Lumber-Pulaski",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Directories spell the street as 'Count Pulaski Drive' and 'County Pulaski Drive'.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page"
+  },
+  {
+   "id": "UNVERIFIED-HW019",
+   "slug": "southern-states-pulaski",
+   "name": "Southern States (Pulaski)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [],
+   "address": "140 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directories list a Southern States at 140 E Main St, Pulaski (540-980-5811), but no store page on southernstates.com was confirmed.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-HW020",
+   "slug": "central-lumber-co",
+   "name": "Central Lumber Co.",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "lumber"
+   ],
+   "address": "725 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3944",
+   "website": "",
+   "hours_note": "Mon-Fri 7-5",
+   "description": "Lumber and hardware retailer on West Main Street in Radford; also listed as Central Lumber & Ace Hardware.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Roanoke Times business listing; Superlocalfirm; Opendi; Yellow List",
+   "source_url": "https://roanoke.com/places/real_estate/commercial_real_estate/business_12b8e3f9-6d71-5468-8120-17e9a757b480.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; directories agree on address and phone, but hours differ between them. Another directory gives 709H 1st St.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-HW021",
+   "slug": "c-w-harman-son",
+   "name": "C. W. Harman & Son",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm & feed",
+    "building supplies"
+   ],
+   "address": "2894 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2252",
+   "website": "https://cwharmanandson.com/",
+   "hours_note": "Mon-Fri 7-5, Sat 7-2",
+   "description": "Family-owned farm and building supply store on Floyd Highway South selling farm products, building materials and hardware, with a small engine shop.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Business website; Floyd Food guide; Southern States dealer listing",
+   "source_url": "https://cwharmanandson.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "MapQuest and a Southern States listing show a Southern States at this same address; C. W. Harman & Son appears to be the Southern States dealer there.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-HW022",
+   "slug": "g-j-ingram-son",
+   "name": "G. J. Ingram & Son",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "farm & feed",
+    "garden supplies"
+   ],
+   "address": "2107 Floyd Hwy N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3201",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned hardware and farm supply store on Floyd Highway North since 1945: farm, lawn and garden supplies, seed, fencing, feed and gasoline.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "A Guide to Floyd Food (SustainFloyd, updated May 2026); MapQuest; Google Maps listing data",
+   "source_url": "https://floydfoodguide.org/g-j-ingram-son/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No own website found; sells gasoline.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-HW023",
+   "slug": "wills-ridge-supply",
+   "name": "Wills Ridge Supply",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Hardware & home improvement"
+   ],
+   "tags": [
+    "hardware",
+    "lumber",
+    "building supplies"
+   ],
+   "address": "202 Lumber Ln NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2044",
+   "website": "https://www.willsridge.com/index.html",
+   "hours_note": "Mon-Fri 6:30-5:30, Sat 7:30-2",
+   "description": "Family-owned building supply store off Route 8 near Floyd selling lumber, roofing, insulation, plumbing and electrical supplies, with delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HardwareStore",
+   "source": "Business website (home and contact pages)",
+   "source_url": "https://www.willsridge.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
   }
  ]
 }
