@@ -4,7 +4,7 @@ Food & Drink,Restaurants,"Pulaski County, Virginia",46,0,0,2026-12-14
 Food & Drink,Restaurants,"Montgomery County, Virginia",46,0,0,2026-12-14
 Food & Drink,Restaurants,"Floyd County, Virginia",14,5,0,2026-12-14
 Food & Drink,Restaurants,"City of Radford, Virginia",25,0,0,2026-12-14
-Food & Drink,Restaurants,"Tazewell County, Virginia",44,4,0,2026-12-14
+Food & Drink,Restaurants,"Tazewell County, Virginia",77,8,0,2026-12-14
 Food & Drink,Restaurants,"Mercer County, West Virginia",100,8,0,2026-12-14
 Food & Drink,Restaurants,"Monroe County, West Virginia",14,2,0,2026-12-14
 Food & Drink,Cafes & coffee,"Giles County, Virginia",2,0,0,2026-12-14
@@ -12,7 +12,7 @@ Food & Drink,Cafes & coffee,"Pulaski County, Virginia",6,0,0,2026-12-14
 Food & Drink,Cafes & coffee,"Montgomery County, Virginia",4,0,0,2026-12-14
 Food & Drink,Cafes & coffee,"Floyd County, Virginia",3,0,0,2026-12-14
 Food & Drink,Cafes & coffee,"City of Radford, Virginia",7,0,0,2026-12-14
-Food & Drink,Cafes & coffee,"Tazewell County, Virginia",2,2,0,2026-12-14
+Food & Drink,Cafes & coffee,"Tazewell County, Virginia",6,3,0,2026-12-14
 Food & Drink,Cafes & coffee,"Mercer County, West Virginia",17,1,0,2026-12-14
 Food & Drink,Cafes & coffee,"Monroe County, West Virginia",2,0,0,2026-12-14
 Food & Drink,Bakeries,"Giles County, Virginia",1,0,0,2026-12-14
@@ -20,7 +20,7 @@ Food & Drink,Bakeries,"Pulaski County, Virginia",2,0,0,2026-12-14
 Food & Drink,Bakeries,"Montgomery County, Virginia",5,0,0,2026-12-14
 Food & Drink,Bakeries,"Floyd County, Virginia",3,0,0,2026-12-14
 Food & Drink,Bakeries,"City of Radford, Virginia",4,0,0,2026-12-14
-Food & Drink,Bakeries,"Tazewell County, Virginia",2,0,0,2026-12-14
+Food & Drink,Bakeries,"Tazewell County, Virginia",6,1,0,2026-12-14
 Food & Drink,Bakeries,"Mercer County, West Virginia",7,2,0,2026-12-14
 Food & Drink,Bakeries,"Monroe County, West Virginia",1,1,0,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Giles County, Virginia",1,0,1,2026-12-14
@@ -28,7 +28,7 @@ Food & Drink,"Breweries, wineries & cideries","Pulaski County, Virginia",5,0,0,2
 Food & Drink,"Breweries, wineries & cideries","Montgomery County, Virginia",8,0,0,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Floyd County, Virginia",3,0,0,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","City of Radford, Virginia",1,0,0,2026-12-14
-Food & Drink,"Breweries, wineries & cideries","Tazewell County, Virginia",1,1,0,2026-12-14
+Food & Drink,"Breweries, wineries & cideries","Tazewell County, Virginia",2,1,0,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Mercer County, West Virginia",1,2,0,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Monroe County, West Virginia",1,0,0,2026-12-14
 Food & Drink,Bars,"Giles County, Virginia",4,0,0,2026-12-14
@@ -36,7 +36,7 @@ Food & Drink,Bars,"Pulaski County, Virginia",2,0,0,2026-12-14
 Food & Drink,Bars,"Montgomery County, Virginia",15,0,0,2026-12-14
 Food & Drink,Bars,"Floyd County, Virginia",5,0,0,2026-12-14
 Food & Drink,Bars,"City of Radford, Virginia",6,0,0,2026-12-14
-Food & Drink,Bars,"Tazewell County, Virginia",6,3,0,2026-12-14
+Food & Drink,Bars,"Tazewell County, Virginia",10,4,0,2026-12-14
 Food & Drink,Bars,"Mercer County, West Virginia",19,2,0,2026-12-14
 Food & Drink,Bars,"Monroe County, West Virginia",0,0,0,
 Food & Drink,Food trucks,"Giles County, Virginia",0,0,0,
@@ -44,7 +44,7 @@ Food & Drink,Food trucks,"Pulaski County, Virginia",0,0,0,
 Food & Drink,Food trucks,"Montgomery County, Virginia",0,0,0,
 Food & Drink,Food trucks,"Floyd County, Virginia",0,0,0,
 Food & Drink,Food trucks,"City of Radford, Virginia",0,0,0,
-Food & Drink,Food trucks,"Tazewell County, Virginia",0,0,0,
+Food & Drink,Food trucks,"Tazewell County, Virginia",1,0,0,2026-12-14
 Food & Drink,Food trucks,"Mercer County, West Virginia",0,0,0,
 Food & Drink,Food trucks,"Monroe County, West Virginia",0,0,0,
 Shopping & Retail,Downtown shops,"Giles County, Virginia",0,0,0,

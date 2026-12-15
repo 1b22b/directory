@@ -52204,6 +52204,1513 @@
    "lon": -81.5031,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TZ2001",
+   "slug": "coaltown-taps-richlands",
+   "name": "Coaltown Taps",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries",
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "taproom",
+    "craft beer",
+    "live music"
+   ],
+   "address": "108 Fairfax Ave",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-4310",
+   "website": "https://coaltowntaps.com/",
+   "hours_note": "Hours vary by day; see site",
+   "description": "Craft beer taproom and restaurant in Richlands with house and regional brews, fried chicken, sandwiches and pretzels, live music, trivia nights and special events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BarOrPub",
+   "source": "Coaltown Taps website; Visit SWVA; Visit Tazewell County dining pages (visittazewellcounty.org); Restaurantji",
+   "source_url": "https://visitswva.org/attractions/coaltown-taps/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site coaltowntaps.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ2002",
+   "slug": "railway-depot-richlands",
+   "name": "The Railway Depot",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "Southern",
+    "pool hall",
+    "bar"
+   ],
+   "address": "1557 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 598-4487",
+   "website": "https://therailwaydepot.wixsite.com/the-railway-depot",
+   "hours_note": "Mon-Thu 9-9, Fri 9-12, Sat 10-12, Sun 9-9",
+   "description": "Southern-style restaurant, bar and pool hall on Front Street in Richlands serving burgers, steaks, sandwiches and milkshakes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "The Railway Depot website; The Crooked Road listing; Restaurantji; Google Maps listing data (via Exa Places)",
+   "source_url": "https://thecrookedroadva.com/plan/the-railway-depot-richlands/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Crooked Road lists (276) 971-6294; Google and Restaurantji list (276) 598-4487.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Wix site therailwaydepot.wixsite.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ2003",
+   "slug": "lunch-box-cafe-bakery-richlands",
+   "name": "The Lunch Box Cafe & Bakery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bakeries",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "lunch",
+    "bakery"
+   ],
+   "address": "2605 2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-9114",
+   "website": "https://thelunchboxcafeandbakery.com/",
+   "hours_note": "Mon-Thu 9-3, Fri 9-8, closed Sat-Sun",
+   "description": "Cafe and bakery on Second Street in Richlands serving weekday lunch and baked goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "The Lunch Box Cafe & Bakery website; Restaurantji; Google Maps listing data (via Exa Places)",
+   "source_url": "https://thelunchboxcafeandbakery.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site thelunchboxcafeandbakery.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ2004",
+   "slug": "liv-y-licious-richlands",
+   "name": "Liv-Y-Licious",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "custom cakes",
+    "cupcakes"
+   ],
+   "address": "203 Grayson Ave",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 433-1056",
+   "website": "https://www.facebook.com/livvylicous/",
+   "hours_note": "Mon 11-6, Tue-Fri 10-7, closed Sat-Sun",
+   "description": "Custom cake, cupcake and baked-goods shop in Richlands that also sells chicken salad and lunch items.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.restaurantji.com/va/richlands/liv-y-licious-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ2005",
+   "slug": "lou-lous-ice-cream-richlands",
+   "name": "Lou Lou's Ice Cream Parlor",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "ice cream"
+   ],
+   "address": "2633 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-4011",
+   "website": "https://www.facebook.com/profile.php?id=100070243209584",
+   "hours_note": "Daily 11-9",
+   "description": "Ice cream parlor on Front Street in Richlands that opened in July 2024.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "IceCreamShop",
+   "source": "WVVA, July 16, 2024; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.wvva.com/2024/07/16/richlands-ice-cream-parlor-celebrates-grand-opening/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ2006",
+   "slug": "richlands-coffee-co",
+   "name": "Richlands Coffee Co.",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee"
+   ],
+   "address": "1825 Front St Ste 102",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-9144",
+   "website": "",
+   "hours_note": "Mon-Fri 7-3, Sat 8-2",
+   "description": "Coffee shop on Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Google Maps listing data (via Exa Places); Roadtrippers",
+   "source_url": "https://maps.roadtrippers.com/us/richlands-va/food-drink/richlands-coffee",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories (Roadtrippers, Google listing data)"
+  },
+  {
+   "id": "REAL-TZ2007",
+   "slug": "s-l-grilling-out-richlands",
+   "name": "S&L Grilling Out",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "3118 Cedar Valley Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-4163",
+   "website": "https://www.facebook.com/669550666240008",
+   "hours_note": "Mon-Fri 10-4:30",
+   "description": "Weekday lunch restaurant on Cedar Valley Drive in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Google Maps listing data (via Exa Places); Restaurantji",
+   "source_url": "https://www.restaurantji.com/va/richlands/s-l-grilling-out-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ2008",
+   "slug": "el-burrito-loco-richlands",
+   "name": "El Burrito Loco",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican",
+    "drive-thru"
+   ],
+   "address": "3085 Cedar Valley Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 971-1814",
+   "website": "https://www.elburritorhs.com/",
+   "hours_note": "Mon-Sat 11-10, Sun 11-9",
+   "description": "Mexican restaurant with a drive-thru across from Richlands High School.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "El Burrito Loco website; Restaurantji; Yelp",
+   "source_url": "https://www.elburritorhs.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurantji also lists a second El Burrito Loco at 1600 Front Street; the restaurant's own site gives only 3085 Cedar Valley Drive.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site elburritorhs.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ2009",
+   "slug": "romas-richlands",
+   "name": "Roma's",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Italian",
+    "pizza"
+   ],
+   "address": "385 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-4464",
+   "website": "https://romasva.com/",
+   "hours_note": "Daily 10:30-10",
+   "description": "Italian restaurant on Front Street in Richlands serving pizza, pasta and calzones, with dine-in, takeout and drive-through.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Roma's website; Restaurantji; Yelp",
+   "source_url": "https://romasva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site romasva.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ2010",
+   "slug": "red-flower-richlands",
+   "name": "Red Flower",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Chinese"
+   ],
+   "address": "176 Kents Ridge Rd",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 596-9921",
+   "website": "http://redflowerchineserestaurant.food74.com",
+   "hours_note": "Tue-Sun 10-10, closed Mon",
+   "description": "Chinese restaurant on Kents Ridge Road in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Yelp; Tripadvisor; MapQuest; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.restaurantji.com/va/richlands/red-flower-chinese-restaurant-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Listed ordering site redflowerchineserestaurant.food74.com not confirmed loading; a restaurant-ordering platform page"
+  },
+  {
+   "id": "REAL-TZ2011",
+   "slug": "italian-village-richlands",
+   "name": "Italian Village (Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Italian",
+    "pizza",
+    "since 1982"
+   ],
+   "address": "3110 Cedar Valley Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-2019",
+   "website": "https://richlandsitalianvillage.com/",
+   "hours_note": "Mon-Thu 10-9, Fri-Sat 10-10, Sun 10:30-9",
+   "description": "Family-owned Italian restaurant since 1982 in the Gateway Shopping Center next to Richlands High School; it moved from Claypool Hill Mall in November 2020.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Italian Village website; Restaurantji",
+   "source_url": "https://richlandsitalianvillage.com/about/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Some directories (MapQuest, MenuPix) still show the former Claypool Hill Mall address, 1051 Claypool Hill Mall Road.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site richlandsitalianvillage.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ2012",
+   "slug": "giovannis-pizza-richlands",
+   "name": "Giovanni's Pizza (Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza"
+   ],
+   "address": "2003 2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0166",
+   "website": "https://giovannispizza.com/locations/richlands/",
+   "hours_note": "Mon-Thu 11-9, Fri-Sun 11-10",
+   "description": "Giovanni's Pizza on Second Street in Richlands serving pizza, pasta, sandwiches and sides.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Giovanni's Pizza website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://giovannispizza.com/locations/richlands/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site giovannispizza.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ2013",
+   "slug": "burger-king-richlands",
+   "name": "Burger King (Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2647 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-9774",
+   "website": "https://burgerking.com/store-locator/store/6258",
+   "hours_note": "",
+   "description": "Burger King on Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Burger King store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://burgerking.com/store-locator/store/6258",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2014",
+   "slug": "mcdonalds-richlands",
+   "name": "McDonald's (Front Street, Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2659 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-9866",
+   "website": "https://www.mcdonalds.com/us/en-us/location/VA/RICHLANDS/2659-W-FRONT-STREET/30986.html",
+   "hours_note": "",
+   "description": "McDonald's on Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "McDonald's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.mcdonalds.com/us/en-us/location/VA/RICHLANDS/2659-W-FRONT-STREET/30986.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2015",
+   "slug": "wendys-richlands",
+   "name": "Wendy's (Front Street, Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2643 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-9531",
+   "website": "https://locations.wendys.com/united-states/va/richlands/2643-front-st",
+   "hours_note": "",
+   "description": "Wendy's on Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Wendy's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.wendys.com/united-states/va/richlands/2643-front-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2016",
+   "slug": "hardees-richlands",
+   "name": "Hardee's (Second Street, Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0150",
+   "website": "https://locations.hardees.com/va/richlands/second-st/",
+   "hours_note": "",
+   "description": "Hardee's on Second Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Hardee's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.hardees.com/va/richlands/second-st/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Hardee's lists the store by street only (Second Street), with no street number.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2017",
+   "slug": "pizza-hut-richlands",
+   "name": "Pizza Hut (Front Street, Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "107 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-9635",
+   "website": "https://locations.pizzahut.com/va/richlands/107-front-st",
+   "hours_note": "",
+   "description": "Pizza Hut on Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pizza Hut store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.pizzahut.com/va/richlands/107-front-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2018",
+   "slug": "taco-bell-richlands",
+   "name": "Taco Bell (Cedar Valley Drive, Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "3121 Cedar Valley Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0654",
+   "website": "https://locations.tacobell.com/va/richlands/3121-cedar-valley-dr.html",
+   "hours_note": "",
+   "description": "Taco Bell at the Fas Mart on Cedar Valley Drive in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Taco Bell store locator; Restaurantji",
+   "source_url": "https://locations.tacobell.com/va/richlands/3121-cedar-valley-dr.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2019",
+   "slug": "subway-richlands",
+   "name": "Subway (Clinch Street, Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2940 Clinch St Ste 150",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-6324",
+   "website": "https://restaurants.subway.com/united-states/va/richlands/2940-clinch-street",
+   "hours_note": "",
+   "description": "Subway sandwich shop in the Richlands Mall on Clinch Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway store locator; Yelp; Restaurantji",
+   "source_url": "https://restaurants.subway.com/united-states/va/richlands/2940-clinch-street",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2020",
+   "slug": "huddle-house-richlands",
+   "name": "Huddle House (Richlands)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2611 S Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-9211",
+   "website": "https://www.huddlehouse.com/locations/va/richlands/2611-front-st/",
+   "hours_note": "",
+   "description": "Huddle House diner on South Front Street in Richlands serving breakfast, lunch and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Huddle House store locator; Restaurantji",
+   "source_url": "https://www.huddlehouse.com/locations/va/richlands/2611-front-st/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Yelp lists the Huddle House at 2659 Front Street; the Huddle House locator and Restaurantji give 2611 S Front Street.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "UNVERIFIED-TZ2021",
+   "slug": "el-maguey-mexican-restaurant",
+   "name": "El Maguey Mexican Restaurant",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "169 Suffolk Ave",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "https://www.restaurantji.com/va/richlands/el-maguey-mexican-restaurant-/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Closed: Restaurantji shows it closed and a reviewer reported on Dec. 11, 2025 that the phone was disconnected and it was gone.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TZ2022",
+   "slug": "sugarfoot-bakery-cafe",
+   "name": "Sugarfoot Bakery & Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries",
+    "Cafes & coffee"
+   ],
+   "tags": [],
+   "address": "1506 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "",
+   "source_url": "https://virginia-company.com/co/sugarfoot-bakery-cafe-llc",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Roadtrippers and Zmenu still list it, but the Virginia SCC record for SugarFoot Bakery & Cafe, LLC shows the company dissolved on Aug. 31, 2022.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TZ2023",
+   "slug": "el-burrito-loco-front-street",
+   "name": "El Burrito Loco (Front Street)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "1600 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "https://www.restaurantji.com/va/richlands/el-burrito-loco-2/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Restaurantji lists a second El Burrito Loco at 1600 Front Street; the restaurant's own site shows only the Cedar Valley Drive location.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "REAL-TZ2024",
+   "slug": "bellacinos-cedar-bluff",
+   "name": "Bellacino's Pizza & Grinders (Cedar Bluff)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2677 Steelsburg Hwy Ste 7",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-7400",
+   "website": "https://locations.bellacinos.com/ll/us/va/cedar-bluff/2677-Steelsburg-Hwy/",
+   "hours_note": "",
+   "description": "Bellacino's pizza and grinders restaurant on Steelsburg Highway in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Bellacino's store locator; Restaurantji",
+   "source_url": "https://locations.bellacinos.com/ll/us/va/cedar-bluff/2677-Steelsburg-Hwy/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2025",
+   "slug": "sweet-shack-cedar-bluff",
+   "name": "Sweet Shack",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "ice cream",
+    "cupcakes",
+    "milkshakes"
+   ],
+   "address": "2677 Steelsburg Hwy Ste 7",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-7400",
+   "website": "https://www.facebook.com/SweetShack24609/",
+   "hours_note": "",
+   "description": "Ice cream, milkshake and cupcake counter inside Bellacino's in Cedar Bluff, formerly Bella Creamery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "IceCreamShop",
+   "source": "Sweet Shack Facebook page; Restaurantji",
+   "source_url": "https://www.facebook.com/SweetShack24609/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares the building and phone of Bellacino's.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ2026",
+   "slug": "camjs-cafe-cedar-bluff",
+   "name": "CamJ's Cafe",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "lunch",
+    "cafe"
+   ],
+   "address": "1034 Cedar Valley Dr",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 385-3580",
+   "website": "https://www.facebook.com/people/CamJs-Cafe/100066926254895/",
+   "hours_note": "Mon, Wed-Fri 10-7, Tue 10-6, closed Sat-Sun",
+   "description": "Weekday lunch cafe on Cedar Valley Drive in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Roadtrippers; Sirved; Zmenu",
+   "source_url": "https://www.restaurantji.com/va/cedar-bluff/camjs-cafe-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ2027",
+   "slug": "route-19-hot-dog-shop-cedar-bluff",
+   "name": "Route 19 Hot Dog Shop",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "hot dogs",
+    "burgers"
+   ],
+   "address": "2703 Steelsburg Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-9470",
+   "website": "",
+   "hours_note": "",
+   "description": "Hot dog shop on Steelsburg Highway in Cedar Bluff serving homemade hot dogs, smash burgers, grilled cheese and sandwiches in a nostalgic setting.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.restaurantji.com/va/cedar-bluff/route-19-hot-dog-shop-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories (Restaurantji, Google listing data)"
+  },
+  {
+   "id": "REAL-TZ2028",
+   "slug": "tammys-homemade-biscuits-cedar-bluff",
+   "name": "Tammy's Homemade Biscuits",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Food trucks",
+    "Restaurants"
+   ],
+   "tags": [
+    "breakfast",
+    "biscuits",
+    "food truck"
+   ],
+   "address": "2157 Steelsburg Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 282-4994",
+   "website": "https://www.facebook.com/profile.php?id=100089628634678",
+   "hours_note": "Tue-Fri 6:30-1, Sat 8:30-12:30, closed Sun-Mon",
+   "description": "Breakfast food truck on Steelsburg Highway in Cedar Bluff serving biscuits and gravy, breakfast sandwiches and plates, with curbside pickup.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places); Southwest Virginia's Best (southwestvabest.com)",
+   "source_url": "https://www.restaurantji.com/va/cedar-bluff/tammy-s-homemade-biscuits-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only (a third-party landing page also exists)"
+  },
+  {
+   "id": "REAL-TZ2029",
+   "slug": "pizza-plus-cedar-bluff",
+   "name": "Pizza Plus (Cedar Bluff)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "11575 Gov George C Peery Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-3330",
+   "website": "https://pizzaplusinc.com/",
+   "hours_note": "",
+   "description": "Pizza Plus pizzeria on Governor George C. Peery Highway in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pizza Plus website; Google Maps listing data (via Exa Places)",
+   "source_url": "https://pizzaplusinc.com/locations",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurantji also lists Cuz's Uptown Barbeque at this address; Cuz's own listings give 15746 Gov. George C. Peery Highway.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2030",
+   "slug": "hardees-cedar-bluff",
+   "name": "Hardee's (Cedar Hill Lane, Cedar Bluff)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "131 Cedar Hill Ln",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 596-3331",
+   "website": "https://locations.hardees.com/va/cedar-bluff/131-cedar-hill-lane/",
+   "hours_note": "",
+   "description": "Hardee's on Cedar Hill Lane in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Hardee's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.hardees.com/va/cedar-bluff/131-cedar-hill-lane/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2031",
+   "slug": "starbucks-cedar-bluff",
+   "name": "Starbucks (Claypool Hill Mall Road, Cedar Bluff)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [],
+   "address": "1135 Claypool Hill Mall Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-4558",
+   "website": "https://www.starbucks.com/store-locator",
+   "hours_note": "Daily 7-9",
+   "description": "Starbucks coffeehouse on Claypool Hill Mall Road in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Google Maps listing data (via Exa Places); Restaurantji",
+   "source_url": "https://www.restaurantji.com/va/cedar-bluff/starbucks-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "UNVERIFIED-TZ2032",
+   "slug": "subway-claypool-hill-mall",
+   "name": "Subway (Claypool Hill Mall)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "15 Claypool Hill Mall",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "",
+   "source_url": "https://www.mapquest.com/us/virginia/subway-780163993",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: MapQuest lists a Subway at 15 Claypool Hill Mall, but the Cedar Bluff-area Subway found on Google data and the Subway locator is the Walmart store at 13320 G.C. Peery Highway.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "REAL-TZ2033",
+   "slug": "cuzs-uptown-barbeque-pounding-mill",
+   "name": "Cuz's Uptown Barbeque",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "barbecue",
+    "family farm"
+   ],
+   "address": "15746 Gov George C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-9014",
+   "website": "",
+   "hours_note": "",
+   "description": "Barbecue restaurant on Governor George C. Peery Highway, in business since 1979 and cooking with ingredients from the family farm; Cuz's Cabins is on the same property.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Visit Tazewell County dining pages (visittazewellcounty.org); Heart of Appalachia Appalachian Backroads dining list; Visit SWVA eat directory; Restaurantji",
+   "source_url": "https://visitswva.org/eat/?town=pounding-mill",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurantji also files a Cuz's Uptown Barbeque at 11575 Gov. George C. Peery Highway, the Pizza Plus address; the tourism lists give 15746.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories and tourism lists (Visit Tazewell County, Heart of Appalachia, Visit SWVA)"
+  },
+  {
+   "id": "REAL-TZ2034",
+   "slug": "eat-with-otis-pounding-mill",
+   "name": "Eat With Otis",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "12956 US-19",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 971-2135",
+   "website": "https://www.facebook.com/Eat-With-Otis-192406338355691/",
+   "hours_note": "Mon-Fri 6-8, Sat 8-8, closed Sun",
+   "description": "Restaurant on US-19 at Pounding Mill serving breakfast, lunch and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Google Maps listing data (via Exa Places); Restaurantji",
+   "source_url": "https://www.restaurantji.com/va/pounding-mill/eat-with-otis-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ2035",
+   "slug": "mcdonalds-pounding-mill",
+   "name": "McDonald's (Pounding Mill)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "12253 Governor G C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0054",
+   "website": "https://www.mcdonalds.com/us/en-us/location/VA/POUNDING-MILL/12253-GOVERNOR-GC-PERRY-HWY/19133.html",
+   "hours_note": "",
+   "description": "McDonald's on Governor George C. Peery Highway at Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "McDonald's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.mcdonalds.com/us/en-us/location/VA/POUNDING-MILL/12253-GOVERNOR-GC-PERRY-HWY/19133.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2036",
+   "slug": "taco-bell-pounding-mill",
+   "name": "Taco Bell (Pounding Mill)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "12822 Gov George C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0245",
+   "website": "https://locations.tacobell.com/va/pounding-mill/12822-governor-g-c-peery-hwy.html",
+   "hours_note": "",
+   "description": "Taco Bell on Governor George C. Peery Highway at Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Taco Bell store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.tacobell.com/va/pounding-mill/12822-governor-g-c-peery-hwy.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2037",
+   "slug": "wendys-pounding-mill",
+   "name": "Wendy's (Pounding Mill)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "12688 Gov George C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-5702",
+   "website": "https://locations.wendys.com/united-states/va/pounding-mill/12688-governor-g-c-peery-hwy",
+   "hours_note": "",
+   "description": "Wendy's on Governor George C. Peery Highway at Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Wendy's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.wendys.com/united-states/va/pounding-mill/12688-governor-g-c-peery-hwy",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2038",
+   "slug": "subway-pounding-mill",
+   "name": "Subway (Walmart, Pounding Mill)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "13320 G C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-4945",
+   "website": "https://restaurants.subway.com/united-states/va/pounding-mill/13320-gc-perry-hwy",
+   "hours_note": "",
+   "description": "Subway sandwich shop at the Walmart Supercenter at Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://restaurants.subway.com/united-states/va/pounding-mill/13320-gc-perry-hwy",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed at the Walmart Supercenter address.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ2039",
+   "slug": "trailside-tavern-pocahontas",
+   "name": "Trailside Tavern",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "tavern",
+    "ATV trail"
+   ],
+   "address": "217 Shop Hollow Rd",
+   "town": "Pocahontas",
+   "zip": "24635",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 245-1173",
+   "website": "https://trailsidetavernva.com/",
+   "hours_note": "Sun-Wed 11-3, Thu 10-9, Fri 10-10, Sat 11-10",
+   "description": "Tavern and restaurant in Pocahontas serving sandwiches, steaks and wings to locals and ATV trail riders; owned by the Bee Noodle'd team.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BarOrPub",
+   "source": "Trailside Tavern website; Heart of Appalachia listing; MapQuest",
+   "source_url": "https://trailsidetavernva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Operates at 217 Shop Hollow Road, the address of the former Ole No. 3 Restaurant & Bar.",
+   "lat": 37.3079,
+   "lon": -81.3488,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site trailsidetavernva.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ2040",
+   "slug": "real-mccoy-country-store-kitchen-pocahontas",
+   "name": "Real McCoy Country Store & Kitchen",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "country store",
+    "home cooking",
+    "ATV trail"
+   ],
+   "address": "156 Wood Smoke Way",
+   "town": "Pocahontas",
+   "zip": "24635",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 945-3106",
+   "website": "",
+   "hours_note": "",
+   "description": "Country store and kitchen at Real McCoy Cabins in Pocahontas serving daily specials, home-cooked meals and breakfast.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Heart of Appalachia listing; The Crooked Road listing; Appalachian Backroads dining list; Google Maps listing data (via Exa Places)",
+   "source_url": "https://heartofappalachia.com/places/real-mccoy-country-store-kitchen/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3079,
+   "lon": -81.3488,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen in tourism directories (Heart of Appalachia, Crooked Road); the cabin resort has its own site, realmccoycabins.com"
+  },
+  {
+   "id": "UNVERIFIED-TZ2041",
+   "slug": "ole-no-3-restaurant-bar",
+   "name": "Ole No. 3 Restaurant & Bar",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [],
+   "address": "217 Shop Hollow Rd",
+   "town": "Pocahontas",
+   "zip": "24635",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "https://oleno3pocahontas.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Ole No. 3's own pages still show hours and the old oleno3.com returns a server error, but Trailside Tavern by Bee Noodle'd now lists itself at the same address as Pocahontas' newest gathering place; the Backroads and Visit Tazewell County lists still show Ole No. 3.",
+   "lat": 37.3079,
+   "lon": -81.3488,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "REAL-TZ2042",
+   "slug": "high-side-tavern-raven",
+   "name": "High Side Tavern",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bars",
+    "Restaurants"
+   ],
+   "tags": [
+    "tavern",
+    "barbecue"
+   ],
+   "address": "362 Raven Rd",
+   "town": "Raven",
+   "zip": "24639",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 433-3052",
+   "website": "https://www.facebook.com/profile.php?id=100095101057890",
+   "hours_note": "Mon-Thu 7-5, Fri-Sat until 2 am",
+   "description": "Tavern in Raven serving barbecue and pub food, with weekday daytime hours and late Friday and Saturday nights.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BarOrPub",
+   "source": "Yelp; Roadtrippers; MapQuest; Restaurantji",
+   "source_url": "https://www.restaurantji.com/va/raven/high-side-tavern-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1742,
+   "lon": -81.9024,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ2043",
+   "slug": "doran-diner",
+   "name": "Doran Diner",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "diner"
+   ],
+   "address": "5947 Gov George C Peery Hwy",
+   "town": "Doran",
+   "zip": "24612",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-4199",
+   "website": "",
+   "hours_note": "",
+   "description": "Diner on Governor George C. Peery Highway in Doran serving American breakfast and lunch.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji (filed under Richlands); Uber Eats; Postmates",
+   "source_url": "https://www.ubereats.com/store/doran-diner-5947-governor-g-c-perry-hwy/-Zao01OwUvWaE4B7n0WFMw",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The same address was Fannie's Diner (closed 2025 per Restaurantji); Doran Diner is the current listing.",
+   "lat": 37.1015,
+   "lon": -81.8498,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories and delivery listings (Restaurantji, Uber Eats)"
   }
  ]
 }
