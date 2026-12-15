@@ -618,80 +618,6 @@
    "web_presence_note": "Sample data (invented)"
   },
   {
-   "id": "SAMPLE-0033",
-   "slug": "sample-riverside-cabins",
-   "name": "Sample Riverside Cabins",
-   "categories": [
-    "lodging"
-   ],
-   "subcategories": [
-    "Cabins & rentals"
-   ],
-   "tags": [
-    "cabins",
-    "river view",
-    "weekly rentals"
-   ],
-   "address": "331 Sample Street",
-   "town": "Pembroke",
-   "zip": "24136",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.2961,
-   "lon": -80.6328,
-   "online_only": false,
-   "phone": "(540) 555-0133",
-   "website": "https://example.com/sample-riverside-cabins",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a cabin rental near the river. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "LodgingBusiness",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
-   "id": "SAMPLE-0034",
-   "slug": "sample-inn-bed-breakfast",
-   "name": "Sample Inn Bed & Breakfast",
-   "categories": [
-    "lodging"
-   ],
-   "subcategories": [
-    "Bed & breakfasts"
-   ],
-   "tags": [
-    "breakfast",
-    "historic house",
-    "weekends"
-   ],
-   "address": "338 Sample Street",
-   "town": "Blacksburg",
-   "zip": "24060",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.2565,
-   "lon": -80.4007,
-   "online_only": false,
-   "phone": "(540) 555-0134",
-   "website": "https://example.com/sample-inn-bed-breakfast",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a bed and breakfast. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "BedAndBreakfast",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
    "id": "SAMPLE-0038",
    "slug": "sample-food-pantry",
    "name": "Sample Food Pantry",
@@ -11954,11 +11880,13 @@
    "slug": "camp-success-campground",
    "name": "Camp Success Campground",
    "categories": [
-    "recreation"
+    "recreation",
+    "lodging"
    ],
    "subcategories": [
     "Campgrounds",
-    "River & lake access"
+    "River & lake access",
+    "Campgrounds (lodging)"
    ],
    "tags": [
     "camping",
@@ -12029,12 +11957,14 @@
    "slug": "glen-lyn-park",
    "name": "Glen Lyn Park",
    "categories": [
-    "recreation"
+    "recreation",
+    "lodging"
    ],
    "subcategories": [
     "Parks",
     "River & lake access",
-    "Campgrounds"
+    "Campgrounds",
+    "Campgrounds (lodging)"
    ],
    "tags": [
     "camping",
@@ -12967,12 +12897,15 @@
    "slug": "claytor-lake-state-park",
    "name": "Claytor Lake State Park",
    "categories": [
-    "recreation"
+    "recreation",
+    "lodging"
    ],
    "subcategories": [
     "Parks",
     "River & lake access",
-    "Campgrounds"
+    "Campgrounds",
+    "Campgrounds (lodging)",
+    "Cabins & rentals"
    ],
    "tags": [
     "state park",
@@ -13042,12 +12975,14 @@
    "slug": "gatewood-park-and-reservoir",
    "name": "Gatewood Park and Reservoir",
    "categories": [
-    "recreation"
+    "recreation",
+    "lodging"
    ],
    "subcategories": [
     "Parks",
     "Campgrounds",
-    "River & lake access"
+    "River & lake access",
+    "Campgrounds (lodging)"
    ],
    "tags": [
     "camping",
@@ -28176,12 +28111,14 @@
    "slug": "rocky-knob-recreation-area-blue-ridge-parkway-milepost-169",
    "name": "Rocky Knob Recreation Area (Blue Ridge Parkway, Milepost 169)",
    "categories": [
-    "recreation"
+    "recreation",
+    "lodging"
    ],
    "subcategories": [
     "Parks",
     "Trails",
-    "Campgrounds"
+    "Campgrounds",
+    "Campgrounds (lodging)"
    ],
    "tags": [
     "Blue Ridge Parkway",
@@ -67934,6 +67871,3230 @@
    "note": "Unverified: VDH directory lists Dr. Joseph here and also at the Community Health Center in Christiansburg; no current source for the Pearisburg office.",
    "lat": 37.2479,
    "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-LG001",
+   "slug": "hyatt-place-blacksburg-university",
+   "name": "Hyatt Place Blacksburg/University",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "650 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-7500",
+   "website": "https://www.hyatt.com/hyatt-place/en-US/cltzb-hyatt-place-blacksburg-university",
+   "hours_note": "",
+   "description": "Hotel at 650 University City Blvd in Blacksburg. Indoor pool, bar and fitness center..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://www.hyatt.com/hyatt-place/en-US/cltzb-hyatt-place-blacksburg-university",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG002",
+   "slug": "holiday-inn-express-suites-blacksburg-university-area",
+   "name": "Holiday Inn Express & Suites Blacksburg - University Area",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "1020 Plantation Rd NW",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-0900",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/blacksburg/bcbbg/hoteldetail",
+   "hours_note": "",
+   "description": "Hotel at 1020 Plantation Rd NW in Blacksburg. All-suite hotel with an indoor pool and free hot breakfast..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/blacksburg/bcbbg/hoteldetail",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG003",
+   "slug": "hilton-garden-inn-blacksburg-university",
+   "name": "Hilton Garden Inn Blacksburg University",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "900 Plantation Rd NW",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-5005",
+   "website": "https://www.hilton.com/en/hotels/bcbgigi-hilton-garden-inn-blacksburg-university/",
+   "hours_note": "",
+   "description": "Hotel at 900 Plantation Rd NW in Blacksburg. Indoor pool, hot tub and on-site restaurant..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://www.hilton.com/en/hotels/bcbgigi-hilton-garden-inn-blacksburg-university/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG004",
+   "slug": "home2-suites-by-hilton-blacksburg",
+   "name": "Home2 Suites by Hilton Blacksburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "1321 Rugby Ln",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-4242",
+   "website": "https://www.hilton.com/en/hotels/roabbht-home2-suites-blacksburg/",
+   "hours_note": "",
+   "description": "Hotel at 1321 Rugby Ln in Blacksburg. Extended-stay suites with kitchens and an indoor pool..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://www.hilton.com/en/hotels/roabbht-home2-suites-blacksburg/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG005",
+   "slug": "courtyard-by-marriott-blacksburg",
+   "name": "Courtyard by Marriott Blacksburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "105 Southpark Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-5222",
+   "website": "https://www.marriott.com/en-us/hotels/roabl-courtyard-blacksburg/overview/",
+   "hours_note": "",
+   "description": "Hotel at 105 Southpark Dr in Blacksburg. Hotel with an indoor pool, restaurant and business center..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://www.marriott.com/en-us/hotels/roabl-courtyard-blacksburg/overview/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG006",
+   "slug": "residence-inn-by-marriott-blacksburg-university",
+   "name": "Residence Inn by Marriott Blacksburg-University",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "850 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 750-4400",
+   "website": "https://www.marriott.com/en-us/hotels/roarb-residence-inn-blacksburg-university/overview/",
+   "hours_note": "",
+   "description": "Hotel at 850 Prices Fork Rd in Blacksburg. Extended-stay hotel with in-room kitchens near Virginia Tech..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://www.marriott.com/en-us/hotels/roarb-residence-inn-blacksburg-university/overview/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG007",
+   "slug": "comfort-inn-blacksburg-university-area",
+   "name": "Comfort Inn Blacksburg University Area",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "3705 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-1500",
+   "website": "",
+   "hours_note": "",
+   "description": "Hotel at 3705 S Main St in Blacksburg. Hotel on South Main Street near Virginia Tech..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://www.cals.vt.edu/alumni/engage/hotel-list.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel brand; individual property page not confirmed"
+  },
+  {
+   "id": "REAL-LG008",
+   "slug": "days-inn-by-wyndham-blacksburg-conference-center",
+   "name": "Days Inn by Wyndham Blacksburg Conference Center",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "3503 Holiday Ln",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-1330",
+   "website": "",
+   "hours_note": "",
+   "description": "Hotel at 3503 Holiday Ln in Blacksburg. Hotel and conference center off I-81 near Virginia Tech..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://stepintoblacksburg.org/plan-a-visit/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel brand; individual property page not confirmed"
+  },
+  {
+   "id": "REAL-LG009",
+   "slug": "red-carpet-inn-blacksburg",
+   "name": "Red Carpet Inn Blacksburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "1615 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-4011",
+   "website": "",
+   "hours_note": "",
+   "description": "Motel at 1615 S Main St in Blacksburg. Mid-budget motel near Virginia Tech..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Virginia Tech hotel list; Step Into Blacksburg lodging list; Google Business data (exa.ai places)",
+   "source_url": "https://stepintoblacksburg.org/plan-a-visit/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "unknown",
+   "web_presence_note": "Brand/own site not confirmed; listed by Step Into Blacksburg and Virginia Tech Athletics"
+  },
+  {
+   "id": "REAL-LG010",
+   "slug": "main-street-inn",
+   "name": "Main Street Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel",
+    "downtown"
+   ],
+   "address": "205 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-6246",
+   "website": "https://hotelblacksburg.com/",
+   "hours_note": "",
+   "description": "34-suite hotel on South Main Street in downtown Blacksburg, a short walk from Virginia Tech.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Practice website; Step Into Blacksburg lodging list; Virginia Tech Athletics hotel list",
+   "source_url": "https://hotelblacksburg.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG011",
+   "slug": "inn-at-virginia-tech-and-skelton-conference-center",
+   "name": "Inn at Virginia Tech and Skelton Conference Center",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel",
+    "conference center"
+   ],
+   "address": "901 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24061",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 231-8000",
+   "website": "https://www.innatvirginiatech.com/",
+   "hours_note": "",
+   "description": "On-campus hotel and conference center at Virginia Tech on Prices Fork Road.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Business website; Virginia Tech hotel list",
+   "source_url": "https://www.innatvirginiatech.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2258,
+   "lon": -80.4262,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG012",
+   "slug": "clay-corner-inn-blacksburg",
+   "name": "Clay Corner Inn (Blacksburg Bed & Breakfast)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts",
+    "Hotels & motels"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "inn",
+    "downtown"
+   ],
+   "address": "401 Clay St SW",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-4030",
+   "website": "https://claycorner.com/",
+   "hours_note": "",
+   "description": "Boutique bed and breakfast inn in downtown Blacksburg, opposite the Virginia Tech campus, in a 1929 building. The older domain blacksburgbnb.com redirects to claycorner.com.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Business website; Step Into Blacksburg lodging list; Virginia Tech hotel list",
+   "source_url": "https://claycorner.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site claycorner.com loads; blacksburgbnb.com redirects to it. Some directories still list claycornerinn.com, which did not load"
+  },
+  {
+   "id": "REAL-LG013",
+   "slug": "manor-house-beliveau-farm",
+   "name": "The Manor House at Beliveau Farm",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "inn",
+    "winery"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 961-2102",
+   "website": "https://beliveauwinery.com/bed-breakfast",
+   "hours_note": "",
+   "description": "Country inn and bed and breakfast next to the Beliveau Farm winery and brewery, about 12 miles from Virginia Tech.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Business website; Montgomery County VA Regional Tourism Office",
+   "source_url": "https://beliveauwinery.com/bed-breakfast",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Page on the winery's own site loads"
+  },
+  {
+   "id": "REAL-LG014",
+   "slug": "hampton-inn-christiansburg-blacksburg",
+   "name": "Hampton Inn Christiansburg/Blacksburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "380 Arbor Dr NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-5874",
+   "website": "https://www.hilton.com/en/hotels/csbhhhx-hampton-christiansburg-blacksburg/",
+   "hours_note": "",
+   "description": "Hotel at 380 Arbor Dr NE in Christiansburg. Free hot breakfast, outdoor pool and meeting rooms..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.hilton.com/en/hotels/csbhhhx-hampton-christiansburg-blacksburg/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG015",
+   "slug": "fairfield-by-marriott-inn-suites-christiansburg",
+   "name": "Fairfield by Marriott Inn & Suites Christiansburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "2659 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-9596",
+   "website": "https://www.marriott.com/en-us/hotels/roafi-fairfield-inn-and-suites-christiansburg/overview/",
+   "hours_note": "",
+   "description": "Hotel at 2659 Roanoke St in Christiansburg. Seasonal outdoor pool, gym and hot breakfast..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.marriott.com/en-us/hotels/roafi-fairfield-inn-and-suites-christiansburg/overview/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG016",
+   "slug": "homewood-suites-by-hilton-christiansburg",
+   "name": "Homewood Suites by Hilton Christiansburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "2657 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-1394",
+   "website": "https://www.hilton.com/en/hotels/roacbhw-homewood-suites-christiansburg/",
+   "hours_note": "",
+   "description": "Hotel at 2657 Roanoke St in Christiansburg. All-suite hotel with kitchens, an indoor pool and a gym..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.hilton.com/en/hotels/roacbhw-homewood-suites-christiansburg/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG017",
+   "slug": "holiday-inn-christiansburg-blacksburg",
+   "name": "Holiday Inn Christiansburg Blacksburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "99 Bradley Dr NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-8100",
+   "website": "https://www.ihg.com/holidayinn/hotels/us/en/christiansburg/csbnf/hoteldetail",
+   "hours_note": "",
+   "description": "Hotel at 99 Bradley Dr NW in Christiansburg. On-site bar and restaurant and an indoor saltwater pool..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.ihg.com/holidayinn/hotels/us/en/christiansburg/csbnf/hoteldetail",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG018",
+   "slug": "holiday-inn-express-suites-christiansburg",
+   "name": "Holiday Inn Express & Suites Christiansburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "2725 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6500",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/christiansburg/csbva/hoteldetail",
+   "hours_note": "",
+   "description": "Hotel at 2725 Roanoke St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/christiansburg/csbva/hoteldetail",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG019",
+   "slug": "tru-by-hilton-christiansburg",
+   "name": "Tru by Hilton Christiansburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "55 Hampton Blvd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-3604",
+   "website": "https://www.hilton.com/en/hotels/bcburru-tru-christiansburg/",
+   "hours_note": "",
+   "description": "Hotel at 55 Hampton Blvd NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.hilton.com/en/hotels/bcburru-tru-christiansburg/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG020",
+   "slug": "quality-inn-christiansburg-blacksburg",
+   "name": "Quality Inn Christiansburg - Blacksburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "50 Hampton Blvd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-0099",
+   "website": "",
+   "hours_note": "",
+   "description": "Hotel at 50 Hampton Blvd NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.cals.vt.edu/alumni/engage/hotel-list.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel brand; individual property page not confirmed"
+  },
+  {
+   "id": "REAL-LG021",
+   "slug": "wingate-christiansburg",
+   "name": "Wingate by Wyndham Christiansburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "70 Hampton Blvd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 299-1432",
+   "website": "",
+   "hours_note": "",
+   "description": "Hotel at 70 Hampton Blvd NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list",
+   "source_url": "https://www.cals.vt.edu/alumni/engage/hotel-list.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel brand; individual property page not confirmed"
+  },
+  {
+   "id": "REAL-LG022",
+   "slug": "surestay-hotel-by-best-western-christiansburg-blacksburg",
+   "name": "SureStay Hotel by Best Western Christiansburg/Blacksburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "135 Ponderosa Dr NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0500",
+   "website": "",
+   "hours_note": "",
+   "description": "Hotel at 135 Ponderosa Dr NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.cals.vt.edu/alumni/engage/hotel-list.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel brand; individual property page not confirmed"
+  },
+  {
+   "id": "REAL-LG023",
+   "slug": "super-8-christiansburg-roanoke-st",
+   "name": "Super 8 by Wyndham Christiansburg (Roanoke Street)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "2780 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-2238",
+   "website": "https://www.wyndhamhotels.com/super-8/christiansburg-virginia/super-8-christiansburg/overview",
+   "hours_note": "",
+   "description": "Hotel at 2780 Roanoke St in Christiansburg. Budget hotel with an outdoor pool..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.wyndhamhotels.com/super-8/christiansburg-virginia/super-8-christiansburg/overview",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG024",
+   "slug": "super-8-christiansburg-laurel-st",
+   "name": "Super 8 by Wyndham Christiansburg/Blacksburg Area (Laurel Street)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "55 Laurel St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-4120",
+   "website": "https://www.wyndhamhotels.com/super-8/christiansburg-virginia/super-8-christiansburg-blacksburg-area/overview",
+   "hours_note": "",
+   "description": "Hotel at 55 Laurel St NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.wyndhamhotels.com/super-8/christiansburg-virginia/super-8-christiansburg-blacksburg-area/overview",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG025",
+   "slug": "econo-lodge-christiansburg-blacksburg-i-81",
+   "name": "Econo Lodge Christiansburg-Blacksburg I-81",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "2430 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6161",
+   "website": "https://www.choicehotels.com/virginia/christiansburg/econo-lodge-hotels/va175",
+   "hours_note": "",
+   "description": "Hotel at 2430 Roanoke St in Christiansburg. Budget hotel with a seasonal outdoor pool..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list; Google Business data (exa.ai places)",
+   "source_url": "https://www.choicehotels.com/virginia/christiansburg/econo-lodge-hotels/va175",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG026",
+   "slug": "days-inn-christiansburg",
+   "name": "Days Inn by Wyndham Christiansburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "2635 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 299-6541",
+   "website": "",
+   "hours_note": "",
+   "description": "Hotel at 2635 Roanoke St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Virginia Tech hotel list; Montgomery County VA Regional Tourism Office",
+   "source_url": "https://www.cals.vt.edu/alumni/engage/hotel-list.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel brand; individual property page not confirmed"
+  },
+  {
+   "id": "REAL-LG027",
+   "slug": "comfort-inn-suites-christiansburg-i-81",
+   "name": "Comfort Inn & Suites Christiansburg I-81",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "2331 Tyler Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-3496",
+   "website": "https://www.choicehotels.com/virginia/christiansburg/comfort-inn-hotels/va351",
+   "hours_note": "",
+   "description": "Hotel at 2331 Tyler Rd in Christiansburg. Off I-81 near the New River Valley Medical Center..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Choice Hotels property page; Montgomery County VA Regional Tourism Office",
+   "source_url": "https://www.choicehotels.com/virginia/christiansburg/comfort-inn-hotels/va351",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG028",
+   "slug": "tru-by-hilton-radford-tyler-rd",
+   "name": "Tru by Hilton Radford",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "2300 Tyler Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-1400",
+   "website": "https://www.hilton.com/en/hotels/roarvru-tru-radford/",
+   "hours_note": "",
+   "description": "Hotel at 2300 Tyler Rd in Christiansburg. Marketed as Tru by Hilton Radford; the Hilton page and the Montgomery County Chamber list it at a Christiansburg address near I-81 Exit 105..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Hilton property page; Montgomery County Chamber of Commerce; Montgomery County VA Regional Tourism Office",
+   "source_url": "https://www.hilton.com/en/hotels/roarvru-tru-radford/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG029",
+   "slug": "affordable-corporate-suites-christiansburg",
+   "name": "Affordable Corporate Suites - Christiansburg",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel",
+    "extended stay"
+   ],
+   "address": "1045 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-5464",
+   "website": "https://affordablecorporatesuites.net/",
+   "hours_note": "",
+   "description": "Extended-stay hotel with kitchenette studios and suites on Peppers Ferry Road.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory; Virginia Tech hotel list",
+   "source_url": "https://affordablecorporatesuites.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Multi-location company site loads"
+  },
+  {
+   "id": "REAL-LG030",
+   "slug": "budget-inn-christiansburg",
+   "name": "Budget Inn (Christiansburg)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "304 W Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6625",
+   "website": "http://www.mybudgetinn.com/",
+   "hours_note": "",
+   "description": "Motel on West Main Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Town of Christiansburg resource directory",
+   "source_url": "http://www.mybudgetinn.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "broken",
+   "web_presence_note": "The town directory links mybudgetinn.com, which now loads only a bare placeholder page titled with the domain name (prospect)"
+  },
+  {
+   "id": "REAL-LG031",
+   "slug": "oak-tree-extended-stay",
+   "name": "Oak Tree Extended Stay",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel",
+    "extended stay"
+   ],
+   "address": "144 Oak Tree Blvd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-5885",
+   "website": "",
+   "hours_note": "",
+   "description": "Extended-stay lodging on Oak Tree Boulevard in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Town of Christiansburg resource directory",
+   "source_url": "https://christiansburg.org/BusinessDirectoryII.aspx?lngBusinessCategoryID=32",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from the town directory only; no website found"
+  },
+  {
+   "id": "REAL-LG032",
+   "slug": "the-oaks-victorian-inn",
+   "name": "The Oaks Victorian Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "inn",
+    "historic"
+   ],
+   "address": "311 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-1500",
+   "website": "https://theoaksvictorianinn.com/",
+   "hours_note": "",
+   "description": "Historic Victorian bed and breakfast inn on East Main Street in Christiansburg with a three-course breakfast.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Business website; Montgomery County VA Regional Tourism Office",
+   "source_url": "https://theoaksvictorianinn.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG033",
+   "slug": "the-highlander-at-radford-tapestry-collection-by-hilton",
+   "name": "The Highlander at Radford, Tapestry Collection by Hilton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "604 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-1500",
+   "website": "https://www.hilton.com/en/hotels/psknnup-the-highlander-at-radford/",
+   "hours_note": "",
+   "description": "Hotel at 604 Tyler Ave in Radford. Hotel with a restaurant and bar near Radford University..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Hilton hotel page; Google Business data (exa.ai places)",
+   "source_url": "https://www.hilton.com/en/hotels/psknnup-the-highlander-at-radford/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG034",
+   "slug": "super-8-by-wyndham-radford",
+   "name": "Super 8 by Wyndham Radford",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "1600 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 835-0900",
+   "website": "https://www.wyndhamhotels.com/super-8/radford-virginia/super-8-radford-va/overview",
+   "hours_note": "",
+   "description": "Hotel at 1600 Tyler Ave in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Wyndham hotel page; Google Business data (exa.ai places)",
+   "source_url": "https://www.wyndhamhotels.com/super-8/radford-virginia/super-8-radford-va/overview",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG035",
+   "slug": "la-quinta-inn-by-wyndham-radford",
+   "name": "La Quinta Inn by Wyndham Radford",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "1450 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-2459",
+   "website": "https://www.wyndhamhotels.com/laquinta/radford-virginia/la-quinta-inn-radford/overview",
+   "hours_note": "",
+   "description": "Hotel at 1450 Tyler Ave in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Wyndham hotel page; Google Business data (exa.ai places)",
+   "source_url": "https://www.wyndhamhotels.com/laquinta/radford-virginia/la-quinta-inn-radford/overview",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG036",
+   "slug": "quality-inn-radford-west-blacksburg-i-81",
+   "name": "Quality Inn Radford - West Blacksburg I-81",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "1501 Tyler Ave, Bldg B",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 505-0255",
+   "website": "https://www.choicehotels.com/virginia/radford/quality-inn-hotels/va805",
+   "hours_note": "",
+   "description": "Hotel at 1501 Tyler Ave, Bldg B in Radford. Indoor pool and hot tub..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Choice Hotels property page; Google Business data (exa.ai places)",
+   "source_url": "https://www.choicehotels.com/virginia/radford/quality-inn-hotels/va805",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG037",
+   "slug": "hampton-inn-dublin",
+   "name": "Hampton Inn Dublin",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "4420 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-5700",
+   "website": "https://www.hilton.com/en/hotels/dblvahx-hampton-dublin/",
+   "hours_note": "",
+   "description": "Hotel at 4420 Cleburne Blvd in Dublin. Indoor pool and playground near I-81..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Pulaski County lodging directory; Google Business data (exa.ai places)",
+   "source_url": "https://www.hilton.com/en/hotels/dblvahx-hampton-dublin/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG038",
+   "slug": "holiday-inn-express-dublin",
+   "name": "Holiday Inn Express Dublin",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "4428 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1600",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/dublin/dbbva/hoteldetail",
+   "hours_note": "",
+   "description": "Hotel at 4428 Cleburne Blvd in Dublin. Indoor pool and free breakfast..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Pulaski County lodging directory; Google Business data (exa.ai places)",
+   "source_url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/dublin/dbbva/hoteldetail",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG039",
+   "slug": "quality-inn-dublin-i-81",
+   "name": "Quality Inn Dublin I-81",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "4424 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1100",
+   "website": "https://www.choicehotels.com/virginia/dublin/quality-inn-hotels/va432",
+   "hours_note": "",
+   "description": "Hotel at 4424 Cleburne Blvd in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Pulaski County lodging directory; Google Business data (exa.ai places)",
+   "source_url": "https://www.choicehotels.com/virginia/dublin/quality-inn-hotels/va432",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG040",
+   "slug": "knights-inn-suites-dublin",
+   "name": "Knights Inn & Suites Dublin",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "4600 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1951",
+   "website": "",
+   "hours_note": "",
+   "description": "Hotel at 4600 Cleburne Blvd in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Pulaski County lodging directory",
+   "source_url": "https://www.visitpulaskiva.org/lodging",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel brand; individual property page not confirmed"
+  },
+  {
+   "id": "REAL-LG041",
+   "slug": "wingate-dublin-claytor-lake",
+   "name": "Wingate by Wyndham Dublin",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "5094 State Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4099",
+   "website": "https://www.wyndhamhotels.com/wingate/dublin-virginia/wingate-dublin-near-claytor-lake-state-park/overview",
+   "hours_note": "",
+   "description": "Hotel at 5094 State Park Rd in Dublin. Near Claytor Lake State Park..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Pulaski County lodging directory; Google Business data (exa.ai places)",
+   "source_url": "https://www.wyndhamhotels.com/wingate/dublin-virginia/wingate-dublin-near-claytor-lake-state-park/overview",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "National hotel chain; brand site shown"
+  },
+  {
+   "id": "REAL-LG042",
+   "slug": "jackson-park-inn-an-ascend-collection-hotel",
+   "name": "Jackson Park Inn, an Ascend Collection Hotel",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel"
+   ],
+   "address": "68 1st St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 509-5164",
+   "website": "https://www.choicehotels.com/virginia/pulaski/ascend-hotels/va872",
+   "hours_note": "",
+   "description": "Hotel at 68 1st St NW in Pulaski. Boutique hotel in a converted warehouse in downtown Pulaski with a restaurant and bar..",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Pulaski County lodging directory; Google Business data (exa.ai places)",
+   "source_url": "https://www.choicehotels.com/virginia/pulaski/ascend-hotels/va872",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Choice Hotels Ascend Collection property page"
+  },
+  {
+   "id": "REAL-LG043",
+   "slug": "claytor-lake-inn",
+   "name": "Claytor Lake Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel",
+    "lake"
+   ],
+   "address": "5080 State Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 307-5054",
+   "website": "http://www.claytorlakeinn.com",
+   "hours_note": "",
+   "description": "Motel near Claytor Lake on State Park Road in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Google Business data (exa.ai places)",
+   "source_url": "http://www.claytorlakeinn.com",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "broken",
+   "web_presence_note": "claytorlakeinn.com, the website linked from the Google listing, now loads an unrelated foreign-language video site (prospect: likely lost domain)"
+  },
+  {
+   "id": "REAL-LG044",
+   "slug": "travel-inn-dublin",
+   "name": "Travel Inn (Dublin)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "246 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 643-9859",
+   "website": "",
+   "hours_note": "",
+   "description": "Motel on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Google Business data (exa.ai places)",
+   "source_url": "https://exa.ai/library/places?ids=6x01tbx83zw%2C4yyh946jy6j%2C2hv8mfv724v%2Ct8n5xvpb901%2Cld5mht6s7b1%2Cbsyrlbn6s68%2Cwq7hg9r5nqs%2C2d8ktgp8rg9%2Cnmmp97bvz6d%2Cdnj6dg80qst",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from map listings only; no website found"
+  },
+  {
+   "id": "REAL-LG045",
+   "slug": "nrv-suites-and-extended-stay-motel",
+   "name": "NRV Suites and Extended Stay Motel",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel",
+    "extended stay"
+   ],
+   "address": "117 Dominion Dr",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-0780",
+   "website": "https://the-nrv-suites-extended-stay-motel.hub.biz/",
+   "hours_note": "",
+   "description": "Extended-stay motel with full kitchens on Dominion Drive in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Google Business data (exa.ai places)",
+   "source_url": "https://the-nrv-suites-extended-stay-motel.hub.biz/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website (hub.biz) showed a Cloudflare challenge to the checking machine"
+  },
+  {
+   "id": "REAL-LG046",
+   "slug": "executive-motel",
+   "name": "Executive Motel",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "7498 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-1664",
+   "website": "",
+   "hours_note": "",
+   "description": "Motel on Lee Highway in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Visit Pulaski County lodging directory",
+   "source_url": "https://www.visitpulaskiva.org/lodging",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from the county tourism directory; no website found"
+  },
+  {
+   "id": "REAL-LG047",
+   "slug": "dogwood-lodge",
+   "name": "Dogwood Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "7073 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-9338",
+   "website": "https://dogwood-lodge-of-radford.hub.biz",
+   "hours_note": "",
+   "description": "Motel on Lee Highway in Fairlawn (Pulaski County, Radford mailing address).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Google Business data (exa.ai places)",
+   "source_url": "https://dogwood-lodge-of-radford.hub.biz",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website (hub.biz) showed a Cloudflare challenge to the checking machine"
+  },
+  {
+   "id": "REAL-LG048",
+   "slug": "rockwood-manor",
+   "name": "Rockwood Manor",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "historic"
+   ],
+   "address": "5189 Rockwood Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1328",
+   "website": "https://rockwood-manor.com/",
+   "hours_note": "",
+   "description": "Historic 1875 National Register home operating as a bed and breakfast near Radford and Virginia Tech.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Business website; Visit Pulaski County lodging directory",
+   "source_url": "https://rockwood-manor.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG049",
+   "slug": "fariss-farms",
+   "name": "Fariss Farms",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins",
+    "winery"
+   ],
+   "address": "2742 Boone Furnace Rd",
+   "town": "Allisonia",
+   "zip": "24347",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 320-0203",
+   "website": "https://farissfarms.com/",
+   "hours_note": "",
+   "description": "Mountain cabin rentals and winery on Boone Furnace Road, open year-round.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Business website; Visit Pulaski County lodging directory",
+   "source_url": "https://farissfarms.com/cabins/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9609,
+   "lon": -80.6525,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG050",
+   "slug": "lakewood-getaways",
+   "name": "Lakewood Getaways",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins",
+    "lake"
+   ],
+   "address": "",
+   "town": "Hiwassee",
+   "zip": "24347",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 320-3058",
+   "website": "https://www.claytorlakegetaways.com/",
+   "hours_note": "",
+   "description": "Vacation rental lodge and cabins near Claytor Lake, including a log lodge.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Business website; Visit Pulaski County lodging directory",
+   "source_url": "https://www.claytorlakegetaways.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9609,
+   "lon": -80.6525,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG051",
+   "slug": "the-cottages-at-pine-run",
+   "name": "The Cottages at Pine Run",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cottages"
+   ],
+   "address": "2277 Wysor Rd",
+   "town": "Draper",
+   "zip": "24324",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 994-7030",
+   "website": "https://cottagesatpinerun.com/",
+   "hours_note": "",
+   "description": "Cottage lodging on Wysor Road in Draper.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Business website; Visit Pulaski County lodging directory",
+   "source_url": "https://cottagesatpinerun.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9741,
+   "lon": -80.7765,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG052",
+   "slug": "belle-hampton-lodging",
+   "name": "Belle Hampton",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "farm",
+    "historic"
+   ],
+   "address": "5853 Highland Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(513) 659-0095",
+   "website": "https://www.belle-hampton.com/",
+   "hours_note": "",
+   "description": "Historic farm property in Dublin that takes guest reservations, listed in the Pulaski County lodging directory.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Business website; Visit Pulaski County lodging directory",
+   "source_url": "https://www.belle-hampton.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG053",
+   "slug": "nesselrod-on-the-new",
+   "name": "Nesselrod on the New",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins",
+    "river"
+   ],
+   "address": "7535 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 300-2190",
+   "website": "https://www.nesselrodonthenew.com/",
+   "hours_note": "",
+   "description": "Riverside lodging on Lee Highway near Radford, listed in the Pulaski County lodging directory.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Pulaski County lodging directory",
+   "source_url": "https://www.visitpulaskiva.org/lodging",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "unknown",
+   "web_presence_note": "nesselrodonthenew.com returned an almost empty page to the checking machine"
+  },
+  {
+   "id": "REAL-LG054",
+   "slug": "mountain-lake-lodge",
+   "name": "Mountain Lake Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels",
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "resort",
+    "lodge",
+    "cabins"
+   ],
+   "address": "115 Hotel Cir",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7121",
+   "website": "https://www.mtnlakelodge.com/",
+   "hours_note": "",
+   "description": "Historic mountain resort with lodge rooms, rustic cabins and cottages, a pool, tavern and restaurants.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Business website; Giles tourism lodging page; Google Business data (exa.ai places)",
+   "source_url": "https://www.mtnlakelodge.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG055",
+   "slug": "lilly-valley-inn",
+   "name": "Lilly Valley Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "inn",
+    "river"
+   ],
+   "address": "125 River Ridge Dr",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 910-3123",
+   "website": "https://www.lillyvalleyinn.com/",
+   "hours_note": "",
+   "description": "Country inn and bed and breakfast on a bluff above the New River, with a three-course breakfast.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Business website; Giles tourism lodging page",
+   "source_url": "https://www.lillyvalleyinn.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads; the older domain innatriverbend.com redirects to it"
+  },
+  {
+   "id": "REAL-LG056",
+   "slug": "woods-hole-hostel",
+   "name": "Woods Hole Hostel",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "hostel",
+    "appalachian trail"
+   ],
+   "address": "3696 Sugar Run Rd",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3444",
+   "website": "https://woodsholehostel.com/",
+   "hours_note": "",
+   "description": "Appalachian Trail hostel and mountain retreat in an 1880s chestnut log cabin with private rooms and a bunkhouse.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hostel",
+   "source": "Business website; Giles tourism lodging page",
+   "source_url": "https://woodsholehostel.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG057",
+   "slug": "macarthur-inn",
+   "name": "MacArthur Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "inn",
+    "historic"
+   ],
+   "address": "117 MacArthur Ln",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-7510",
+   "website": "https://macarthurinn-va.com/",
+   "hours_note": "",
+   "description": "Historic inn on MacArthur Lane in downtown Narrows, available for guests and conventions.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Giles tourism lodging page; Google Business data (exa.ai places)",
+   "source_url": "https://macarthurinn-va.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "unknown",
+   "web_presence_note": "macarthurinn-va.com did not load from the checking machine; it is the site linked from the Google listing (possible prospect)"
+  },
+  {
+   "id": "REAL-LG058",
+   "slug": "plaza-motel",
+   "name": "Plaza Motel",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "415 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2591",
+   "website": "",
+   "hours_note": "",
+   "description": "Motel on North Main Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Giles tourism lodging page",
+   "source_url": "https://virginiasmtnplayground.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "broken",
+   "web_presence_note": "The Google listing's website (cityus.cfd) redirects to an unrelated booking-spam site; the motel has no real site (prospect)"
+  },
+  {
+   "id": "REAL-LG059",
+   "slug": "holiday-lodge-pearisburg",
+   "name": "Holiday Lodge (Pearisburg)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "401 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1551",
+   "website": "",
+   "hours_note": "",
+   "description": "Lodge and motel on North Main Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Giles tourism lodging page; Google Business data (exa.ai places)",
+   "source_url": "https://virginiasmtnplayground.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Only an OYO booking listing found; no site of its own"
+  },
+  {
+   "id": "REAL-LG060",
+   "slug": "budget-inn-rich-creek",
+   "name": "Budget Inn (Rich Creek)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "motel"
+   ],
+   "address": "141 Old Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2362",
+   "website": "http://www.budgetinn.com",
+   "hours_note": "",
+   "description": "Motel on Old Virginia Avenue in Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Giles tourism lodging page; Google Business data (exa.ai places)",
+   "source_url": "http://www.budgetinn.com",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "unknown",
+   "web_presence_note": "budgetinn.com returned a Cloudflare challenge to the checking machine"
+  },
+  {
+   "id": "REAL-LG061",
+   "slug": "new-rivers-edge",
+   "name": "New River's Edge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabin",
+    "river"
+   ],
+   "address": "",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 599-8382",
+   "website": "",
+   "hours_note": "",
+   "description": "Riverfront rustic cabin that sleeps 10 or more, rented to one party at a time, with river equipment and activities.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Giles tourism lodging page",
+   "source_url": "https://virginiasmtnplayground.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from tourism listings; no website found"
+  },
+  {
+   "id": "REAL-LG062",
+   "slug": "angels-rest-hikers-haven",
+   "name": "Angels Rest Hikers Haven",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "hostel",
+    "appalachian trail"
+   ],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 599-5717",
+   "website": "",
+   "hours_note": "",
+   "description": "Hiker hostel and rest stop at the base of Angels Rest Overlook, behind Food Lion, serving Appalachian Trail hikers.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hostel",
+   "source": "Giles tourism lodging page",
+   "source_url": "https://virginiasmtnplayground.com/lodging/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from tourism listings; no website found"
+  },
+  {
+   "id": "UNVERIFIED-LG063",
+   "slug": "walker-creek-retreat-giles",
+   "name": "Walker Creek Retreat",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "",
+   "source_url": "https://virginiasmtnplayground.com/lodging/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Giles tourism page lists five creekside rentals, but no address, and the listed domain innatriverbend.com now redirects to Lilly Valley Inn.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-LG064",
+   "slug": "hotel-floyd",
+   "name": "Hotel Floyd",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel",
+    "downtown"
+   ],
+   "address": "300 Rick Lewis Way",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-6080",
+   "website": "https://hotelfloyd.com/",
+   "hours_note": "",
+   "description": "Boutique hotel with 40 rooms and suites and meeting and event space in downtown Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Business website; Visit Floyd Virginia lodging directory; Google Business data (exa.ai places)",
+   "source_url": "https://hotelfloyd.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG065",
+   "slug": "the-pine-tavern-lodge",
+   "name": "The Pine Tavern Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel",
+    "historic"
+   ],
+   "address": "585 Floyd Hwy N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4428",
+   "website": "https://thepinetavernlodge.com/",
+   "hours_note": "",
+   "description": "Historic hotel built in 1927 with suites and a cottage, north of downtown Floyd on Route 221.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "http://www.thepinetavernlodge.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Site returned an empty response to the checking machine"
+  },
+  {
+   "id": "REAL-LG066",
+   "slug": "oak-haven-lodge",
+   "name": "Oak Haven Lodge",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "lodge"
+   ],
+   "address": "323 Webbs Mill Rd N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-5716",
+   "website": "https://oakhavenlodge.com/",
+   "hours_note": "",
+   "description": "Family-friendly non-smoking lodge on Route 8 half a mile from the Floyd stoplight, with king and double rooms and suites.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://oakhavenlodge.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG067",
+   "slug": "the-farmers-supply-hotel-floyd",
+   "name": "The Farmers Supply",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "hotel",
+    "downtown"
+   ],
+   "address": "101 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 299-6698",
+   "website": "https://thefarmerssupply.com/",
+   "hours_note": "",
+   "description": "Self-service boutique hotel in a downtown Floyd building.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Hotel",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://thefarmerssupply.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG068",
+   "slug": "tuggles-gap-roadside-inn",
+   "name": "Tuggle's Gap Roadside Inn",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Hotels & motels"
+   ],
+   "tags": [
+    "inn",
+    "blue ridge parkway"
+   ],
+   "address": "3351 Parkway Ln S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3402",
+   "website": "https://tugglesgap.com/",
+   "hours_note": "",
+   "description": "Classic roadside inn on the Blue Ridge Parkway, a landmark since 1938 and renovated in 2022.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Motel",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://tugglesgap.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG069",
+   "slug": "moonlight-manor-bed-and-breakfast",
+   "name": "Moonlight Manor Bed and Breakfast",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2080",
+   "website": "https://www.moonlightmanorfloyd.com/",
+   "hours_note": "",
+   "description": "Traditional bed and breakfast in the Blue Ridge Mountains near Floyd with a hot breakfast each morning.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.moonlightmanorfloyd.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG070",
+   "slug": "stonehaven-bed-and-breakfast",
+   "name": "StoneHaven Bed and Breakfast",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(828) 308-5428",
+   "website": "https://www.stonehavenbnbfloyd.com/",
+   "hours_note": "",
+   "description": "Bed and breakfast in an original 1920s Georgian-style home one mile from the Floyd Country Store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.stonehavenbnbfloyd.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Site returned an empty response to the checking machine"
+  },
+  {
+   "id": "REAL-LG071",
+   "slug": "living-light-river-studio",
+   "name": "Living Light River Studio",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [
+    "bed and breakfast",
+    "wellness"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-5483",
+   "website": "https://www.livinglightriverstudio.com/",
+   "hours_note": "",
+   "description": "On-site bed and breakfast with yoga, massage and movement classes, a sauna and a hot tub.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.livinglightriverstudio.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG072",
+   "slug": "floyd-blue-ridge-parkway-koa-holiday",
+   "name": "Floyd / Blue Ridge Parkway KOA Holiday",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)",
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "campground",
+    "rv",
+    "cabins"
+   ],
+   "address": "2697 Franklin Pike SE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-2250",
+   "website": "https://koa.com/campgrounds/floyd/",
+   "hours_note": "",
+   "description": "Campground on more than 200 acres with RV and tent sites and cabins, near the Blue Ridge Parkway.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://koa.com/campgrounds/floyd/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "KOA franchise page on koa.com"
+  },
+  {
+   "id": "REAL-LG073",
+   "slug": "crooked-mountain",
+   "name": "Crooked Mountain",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground",
+    "farm"
+   ],
+   "address": "1378 Shooting Creek Rd SE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://crookedmtn.com/",
+   "hours_note": "",
+   "description": "Primitive campground, you-pick flower farm and store just off the Blue Ridge Parkway (milepost 159.3), four miles from downtown Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://crookedmtn.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG074",
+   "slug": "green-acres-resort-floyd",
+   "name": "Green Acres Resort Floyd",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground",
+    "trailers"
+   ],
+   "address": "400 Baker St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4273",
+   "website": "https://greenacresresortfloyd.com/",
+   "hours_note": "",
+   "description": "Resort with vintage travel trailers for rent, a pond and beach, and pickleball courts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://greenacresresortfloyd.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG075",
+   "slug": "hippie-hollow",
+   "name": "Hippie Hollow",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "campground",
+    "music"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(814) 758-3690",
+   "website": "",
+   "hours_note": "",
+   "description": "Campground and music venue one mile north of Floyd on Route 8, known for summer creekside music.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Campground",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.hipcamp.com/en-US/land/virginia-hippie-hollow-1-zwjh25v2",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Booking via Hipcamp only; no site of its own found"
+  },
+  {
+   "id": "REAL-LG076",
+   "slug": "floyd-event-center-ecovillage",
+   "name": "Floyd Event Center and EcoVillage",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals",
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "lodging",
+    "campground",
+    "events"
+   ],
+   "address": "188 Eco Village Trail",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4434",
+   "website": "https://floydeventcenter.com/",
+   "hours_note": "",
+   "description": "Event venue with lodging and camping on Eco Village Trail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "http://floydeventcenter.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG077",
+   "slug": "indian-creek-cabins",
+   "name": "Indian Creek Cabins",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins"
+   ],
+   "address": "",
+   "town": "Indian Valley",
+   "zip": "24105",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 392-4130",
+   "website": "https://indiancreekcabins.com/",
+   "hours_note": "",
+   "description": "Two secluded cabins on 80 mountain acres with private hiking trails in Indian Valley, near the Blue Ridge Parkway.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://indiancreekcabins.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9116,
+   "lon": -80.6037,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG078",
+   "slug": "meadows-of-anne",
+   "name": "Meadows of Anne",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins"
+   ],
+   "address": "310 Laurel Branch Rd NW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 229-0002",
+   "website": "https://meadowsofanne.com/",
+   "hours_note": "",
+   "description": "Luxury mountain cabins on 11 acres with Blue Ridge views, minutes from downtown Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://meadowsofanne.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG079",
+   "slug": "cabins-off-the-parkway",
+   "name": "Cabins off the Parkway",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cabins",
+    "farm"
+   ],
+   "address": "",
+   "town": "Willis",
+   "zip": "24380",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(704) 807-1886",
+   "website": "https://cabinsofftheparkway.com/",
+   "hours_note": "",
+   "description": "Cabins on a 66-acre farm in Willis with a stocked pond, a stream and trails.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://cabinsofftheparkway.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.8597,
+   "lon": -80.5088,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG080",
+   "slug": "chestnut-ridge-farm",
+   "name": "Chestnut Ridge Farm",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "farmhouse"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 493-8372",
+   "website": "https://chestnutridgefarm.net/",
+   "hours_note": "",
+   "description": "Farmhouse rental that sleeps up to eight, a half mile off the Blue Ridge Parkway at milepost 152.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://chestnutridgefarm.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG081",
+   "slug": "epperly-mill",
+   "name": "Epperly Mill",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "historic",
+    "suites"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 558-9500",
+   "website": "https://www.epperlymill.com/",
+   "hours_note": "",
+   "description": "Historic 1901 mill on Dodd Creek, one mile from downtown Floyd, with two guest suites and an event and performance space.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.epperlymill.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG082",
+   "slug": "willow-creek-cottages",
+   "name": "Willow Creek Cottages",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cottage"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 789-7736",
+   "website": "https://www.willowcreekcottages.com/",
+   "hours_note": "",
+   "description": "Cottage rental for two to six guests in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.willowcreekcottages.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG083",
+   "slug": "buffalo-mountain-getaway",
+   "name": "Buffalo Mountain Getaway",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cottage"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 230-3679",
+   "website": "https://www.buffalomountaingetaway.com/",
+   "hours_note": "",
+   "description": "Vacation cottage rental in Floyd County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.buffalomountaingetaway.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG084",
+   "slug": "stargazer-park",
+   "name": "Stargazer Park",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals",
+    "Campgrounds (lodging)"
+   ],
+   "tags": [
+    "glamping"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.stargazerpark.com/",
+   "hours_note": "",
+   "description": "Private vintage glamping destination in Floyd County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.stargazerpark.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG085",
+   "slug": "the-cottage-on-main",
+   "name": "The Cottage on Main",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "cottage"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 230-7546",
+   "website": "https://thecottageonmain.com/",
+   "hours_note": "",
+   "description": "Private cottage on the grounds of the Harman-O'Neill Victorian estate, Millstone Manor, in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://thecottageonmain.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "unknown",
+   "web_presence_note": "Site returned an empty response to the checking machine"
+  },
+  {
+   "id": "REAL-LG086",
+   "slug": "strawberry-hill-homestay",
+   "name": "Strawberry Hill Homestay",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "homestay"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(704) 574-6099",
+   "website": "https://www.strawberryhillhomestay.com/",
+   "hours_note": "",
+   "description": "Homestay rental on the Music Trail in downtown Floyd, within walking distance of town.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.strawberryhillhomestay.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-LG087",
+   "slug": "edge-of-town-getaway",
+   "name": "Edge of Town Getaway",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [
+    "vacation rental"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 798-7677",
+   "website": "https://www.edgeoftowngetaway.com/",
+   "hours_note": "",
+   "description": "Vacation rental home in the town of Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "Visit Floyd Virginia lodging directory",
+   "source_url": "https://www.edgeoftowngetaway.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "UNVERIFIED-LG088",
+   "slug": "holiday-lodge-bed-breakfast-s-main-blacksburg",
+   "name": "Holiday Lodge B&B (Blacksburg)",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [],
+   "address": "510 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "",
+   "source_url": "https://www.vtfijigrads.com/hotel-information",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in one fraternity hotel list; no website or current listing found.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-LG089",
+   "slug": "joanns-bed-and-breakfast-montgomery",
+   "name": "Joann's Bed and Breakfast",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Bed & breakfasts"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BedAndBreakfast",
+   "source": "",
+   "source_url": "https://gotomontva.com/place_type/lodging/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: named on the Montgomery County tourism lodging page, but no address, phone or website could be found.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-LG090",
+   "slug": "merry-point-village-lodging",
+   "name": "Merry Point Village",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "",
+   "source_url": "https://www.visitpulaskiva.org/lodging",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed by Pulaski County tourism ('2 miles from Radford Exit 105') with a phone only; no address, and its website did not load.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "broken",
+   "web_presence_note": "Site did not load, shows unrelated content, or is for sale when checked 2026-12-14"
+  },
+  {
+   "id": "UNVERIFIED-LG091",
+   "slug": "blue-ridge-escapes-lodging",
+   "name": "Blue Ridge Escapes",
+   "categories": [
+    "lodging"
+   ],
+   "subcategories": [
+    "Cabins & rentals"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LodgingBusiness",
+   "source": "",
+   "source_url": "https://www.visitpulaskiva.org/lodging",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed by Pulaski County tourism with a phone only; no address or working website found.",
+   "lat": 37.065,
+   "lon": -80.8183,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
   }
