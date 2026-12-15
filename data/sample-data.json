@@ -73130,6 +73130,801 @@
    "lon": -81.5031,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MP001",
+   "slug": "goodykoontz-drug-store",
+   "name": "Goodykoontz Drug Store",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "2924 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-7121",
+   "website": "https://www.goodykoontzdrugstore.com/",
+   "hours_note": "",
+   "description": "Family-owned pharmacy on East Cumberland Road in Bluefield, WV, in business about 100 years; offers free local prescription delivery and a gift shop.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Pharmacy website; Google Business data (exa.ai places, Nov 2026); NPPES community pharmacy registry",
+   "source_url": "https://www.goodykoontzdrugstore.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MP002",
+   "slug": "bluewells-family-pharmacy",
+   "name": "BlueWells Family Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "3675 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-7788",
+   "website": "",
+   "hours_note": "",
+   "description": "Independently owned pharmacy on Coal Heritage Road in the Bluefield area (Bluewell side), a Health Mart member with delivery, compounding and immunizations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Google Business data (exa.ai places, Nov 2026); Facebook page; Healthgrades; NPPES community pharmacy registry",
+   "source_url": "https://exa.ai/library/place/spks0mvdjd5",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page (BlueWells Family Pharmacy) is the only web presence found; no website"
+  },
+  {
+   "id": "REAL-MP003",
+   "slug": "southside-professional-pharmacy",
+   "name": "Southside Professional Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "1408 Bland St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-5600",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy on Bland Street in Bluefield, WV, founded in 1951 according to a business directory.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry (updated Sep 2025); Dun & Bradstreet directory",
+   "source_url": "https://www.dandb.com/businessdirectory/southsideprofessionalpharmacyinc-bluefield-wv-4325779.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from the NPPES registry and directories; no website found"
+  },
+  {
+   "id": "REAL-MP004",
+   "slug": "cvs-pharmacy-coal-heritage-road-bluefield-wv",
+   "name": "CVS Pharmacy (Coal Heritage Road, Bluefield, WV)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1846 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 324-0021",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on Coal Heritage Road in Bluefield, WV, with a drive-through pharmacy.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #6310); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/bluefield-wv-pharmacies/1846-coal-heritage-rd-bluefield-wv-24701/storeid=6310",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-MP005",
+   "slug": "walgreens-bluefield-wv",
+   "name": "Walgreens (Bluefield, WV)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "4248 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-6868",
+   "website": "",
+   "hours_note": "",
+   "description": "Walgreens pharmacy and drugstore at Coal Heritage Road and New Hope Road in Bluefield, WV.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Walgreens store locator (store #17496); NPPES community pharmacy registry; pharmacy directories",
+   "source_url": "https://www.walgreens.com/locator/walgreens-4248+coal+heritage+road-bluefield-wv-24701/id=17496",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "chain",
+   "web_presence_note": "Walgreens chain store page"
+  },
+  {
+   "id": "UNVERIFIED-MP006",
+   "slug": "bluefield-hometown-pharmacy",
+   "name": "Bluefield Hometown Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "513 Cherry St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://pharmacylookup.com/registry/west-virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: only NPPES records (last updated 2013 and 2012, also as Bluefield Pharmacy) and registry mirrors; no current listing, website or review found.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-MP007",
+   "slug": "medicine-shoppe-bluefield-wv",
+   "name": "The Medicine Shoppe (Bluefield, WV)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "1808 Jefferson St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://pharmacylookup.com/registry/west-virginia/bluefield",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: NPPES record (Turner Investments, Medicine Shoppe #1354, updated 2020) and registry mirrors only; no current listing found.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MP008",
+   "slug": "bluestone-pinnacle-pharmacy",
+   "name": "Bluestone Pinnacle Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "140 Majestic Pl",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 409-6510",
+   "website": "https://bluestonehealth.net/pharmacy/",
+   "hours_note": "",
+   "description": "Pharmacy run by Bluestone Health at Majestic Place in Bluewell, open weekdays.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Bluestone Health locations page; RxWiki; NPPES community pharmacy registry (registered Sep 2025)",
+   "source_url": "https://bluestonehealth.net/pharmacy/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "bluestonehealth.net did not load from the checking machine, though its pages appear in search results"
+  },
+  {
+   "id": "REAL-MP009",
+   "slug": "cvs-pharmacy-athens",
+   "name": "CVS Pharmacy (Athens)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "105 S State St",
+   "town": "Athens",
+   "zip": "24712",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 384-7851",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on South State Street in Athens.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #6318); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/athens-wv-pharmacies/105-s-state-st-po-box-1159-athens-wv-24712/storeid=6318",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4796,
+   "lon": -81.0347,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-MP010",
+   "slug": "hickmans-pharmacy-princeton",
+   "name": "Hickman's Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "199 12th Street Ext",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-2188",
+   "website": "https://www.hickmanspharmacy.com/",
+   "hours_note": "",
+   "description": "Locally owned pharmacy on 12th Street Extension in Princeton, serving the area for over 75 years, with two drive-through windows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Pharmacy website; Google Business data (exa.ai places, Nov 2026); Healthgrades",
+   "source_url": "https://www.hickmanspharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MP011",
+   "slug": "four-seasons-pharmacy",
+   "name": "Four Seasons Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "300 Morrison Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-0015",
+   "website": "https://www.fourseasonspharmacy.com/",
+   "hours_note": "",
+   "description": "Independent pharmacy on Morrison Drive in Princeton, open seven days a week, offering compounding, delivery, a drive-up window and immunizations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Pharmacy website; Google Business data (exa.ai places, Nov 2026); Healthgrades; NPPES community pharmacy registry (updated Oct 2025)",
+   "source_url": "https://www.fourseasonspharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-MP012",
+   "slug": "bluestone-health-center-pharmacy",
+   "name": "Bluestone Health Center Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "3991 Beckley Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 223-8584",
+   "website": "https://bluestonehealth.net/pharmacy/",
+   "hours_note": "",
+   "description": "Pharmacy at Bluestone Health Center on Beckley Road in Princeton, with a drive-up window.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Bluestone Health locations page; RxWiki; Healthgrades; NPPES community pharmacy registry (updated Mar 2025)",
+   "source_url": "https://bluestonehealth.net/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "bluestonehealth.net did not load from the checking machine, though its pages appear in search results"
+  },
+  {
+   "id": "REAL-MP013",
+   "slug": "accesshealth-pharmacy-princeton",
+   "name": "AccessHealth Pharmacy Princeton",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "community health"
+   ],
+   "address": "904 Harrison St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-7105",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy at the AccessHealth Princeton Clinic on Harrison Street, operated by Community Health Systems of Beckley; pharmacy hours weekdays.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "AccessHealth pharmacies page; Healthgrades; NPPES community pharmacy registry (updated Sep 2024)",
+   "source_url": "https://www.accesshealthwv.com/pharmacies/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "accesshealthwv.com did not load from the checking machine, though its pages appear in search results"
+  },
+  {
+   "id": "REAL-MP014",
+   "slug": "pch-community-pharmacy",
+   "name": "PCH Community Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "hospital"
+   ],
+   "address": "122 12th St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-7050",
+   "website": "",
+   "hours_note": "",
+   "description": "Retail pharmacy operated by Princeton Community Hospital on 12th Street in Princeton, registered in May 2026, open weekdays with evening hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry (registered May 2026); Healthgrades; InsiderRx",
+   "source_url": "https://www.healthgrades.com/pharmacy/pch-community-pharmacy-u2tvtxp",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "No pharmacy web page confirmed"
+  },
+  {
+   "id": "REAL-MP015",
+   "slug": "cvs-pharmacy-stafford-drive-princeton",
+   "name": "CVS Pharmacy (Stafford Drive, Princeton)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1298 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-2445",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on Stafford Drive in Princeton, with a drive-through pharmacy.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #6314); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/princeton-wv-pharmacies/1298-stafford-drive-princeton-wv-24740/storeid=6314",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-MP016",
+   "slug": "kroger-pharmacy-princeton",
+   "name": "Kroger Pharmacy (Princeton)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1229 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-1155",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Kroger store on Stafford Drive in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Kroger pharmacy store page; NPPES community pharmacy registry",
+   "source_url": "https://www.kroger.com/stores/pharmacy/wv/princeton/029/00316",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Kroger chain store page"
+  },
+  {
+   "id": "REAL-MP017",
+   "slug": "walgreens-princeton",
+   "name": "Walgreens (Princeton)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "323 S Walker St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-4967",
+   "website": "",
+   "hours_note": "",
+   "description": "Walgreens pharmacy and drugstore at the corner of Stafford Drive and South Walker Street in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Walgreens store locator (store #10876); Healthgrades; NPPES community pharmacy registry (updated Sep 2026)",
+   "source_url": "https://www.walgreens.com/locator/walgreens-323+s+walker+st-princeton-wv-24740/id=10876",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Walgreens chain store page"
+  },
+  {
+   "id": "REAL-MP018",
+   "slug": "walmart-pharmacy-princeton",
+   "name": "Walmart Pharmacy (Princeton)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "201 Greasy Ridge Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-2105",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Walmart store on Greasy Ridge Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry (updated Aug 2023); Google Business data (exa.ai places, Nov 2026)",
+   "source_url": "https://pharmacylookup.com/registry/west-virginia/princeton",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Walmart store pages show a robot check to automated fetches; chain pharmacy confirmed through the NPPES registry"
+  },
+  {
+   "id": "UNVERIFIED-MP019",
+   "slug": "clinic-pharmacy-of-princeton",
+   "name": "Clinic Pharmacy of Princeton",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "508 New Hope Rd, Suite 101",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://pharmacylookup.com/registry/west-virginia/princeton",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: NPPES record last updated in 2013 and registry mirrors; the website clinicpharmacy.net did not load and no current listing was found.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "broken",
+   "web_presence_note": "Site did not load, shows unrelated content, or is for sale when checked 2026-12-14"
+  },
+  {
+   "id": "UNVERIFIED-MP020",
+   "slug": "hickmans-east-pharmacy",
+   "name": "Hickman's East Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "306 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://pharmacylookup.com/registry/west-virginia/princeton",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: MapQuest lists it as permanently closed; NPPES record updated 2016.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "REAL-MP021",
+   "slug": "union-pharmacy-union-wv",
+   "name": "Union Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "335 S Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5701",
+   "website": "http://myvalleyrx.com/",
+   "hours_note": "",
+   "description": "Independent pharmacy on South Main Street in Union, operated by Greenbrier Medical Arts Pharmacy, offering delivery, compounding and immunizations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Monroe County WV community site; Google Business data (exa.ai places, Nov 2026); NPPES community pharmacy registry",
+   "source_url": "https://www.monroecountywv.net/Local/Special/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "myvalleyrx.com, the site linked from the Google listing, did not load from the checking machine"
+  },
+  {
+   "id": "REAL-MP022",
+   "slug": "peterstown-family-pharmacy-peterstown-pharmacy",
+   "name": "Peterstown Family Pharmacy (Peterstown Pharmacy)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "105 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-5074",
+   "website": "",
+   "hours_note": "",
+   "description": "Good Neighbor Pharmacy on Market Street in Peterstown, open weekdays and Saturday mornings; registered as Peterstown Pharmacy.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Roadtrippers and Yellow Pages listings; NPPES community pharmacy registry",
+   "source_url": "https://maps.roadtrippers.com/us/peterstown-wv/services/peterstown-family-pharmacy",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "Listings link only to the Good Neighbor Pharmacy network page (mygnp.com) and a Facebook page; no website of its own found (prospect)"
   }
  ]
 }
