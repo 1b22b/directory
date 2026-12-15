@@ -60493,6 +60493,1506 @@
    "lon": -81.8024,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TG001",
+   "slug": "shell-college-avenue-bluefield-va",
+   "name": "Shell (College Avenue, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Shell"
+   ],
+   "address": "2110 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1920",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Shell fuel station on College Avenue in Bluefield, Virginia, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; GasBuddy; Yellow Pages; Loc8NearMe",
+   "source_url": "https://find.shell.com/us/fuel/10071730-2110-college-ave",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Hometown Service Center, an auto repair shop, operates at the same address.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG002",
+   "slug": "shell-peery-highway-bluefield-va",
+   "name": "Shell (Peery Highway, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Shell"
+   ],
+   "address": "36889 Gov George C. Peery Hwy",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3495",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Shell fuel station on Governor G. C. Peery Highway in Bluefield, Virginia, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; Google Maps listing data (via Exa Places); USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://find.shell.com/us/fuel/12751043-36889-governor-g-c-peery-hwy/en_US",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list names the store at this address Stop & Save 1.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG003",
+   "slug": "sams-club-fuel-center-bluefield-va",
+   "name": "Sam's Club Fuel Center (Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Sam's Club"
+   ],
+   "address": "601 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1583",
+   "website": "",
+   "hours_note": "Daily 6-10",
+   "description": "Sam's Club fuel center on Commerce Drive in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sam's Club fuel center page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.samsclub.com/club/6569-bluefield-va/fuel-center",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Members-only fuel center beside the Sam's Club.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Chain fuel center page"
+  },
+  {
+   "id": "REAL-TG004",
+   "slug": "food-city-gas-n-go-leatherwood-lane-bluefield-va",
+   "name": "Food City Gas 'N Go (Leatherwood Lane, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Food City"
+   ],
+   "address": "1000 Leatherwood Ln",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-2515",
+   "website": "",
+   "hours_note": "",
+   "description": "Food City fuel station on Leatherwood Lane in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Food City store page; Google Maps listing data (via Exa Places); Roadtrippers",
+   "source_url": "https://www.foodcity.com/stores/store-details/852",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares the address of the Food City supermarket.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Chain fuel station"
+  },
+  {
+   "id": "REAL-TG005",
+   "slug": "corner-mart-1-leatherwood-lane-bluefield-va",
+   "name": "Corner Mart #1 (Leatherwood Lane, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero",
+    "Corner Mart"
+   ],
+   "address": "2073 Leatherwood Ln",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Valero-branded Corner Mart convenience store and gas station on Leatherwood Lane in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/2073-LEATHERWOOD-LANE/0000032328",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG006",
+   "slug": "corner-mart-3-virginia-avenue-bluefield-va",
+   "name": "Corner Mart #3 (Virginia Avenue, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero",
+    "Corner Mart"
+   ],
+   "address": "201 Virginia Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-5462",
+   "website": "",
+   "hours_note": "",
+   "description": "Valero-branded Corner Mart convenience store and gas station on Virginia Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; GasBuddy; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/201-Virginia-Ave-Bluefield-VA-24065/0000032330",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Valero locator URL shows ZIP 24065, a typo for 24605.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG007",
+   "slug": "corner-mart-6-virginia-avenue-bluefield-va",
+   "name": "Corner Mart #6 (Virginia Avenue, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero",
+    "Corner Mart"
+   ],
+   "address": "210 Virginia Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Valero-branded Corner Mart convenience store and gas station on Virginia Avenue in Bluefield, Virginia, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; GasBuddy; FuelFi; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/210-Virginia-Avenue-Bluefield-VA-24065/0000032332",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG008",
+   "slug": "graham-mart-virginia-avenue-bluefield-va",
+   "name": "Graham Mart (Virginia Avenue, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero"
+   ],
+   "address": "1302 Virginia Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-3107",
+   "website": "",
+   "hours_note": "Mon-Fri 4:30-midnight, Sat-Sun 5:30-10",
+   "description": "Valero-branded convenience store and gas station on Virginia Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; Google Maps listing data (via Exa Places); USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/1302-VIRGINIA-AVE/0000031788",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-TG009",
+   "slug": "fast-stop-peery-highway-bluefield-va",
+   "name": "Fast Stop (Peery Highway, Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "convenience store"
+   ],
+   "address": "38179 Gov George C. Peery Hwy",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-5600",
+   "website": "",
+   "hours_note": "",
+   "description": "Convenience store and gas station on Governor G. C. Peery Highway in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi; Google Maps listing data (via Exa Places); USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.gasbuddy.com/station/142502",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG010",
+   "slug": "happy-mart-peery-highway-north-tazewell",
+   "name": "Happy Mart (Peery Highway, North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "convenience store"
+   ],
+   "address": "27922 Gov George C. Peery Hwy",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-0975",
+   "website": "",
+   "hours_note": "Mon-Thu 4-11, Fri 4-midnight, Sat 5-11, Sun 7-10",
+   "description": "Convenience store and fuel station on Governor G. C. Peery Highway in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; GasBuddy; Google Maps listing data (via Exa Places); BBB; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/27922-GOVERNOR-G-C-PEERY-HWY/0000031790",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-TG011",
+   "slug": "pop-shop-1-fincastle-turnpike-north-tazewell",
+   "name": "Pop Shop 1 (Fincastle Turnpike, North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Pop Shop"
+   ],
+   "address": "1005 E Fincastle Tpke",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-2312",
+   "website": "",
+   "hours_note": "Daily 5-11",
+   "description": "Convenience store and fuel station on East Fincastle Turnpike in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.loc8nearme.com/virginia/tazewell/pop-shop-1/2300567/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data also lists 'Pop Shop' at 1001 E Fincastle Tpke with the same phone, linked to a Valero locator page for 2647 Fincastle Turnpike.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG012",
+   "slug": "pop-shop-baptist-valley-road-north-tazewell",
+   "name": "Pop Shop (Baptist Valley Road, North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Pop Shop"
+   ],
+   "address": "8306 Baptist Valley Rd",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-9023",
+   "website": "",
+   "hours_note": "Mon-Sat 6-11, Sun 7-10",
+   "description": "Convenience store and gas station on Baptist Valley Road in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; CMac.ws; MapQuest; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.loc8nearme.com/virginia/north-tazewell/pop-shop/2395209/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list calls it Pop Shop 2 and CMac.ws Pop Shop No 6; map data also lists a Pop Shop at 8254 Baptist Valley Rd with the same phone, and one listing shows ARCO branding.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG013",
+   "slug": "buds-shopping-center-adria-road-north-tazewell",
+   "name": "Bud's Shopping Center (Adria Road, North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "convenience store"
+   ],
+   "address": "2756 Adria Rd",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-5956",
+   "website": "",
+   "hours_note": "Mon-Fri 4-9, Sat-Sun 6-9",
+   "description": "Exxon-branded fuel station and store on Adria Road in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Yellow Pages; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.loc8nearme.com/virginia/north-tazewell/exxon/2300574/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG014",
+   "slug": "valero-corner-mart-460-peery-highway-north-tazewell",
+   "name": "Valero Corner Mart 460 (Peery Highway, North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero",
+    "Corner Mart"
+   ],
+   "address": "34051 Gov George C. Peery Hwy",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-1122",
+   "website": "",
+   "hours_note": "Mon-Fri 5-10, Sat 6-11, Sun 6-10",
+   "description": "Valero-branded Corner Mart fuel station on Governor G. C. Peery Highway in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; Google Maps listing data (via Exa Places); USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/34051-GOVERNOR-GC-PEERY-HIGHWAY/0000032272",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG015",
+   "slug": "shell-stop-save-riverside-drive-north-tazewell",
+   "name": "Shell / Stop & Save (Riverside Drive, North Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Shell",
+    "Stop & Save"
+   ],
+   "address": "727 Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-8086",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Shell-branded fuel station and convenience store on Riverside Drive in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; Google Maps listing data (via Exa Places); Yahoo Local; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://find.shell.com/us/fuel/12751035-727-w-riverside-dr/en_US",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Name conflict: map data lists Shell, Ron's Quick Stop and Stop and Save at 727 Riverside Dr / 210 W Riverside Dr with the same phone.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG016",
+   "slug": "exxon-cargo-iii-fincastle-turnpike-tazewell",
+   "name": "Exxon Cargo III (Fincastle Turnpike, Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon",
+    "Cargo"
+   ],
+   "address": "812 E Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-7173",
+   "website": "",
+   "hours_note": "Mon-Thu 6-10, Fri-Sat 6-11, Sun 7-10",
+   "description": "Exxon fuel station and convenience store on East Fincastle Turnpike in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/cargo-iii-tazewell-va-200310422",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data also lists the store as Cargo Oil.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG017",
+   "slug": "marathon-main-street-tazewell",
+   "name": "Marathon (Main Street, Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "500 W Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-4904",
+   "website": "",
+   "hours_note": "Mon-Thu 6-10, Fri-Sat 6-11, Sun 7-10",
+   "description": "Marathon fuel station and convenience store on Main Street in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Carslyst; MapQuest; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/147333",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "One map listing gives 552 Main St; GasBuddy, Carslyst and MapQuest give 500 W Main St.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG018",
+   "slug": "valero-lucky-dog-corner-mart-tazewell-avenue-tazewell",
+   "name": "Valero Lucky Dog / Corner Mart (Tazewell Avenue, Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero",
+    "Lucky Dog"
+   ],
+   "address": "1313 Tazewell Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-4026",
+   "website": "",
+   "hours_note": "",
+   "description": "Valero-branded convenience store and gas station on Tazewell Avenue in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; Google Maps listing data (via Exa Places); USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/1313-TAZEWELL-AVENUE/0000032333",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG019",
+   "slug": "the-cave-fincastle-turnpike-tazewell",
+   "name": "The Cave (Fincastle Turnpike, Tazewell)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations",
+    "Car washes"
+   ],
+   "tags": [
+    "gas station",
+    "Valero",
+    "car wash"
+   ],
+   "address": "805 E Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-2822",
+   "website": "",
+   "hours_note": "Mon-Thu 5-11, Fri 5-midnight, Sat 5-11, Sun 5-10",
+   "description": "Valero-branded convenience store, gas station and car wash on East Fincastle Turnpike in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); GasBuddy; Valero station locator; Loc8NearMe; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.gasbuddy.com/station/170040",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address conflict: map data, GasBuddy and Loc8NearMe give 805 E Fincastle Tpke; the Valero locator and the SNAP list give 1397 Fincastle Turnpike.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only; no own website found"
+  },
+  {
+   "id": "REAL-TG020",
+   "slug": "exxon-cargo-iv-2nd-street-richlands",
+   "name": "Exxon Cargo IV (2nd Street, Richlands)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon",
+    "Cargo"
+   ],
+   "address": "2513 2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-5455",
+   "website": "",
+   "hours_note": "Mon-Sat 5:30-10, Sun 7:30-9",
+   "description": "Exxon fuel station on 2nd Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/cargo-iv-richlands-va-200310426",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG021",
+   "slug": "corner-mart-2nd-street-richlands",
+   "name": "Corner Mart (2nd Street, Richlands)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Corner Mart"
+   ],
+   "address": "2304 2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-2453",
+   "website": "",
+   "hours_note": "Daily 5-11",
+   "description": "Convenience store and fuel station on 2nd Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); GasBuddy; Roadtrippers; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.gasbuddy.com/station/138502",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list calls it Corner Mart 5.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG022",
+   "slug": "corner-mart-front-street-richlands",
+   "name": "Corner Mart (Front Street, Richlands)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Corner Mart"
+   ],
+   "address": "2659 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 596-9207",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Convenience store, fuel station and truck stop on Front Street in Richlands, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); GasBuddy; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.gasbuddy.com/station/145610",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list calls it Corner Mart 2 Richland.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG023",
+   "slug": "valero-fas-mart-435-veterans-drive-richlands",
+   "name": "Valero Fas Mart 435 (Veterans Drive, Richlands)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero",
+    "Fas Mart"
+   ],
+   "address": "100 Veterans Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-5903",
+   "website": "",
+   "hours_note": "Daily 6-11",
+   "description": "Valero Fas Mart fuel station and convenience store on Veterans Drive in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; Google Maps listing data (via Exa Places); USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/100-VETERANS-DR-RICHLANDS-VA-24641-3076/0000009776",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map listings also give 110 Veterans Dr.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG024",
+   "slug": "valero-fas-mart-434-cedar-valley-drive-richlands",
+   "name": "Valero Fas Mart 434 (Cedar Valley Drive, Richlands)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero",
+    "Fas Mart"
+   ],
+   "address": "3121 Cedar Valley Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Valero Fas Mart fuel station and convenience store on Cedar Valley Drive.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/3121-CEDAR-VALLEY-DR/0000009775",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list files it under Cedar Bluff 24641; Valero, GasBuddy and Roadtrippers use Richlands 24641.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG025",
+   "slug": "exxon-doran-food-mart-peery-highway-doran",
+   "name": "Exxon Doran Food Mart (Peery Highway, Doran)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "5804 Gov George C. Peery Hwy",
+   "town": "Doran",
+   "zip": "24612",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0256",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Exxon fuel station and food mart on Governor G. C. Peery Highway in Doran, open 24 hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Loc8NearMe; GasBuddy; Google Maps listing data (via Exa Places); USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.loc8nearme.com/virginia/doran/exxon/2082157/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list calls it Doran Food Mart and places it in Richlands 24641.",
+   "lat": 37.1015,
+   "lon": -81.8498,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG026",
+   "slug": "exxon-cargo-ix-peery-highway-cedar-bluff",
+   "name": "Exxon Cargo IX (Peery Highway, Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon",
+    "Cargo"
+   ],
+   "address": "11925 George C Peery Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-3707",
+   "website": "",
+   "hours_note": "Mon-Sat 5:30-11, Sun 7-11",
+   "description": "Exxon fuel station on Governor George C. Peery Highway in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/cargo-ix-cedar-bluff-va-200310421",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG027",
+   "slug": "sunoco-stop-n-shop-steelsburg-highway-cedar-bluff",
+   "name": "Sunoco Stop-N-Shop (Steelsburg Highway, Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Sunoco"
+   ],
+   "address": "2953 Steelsburg Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-2615",
+   "website": "",
+   "hours_note": "",
+   "description": "Sunoco fuel station and convenience store on Steelsburg Highway at Claypool Hill in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); Carslyst; Conprofi",
+   "source_url": "https://www.carslyst.com/gas-stations/stop-n-shop-119402/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG028",
+   "slug": "food-city-gas-n-go-claypool-hill-mall-road-cedar-bluff",
+   "name": "Food City Gas 'N Go (Claypool Hill Mall Road, Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Food City"
+   ],
+   "address": "1135 Claypool Hill Mall Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-4558",
+   "website": "",
+   "hours_note": "",
+   "description": "Food City fuel station at the Food City store on Claypool Hill Mall Road in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Food City store page; Loc8NearMe; Roadtrippers",
+   "source_url": "https://www.foodcity.com/stores/store-details/827",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Chain fuel station"
+  },
+  {
+   "id": "REAL-TG029",
+   "slug": "valley-mart-baptist-valley-road-cedar-bluff",
+   "name": "Valley Mart (Baptist Valley Road, Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "convenience store"
+   ],
+   "address": "4061 Baptist Valley Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-7073",
+   "website": "",
+   "hours_note": "",
+   "description": "Country convenience store and gas station on Baptist Valley Road in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Yelp; Yellow Pages; MapQuest; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.gasbuddy.com/station/172336",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG030",
+   "slug": "marathon-fas-mart-429-peery-highway-pounding-mill",
+   "name": "Marathon Fas Mart 429 (Peery Highway, Pounding Mill)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon",
+    "Fas Mart"
+   ],
+   "address": "12253 Gov George C. Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-2411",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon-branded Fas Mart fuel station and convenience store on Governor G. C. Peery Highway in Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Western Union locator; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.loc8nearme.com/virginia/pounding-mill/marathon/2111897/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Map data files it under Cedar Bluff; GasBuddy and the SNAP list use Pounding Mill.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station"
+  },
+  {
+   "id": "REAL-TG031",
+   "slug": "walmart-fuel-station-pounding-mill",
+   "name": "Walmart Fuel Station (Pounding Mill)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Walmart"
+   ],
+   "address": "13320 Gov George C. Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 596-9706",
+   "website": "",
+   "hours_note": "Daily 6-11",
+   "description": "Walmart fuel and convenience station on Governor G. C. Peery Highway in Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Loc8NearMe; Google Maps listing data (via Exa Places); Walmart fuel center page (listed in search results)",
+   "source_url": "https://www.gasbuddy.com/station/177275",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares the site of the Walmart Supercenter.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Chain fuel station"
+  },
+  {
+   "id": "REAL-TG032",
+   "slug": "valero-pm-quick-mart-peery-highway-pounding-mill",
+   "name": "Valero PM Quick Mart (Peery Highway, Pounding Mill)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero"
+   ],
+   "address": "14145 Gov G.C. Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-2068",
+   "website": "",
+   "hours_note": "",
+   "description": "Valero-branded convenience store and fuel station on Governor G. C. Peery Highway in Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; Google Maps listing data (via Exa Places); Waze; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/14145-Gov-GC-Peery-Highway-Pounding-Mill-VA-24637/0000031792",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG033",
+   "slug": "midway-grocery-gas-deli-wardell-road-pounding-mill",
+   "name": "Midway Grocery, Gas & Deli (Wardell Road, Pounding Mill)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "convenience store",
+    "deli"
+   ],
+   "address": "2533 Wardell Rd",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Neighborhood grocery, gas and deli on Wardell Road in Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); convenience store listing; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.convenience1.com/US/Pounding-Mill/101731368542152/Midway-Grocery%2C-Gas-%26-Deli",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG034",
+   "slug": "lees-kar-go-falls-mills",
+   "name": "Lee's Kar-Go (Falls Mills)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "convenience store"
+   ],
+   "address": "3404 Falls Mills Rd",
+   "town": "Falls Mills",
+   "zip": "24613",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3008",
+   "website": "https://www.leeskargo.com/",
+   "hours_note": "Mon-Fri 6-9, Sat-Sun 7-9",
+   "description": "Convenience store and gas station on Falls Mills Road in Falls Mills.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Lee's Kar-Go website; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.leeskargo.com/find-us.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2652,
+   "lon": -81.3369,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site leeskargo.com (seen in search results)"
+  },
+  {
+   "id": "REAL-TG035",
+   "slug": "valero-raven-mart-nash-hill-road-raven",
+   "name": "Valero Raven Mart (Nash Hill Road, Raven)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero"
+   ],
+   "address": "304 Nash Hill Rd",
+   "town": "Raven",
+   "zip": "24639",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Valero-branded convenience store and fuel station on Nash Hill Road in Raven.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; Google Maps listing data (via Exa Places); USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/304-NASH-HILL-ROAD/0000031785",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1742,
+   "lon": -81.9024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "REAL-TG036",
+   "slug": "virginia-hillbilly-stoney-ridge-road-bishop",
+   "name": "Virginia Hillbilly (Stoney Ridge Road, Bishop)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "convenience store"
+   ],
+   "address": "4172 Stoney Ridge Rd",
+   "town": "Bishop",
+   "zip": "24604",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-4407",
+   "website": "",
+   "hours_note": "",
+   "description": "Convenience store and fuel station on Stoney Ridge Road in Bishop.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Google Maps listing data (via Exa Places); Mapcarta; D&B; USDA SNAP retailer list for Tazewell County (via Feed America)",
+   "source_url": "https://www.gasbuddy.com/station/143442",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list calls it Va Hillbilly 4; D&B lists Hillbilly Market Corp.",
+   "lat": 37.212,
+   "lon": -81.5397,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no own website found"
+  },
+  {
+   "id": "UNVERIFIED-TG037",
+   "slug": "food-city-gas-n-go-peery-highway-doran",
+   "name": "Food City Gas 'N Go (Peery Highway, Doran)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "5497 Gov George C. Peery Hwy",
+   "town": "Doran",
+   "zip": "24612",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://www.gasbuddy.com/station/199946",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: map data lists it as a fuel station open daily, but a November 2023 GasBuddy review says the pumps were bagged and the price sign off.",
+   "lat": 37.1015,
+   "lon": -81.8498,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "UNVERIFIED-TG038",
+   "slug": "sunoco-trail-of-the-lonesome-pine-cedar-bluff",
+   "name": "Sunoco (Trail of the Lonesome Pine, Cedar Bluff)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "1010 Trl of the Lonesome Pin",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://www.sunoco.com/locations/store/1010-trl-of-the-lonesome-pin-cedar-bluff-va-0574307500",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Sunoco locator entry; the phone number has a 276-523 exchange and no second source confirms the station.",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-TG039",
+   "slug": "jay-bhoja-2-peery-highway-pounding-mill",
+   "name": "Jay Bhoja 2 (Peery Highway, Pounding Mill)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "12552 Governor G C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://feedam.org/counties/va/tazewell",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: SNAP convenience retailer; fuel sales and current operation not confirmed.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TG040",
+   "slug": "the-little-store-centre-street-pocahontas",
+   "name": "The Little Store (Centre Street, Pocahontas)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "420 Centre St",
+   "town": "Pocahontas",
+   "zip": "24635",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://www.misterwhat.com/little-store-mxLfxHcCEas",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: older directories list it as a gas station and grocery; no current source found.",
+   "lat": 37.3079,
+   "lon": -81.3488,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TG041",
+   "slug": "walmart-fuel-station-bluefield-va",
+   "name": "Walmart Fuel Station (Bluefield, VA)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "4001 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "https://www.themartgasprices.us/station/us/4001-college-ave",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: a gas-price site lists a Walmart station at this address but shows no prices; no fuel station listing found in map data.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
   }
  ]
 }
