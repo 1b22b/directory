@@ -42124,6 +42124,449 @@
    "lon": -80.5065,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW4001",
+   "slug": "bank-of-monroe-union",
+   "name": "The Bank of Monroe",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "community bank",
+    "drive-thru"
+   ],
+   "address": "39 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3034",
+   "website": "https://www.mybankofmonroe.com/",
+   "hours_note": "Mon-Thu 8-5 (lobby 8:30-4), Fri 8-6, Sat 8-12",
+   "description": "Community bank headquartered on Main Street in Union, with additional offices in Lewisburg and Fairlea; drive-thru and 24-hour ATM.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "The Bank of Monroe website (locations page); Monroe County WV community directory",
+   "source_url": "https://www.mybankofmonroe.com/about-us/locations-hours/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 219. The county directory lists it simply as Main Street, Union.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website mybankofmonroe.com (loaded when checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-MW4002",
+   "slug": "first-national-bank-peterstown",
+   "name": "The First National Bank of Peterstown",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Banks"
+   ],
+   "tags": [
+    "community bank",
+    "FDIC"
+   ],
+   "address": "380 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-4321",
+   "website": "https://www.fnbpeterstown.com/",
+   "hours_note": "Mon, Tue, Thu, Fri lobby 9-5; Wed lobby 9-12; Sat drive-thru 8:30-12",
+   "description": "Community bank on Market Street in Peterstown (a second branch is in Narrows, Virginia), with drive-thru service and online banking.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "The First National Bank of Peterstown website (branch page); Monroe County WV community directory; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.fnbpeterstown.com/peterstown-branch",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website fnbpeterstown.com (loaded when checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-MW4003",
+   "slug": "pritt-law-firm-union",
+   "name": "Pritt Law Firm, PLLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "litigation",
+    "real estate closings",
+    "wills"
+   ],
+   "address": "246 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4700",
+   "website": "https://prittlawfirm.com/",
+   "hours_note": "",
+   "description": "Union law firm of attorney Jeffry A. Pritt, practicing in West Virginia since 1990; litigation, personal injury, family law, wills and real-estate closings.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Pritt Law Firm website; Monroe County WV community directory; FindLaw and Avvo attorney profiles",
+   "source_url": "https://prittlawfirm.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address P.O. Box 708.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website prittlawfirm.com (loaded when checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-MW4004",
+   "slug": "john-h-bryan-attorney-union",
+   "name": "John H. Bryan, Attorney at Law",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "civil rights",
+    "criminal defense"
+   ],
+   "address": "411 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4999",
+   "website": "https://johnbryanlaw.com/",
+   "hours_note": "Mon-Fri 8:30-5",
+   "description": "Union law office of John H. Bryan, practicing in West Virginia since 2006 and focused on federal civil-rights litigation and police-misconduct cases.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Law office website (johnbryanlaw.com); Google Maps listing data (via Exa Places); Facebook page",
+   "source_url": "https://johnbryanlaw.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website johnbryanlaw.com (loaded when checked 2026-12-14); large Facebook following"
+  },
+  {
+   "id": "REAL-MW4005",
+   "slug": "dalton-law-offices-peterstown",
+   "name": "Dalton Law Offices",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Legal"
+   ],
+   "tags": [
+    "estate planning",
+    "deeds"
+   ],
+   "address": "410 Water St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-9464",
+   "website": "",
+   "hours_note": "",
+   "description": "Peterstown law office of attorney Debra L. Dalton handling deeds, estate planning, trusts and real-estate closings.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LegalService",
+   "source": "Monroe County WV community directory; West Virginia State Bar active members list; Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/place/hp474xmgmn1",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "State Bar lists mailing address P.O. Box 238, Peterstown.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; county directory, State Bar list and a registry"
+  },
+  {
+   "id": "REAL-MW4006",
+   "slug": "melissa-boggs-cpa-union",
+   "name": "Dr. Melissa Furrow Boggs CPA",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [
+    "CPA",
+    "payroll",
+    "small business"
+   ],
+   "address": "22928 Seneca Trail S",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3400",
+   "website": "https://www.melissa-boggs-cpa.com/",
+   "hours_note": "",
+   "description": "Certified public accountant offering corporate and individual tax returns, small-business accounting and payroll.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Firm website (melissa-boggs-cpa.com)",
+   "source_url": "https://www.melissa-boggs-cpa.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Only the firm's own website was found; no second independent source.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website melissa-boggs-cpa.com (loaded when checked 2026-12-14; Squarespace)"
+  },
+  {
+   "id": "REAL-MW4007",
+   "slug": "pitzer-real-estate-tax-service-peterstown",
+   "name": "Pitzer Real Estate & Tax Service",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation",
+    "income tax"
+   ],
+   "address": "448 E Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-5770",
+   "website": "",
+   "hours_note": "",
+   "description": "Income tax preparation service of Jerry L. Pitzer on East Market Street in Peterstown (also operates as a real-estate office).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "Monroe County WV community directory (Pitzer Tax Services); PTIN tax-preparer directory",
+   "source_url": "https://www.ptindirectory.com/tax-preparers/west-virginia/peterstown-wv/153081/pitzer-real-estate-and-tax-service/jerry-l-pitzer",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; county and tax-preparer directories"
+  },
+  {
+   "id": "REAL-MW4008",
+   "slug": "h-and-r-block-union",
+   "name": "H&R Block - Union",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Tax preparation"
+   ],
+   "tags": [
+    "tax preparation"
+   ],
+   "address": "1 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5202",
+   "website": "https://www.hrblock.com/local-tax-offices/west-virginia/union/1-main-st/46379",
+   "hours_note": "",
+   "description": "H&R Block tax preparation office on Main Street in Union.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "H&R Block local-office page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.hrblock.com/local-tax-offices/west-virginia/union/1-main-st/46379",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "chain",
+   "web_presence_note": "Location page on hrblock.com"
+  },
+  {
+   "id": "REAL-MW4009",
+   "slug": "monroe-watchman-union",
+   "name": "The Monroe Watchman",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media",
+    "Printing"
+   ],
+   "tags": [
+    "weekly newspaper",
+    "commercial printing",
+    "legal notices"
+   ],
+   "address": "430 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3016",
+   "website": "https://www.themonroewatchman.com/",
+   "hours_note": "",
+   "description": "Independent weekly newspaper of Monroe County, published since the 1870s by the Mohler family on Main Street in Union; also does commercial printing and advertising design.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "The Monroe Watchman website (about and location pages); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.themonroewatchman.com/about",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The newspaper itself is printed in Lynchburg, Virginia; the Union office handles editorial, advertising, subscriptions and commercial printing jobs.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website themonroewatchman.com (loaded when checked 2026-12-14; Squarespace)"
+  },
+  {
+   "id": "REAL-MW4010",
+   "slug": "moco-shirts-union",
+   "name": "Moco Shirts - Union",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "screen printing",
+    "embroidery",
+    "signs",
+    "banners"
+   ],
+   "address": "389 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4444",
+   "website": "https://www.mocoshirts.com/",
+   "hours_note": "Mon-Fri 10-5",
+   "description": "Family-owned screen printing, embroidery, team apparel, signs and banners shop on Main Street in Union (a second shop is in Ronceverte).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Moco Shirts website (contact page)",
+   "source_url": "https://www.mocoshirts.com/pages/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Only the company website was found; a map directory files the business under its Princeton address.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website mocoshirts.com (loaded when checked 2026-12-14; Shopify)"
+  },
+  {
+   "id": "REAL-MW4011",
+   "slug": "sarton-graphic-solutions-union",
+   "name": "Sarton Graphic Solutions",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Graphic & logo design",
+    "Web design"
+   ],
+   "tags": [
+    "graphic design",
+    "web design"
+   ],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 832-6682",
+   "website": "http://www.SartonGraphics.com",
+   "hours_note": "",
+   "description": "Graphic and web design studio in Union, owned by Kara O'Day.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Monroe County WV community directory; Dun & Bradstreet business record; LinkedIn owner profile",
+   "source_url": "https://b1-assets.dandb.com/businessdirectory/sartongraphicsolutions-union-wv-34207857.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based: street address withheld. The directory entry is old; the owner's LinkedIn (2026) still shows her as owner. The earlier LLC (SGS, LLC) was terminated by the Secretary of State in 2011.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed site sartongraphics.com did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "UNVERIFIED-MW4012",
+   "slug": "hometown-accounting-tax-peterstown",
+   "name": "Hometown Accounting & Tax Svc",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Accounting & tax"
+   ],
+   "tags": [],
+   "address": "119 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AccountingService",
+   "source": "",
+   "source_url": "https://uszm.com/companies/11864187-hometown-accounting-tax-svc/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in an old aggregator business list (phone 304-753-9500); no current source found.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
