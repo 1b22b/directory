@@ -30,7 +30,8 @@
     "Specialty stores",
     "Grocery stores",
     "Hardware & home improvement",
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ]
   },
   {
@@ -63465,7 +63466,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -63501,7 +63503,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -63574,7 +63577,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -63611,7 +63615,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -63646,11 +63651,13 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
-    "loans"
+    "loans",
+    "gold & silver"
    ],
    "address": "328 N Main St",
    "town": "Pearisburg",
@@ -63750,11 +63757,13 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
-    "loans"
+    "loans",
+    "gold & silver"
    ],
    "address": "34 5th St NE",
    "town": "Pulaski",
@@ -63786,11 +63795,13 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
-    "loans"
+    "loans",
+    "gold & silver"
    ],
    "address": "7381 Lee Hwy",
    "town": "Fairlawn",
@@ -63998,7 +64009,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -64035,7 +64047,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -64108,7 +64121,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -64246,7 +64260,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -64282,7 +64297,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -64319,7 +64335,8 @@
     "shopping"
    ],
    "subcategories": [
-    "Pawn shops"
+    "Pawn shops",
+    "Precious metals & coins"
    ],
    "tags": [
     "pawn shop",
@@ -64384,6 +64401,401 @@
    "lon": -81.7914,
    "web_presence": "directory_only",
    "web_presence_note": "Known from directories and license listings; Birdeye lists it as a car dealer"
+  },
+  {
+   "id": "REAL-PM001",
+   "slug": "blacksburg-coins",
+   "name": "Blacksburg Coins",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "coins",
+    "gold & silver"
+   ],
+   "address": "401 S Main St, Suite 102",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(954) 531-7293",
+   "website": "",
+   "hours_note": "",
+   "description": "Coin shop in suite 102 at 401 S Main Street in downtown Blacksburg, buying and selling numismatic coins, currency and precious metals.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Map listings (Roadtrippers, newrivervalleybest.com); coin dealer listings (uscoinshows.com, coinsnearme.co, checked Oct 2026)",
+   "source_url": "https://coinsnearme.co/shops/virginia/blacksburg/blacksburg-coins-blacksburg/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no website found"
+  },
+  {
+   "id": "REAL-PM002",
+   "slug": "nrv-jewelry-and-coin-buyers",
+   "name": "NRV Jewelry and Coin Buyers",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "coins",
+    "gold & silver"
+   ],
+   "address": "105 Roanoke St, Suite 105",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 250-1953",
+   "website": "https://www.nrvjewelryandcoinbuyers.com/",
+   "hours_note": "",
+   "description": "Buyer of gold, silver, jewelry, coins, bullion, sterling flatware and luxury watches in suite 105 of the QCowork building on Roanoke Street in Blacksburg; walk-ins welcome.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website; coinsnearme.co listing (checked Oct 2026)",
+   "source_url": "https://www.nrvjewelryandcoinbuyers.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PM003",
+   "slug": "ed-ethels-fine-jewelry-christiansburg",
+   "name": "Ed & Ethel's Fine Jewelry (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "gold & silver buying",
+    "jewelry"
+   ],
+   "address": "40 Spradlin Farm Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-8673",
+   "website": "https://www.edandethels.com/",
+   "hours_note": "",
+   "description": "Locally owned jewelry store in the Spradlin Farm Shopping Center in Christiansburg that buys gold (including coins, bars and scrap), silver and sterling, watches and jewelry.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website (gold, silver, jewelry and watch buying page)",
+   "source_url": "https://www.edandethels.com/jewelry-watch-services/gold-silver-jewelry-watch-buying/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Jewelry store listed here because gold and silver buying is an advertised standing service.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PM004",
+   "slug": "ed-ethels-fine-jewelry-floyd",
+   "name": "Ed & Ethel's Fine Jewelry (Floyd)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "gold & silver buying",
+    "jewelry"
+   ],
+   "address": "317 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 260-0165",
+   "website": "https://www.edandethels.com/",
+   "hours_note": "",
+   "description": "Locally owned jewelry store on East Main Street in downtown Floyd; the business buys gold (including coins, bars and scrap), silver and sterling, watches and jewelry.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website (Floyd location and gold, silver, jewelry and watch buying pages)",
+   "source_url": "https://www.edandethels.com/locations/floyd/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Jewelry store listed here because gold and silver buying is an advertised standing service of the business.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PM005",
+   "slug": "floyd-jewelry",
+   "name": "Floyd Jewelry",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "gold buying",
+    "jewelry"
+   ],
+   "address": "610 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4653",
+   "website": "",
+   "hours_note": "",
+   "description": "Jewelry store at 610 E Main Street in Floyd, established 1994, that buys gold and diamonds.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website (gold and diamond buying and location pages, via search index); map listings (Waze)",
+   "source_url": "https://www.floydjewelry.com/services/gold-diamond-buying/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Jewelry store listed here because gold buying is an advertised service.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "broken",
+   "web_presence_note": "floydjewelry.com now redirects to an unrelated online gaming site (checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-PM006",
+   "slug": "p-r-sturgill-fine-jewelry",
+   "name": "P.R. Sturgill Fine Jewelry",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "gold buying",
+    "jewelry"
+   ],
+   "address": "1037 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-6391",
+   "website": "https://www.prsturgills.com/",
+   "hours_note": "",
+   "description": "Jewelry store on East Main Street in Radford, in business since 1961, specializing in pre-owned, estate and antique jewelry; buys gold and diamonds.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website (Radford location and gold and diamond buying pages)",
+   "source_url": "https://www.prsturgills.com/services/gold-diamond-buying/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Jewelry store listed here because gold buying is an advertised standing service.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PM007",
+   "slug": "check-first-inc",
+   "name": "Check First Inc",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "gold & silver buying",
+    "check cashing",
+    "loans"
+   ],
+   "address": "1409 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2043",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned check cashing and personal loan business on Wenonah Avenue in Pearisburg that also buys gold and silver.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Nextdoor business page; directory listings (2findlocal, unilocal)",
+   "source_url": "https://nextdoor.com/pages/check-first-pearisburg-va/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed site checkfirstva.com resolves but did not load when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-PM008",
+   "slug": "the-bronze-look",
+   "name": "The Bronze Look",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "coins",
+    "gold & silver"
+   ],
+   "address": "311 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-5005",
+   "website": "https://bronzelook.com/",
+   "hours_note": "",
+   "description": "Coin dealer at 311 Mercer Street in Princeton that buys and sells gold, silver, coins, currency, jewelry and sterling flatware; listed in the NGC coin dealer locator.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website; NGC coin dealer locator",
+   "source_url": "https://bronzelook.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PM009",
+   "slug": "new-hope-jewelry-coins",
+   "name": "New Hope Jewelry & Coins",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "coins",
+    "jewelry"
+   ],
+   "address": "New Hope Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-2572",
+   "website": "",
+   "hours_note": "",
+   "description": "Jewelry and coin shop in the New Hope area of Princeton offering jewelry and coin sales and repairs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Map listings (Google place data, Loc8NearMe); Yellow Pages; Nextdoor business page",
+   "source_url": "https://www.yellowpages.com/princeton-wv/mip/new-hope-jewelry-coins-1701512",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address varies between listings (New Hope Rd and 123 Maple Acres Rd).",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings"
+  },
+  {
+   "id": "UNVERIFIED-PM010",
+   "slug": "the-bronze-look-ii-nused-jewelry-n-coins",
+   "name": "The Bronze Look II (Nused Jewelry 'N Coins)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [],
+   "address": "130 Princeton Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "",
+   "source_url": "https://listings.allpages.com/wv-E00023EHPV-bluefield.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: The Bronze Look II LLC was dissolved in 2014; only old directory listings found.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-PM011",
+   "slug": "blue-ridge-gold-and-jewelry",
+   "name": "Blue Ridge Gold and Jewelry",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Precious metals & coins"
+   ],
+   "tags": [
+    "coins",
+    "gold & silver"
+   ],
+   "address": "2343 Front St, Suite 2",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(931) 254-6031",
+   "website": "",
+   "hours_note": "",
+   "description": "Coin, bullion and jewelry dealer in suite 2 at 2343 Front Street in Richlands that buys and sells coins, gold and silver.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Coin dealer listings (uscoinshows.com, cdxlist.com); map listings (southwestvabest.com)",
+   "source_url": "https://uscoinshows.com/dealers/intl/blue-ridge-gold-and-jewelry",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings; no website found"
   }
  ]
 }
