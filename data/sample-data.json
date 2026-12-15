@@ -49864,6 +49864,450 @@
    "lon": -81.2049,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MC5001",
+   "slug": "mercer-mall",
+   "name": "Mercer Mall",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "mall",
+    "department store",
+    "cinema"
+   ],
+   "address": "261 Mercer Mall Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-2507",
+   "website": "https://www.mercermall.org/",
+   "hours_note": "Monday-Saturday 10 a.m.-8 p.m., Sunday 1-6 p.m.",
+   "description": "Enclosed regional mall on Mercer Mall Road in Bluefield, opened in 1980, anchored by Belk, JCPenney, Hobby Lobby and Rural King, with Golden Ticket Cinemas, a food court and restaurants.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Mercer Mall website (store directory, hours and contact); BestAttractions profile of Mercer Mall (updated Dec 10, 2026); WVVA (Dec 9, 2026) on Spookables opening at the mall",
+   "source_url": "https://www.mercermall.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The older mall domain shopmercermall.com shows a hosting 'suspended' page; the current site is mercermall.org. Owner Ershig Properties; over 660,000 sq ft. The former Roses store is used for shows and events in 2026.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site mercermall.org loaded when checked 2026-12-14 (shopmercermall.com is suspended)"
+  },
+  {
+   "id": "REAL-MC5002",
+   "slug": "east-river-plaza-walmart-plaza",
+   "name": "East River Plaza (Walmart plaza)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "Walmart",
+    "Bealls"
+   ],
+   "address": "201 Greasy Ridge Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Open-air shopping center on Greasy Ridge Road off US 460 near I-77 Exit 9 in Princeton, anchored by Walmart Supercenter and Bealls, with restaurants and smaller shops.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Rivercrest Realty property page for East River Plaza; Brandmarch shopping-center database; Malls in America store list; WVVA (Dec 16, 2024) calls it the Wal-Mart Plaza",
+   "source_url": "https://rivercrest.propertycapsule.com/web/property/49562478de4c54fafd4ec46fdb297de5-2118b9f689c4e8d78d34218688a7a1cf",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Built 2000. Key tenants listed by Rivercrest: Dollar Tree, Rent-A-Center, The Shoe Dept, MedExpress Urgent Care. Malls in America's store list dates from 2019. Some tenant addresses use ZIP 24739. No plaza website; the landlord's leasing page is the closest.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-MC5003",
+   "slug": "princeton-shopping-center",
+   "name": "Princeton Shopping Center",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "Ace Hardware",
+    "Schewel's"
+   ],
+   "address": "1055 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Strip shopping center on Stafford Drive in Princeton with Ace Hardware, Schewel's furniture and other stores and restaurants.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Brandmarch shopping-center database (1055 Stafford Dr); MapQuest (1309 Stafford Dr); Conprofi (Princeton Shopping Ctr, 1309 Stafford Dr); Ace Hardware store page (1055 Stafford Dr)",
+   "source_url": "https://www.brandmarch.com/shopping-center/princeton-shopping-center-princeton-wv",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address differs by source: Brandmarch gives 1055 Stafford Dr, MapQuest and Conprofi give 1309 Stafford Dr. Ace Hardware opened in the former Save-A-Lot space in December 2023. OpenStreetMap places Princeton Shopping Center by Bee Street. No center website found.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-MC5004",
+   "slug": "stafford-plaza",
+   "name": "Stafford Plaza",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "Big Lots",
+    "Rose's"
+   ],
+   "address": "1350 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Neighborhood shopping center at the upper end of Stafford Drive in Princeton, with Big Lots, Rose's, Aaron's and Bellacino's.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Brandmarch shopping-center database; Aaron's store page (1334 Stafford Plaza); Bluefield Daily Telegraph (Dec 7, 2026) on closing sales at Big Lots and Rose's on Stafford Drive",
+   "source_url": "https://www.brandmarch.com/shopping-center/stafford-plaza",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "As of Dec 7, 2026 the Bluefield Daily Telegraph reported store closing sales under way at both Big Lots and the adjacent Rose's in Stafford Plaza; the plaza itself remains listed. Aaron's uses the address 1334 Stafford Plaza. No plaza website found.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-MC5005",
+   "slug": "kroger-shopping-center-stafford-drive-princeton",
+   "name": "Kroger Shopping Center (Stafford Drive, Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "Kroger",
+    "Dollar General"
+   ],
+   "address": "1229 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Neighborhood shopping center on Stafford Drive in Princeton anchored by Kroger, with Dollar General, OneMain Financial and several restaurants.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Brandmarch shopping-center database (Kroger neighborhood center, 1229 Stafford Dr, 8 tenants); Kroger store page; Candace Lately (2012) refers to the Princeton Kroger plaza",
+   "source_url": "https://www.brandmarch.com/shopping-center/kroger-princeton-wv",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No formal center name found; listed under the anchor name, as with Kroger-Fairlawn Plaza in Pulaski County. No center website found.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-MC5006",
+   "slug": "courthouse-square",
+   "name": "Courthouse Square",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "mixed use"
+   ],
+   "address": "150 Courthouse Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://courthousesquare-wv.com/",
+   "hours_note": "",
+   "description": "Multi-tenant commercial center at 150 Courthouse Road in Princeton, across from Sheetz, with restaurants, salons, medical and professional offices.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Courthouse Square LLC website; Bluefield Daily Telegraph (Jul 10, 2017) on new businesses opening in Courthouse Square; Lendmark Financial listing (located in Courthouse Square)",
+   "source_url": "https://courthousesquare-wv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "About 40,000-46,000 sq ft of professional, medical, retail and restaurant space. Tenants are mostly services and offices (Fish Frenzy Seafood, salons, Labcorp, Lendmark). The owner is Courthouse Square, LLC.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site",
+   "web_presence_note": "Owner site courthousesquare-wv.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-MC5007",
+   "slug": "glady-fork-commons",
+   "name": "Glady Fork Commons",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center"
+   ],
+   "address": "167 Courthouse Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Retail development on Courthouse Road in Princeton's commercial district, with shops and services such as Supercuts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Paramount Development Corporation project listing; Supercuts listings (located in Princeton's Glady Fork Commons, 167 Courthouse Rd)",
+   "source_url": "https://paramountdevcorp.com/projects/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Paramount project page now returns 'page not found'; the project is still listed on the Paramount site map. Tenant list is partial. No center website found.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-MC5008",
+   "slug": "bluefield-plaza",
+   "name": "Bluefield Plaza",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "Dollar Tree"
+   ],
+   "address": "3032 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Neighborhood shopping center on East Cumberland Road in Bluefield, with Dollar Tree, a post office and other stores.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Brandmarch shopping-center database; Dollar Tree store page (Bluefield Plaza S/C, 3032 E. Cumberland Road); CompStak (Bluefield Plaza, 3010-3032 East Cumberland Road, Mercer County)",
+   "source_url": "https://www.brandmarch.com/shopping-center/bluefield-plaza-shopping-center",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "About 112,600 sq ft. The edan.io page for the center is an auto-generated directory page, not the center's own site.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-MC5009",
+   "slug": "kendall-plaza-former-kmart-plaza",
+   "name": "Kendall Plaza (former Kmart plaza)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "Tractor Supply",
+    "Gabe's",
+    "Goodwill"
+   ],
+   "address": "3955 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Shopping center on East Cumberland Road in Bluefield, built around the former Kmart, with Tractor Supply, Gabe's and Goodwill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Brandmarch shopping-center database (Kendall Plaza, 3955 E Cumberland Rd); Tractor Supply store page; Bluefield Daily Telegraph (2021) on Gabe's and Goodwill in the former Kmart",
+   "source_url": "https://www.brandmarch.com/shopping-center/kendall-plaza-bluefield-wv",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Name 'Kendall Plaza' appears in the Brandmarch database; local news refers to it as the former Kmart plaza or shopping center. No center website found.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-MC5010",
+   "slug": "airport-square-shopping-center",
+   "name": "Airport Square Shopping Center",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [
+    "shopping center",
+    "Family Dollar"
+   ],
+   "address": "1956 Coal Heritage Rd, Airport Square",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Small neighborhood shopping center on Coal Heritage Road (Route 52) near the airport road in Bluefield, with Family Dollar and H&R Block.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "Brandmarch shopping-center database; Family Dollar store page (2 Airport Square, US Route 52); place listing data (via Exa Places)",
+   "source_url": "https://www.brandmarch.com/shopping-center/airport-square-shopping-center",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Addresses vary: 2 Airport Square, 2 Airport Rd, and 1956 Coal Heritage Rd. A review on one directory says only H&R Block and Family Dollar remain. The old Save-A-Lot here is a hidden grocery entry. No center website found.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-MC5011",
+   "slug": "blue-prince-plaza-blue-prince-shopping-center",
+   "name": "Blue Prince Plaza (Blue Prince Shopping Center)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [],
+   "address": "1098 Blue Prince Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: former Hill's department store shopping plaza bought by the Mercer County EDA in 2021 and sold to ESC Brands, a sanitation-products maker, which converted it for manufacturing and warehousing (Bluefield Daily Telegraph 2021-2022). A bingo hall is listed at 1098 Blue Prince Rd. Not confirmed as a current retail shopping center.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC5012",
+   "slug": "southview-mall-south-view-mall",
+   "name": "Southview Mall (South View Mall)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Malls & shopping centers"
+   ],
+   "tags": [],
+   "address": "140 Majestic Pl",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ShoppingCenter",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: older name for the Bluewell center at 140 Majestic Place where Kroger (closed 2019) and now Grant's IGA operate. The Southview Mall Limited Partnership is suspended in the WV Secretary of State register, and no current source describes it as an operating multi-tenant mall.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
