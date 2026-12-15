@@ -43154,6 +43154,582 @@
    "lon": -80.7585,
    "web_presence": "social_only",
    "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-MC1001",
+   "slug": "grants-iga-princeton-east-main",
+   "name": "Grant's IGA Supermarket (East Main Street, Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "Grant's",
+    "IGA",
+    "supermarket"
+   ],
+   "address": "1314 E Main St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-5700",
+   "website": "https://shopatgrants.com",
+   "hours_note": "Mon-Sat 8-9, Sun 9-9",
+   "description": "Supermarket on East Main Street in Princeton run by Grant's, a locally owned grocery company founded in Bluefield in 1949.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Grant's IGA company site (shopatgrants.com); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Grants Supermarket 3); Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/places?ids=r2cdkpjyvwy%2Cm3xdqf3mnn4%2C5rkpxmhlw38%2Cyvvdvgbzr4d%2C233x6ygwzg9%2C1g8z8xwpy7t%2Cmrfnpv53k0z%2Cm3xst6l0dfb%2Cnx1hjn97290%2C1vhdy0jb2t0",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "Company site shopatgrants.com did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MC1002",
+   "slug": "grants-iga-princeton-athens-road",
+   "name": "Grant's IGA Supermarket (Athens Road, Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "Grant's",
+    "IGA",
+    "supermarket"
+   ],
+   "address": "154 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-5887",
+   "website": "https://shopatgrants.com",
+   "hours_note": "Daily 8-9",
+   "description": "Grant's supermarket on Athens Road at Athens Crossroads in Princeton, formerly an Allen's Supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Grant's IGA company site (shopatgrants.com); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Grants Supermarket 8); Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/place/cv3ltdfsx0z",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Older apartment-guide listings call this store Allen's Supermarket at Athens Crossroads (same phone).",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "Company site shopatgrants.com did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MC1003",
+   "slug": "grants-iga-princeton-new-hope",
+   "name": "Grant's IGA Supermarket (New Hope Road, Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "Grant's",
+    "IGA",
+    "supermarket"
+   ],
+   "address": "3669 New Hope Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-6081",
+   "website": "https://shopatgrants.com",
+   "hours_note": "Mon-Sat 8-9, Sun 9-9",
+   "description": "Grant's supermarket on New Hope Road in the New Hope area west of Princeton, formerly an Allen's Supermarket.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Grant's IGA company site (shopatgrants.com); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Grants Supermarket 7); Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/place/cvr7snhmdgg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Older apartment-guide listings call this store Allen's Supermarket, 3669 New Hope Road (same phone).",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "unknown",
+   "web_presence_note": "Company site shopatgrants.com did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MC1004",
+   "slug": "grants-iga-bluefield-avenue",
+   "name": "Grant's IGA Supermarket (Bluefield Avenue, Bluefield)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "Grant's",
+    "IGA",
+    "supermarket"
+   ],
+   "address": "315 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-8945",
+   "website": "https://shopatgrants.com",
+   "hours_note": "Mon-Sat 8-8, Sun 9-8",
+   "description": "Grant's supermarket on Bluefield Avenue in downtown Bluefield, with online grocery ordering for curbside pickup.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Grant's IGA company site (shopatgrants.com); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Grants Supermarket 4); Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/place/t030lflzb7k",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Hours differ by source: Google-based data says Mon-Sat 8-8; the Bluefield Economic Development Authority page says Mon-Sat 8-9.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Company site shopatgrants.com did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MC1005",
+   "slug": "grants-iga-green-valley-maple-acres",
+   "name": "Grant's IGA Supermarket (Maple Acres Road, Green Valley)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "Grant's",
+    "IGA",
+    "supermarket"
+   ],
+   "address": "4001 Maple Acres Rd",
+   "town": "Green Valley",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-6224",
+   "website": "https://shopatgrants.com",
+   "hours_note": "Mon-Sat 8-9, Sun 9-9",
+   "description": "Grant's supermarket on Maple Acres Road (the old Bluefield-Princeton Road) in Green Valley, between Bluefield and Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Grant's IGA company site (shopatgrants.com); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Grants Supermarket 5); Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/place/twbf0pmchhm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Older directories call it Grant's Supermarket No. 2, Old Bluefield-Princeton Rd, Green Valley (same phone). Map data uses a Bluefield mailing address.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Company site shopatgrants.com did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MC1006",
+   "slug": "grants-iga-bluewell",
+   "name": "Grant's IGA Supermarket (Bluewell)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "Grant's",
+    "IGA",
+    "supermarket"
+   ],
+   "address": "140 Majestic Pl",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-5876",
+   "website": "https://shopatgrants.com",
+   "hours_note": "",
+   "description": "Grant's supermarket at 140 Majestic Place in Bluewell, in the former Kroger store at Southview Mall, which Grant's took over in 2019.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Bluefield Daily Telegraph, Mar 7, 2019 (Grant's acquired the closing Kroger); USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Grants Supermarket 18); Birdeye and Loc8NearMe (reviews into 2026)",
+   "source_url": "https://www.bdtonline.com/news/grants-supermarket-to-open-at-the-old-bluewell-kroger-site/article_a69599f0-4126-11e9-b8bb-bb68a0733ca0.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The SNAP list files it under Bluefield; map and review sites use Bluewell. Still carries the old Kroger phone number.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "unknown",
+   "web_presence_note": "Company site shopatgrants.com did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MC1007",
+   "slug": "kroger-princeton",
+   "name": "Kroger (Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "Kroger",
+    "supermarket",
+    "pharmacy"
+   ],
+   "address": "1229 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-6136",
+   "website": "https://www.kroger.com/stores/grocery/wv/princeton/princeton/029/00316",
+   "hours_note": "Daily 7-10",
+   "description": "Kroger supermarket on Stafford Drive in Princeton with pharmacy, deli, bakery and pickup, plus a fuel center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Kroger store page; USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Kroger 316); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kroger.com/stores/grocery/wv/princeton/princeton/029/00316",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The older WIC vendor list gives 1213 Stafford Dr. The Kroger Fuel Center at the same address is listed separately under Gas stations.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page on kroger.com"
+  },
+  {
+   "id": "REAL-MC1008",
+   "slug": "walmart-supercenter-princeton",
+   "name": "Walmart Supercenter (Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "Walmart",
+    "supercenter"
+   ],
+   "address": "201 Greasy Ridge Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 431-2100",
+   "website": "https://www.walmart.com/store/2933-princeton-wv",
+   "hours_note": "Daily 6-11",
+   "description": "Walmart Supercenter at East River Plaza on Greasy Ridge Road in Princeton, with a full grocery department and a fuel station.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Walmart store data via MapQuest and Apple Maps; USDA SNAP retailer list via gov.house (read Dec 14, 2026) (Walmart Supercenter 2933)",
+   "source_url": "https://www.mapquest.com/us/west-virginia/walmart-supercenter-270319022",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Walmart fuel station at the same address is listed separately under Gas stations.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "chain",
+   "web_presence_note": "Chain store page on walmart.com"
+  },
+  {
+   "id": "REAL-MC1009",
+   "slug": "lashmeet-grocery",
+   "name": "Lashmeet Grocery",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [
+    "independent",
+    "grocery"
+   ],
+   "address": "128-146 Wyatt St",
+   "town": "Lashmeet",
+   "zip": "24733",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 467-8296",
+   "website": "",
+   "hours_note": "Mon-Sat 9-7, Sun closed",
+   "description": "Family-owned grocery store on Wyatt Street in Lashmeet.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "Google Maps listing data (via Exa Places); Loc8NearMe; Localitybiz; SNAP retailer listing",
+   "source_url": "https://exa.ai/library/place/8qmtyflw7c6",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4501,
+   "lon": -81.2011,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; map and business directories"
+  },
+  {
+   "id": "UNVERIFIED-MC1010",
+   "slug": "big-blue-manor-market-bluefield",
+   "name": "Big Blue Manor Market (Manor Market)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "419 Federal St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://www.mybluefield.org/thingstodo",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: downtown deli and market on Federal Street; the SNAP list and DoorDash classify it as a convenience store, and the name has changed (J & J Manor Market, Vincent's Manor Market, Big Blue Manor Market LLC, formed 2024). Not clearly a grocery.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC1011",
+   "slug": "old-school-grocery-grill-montcalm",
+   "name": "Old School Grocery & Grill",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "5485 Simmons River Rd",
+   "town": "Montcalm",
+   "zip": "24737",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://visitmercercounty.com/company/old-school-grocery-grill/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified as a grocery: ATV-trail store and grill next to Twin Springs ATV Park; the visitors guide calls it an ATV-friendly convenience store.",
+   "lat": 37.353,
+   "lon": -81.2658,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC1012",
+   "slug": "save-a-lot-princeton",
+   "name": "Save-A-Lot (Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "1055 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://www.bdtonline.com/news/new-hardware-store-going-into-former-save-a-lot-location-in-princeton/article_3e790f80-7ffd-11ee-89ef-5f59bd064206.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: closed by June 26, 2020 per the Bluefield Daily Telegraph; an Ace Hardware later opened in the space.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC1013",
+   "slug": "save-a-lot-bluefield-airport-square",
+   "name": "Save-A-Lot (Airport Square, Bluefield)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "1956 Coal Heritage Rd, Airport Square",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://bluefield-wv.findstorenearme.us/save-lot-309/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in older store directories; not on the Dec 2026 SNAP retailer list for Bluefield, and a Family Dollar is listed at Airport Square.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC1014",
+   "slug": "koza-international-foods-princeton",
+   "name": "Koza International Foods",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "295 Courthouse Rd Ste 5",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://opengovus.com/west-virginia-business/310996",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: halal and Middle Eastern grocery; WV Secretary of State shows the corporation suspended in 2013 and no current listing confirms it is open.",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC1015",
+   "slug": "valley-general-store-spanishburg",
+   "name": "Valley General Store",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "8565 Beckley Rd",
+   "town": "Spanishburg",
+   "zip": "25922",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://west-virginia.food-us.org/410024-valley_general_store.htm",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: known only from old aggregator business lists (304-425-1518); no current source found.",
+   "lat": 37.472,
+   "lon": -81.1028,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MC1016",
+   "slug": "country-road-groceries-matoaka",
+   "name": "Country Road Groceries",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores"
+   ],
+   "tags": [],
+   "address": "4568 Lamar Rd",
+   "town": "Matoaka",
+   "zip": "24736",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GroceryStore",
+   "source": "",
+   "source_url": "https://www.mapquest.com/us/west-virginia/country-road-groceries-369658414",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: MapQuest marks it Closed and calls it a convenience store.",
+   "lat": 37.4468,
+   "lon": -81.2812,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
