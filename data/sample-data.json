@@ -423,43 +423,6 @@
    "web_presence_note": "Sample data (invented)"
   },
   {
-   "id": "SAMPLE-0020",
-   "slug": "sample-family-dentistry",
-   "name": "Sample Family Dentistry",
-   "categories": [
-    "health"
-   ],
-   "subcategories": [
-    "Dentists"
-   ],
-   "tags": [
-    "cleanings",
-    "family dentist",
-    "emergency visits"
-   ],
-   "address": "240 Sample Street",
-   "town": "Pulaski",
-   "zip": "24301",
-   "county": "Pulaski",
-   "state": "VA",
-   "lat": 37.057,
-   "lon": -80.8223,
-   "online_only": false,
-   "phone": "(540) 555-0120",
-   "website": "https://example.com/sample-family-dentistry",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a family dental office. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Dentist",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
    "id": "SAMPLE-0021",
    "slug": "sample-yoga-fitness-studio",
    "name": "Sample Yoga & Fitness Studio",
@@ -15055,7 +15018,8 @@
     "health"
    ],
    "subcategories": [
-    "Clinics & doctors"
+    "Clinics & doctors",
+    "Dentists"
    ],
    "tags": [
     "community health center",
@@ -15202,7 +15166,8 @@
     "health"
    ],
    "subcategories": [
-    "Clinics & doctors"
+    "Clinics & doctors",
+    "Dentists"
    ],
    "tags": [
     "community health center",
@@ -15386,7 +15351,8 @@
     "health"
    ],
    "subcategories": [
-    "Clinics & doctors"
+    "Clinics & doctors",
+    "Dentists"
    ],
    "tags": [
     "community health center",
@@ -66232,6 +66198,1744 @@
    "lon": -80.3213,
    "web_presence": "chain",
    "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-DN001",
+   "slug": "blacksburg-dentist-justin-tebbenkamp-dds",
+   "name": "Justin N. Tebbenkamp, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1305 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 961-3279",
+   "website": "https://www.blacksburgdentist.com/",
+   "hours_note": "",
+   "description": "General dentistry practice of Dr. Justin Tebbenkamp on North Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data via newrivervalleybest.com",
+   "source_url": "https://www.blacksburgdentist.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads; the page footer still reads 2017, so the site may be dated"
+  },
+  {
+   "id": "REAL-DN002",
+   "slug": "nrv-family-sports-dentistry",
+   "name": "NRV Family & Sports Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "200 E Washington St SE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-2551",
+   "website": "https://www.nrvfamilydentistry.com/",
+   "hours_note": "",
+   "description": "Family dentistry practice of Dr. Jay Bass on East Washington Street in Blacksburg; a Montgomery County Chamber of Commerce member.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Montgomery County Chamber of Commerce directory",
+   "source_url": "https://www.nrvfamilydentistry.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site (Officite template) loads"
+  },
+  {
+   "id": "REAL-DN003",
+   "slug": "new-river-dental-associates",
+   "name": "New River Dental Associates",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "210 Professional Park Dr, Suite 11",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 739-2205",
+   "website": "https://newriversmiles.com/",
+   "hours_note": "",
+   "description": "General dentistry for families at Professional Park Drive in Blacksburg; a Montgomery County Chamber of Commerce member.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Montgomery County Chamber of Commerce directory",
+   "source_url": "https://newriversmiles.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site (newriversmiles.com) loads; small five-page site"
+  },
+  {
+   "id": "REAL-DN004",
+   "slug": "richard-l-anthony-dds",
+   "name": "Richard L. Anthony, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "200 Professional Park Dr, Suite 7",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-8870",
+   "website": "https://richardlanthonydds.com/",
+   "hours_note": "",
+   "description": "General and cosmetic dentistry serving Blacksburg, Christiansburg and the surrounding area, at Professional Park Drive in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data via newrivervalleybest.com",
+   "source_url": "https://richardlanthonydds.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN005",
+   "slug": "cook-family-dentistry",
+   "name": "Cook Family Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "301 S Main St, Suite 109",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-8383",
+   "website": "https://cookdentistry.com/",
+   "hours_note": "",
+   "description": "Family dental practice of Dr. Loren Cook in the Brownstone building on South Main Street in downtown Blacksburg; general family dentistry, Invisalign and whitening.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://cookdentistry.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads. Older directories list this phone at 611 S Main St, so the practice has moved"
+  },
+  {
+   "id": "REAL-DN006",
+   "slug": "hethwood-dental-of-blacksburg",
+   "name": "Hethwood Dental of Blacksburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "907 Hethwood Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-4805",
+   "website": "https://www.hethwooddentalofblacksburg.com/",
+   "hours_note": "",
+   "description": "Dental office of Dr. Tyler Burningham on Hethwood Boulevard in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://www.hethwooddentalofblacksburg.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads; contact e-mail is an @comcast.net address"
+  },
+  {
+   "id": "REAL-DN007",
+   "slug": "pennington-dental",
+   "name": "Pennington Dental",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "222 Progress St NE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-3111",
+   "website": "https://www.pennington-dental.com/",
+   "hours_note": "",
+   "description": "Preventive, cosmetic, restorative and implant dentistry with Dr. Joshua Pennington on Progress Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://www.pennington-dental.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN008",
+   "slug": "blacksburg-smiles",
+   "name": "Blacksburg Smiles",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "614 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 509-0112",
+   "website": "https://www.blacksburgsmiles.com/",
+   "hours_note": "",
+   "description": "General dental practice on South Main Street in Blacksburg, with Dr. Daniel Thompson; the same building houses Tomoda Dental.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data via newrivervalleybest.com",
+   "source_url": "https://www.blacksburgsmiles.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads. A second domain, smileblacksburg.com, shows only a Coming Soon page (possible cleanup prospect)"
+  },
+  {
+   "id": "REAL-DN009",
+   "slug": "matthews-dentistry",
+   "name": "Matthews Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1400 S Main St, Suite 1",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-2260",
+   "website": "https://www.matthewsdentistry.com/",
+   "hours_note": "",
+   "description": "Family dental practice of Dr. Matthews on South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://www.matthewsdentistry.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN010",
+   "slug": "impact-family-dental-blacksburg",
+   "name": "Impact Family Dental - Blacksburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "110 Professional Park Dr, Suite 3",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 425-8232",
+   "website": "https://www.ifd-blacksburg.com/",
+   "hours_note": "",
+   "description": "Family dental office at Professional Park Drive in Blacksburg that accepts Delta Dental and Medicaid; a Montgomery County Chamber of Commerce member.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Montgomery County Chamber of Commerce directory",
+   "source_url": "https://www.ifd-blacksburg.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN011",
+   "slug": "real-life-dental-blacksburg",
+   "name": "Real Life Dental - Blacksburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "250 S Main St, Suite 212",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-5433",
+   "website": "https://www.reallifedentalcare.com/blacksburg/",
+   "hours_note": "",
+   "description": "Blacksburg office of the Real Life Dental group, on South Main Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Real Life Dental locations page",
+   "source_url": "https://www.reallifedentalcare.com/blacksburg/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Multi-location group site (Real Life Dental)"
+  },
+  {
+   "id": "REAL-DN012",
+   "slug": "new-river-valley-dental-care",
+   "name": "New River Valley Dental Care",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "6 Hickok St SW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-0201",
+   "website": "https://nrvdentist.com/",
+   "hours_note": "",
+   "description": "General dental practice on Hickok Street SW in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://nrvdentist.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads. Older directories list this phone at 601 Roanoke St"
+  },
+  {
+   "id": "REAL-DN013",
+   "slug": "new-river-valley-pediatric-dentistry",
+   "name": "New River Valley Pediatric Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "6 Hickok St SW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-0163",
+   "website": "https://newrivervalleypediatricdentistry.com/",
+   "hours_note": "",
+   "description": "Pediatric dental practice, sharing the Hickok Street SW building with New River Valley Dental Care.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://newrivervalleypediatricdentistry.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads (separate site from the adult practice)"
+  },
+  {
+   "id": "REAL-DN014",
+   "slug": "opulent-dental-of-christiansburg",
+   "name": "Opulent Dental of Christiansburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "115 Akers Farm Rd NE, Suite 3",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-4441",
+   "website": "https://dentistchristiansburg.com/",
+   "hours_note": "",
+   "description": "Dental office of Dr. Priyanka Dutt on Akers Farm Road in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website (search result); VDH dental directory",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=CHRISTIANSBURG",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "unknown",
+   "web_presence_note": "dentistchristiansburg.com returned a server error (HTTP 520) from the checking machine; it was visible in search results as live"
+  },
+  {
+   "id": "REAL-DN015",
+   "slug": "the-orthodontist",
+   "name": "The Orthodontist",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "301 Radford St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 200-8663",
+   "website": "https://www.theorthodontist.com/",
+   "hours_note": "",
+   "description": "Braces and clear aligner orthodontic practice on Radford Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://www.theorthodontist.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN016",
+   "slug": "real-life-dental-christiansburg",
+   "name": "Real Life Dental - Christiansburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "100 Quin West Stuart Blvd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 418-6050",
+   "website": "https://www.reallifedentalcare.com/christiansburg/",
+   "hours_note": "",
+   "description": "Christiansburg office of the Real Life Dental group, at Quin West Stuart Boulevard.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Real Life Dental locations page",
+   "source_url": "https://www.reallifedentalcare.com/christiansburg/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Multi-location group site (Real Life Dental)"
+  },
+  {
+   "id": "REAL-DN017",
+   "slug": "affordable-dentures-implants-christiansburg",
+   "name": "Affordable Dentures & Implants - Christiansburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "175 Conston Ave NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 790-6465",
+   "website": "https://www.affordabledentures.com/locations/va/christiansburg",
+   "hours_note": "",
+   "description": "Denture and dental implant office on Conston Avenue in Christiansburg, part of a national dental group.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Business listings (exa.ai place record, BBB profile)",
+   "source_url": "https://www.affordabledentures.com/locations/va/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "National chain; its site showed a security checkpoint to automated fetches and was not retried"
+  },
+  {
+   "id": "REAL-DN018",
+   "slug": "raymond-f-munz-dds",
+   "name": "Raymond F. Munz, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "103 College St, Suite B",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0020",
+   "website": "",
+   "hours_note": "",
+   "description": "Dentist at College Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Healthgrades profile (verified Oct 29, 2026); VDH dental directory",
+   "source_url": "https://www.healthgrades.com/dentist/dr-raymond-munz-3f9hl",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories only; no website found"
+  },
+  {
+   "id": "REAL-DN019",
+   "slug": "shawsville-family-dentistry",
+   "name": "Shawsville Family Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "6910 Roanoke Rd",
+   "town": "Shawsville",
+   "zip": "24162",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 268-2254",
+   "website": "",
+   "hours_note": "",
+   "description": "General dentistry office on Roanoke Road in Shawsville.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "WebMD practice page; CareCredit locator; Google Business data via newrivervalleybest.com",
+   "source_url": "https://doctor.webmd.com/practice/shawsville-family-dentistry-a5a6dda2-68d9-4f30-a484-cc63bd8af978",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1294,
+   "lon": -80.2497,
+   "web_presence": "directory_only",
+   "web_presence_note": "No website found; listed on WebMD, CareCredit and map directories (a shawsvillefamilydentistry.com guess did not resolve)"
+  },
+  {
+   "id": "UNVERIFIED-DN020",
+   "slug": "peter-j-mcdonald-dds",
+   "name": "Peter J. McDonald, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "114 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=CHRISTIANSBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in the VDH dental directory and older directories; no current source found.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "UNVERIFIED-DN021",
+   "slug": "stephen-l-myers-dmd",
+   "name": "Stephen L. Myers, DMD",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "103 A College St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=CHRISTIANSBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in the VDH dental directory; no current source found.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-DN022",
+   "slug": "drs-wolfe-penn-periodontics",
+   "name": "Drs. Wolfe & Penn (periodontics)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "100 Arbor Dr, Suite 105",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=CHRISTIANSBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: periodontal practice found only in the VDH directory and old business directories (no website); current operation not confirmed.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-DN023",
+   "slug": "hu-bhavnagri-dds-roanoke-st-christiansburg",
+   "name": "Yuhui Hu, DDS / Fawzia Bhavnagri, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "601 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=CHRISTIANSBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory lists these dentists at 601 Roanoke St, but the phone listed for that address (540-382-0201) now belongs to New River Valley Dental Care at 6 Hickok St SW, and no current source was found for these dentists.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-DN024",
+   "slug": "nicholas-d-bottorff-dds",
+   "name": "Nicholas D. Bottorff, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "202 S Main St, #101",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://www.mapquest.com/us/virginia/bottorff-nicholas-d-dds-370741533",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: older directories list this dentist; a dental-center directory ties him to 'Real Life Seventeen' at the same address, which could not be confirmed as a current separate practice.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-DN025",
+   "slug": "howard-oral-surgery-professional-park-blacksburg",
+   "name": "Clinton W. Howard, DMD (oral surgery, Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "100 Professional Park Dr, Suite 1",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=BLACKSBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory lists an oral surgery office here; the practice's current website lists only its Radford-area office.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-DN026",
+   "slug": "wilkinson-kyle-dentistry-s-main-blacksburg",
+   "name": "Wilkinson & Kyle Dentistry (South Main St)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "611 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=BLACKSBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory lists this practice, but the phone (540) 951-8383 now belongs to Cook Family Dentistry at 301 S Main St.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-DN027",
+   "slug": "huff-shields-wallace-dental-s-main-blacksburg",
+   "name": "Huff, Shields & Wallace dental offices (South Main St)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "3708-3714 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=BLACKSBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory lists several dentists at 3708-3714 S Main St; no current source or website found.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-DN028",
+   "slug": "balmer-dmd-brunswick-dr-blacksburg",
+   "name": "Thomas A. Balmer III, DMD (Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "1725 Brunswick Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=BLACKSBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory lists this Blacksburg office; the Dublin practice at 4664 Lee Hwy is confirmed but the Blacksburg address is not.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-DN029",
+   "slug": "radford-family-dental",
+   "name": "Radford Family Dental",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "1151 E Main St, Suite A",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-1674",
+   "website": "https://www.radfordfamilydental.com/",
+   "hours_note": "",
+   "description": "Family dental practice on East Main Street in Radford with general, cosmetic and oral surgery services.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data via newrivervalleybest.com",
+   "source_url": "https://www.radfordfamilydental.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN030",
+   "slug": "henritze-dental-group-radford",
+   "name": "Henritze Dental Group - Radford",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "116 3rd Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-2921",
+   "website": "https://henritzedental.com/",
+   "hours_note": "",
+   "description": "Radford office of the Henritze Dental Group (Dr. Stephen McCuin), in the professional building on Third Avenue.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Henritze Dental Group locations page; Google Business data via newrivervalleybest.com",
+   "source_url": "https://henritzedental.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Regional multi-office group site"
+  },
+  {
+   "id": "REAL-DN031",
+   "slug": "new-river-valley-orthodontics",
+   "name": "New River Valley Orthodontics",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "600 2nd St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3002",
+   "website": "https://www.newrivervalleyorthodontics.com/",
+   "hours_note": "",
+   "description": "Orthodontic practice of Dr. Madison Smith and Dr. Dennis Vaughan on Second Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://www.newrivervalleyorthodontics.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN032",
+   "slug": "pulaski-family-dentistry-cynthia-southern",
+   "name": "Pulaski Family Dentistry (Cynthia M. Southern, DDS)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "62 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-5129",
+   "website": "https://www.cynthiamsouthern.com/",
+   "hours_note": "",
+   "description": "Family dental practice of Dr. Cynthia Southern on East Main Street in downtown Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data via newrivervalleybest.com",
+   "source_url": "https://www.cynthiamsouthern.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN033",
+   "slug": "brian-l-bertholomey-dds",
+   "name": "Brian L. Bertholomey, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "65 E Main St, Suite C",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-5202",
+   "website": "",
+   "hours_note": "",
+   "description": "General dentist on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Healthgrades profile (verified Oct 29, 2026); VDH dental directory",
+   "source_url": "https://www.healthgrades.com/dentist/dr-brian-bertholomey-2yqgm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories only; no website found"
+  },
+  {
+   "id": "REAL-DN034",
+   "slug": "henry-k-higginbotham-dds",
+   "name": "Henry K. Higginbotham, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "73 3rd St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-8898",
+   "website": "",
+   "hours_note": "",
+   "description": "General dentist on Third Street NW in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "VDH dental directory; exa.ai place record (Nov 2026)",
+   "source_url": "https://exa.ai/library/place/9pv37kjtyjt",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories only; no website found"
+  },
+  {
+   "id": "REAL-DN035",
+   "slug": "ronald-o-vaughan-dds",
+   "name": "Ronald O. Vaughan, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "158 N Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-4695",
+   "website": "",
+   "hours_note": "",
+   "description": "General dentist on North Washington Avenue in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Guide.MD provider page (updated Nov 2026); VDH dental directory",
+   "source_url": "https://guide.md/provider/ronald-vaughan-1275668121/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories only; no website found"
+  },
+  {
+   "id": "REAL-DN036",
+   "slug": "henritze-dental-group-dublin",
+   "name": "Henritze Dental Group - Dublin",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "254 W Main St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4191",
+   "website": "https://henritzedental.com/",
+   "hours_note": "",
+   "description": "Dublin office of the Henritze Dental Group, on West Main Street (the former Dr. Janet French practice).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Henritze Dental Group locations page",
+   "source_url": "https://henritzedental.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Regional multi-office group site"
+  },
+  {
+   "id": "REAL-DN037",
+   "slug": "valley-dental",
+   "name": "Valley Dental",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "4664 Lee Hwy",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-8891",
+   "website": "",
+   "hours_note": "",
+   "description": "Dental office of Dr. Thomas Balmer on Lee Highway in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "VDH dental directory; exa.ai place record (Nov 25, 2026); business directories",
+   "source_url": "https://exa.ai/library/place/l49tjm50f58",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and Google listings only; no website found"
+  },
+  {
+   "id": "REAL-DN038",
+   "slug": "johnson-orthodontics-dublin",
+   "name": "Johnson Orthodontics - Dublin",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "200 Dublin Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4712",
+   "website": "https://www.emjortho.com/",
+   "hours_note": "",
+   "description": "Dublin office of Johnson Orthodontics (Roanoke and Dublin), at Dublin Park Road; the former Wheelock orthodontics site wheelockortho.com now redirects to this practice.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website (Johnson Orthodontics)",
+   "source_url": "https://www.emjortho.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads; practice has multiple offices"
+  },
+  {
+   "id": "REAL-DN039",
+   "slug": "fairlawn-family-dental",
+   "name": "Fairlawn Family Dental",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "6051 Belspring Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-6688",
+   "website": "https://fairlawnfamilydental.com/",
+   "hours_note": "",
+   "description": "General dental office of Dr. Kayla Mullins on Belspring Road in Fairlawn (Pulaski County, Radford mailing address); the building opened in May 2019.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website (search results)",
+   "source_url": "https://fairlawnfamilydental.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "unknown",
+   "web_presence_note": "Site returned 'not available' (HTTP 403) to the checking machine but appears in search results; mailing address says Radford but the office is in Fairlawn, Pulaski County"
+  },
+  {
+   "id": "REAL-DN040",
+   "slug": "nrv-oral-maxillofacial-surgery-fairlawn",
+   "name": "NRV Oral & Maxillofacial Surgery",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "6061 Belspring Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-5700",
+   "website": "https://www.nrvoralsurgery.com/",
+   "hours_note": "",
+   "description": "Oral and maxillofacial surgery practice on Belspring Road in Fairlawn (Pulaski County, Radford mailing address).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website; Google Business data via newrivervalleybest.com",
+   "source_url": "https://www.nrvoralsurgery.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads (behind Cloudflare; some automated fetches get 403)"
+  },
+  {
+   "id": "UNVERIFIED-DN041",
+   "slug": "wheelock-orthodontics-bob-white-blvd-pulaski",
+   "name": "Franklin M. Wheelock, DDS (orthodontics)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "1520 Bob White Blvd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://www.101dentist.com/dentist_directory/listing_84c6c95638daba1767364327eceb2854.shtml",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: orthodontic practice found only in older directories; its listed website wheelockortho.com now redirects to Johnson Orthodontics (Dublin), so the Pulaski office could not be confirmed.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-DN042",
+   "slug": "vlahos-dds-lee-hwy-dublin",
+   "name": "Gus C. Vlahos, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "5709 Lee Hwy",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://www.vitals.com/doctors/gus-vlahos-b23a4t",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directories list this dentist, but one shows an expired Virginia license and his website familydentistrydublin.com did not load.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "broken",
+   "web_presence_note": "Site did not load, shows unrelated content, or is for sale when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-DN043",
+   "slug": "henritze-dental-group-floyd",
+   "name": "Henritze Dental Group - Floyd",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "201 E Main St, Suite 12",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4902",
+   "website": "https://henritzedental.com/",
+   "hours_note": "",
+   "description": "Floyd office of the Henritze Dental Group, on East Main Street (the former Dr. Janet French practice, Nora M. French DMD Ltd.).",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Henritze Dental Group locations page; Healthgrades",
+   "source_url": "https://henritzedental.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site",
+   "web_presence_note": "Regional multi-office group site"
+  },
+  {
+   "id": "REAL-DN044",
+   "slug": "j-howard-conduff-jr-dds",
+   "name": "J. Howard Conduff Jr., DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "103 W Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4171",
+   "website": "",
+   "hours_note": "",
+   "description": "General dentist on West Main Street in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "VDH dental directory; Birdeye and exa.ai place records (Nov 2026)",
+   "source_url": "https://exa.ai/library/place/80m2n44xkhz",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories only; no website found"
+  },
+  {
+   "id": "UNVERIFIED-DN045",
+   "slug": "pursifull-dds-n-locust-st-floyd",
+   "name": "Krieg P. Pursifull, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "132 N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=FLOYD",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed in the VDH directory with the number now used by the Henritze Dental Group office on East Main Street; the North Locust Street office could not be confirmed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-DN046",
+   "slug": "pearisburg-dental-center",
+   "name": "Pearisburg Dental Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "300 Tazewell St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3323",
+   "website": "https://www.pearisburgdentalcenter.com/",
+   "hours_note": "",
+   "description": "Dental practice on Tazewell Street in Pearisburg; Dr. Seth Hines is lead dentist.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://www.pearisburgdentalcenter.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-DN047",
+   "slug": "hoke-family-dentistry",
+   "name": "Hoke Family Dentistry",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "503 Mountain Lake Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 922-8088",
+   "website": "https://hokefamdent.com/",
+   "hours_note": "",
+   "description": "Family dental practice of Dr. Hoke on Mountain Lake Avenue in Pearisburg, serving Giles and Monroe counties since 2019.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Practice website",
+   "source_url": "https://hokefamdent.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads; also has a Facebook page"
+  },
+  {
+   "id": "REAL-DN048",
+   "slug": "steven-l-wheeler-dds",
+   "name": "Steven L. Wheeler, DDS",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "dental care"
+   ],
+   "address": "112 Center St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3904",
+   "website": "",
+   "hours_note": "",
+   "description": "General dentist on Center Street in Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "VDH dental directory; Birdeye and exa.ai place records (Nov 2026); Google Business data via newrivervalleybest.com",
+   "source_url": "https://exa.ai/library/place/kvrjj0fyx07",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "social_only",
+   "web_presence_note": "Google listing links only to a Facebook page; no website found"
+  },
+  {
+   "id": "UNVERIFIED-DN049",
+   "slug": "joseph-dds-wenonah-ave-pearisburg",
+   "name": "Marie S. Joseph, DDS (Pearisburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [],
+   "address": "722 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "",
+   "source_url": "https://apps.vdh.virginia.gov/livewell/findadentist/DentistList.aspx?cityname=PEARISBURG",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: VDH directory lists Dr. Joseph here and also at the Community Health Center in Christiansburg; no current source for the Pearisburg office.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
