@@ -14,7 +14,7 @@ Nothing here is live and every listing is invented. Not on GitHub Pages, no doma
     python3 tools/build_pages.py
 
 Standard library only; works on Python 3.6 and newer. It reads `data/sample-data.json` and writes `index.html`, one page per county
-(`giles/`, `pulaski/`, `montgomery/`, `floyd/`, `radford/` (City of Radford), `mercer-wv/`, `monroe-wv/`), every `listing/<slug>.html`,
+(`giles/`, `pulaski/`, `montgomery/`, `floyd/`, `radford/` (City of Radford), `tazewell/`, `mercer-wv/`, `monroe-wv/`), every `listing/<slug>.html`,
 `sitemap.xml`, and `robots.txt`. Each county page pre-renders that county's listings and its category tiles into the HTML so search engines
 can read them; `js/app.js` adds the live ZIP/keyword search on top. SEO titles and meta descriptions per county are in the `LOCALITIES` list
 at the top of the script. Re-run it after every data edit.
@@ -24,7 +24,7 @@ Tests: `node tools/test_zip.js` (distance sorting, online checkbox, West Virgini
 ## Files
 
 - `data/sample-data.json` 48 sample listings (Giles 13, Montgomery 12, Pulaski 8, Radford 4, Mercer WV 4, Monroe WV 4, Floyd 3) and the 12 categories. Each listing has a `state` (VA or WV), `photos` (empty = show the placeholder) and `photo` (list thumbnail)
-- `data/zips.json` ZIP centroids for the region, including Mercer and Monroe counties, WV (Census 2025 ZCTA gazetteer, public domain); `data/*.js` copies so pages also work from disk
+- `data/zips.json` ZIP centroids for the region, including Mercer and Monroe counties, WV, and Tazewell County, VA (Census 2025 ZCTA gazetteer, public domain; Tazewell ZIPs chosen with the Census 2020 ZCTA-county relationship file); `data/*.js` copies so pages also work from disk
 - `data/listing-spreadsheet-template.{xlsx,csv}` the spreadsheet for gathering real listing data
 - `img/placeholder-nrv-business.{svg,png,webp}` 3:2 "NRV Business" placeholder (1200x800); `...-thumb.*` the 528x368 version for list thumbnails (same shape as the 132x92 thumbnail slot, so nothing is letterboxed)
 - `js/search.js` haversine and filtering; `js/app.js` page behaviour (county pages set `window.NRV_SCOPE`)
@@ -39,7 +39,7 @@ Data-gathering rule: searches skip photos and only fill the spreadsheet; Brian a
 
 Every build (`python3 tools/build_pages.py`) rewrites two files that show where the directory has data and where it has holes:
 
-- `reports/coverage.csv`: one row per subcategory and locality, for all 7 localities (Giles, Pulaski, Montgomery, Floyd, City of Radford, Mercer WV, Monroe WV).
+- `reports/coverage.csv`: one row per subcategory and locality, for all 8 localities (Giles, Pulaski, Montgomery, Floyd, City of Radford, Tazewell, Mercer WV, Monroe WV).
   Columns: `top_category`, `subcategory`, `locality`, `real`, `unverified`, `sample`, `latest_date_verified` (the newest `date_verified` among the real listings in that row; blank if none).
   Open it in a spreadsheet and filter or sort to find gaps. A listing in two subcategories is counted in both rows, so column totals can be higher than the number of listings.
   Unverified entries that have no subcategory (most unverified restaurants and auto shops) are not in the CSV rows, but they are counted in the top-category grid and listed in part 3 of the Markdown report.

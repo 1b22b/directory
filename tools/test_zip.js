@@ -47,8 +47,15 @@ ok(S.search(data,zips,{zip:'24701',radius:0}).results[0].listing.town==='Bluefie
 ok(S.search(data,zips,{zip:'24983',radius:0}).results[0].listing.town==='Union','24983 (Union, WV) ranks a Union listing first');
 const dwv=S.haversine(zips['24701'].lat,zips['24701'].lon,zips['24134'].lat,zips['24134'].lon);
 ok(dwv>20&&dwv<30,'haversine Bluefield ZIP to Pearisburg ZIP = '+dwv.toFixed(1)+' mi (expected about 24)');
+// 8b. Tazewell County, VA: ZIP table entries are Virginia, and its ZIPs rank Tazewell County listings first
+['24605','24630','24641','24651','24609','24606','24635','24613'].forEach(z=>ok(zips[z]&&zips[z].state==='VA'&&zips[z].town,'ZIP '+z+' ('+(zips[z]&&zips[z].town)+') has a centroid, a town name, and state VA'));
+ok(zips['24605'].lat>37.1&&zips['24605'].lat<37.4&&zips['24605'].town!==zips['24701'].town,'Bluefield, VA (24605) is kept apart from Bluefield, WV (24701)');
+ok(zips['24715']&&zips['24715'].town==='Bramwell'&&zips['24724']&&zips['24724'].town==='Freeman'&&data.listings.filter(l=>l.town==='Bramwell').every(l=>l.zip==='24715'),'Bramwell listings use ZIP 24715 (24724 is Freeman)');
+const tzTowns=data.listings.filter(l=>l.county==='Tazewell').map(l=>l.town);
+ok(tzTowns.length>0&&S.search(data,zips,{zip:'24651',radius:0}).results[0].listing.county==='Tazewell','24651 (Tazewell, VA) ranks a Tazewell County listing first');
+ok(S.search(data,zips,{zip:'24701',radius:0}).results[0].listing.county==='Mercer','24701 (Bluefield, WV) still ranks a Mercer County listing first');
 // 9. built pages: every county page lists only its own county's listings; sitemap covers all pages
-const loc={giles:['Giles','VA'],pulaski:['Pulaski','VA'],montgomery:['Montgomery','VA'],floyd:['Floyd','VA'],radford:['Radford','VA'],'mercer-wv':['Mercer','WV'],'monroe-wv':['Monroe','WV']};
+const loc={giles:['Giles','VA'],pulaski:['Pulaski','VA'],montgomery:['Montgomery','VA'],floyd:['Floyd','VA'],radford:['Radford','VA'],tazewell:['Tazewell','VA'],'mercer-wv':['Mercer','WV'],'monroe-wv':['Monroe','WV']};
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 Object.keys(loc).forEach(k=>{
   const page=fs.readFileSync(path.join(root,k,'index.html'),'utf8');
@@ -60,7 +67,7 @@ Object.keys(loc).forEach(k=>{
 data.listings.forEach(l=>{ if(!sitemap.includes('/listing/'+l.slug+'.html')) throw new Error('missing from sitemap: '+l.slug); }); ok(true,'all '+data.listings.length+' listing pages are in sitemap.xml');
 // 10. real data: Giles and Montgomery auto listings
 const real=data.listings.filter(l=>l.status==='real');
-ok(real.length>=26&&real.every(l=>(['Giles','Montgomery','Pulaski','Radford','Floyd'].includes(l.county)&&l.state==='VA')||(['Monroe','Mercer'].includes(l.county)&&l.state==='WV')),real.length+' real listings, all in Giles, Montgomery, Pulaski, Radford, or Floyd, VA, or Monroe or Mercer, WV');
+ok(real.length>=26&&real.every(l=>(['Giles','Montgomery','Pulaski','Radford','Floyd','Tazewell'].includes(l.county)&&l.state==='VA')||(['Monroe','Mercer'].includes(l.county)&&l.state==='WV')),real.length+' real listings, all in Giles, Montgomery, Pulaski, Radford, Floyd, or Tazewell, VA, or Monroe or Mercer, WV');
 ok(new Set(data.listings.map(l=>l.id)).size===data.listings.length&&new Set(data.listings.map(l=>l.slug)).size===data.listings.length,'listing ids and slugs are unique');
 ok(real.every(l=>l.source_url&&/^https?:\/\//.test(l.source_url)&&l.date_verified&&l.source),'every real listing has a source, source URL, and verified date');
 ok(!data.listings.some(l=>l.status==='sample'&&(l.categories.includes('auto')||l.categories[0]==='food')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto listings remain in Giles or Montgomery');

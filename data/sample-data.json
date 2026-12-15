@@ -50308,6 +50308,115 @@
    "lon": -81.2049,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "SAMPLE-0048",
+   "slug": "sample-main-street-diner",
+   "name": "Sample Main Street Diner",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "breakfast",
+    "lunch",
+    "pie"
+   ],
+   "address": "436 Sample Street",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.0795,
+   "lon": -81.5061,
+   "online_only": false,
+   "phone": "(540) 555-0148",
+   "website": "https://example.com/sample-main-street-diner",
+   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
+   "description": "Placeholder for a small-town diner serving breakfast and lunch. Every detail on this page is invented to test the layout.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Invented sample data",
+   "date_verified": "2026-12-09",
+   "status": "sample",
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
+  },
+  {
+   "id": "SAMPLE-0049",
+   "slug": "sample-craft-gallery",
+   "name": "Sample Craft Gallery",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Visual artists & galleries"
+   ],
+   "tags": [
+    "pottery",
+    "paintings"
+   ],
+   "address": "443 Sample Street",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.1808,
+   "lon": -81.4784,
+   "online_only": false,
+   "phone": "(540) 555-0149",
+   "website": "https://example.com/sample-craft-gallery",
+   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
+   "description": "Placeholder for a local craft and art gallery. Every detail on this page is invented to test the layout.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ArtGallery",
+   "source": "Invented sample data",
+   "date_verified": "2026-12-09",
+   "status": "sample",
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
+  },
+  {
+   "id": "SAMPLE-0050",
+   "slug": "sample-family-clinic",
+   "name": "Sample Family Clinic",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "primary care",
+    "walk-ins"
+   ],
+   "address": "450 Sample Street",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.1158,
+   "lon": -81.8054,
+   "online_only": false,
+   "phone": "(540) 555-0150",
+   "website": "https://example.com/sample-family-clinic",
+   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
+   "description": "Placeholder for a family health clinic. Every detail on this page is invented to test the layout.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Invented sample data",
+   "date_verified": "2026-12-09",
+   "status": "sample",
+   "source_url": "",
+   "web_presence": "unknown",
+   "web_presence_note": "Sample data (invented)"
   }
  ]
 }

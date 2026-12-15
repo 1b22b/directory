@@ -49,6 +49,7 @@ TOWNS = {  # town: (zip, county)
  "Radford":("24141","Radford"),"Floyd":("24091","Floyd"),
  "Bluefield":("24701","Mercer"),"Princeton":("24740","Mercer"),"Athens":("24712","Mercer"),
  "Union":("24983","Monroe"),"Peterstown":("24963","Monroe"),"Lindside":("24951","Monroe"),
+ "Tazewell":("24651","Tazewell"),"North Tazewell":("24630","Tazewell"),"Richlands":("24641","Tazewell"),
 }
 WV_COUNTIES = ("Mercer","Monroe")   # West Virginia; everything else is Virginia
 def state_of(county): return "WV" if county in WV_COUNTIES else "VA"
@@ -102,6 +103,9 @@ L = [
 ("Sample Farm Stand & Creamery",["farms"],["Farm stands","Meat & dairy"],["milk","cheese","eggs"],"Union",0,"LocalBusiness","Placeholder for a farm stand with a small creamery."),
 ("Sample Hardware & Feed",["shopping"],["Specialty stores"],["hardware","animal feed","garden"],"Union",0,"HardwareStore","Placeholder for a hardware and feed store."),
 ("Sample Springs B&B",["lodging"],["Bed & breakfasts"],["breakfast","quiet","weekends"],"Lindside",0,"BedAndBreakfast","Placeholder for a country bed and breakfast."),
+("Sample Main Street Diner",["food"],["Restaurants"],["breakfast","lunch","pie"],"Tazewell",0,"Restaurant","Placeholder for a small-town diner serving breakfast and lunch."),
+("Sample Craft Gallery",["arts"],["Visual artists & galleries"],["pottery","paintings"],"North Tazewell",0,"ArtGallery","Placeholder for a local craft and art gallery."),
+("Sample Family Clinic",["health"],["Clinics & doctors"],["primary care","walk-ins"],"Richlands",0,"MedicalClinic","Placeholder for a family health clinic."),
 ("Sample Town Library",["arts","community"],["Libraries","Youth & family"],["books","story time","computers"],"Peterstown",0,"Library","Placeholder for a small town library."),
 ]
 PHOTO_BY_TOWN = {"Pearisburg":"pearisburg-wenonah","Narrows":"hero-new-river-trail","Pembroke":"trail-morning","Rich Creek":"floyd-hills",
@@ -111,7 +115,13 @@ PHOTO_ALT = {"pearisburg-wenonah":"U.S. Route 460 Business in Pearisburg","hero-
  "floyd-hills":"Rolling hills in Floyd County","pulaski-main":"Main Street in Pulaski","claytor-lake":"Claytor Lake State Park","blacksburg-main":"Main Street in Blacksburg",
  "radford-ingleside":"Ingleside, a historic house in Radford","floyd-corn-crib":"A corn crib in Floyd County"}
 ZIPNAMES = {"24134":"Pearisburg","24124":"Narrows","24136":"Pembroke","24147":"Rich Creek","24150":"Ripplemead","24301":"Pulaski","24084":"Dublin",
- "24060":"Blacksburg","24061":"Blacksburg","24073":"Christiansburg","24141":"Radford","24142":"Radford","24091":"Floyd","24701":"Bluefield","24740":"Princeton","24712":"Athens","24983":"Union","24963":"Peterstown","24951":"Lindside","24715":"Bramwell","24724":"Freeman"}
+ "24060":"Blacksburg","24061":"Blacksburg","24073":"Christiansburg","24141":"Radford","24142":"Radford","24091":"Floyd","24701":"Bluefield","24740":"Princeton","24712":"Athens","24983":"Union","24963":"Peterstown","24951":"Lindside","24715":"Bramwell","24724":"Freeman",
+ "24605":"Bluefield, VA","24606":"Boissevain","24613":"Falls Mills","24630":"North Tazewell","24635":"Pocahontas","24651":"Tazewell","24641":"Richlands",
+ "24609":"Cedar Bluff","24612":"Doran","24637":"Pounding Mill","24639":"Raven","24622":"Jewell Ridge","24602":"Bandy","24601":"Amonate",
+ "24604":"Bishop","24377":"Tannersville","24316":"Broadford"}
+# Tazewell County, VA reaches west of the gazetteer window below; these ZCTAs are in (or, for 24622 and 24639, partly in) the county
+# (Census 2020 ZCTA-county relationship file; Raven and Jewell Ridge post offices are in Tazewell County although most of the ZCTA is in Buchanan)
+TAZEWELL_ZIPS = ("24605","24606","24613","24630","24635","24651","24641","24609","24612","24637","24639","24622","24602","24601","24604","24377","24316")
 
 def slugify(s): return re.sub(r"[^a-z0-9]+","-",s.lower()).strip("-")
 def esc(s): return html.escape(str(s), quote=True)
@@ -123,7 +133,7 @@ def load_zips():
         if i==0: continue
         f=[x.strip() for x in l.rstrip("\n").split("|")]
         z,lat,lon=f[0],float(f[-2]),float(f[-1])
-        if z[:2] in ("24","25") and 36.75<=lat<=37.6 and -81.5<=lon<=-80.1:
+        if z in TAZEWELL_ZIPS or (z[:2] in ("24","25") and 36.75<=lat<=37.6 and -81.5<=lon<=-80.1):
             out[z]={"lat":round(lat,4),"lon":round(lon,4),"town":ZIPNAMES.get(z,""),"state":zip_state(z)}
     return out
 

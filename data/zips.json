@@ -227,6 +227,12 @@
 "town": "",
 "state": "VA"
 },
+"24316": {
+"lat": 36.9557,
+"lon": -81.669,
+"town": "Broadford",
+"state": "VA"
+},
 "24318": {
 "lat": 36.996,
 "lon": -81.3871,
@@ -305,6 +311,12 @@
 "town": "",
 "state": "VA"
 },
+"24377": {
+"lat": 37.0021,
+"lon": -81.5687,
+"town": "Tannersville",
+"state": "VA"
+},
 "24380": {
 "lat": 36.8597,
 "lon": -80.5088,
@@ -317,34 +329,94 @@
 "town": "",
 "state": "VA"
 },
+"24601": {
+"lat": 37.1906,
+"lon": -81.6406,
+"town": "Amonate",
+"state": "VA"
+},
+"24602": {
+"lat": 37.1832,
+"lon": -81.6585,
+"town": "Bandy",
+"state": "VA"
+},
+"24604": {
+"lat": 37.212,
+"lon": -81.5397,
+"town": "Bishop",
+"state": "VA"
+},
 "24605": {
 "lat": 37.2351,
 "lon": -81.3749,
-"town": "",
+"town": "Bluefield, VA",
 "state": "VA"
 },
 "24606": {
 "lat": 37.2894,
 "lon": -81.3912,
-"town": "",
+"town": "Boissevain",
+"state": "VA"
+},
+"24609": {
+"lat": 37.0161,
+"lon": -81.7914,
+"town": "Cedar Bluff",
+"state": "VA"
+},
+"24612": {
+"lat": 37.1015,
+"lon": -81.8498,
+"town": "Doran",
 "state": "VA"
 },
 "24613": {
 "lat": 37.2652,
 "lon": -81.3369,
-"town": "",
+"town": "Falls Mills",
+"state": "VA"
+},
+"24622": {
+"lat": 37.2147,
+"lon": -81.7899,
+"town": "Jewell Ridge",
 "state": "VA"
 },
 "24630": {
 "lat": 37.1768,
 "lon": -81.4754,
-"town": "",
+"town": "North Tazewell",
 "state": "VA"
 },
 "24635": {
 "lat": 37.3079,
 "lon": -81.3488,
-"town": "",
+"town": "Pocahontas",
+"state": "VA"
+},
+"24637": {
+"lat": 37.0611,
+"lon": -81.7139,
+"town": "Pounding Mill",
+"state": "VA"
+},
+"24639": {
+"lat": 37.1742,
+"lon": -81.9024,
+"town": "Raven",
+"state": "VA"
+},
+"24641": {
+"lat": 37.1118,
+"lon": -81.8024,
+"town": "Richlands",
+"state": "VA"
+},
+"24651": {
+"lat": 37.0755,
+"lon": -81.5031,
+"town": "Tazewell",
 "state": "VA"
 },
 "24701": {
