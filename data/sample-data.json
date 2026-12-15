@@ -50310,43 +50310,6 @@
    "web_presence_note": "Seen only in a list, directory or search result"
   },
   {
-   "id": "SAMPLE-0048",
-   "slug": "sample-main-street-diner",
-   "name": "Sample Main Street Diner",
-   "categories": [
-    "food"
-   ],
-   "subcategories": [
-    "Restaurants"
-   ],
-   "tags": [
-    "breakfast",
-    "lunch",
-    "pie"
-   ],
-   "address": "436 Sample Street",
-   "town": "Tazewell",
-   "zip": "24651",
-   "county": "Tazewell",
-   "state": "VA",
-   "lat": 37.0795,
-   "lon": -81.5061,
-   "online_only": false,
-   "phone": "(540) 555-0148",
-   "website": "https://example.com/sample-main-street-diner",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for a small-town diner serving breakfast and lunch. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Restaurant",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
    "id": "SAMPLE-0049",
    "slug": "sample-craft-gallery",
    "name": "Sample Craft Gallery",
@@ -50417,6 +50380,1830 @@
    "source_url": "",
    "web_presence": "unknown",
    "web_presence_note": "Sample data (invented)"
+  },
+  {
+   "id": "REAL-TZ1001",
+   "slug": "applebees-commerce-drive-bluefield-va",
+   "name": "Applebee's (Commerce Drive, Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [],
+   "address": "516 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 240-4361",
+   "website": "https://restaurants.applebees.com/en-us/va/bluefield/516-commerce-drive-99024",
+   "hours_note": "Mon-Thu 11-11, Fri-Sat 11-12, Sun 11-11",
+   "description": "Applebee's Grill + Bar on Commerce Drive in Bluefield, Virginia, serving American casual dining and a full bar.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Applebee's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://restaurants.applebees.com/en-us/va/bluefield/516-commerce-drive-99024",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1002",
+   "slug": "mcdonalds-commerce-drive-bluefield-va",
+   "name": "McDonald's (Commerce Drive, Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "506 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 282-7079",
+   "website": "https://www.mcdonalds.com/us/en-us/location/va/bluefield/506-commerce-dr/12228.html",
+   "hours_note": "",
+   "description": "McDonald's fast-food restaurant on Commerce Drive in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "McDonald's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.mcdonalds.com/us/en-us/location/va/bluefield/506-commerce-dr/12228.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1003",
+   "slug": "wendys-commerce-drive-bluefield-va",
+   "name": "Wendy's (Commerce Drive, Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "508 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3802",
+   "website": "https://locations.wendys.com/united-states/va/bluefield/508-commerce-dr",
+   "hours_note": "",
+   "description": "Wendy's fast-food restaurant on Commerce Drive in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Wendy's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.wendys.com/united-states/va/bluefield/508-commerce-dr",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1004",
+   "slug": "hardees-college-avenue-bluefield-va",
+   "name": "Hardee's (College Avenue, Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "701 S College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-4009",
+   "website": "https://locations.hardees.com/va/bluefield/701-s-college-ave",
+   "hours_note": "",
+   "description": "Hardee's fast-food restaurant on South College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Hardee's store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.hardees.com/va/bluefield/701-s-college-ave",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1005",
+   "slug": "taco-bell-college-avenue-bluefield-va",
+   "name": "Taco Bell (College Avenue, Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "3951 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-1303",
+   "website": "https://locations.tacobell.com/va/bluefield/3951-college-ave.html",
+   "hours_note": "",
+   "description": "Taco Bell fast-food restaurant on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Taco Bell store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.tacobell.com/va/bluefield/3951-college-ave.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1006",
+   "slug": "dominos-college-avenue-bluefield-va",
+   "name": "Domino's Pizza (College Avenue, Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2113 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-7070",
+   "website": "https://pizza.dominos.com/virginia/bluefield/2113-college-ave",
+   "hours_note": "",
+   "description": "Domino's pizza carryout and delivery on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Domino's store locator; Restaurantji",
+   "source_url": "https://pizza.dominos.com/virginia/bluefield/2113-college-ave",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1007",
+   "slug": "bellacinos-bluefield-va",
+   "name": "Bellacino's Pizza & Grinders (Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "4029 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1400",
+   "website": "https://locations.bellacinos.com/ll/us/va/bluefield/4029-College-Ave/",
+   "hours_note": "",
+   "description": "Bellacino's pizza and grinders restaurant on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Bellacino's store locator; Restaurantji",
+   "source_url": "https://locations.bellacinos.com/ll/us/va/bluefield/4029-College-Ave/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1008",
+   "slug": "jersey-mikes-bluefield-va",
+   "name": "Jersey Mike's Subs (Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "4035 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 245-1977",
+   "website": "https://www.jerseymikes.com/6120/bluefield-va",
+   "hours_note": "",
+   "description": "Jersey Mike's sub shop in the Ridgeview Plaza on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Jersey Mike's store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.jerseymikes.com/6120/bluefield-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1009",
+   "slug": "wingstop-bluefield-va",
+   "name": "Wingstop (Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "4001 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-9464",
+   "website": "https://locations.wingstop.com/va/bluefield/wingstop-3263-bluefield-va-24605",
+   "hours_note": "",
+   "description": "Wingstop chicken wing restaurant at the Walmart Supercenter address on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Wingstop store locator; Restaurantji",
+   "source_url": "https://locations.wingstop.com/va/bluefield/wingstop-3263-bluefield-va-24605",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Apple Maps places the Wingstop inside the Walmart Supercenter at 4001 College Avenue.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1010",
+   "slug": "subway-2113-college-avenue-bluefield-va",
+   "name": "Subway (College Avenue, Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2113 College Ave Unit 1",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1095",
+   "website": "https://restaurants.subway.com/united-states/va/bluefield/2113-college-ave",
+   "hours_note": "",
+   "description": "Subway sandwich shop on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://restaurants.subway.com/united-states/va/bluefield/2113-college-ave",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1011",
+   "slug": "subway-walmart-bluefield-va",
+   "name": "Subway (Walmart, Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "4001 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3318",
+   "website": "https://restaurants.subway.com/united-states/va/bluefield/4001-college-ave",
+   "hours_note": "",
+   "description": "Subway sandwich shop at the Walmart Supercenter on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway store locator",
+   "source_url": "https://restaurants.subway.com/united-states/va/bluefield/4001-college-ave",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Listed by Subway at the Walmart Supercenter address, 4001 College Avenue.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1012",
+   "slug": "bob-evans-bluefield-va",
+   "name": "Bob Evans (Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "510 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3609",
+   "website": "https://www.bobevans.com/locations/bluefield",
+   "hours_note": "Daily 7-9",
+   "description": "Bob Evans family restaurant on Commerce Drive in Bluefield, Virginia, serving breakfast, lunch and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Bob Evans store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.bobevans.com/locations/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1013",
+   "slug": "macados-bluefield-va",
+   "name": "Macado's (Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "wings",
+    "sandwiches",
+    "near campus"
+   ],
+   "address": "535 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 218-1448",
+   "website": "https://www.macados.net/",
+   "hours_note": "",
+   "description": "Macado's casual restaurant on Commerce Drive near Bluefield University serving subs, sandwiches, wraps, burgers and wings, with a Thursday wing night.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Macado's website; Restaurantji; The Rampage (Bluefield University student newspaper), Nov. 12, 2023",
+   "source_url": "https://www.macados.net/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site macados.net loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1014",
+   "slug": "el-patio-bluefield-va",
+   "name": "El Patio Mexican Grille",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican"
+   ],
+   "address": "523 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3300",
+   "website": "http://www.elpatioblfdva.net/",
+   "hours_note": "Mon-Thu 11-9, Fri 11-10:30, Sat-Sun 11-9",
+   "description": "Mexican restaurant on Commerce Drive in Bluefield, Virginia, serving traditional Mexican dishes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places); The Rampage, Nov. 12, 2023",
+   "source_url": "https://www.restaurantji.com/va/bluefield/el-patio-mexican-grille-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site elpatioblfdva.net loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1015",
+   "slug": "culture-grill-cantina-bluefield-va",
+   "name": "Culture Grill & Cantina",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "Mexican",
+    "cantina"
+   ],
+   "address": "504 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 245-4146",
+   "website": "https://culturegrill.froogleorders.com/",
+   "hours_note": "Mon-Sat 11-10, Sun 11-9",
+   "description": "Mexican grill and cantina on Commerce Drive in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Google Maps listing data (via Exa Places); Restaurantji (filed as La Fiesta Mexican Grill)",
+   "source_url": "https://visitswva.org/eat/?town=bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Online-ordering site culturegrill.froogleorders.com loaded when checked 2026-12-14; no separate restaurant site seen"
+  },
+  {
+   "id": "REAL-TZ1016",
+   "slug": "shogun-bluefield-va",
+   "name": "Shogun Sushi, Hibachi & Thai",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sushi",
+    "hibachi",
+    "Thai"
+   ],
+   "address": "512 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-7666",
+   "website": "https://www.facebook.com/shogunbluefield",
+   "hours_note": "Mon-Thu 11-9:30, Fri 11-10, Sat 12-10, Sun 11-9",
+   "description": "Japanese and Thai restaurant on Commerce Drive in Bluefield, Virginia, serving sushi, hibachi, soups and salads.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places); Appalachian Backroads dining list; The Rampage, Nov. 12, 2023",
+   "source_url": "https://www.restaurantji.com/va/bluefield/shogun-bluefield-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ1017",
+   "slug": "joes-pizza-subs-bluefield-va",
+   "name": "Joe's Pizza & Subs",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza",
+    "subs"
+   ],
+   "address": "527 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-5500",
+   "website": "https://www.joespizzasubsmenu.com/",
+   "hours_note": "Daily 11-9",
+   "description": "Pizza and sub shop on Commerce Drive in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji (filed as Queen's Pizza & Subs); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.restaurantji.com/va/bluefield/queens-pizza-and-subs-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Menu site joespizzasubsmenu.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1018",
+   "slug": "savory-flavors-bluefield-va",
+   "name": "Savory Flavors",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "1204 Virginia Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-7179",
+   "website": "https://mysavoryflavors.com/",
+   "hours_note": "Thu-Fri 11-2 and 4-9",
+   "description": "Restaurant on Virginia Avenue in Bluefield, Virginia open Thursday and Friday for lunch and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places); Appalachian Backroads dining list",
+   "source_url": "https://www.restaurantji.com/va/bluefield/savory-flavors-llc-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site mysavoryflavors.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1019",
+   "slug": "tray-king-bluefield-va",
+   "name": "Tray King House",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Chinese"
+   ],
+   "address": "2060 Leatherwood Ln",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-5078",
+   "website": "",
+   "hours_note": "",
+   "description": "Chinese restaurant on Leatherwood Lane in Bluefield, Virginia, serving wok dishes for more than 20 years.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; MenuPix Bluefield restaurant guide",
+   "source_url": "https://www.restaurantji.com/va/bluefield/tray-king-house-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in restaurant directories (Restaurantji, MenuPix)"
+  },
+  {
+   "id": "REAL-TZ1020",
+   "slug": "seagull-seafood-bluefield-va",
+   "name": "Seagull Seafood",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "seafood",
+    "downtown"
+   ],
+   "address": "103 Spring St Ste 1",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-7048",
+   "website": "https://seagullsbluefield.com/",
+   "hours_note": "Daily 11-8:30 or 9 (site and Google differ)",
+   "description": "Seafood restaurant in downtown Bluefield, Virginia, opened in 2026 with support from a VCEDA seed capital grant.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Seagull Seafood website; VCEDA seed capital grant announcement (July 21, 2026); Google Maps listing data (via Exa Places)",
+   "source_url": "https://seagullsbluefield.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Seagull's site gives 103 Spring Street Ste 1 and Google Maps gives 115 Spring Street; both are the same downtown block. The Gathering Place Caf\u00e9 is also at 103 Spring Street.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seagullsbluefield.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1021",
+   "slug": "gathering-place-cafe-bluefield-va",
+   "name": "The Gathering Place Caf\u00e9",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Restaurants"
+   ],
+   "tags": [
+    "coffee",
+    "breakfast",
+    "downtown"
+   ],
+   "address": "103 Spring St",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-7062",
+   "website": "https://thegatheringplacecafe.us/",
+   "hours_note": "Mon-Sat 7-2",
+   "description": "Coffee shop and caf\u00e9 in downtown Bluefield, Virginia, with breakfast, daily lunch specials and coffee with chicory; opened in February 2026.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "The Gathering Place Caf\u00e9 website; WVVA, Feb. 23, 2026; Restaurantji",
+   "source_url": "https://thegatheringplacecafe.us/home-1",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site thegatheringplacecafe.us loaded when checked 2026-12-14"
+  },
+  {
+   "id": "UNVERIFIED-TZ1022",
+   "slug": "margarets-country-corner",
+   "name": "Margaret's Country Corner",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "500 Virginia Ave (also given as 504)",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "https://www.wvva.com/2026/07/03/longtime-owner-margarets-country-corner-bluefield-passes-away/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Closed: WVVA reported (July 3, 2026) that the family announced April 29, 2026 the owner was retiring and put the restaurant up for sale; she died June 26, 2026. Some directories still show hours. Appears on Visit Tazewell County and Appalachian Backroads lists.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TZ1023",
+   "slug": "the-roasted-bean",
+   "name": "The Roasted Bean",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [],
+   "address": "103 Spring St",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "",
+   "source_url": "https://www.appalachianbackroads.com/scorpion",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: still on Appalachian Backroads and Visit Tazewell County lists, but 103 Spring Street is now The Gathering Place Caf\u00e9 (opened Feb 2026) and a MenuPix listing there is The Grind; no current Roasted Bean page found.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TZ1024",
+   "slug": "the-villa-italian-bar-grill",
+   "name": "The Villa Italian Bar & Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [],
+   "address": "4025 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "https://visitswva.org/attractions/villa-italian-bar-grill/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed by Visit SWVA, Birdeye and a Jan. 2024 Zmenu snapshot, but absent from current Google-based restaurant lists for 24605, and its own site did not load when checked 2026-12-14.",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "broken",
+   "web_presence_note": "Site did not load, shows unrelated content, or is for sale when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1025",
+   "slug": "el-mariachi-north-tazewell",
+   "name": "El Mariachi",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican"
+   ],
+   "address": "624 E Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-0889",
+   "website": "https://elmariachimex.com/",
+   "hours_note": "Mon-Thu 11-8:30, Fri 11-9:30, Sat 12-9:30, Sun 12-8",
+   "description": "Mexican restaurant on East Riverside Drive in North Tazewell, in the Tazewell Restaurant Week lineup.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places); Visit Tazewell County dining pages (visittazewellcounty.org)",
+   "source_url": "https://www.restaurantji.com/va/tazewell/el-mariachi-tazewell-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site elmariachimex.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1026",
+   "slug": "your-grate-escape-north-tazewell",
+   "name": "Your Grate Escape",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "buffet",
+    "catering"
+   ],
+   "address": "2871 E Fincastle Tpke",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-7867",
+   "website": "https://yourgrateescape.com/",
+   "hours_note": "Tue-Fri 11-5:30, Sun 11-2, closed Mon and Sat",
+   "description": "Restaurant and caterer on East Fincastle Turnpike serving soups, sandwiches and a buffet of home-style dishes, with catering menus.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Your Grate Escape website; Visit Tazewell County dining pages (visittazewellcounty.org); Visit SWVA eat directory; Restaurantji",
+   "source_url": "https://yourgrateescape.com/info",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Backroads lists the address as 1133 Fincastle Turnpike; the restaurant's own site and Restaurant Week list 2871.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site yourgrateescape.com (the fetch got a challenge page; search tools read its content)"
+  },
+  {
+   "id": "REAL-TZ1027",
+   "slug": "tray-ting-house-north-tazewell",
+   "name": "Tray Ting House",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Chinese"
+   ],
+   "address": "3341 E Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-4874",
+   "website": "",
+   "hours_note": "",
+   "description": "Chinese restaurant on East Riverside Drive in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; MenuPix",
+   "source_url": "https://www.restaurantji.com/va/tazewell/tray-ting-house-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurantji and Google use 3341 E Riverside Drive; one directory gives 631 E Riverside Drive.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in restaurant directories (Restaurantji, MenuPix)"
+  },
+  {
+   "id": "REAL-TZ1028",
+   "slug": "637-country-store-grill-north-tazewell",
+   "name": "637 Country Store & Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "country store",
+    "grill"
+   ],
+   "address": "4511 Baptist Valley Rd",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-4083",
+   "website": "",
+   "hours_note": "",
+   "description": "Country store with a grill in Baptist Valley serving fresh-cooked hamburgers and smoked chicken.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.restaurantji.com/va/north-tazewell/637-country-store-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in restaurant directories (Restaurantji, Google listing data)"
+  },
+  {
+   "id": "REAL-TZ1029",
+   "slug": "pizza-plus-north-tazewell",
+   "name": "Pizza Plus (North Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "3409 E Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-9797",
+   "website": "https://www.pizzaplusinc.com/",
+   "hours_note": "",
+   "description": "Pizza Plus pizzeria on East Riverside Drive in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Tazewell County Chamber of Commerce directory (Local Connections); Google Maps listing data (via Exa Places); Restaurantji",
+   "source_url": "https://www.tazewellchamber.com/connections/77588-pizza-plus-of-north-tazewell/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Google and Restaurantji give 3409 E Riverside Drive; MapQuest and Roadtrippers give 645 E Riverside Drive.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1030",
+   "slug": "kfc-north-tazewell",
+   "name": "KFC (North Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "546 1/2 E Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-7901",
+   "website": "https://locations.kfc.com/va/north-tazewell/546-1/2-e-riverside-drive",
+   "hours_note": "",
+   "description": "KFC fast-food restaurant on East Riverside Drive in North Tazewell, in the same building as Pizza Hut.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "KFC store locator; Restaurantji",
+   "source_url": "https://locations.kfc.com/va/north-tazewell/546-1/2-e-riverside-drive",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1031",
+   "slug": "pizza-hut-north-tazewell",
+   "name": "Pizza Hut (North Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "546 1/2 E Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-7901",
+   "website": "https://locations.pizzahut.com/va/north-tazewell/546-1/2-e-riverside-drive",
+   "hours_note": "",
+   "description": "Pizza Hut on East Riverside Drive in North Tazewell, in the same building as KFC.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Pizza Hut store locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.pizzahut.com/va/north-tazewell/546-1/2-e-riverside-drive",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1032",
+   "slug": "sonic-north-tazewell",
+   "name": "Sonic Drive-In (Market Street, North Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "602 Market St",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-2343",
+   "website": "https://www.sonicdrivein.com/locations/us/va/north-tazewell/602-market-street/store-1298/",
+   "hours_note": "",
+   "description": "Sonic Drive-In on Market Street in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Sonic store locator; Restaurantji",
+   "source_url": "https://www.sonicdrivein.com/locations/us/va/north-tazewell/602-market-street/store-1298/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1033",
+   "slug": "wendys-north-tazewell",
+   "name": "Wendy's (Market Street, North Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "619 Market St",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-7383",
+   "website": "https://locations.wendys.com/united-states/va/north-tazewell/619-market-st",
+   "hours_note": "",
+   "description": "Wendy's fast-food restaurant on Market Street in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Wendy's store locator; Restaurantji",
+   "source_url": "https://locations.wendys.com/united-states/va/north-tazewell/619-market-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1034",
+   "slug": "taco-bell-north-tazewell",
+   "name": "Taco Bell (Market Street, North Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "175 Market St",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://locations.tacobell.com/va/north-tazewell/175-market-street.html",
+   "hours_note": "",
+   "description": "Taco Bell fast-food restaurant on Market Street in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Taco Bell store locator",
+   "source_url": "https://locations.tacobell.com/va/north-tazewell/175-market-street.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1035",
+   "slug": "subway-north-tazewell",
+   "name": "Subway (Riverside Drive, North Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "3347 Riverside Dr",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-4110",
+   "website": "https://restaurants.subway.com/united-states/va/north-tazewell/3347-riverside-drive",
+   "hours_note": "",
+   "description": "Subway sandwich shop on Riverside Drive in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway store locator",
+   "source_url": "https://restaurants.subway.com/united-states/va/north-tazewell/3347-riverside-drive",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "UNVERIFIED-TZ1036",
+   "slug": "dragons-coffee-more",
+   "name": "Dragon's Coffee & More",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [],
+   "address": "2717 E Fincastle Tpke",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "",
+   "source_url": "https://www.restaurantji.com/va/tazewell/dragons-coffee-and-more-/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed by Restaurantji (shown closed) and Birdeye at 2717 Fincastle Turnpike; no current website, news or Tazewell directory listing found.",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TZ1037",
+   "slug": "back-of-the-dragon-brewery-tazewell",
+   "name": "Back of the Dragon Brewery & Pizza",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries",
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "brewery",
+    "pizza",
+    "motorcycle destination",
+    "downtown"
+   ],
+   "address": "592 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-4288",
+   "website": "https://backofthedragon.com/",
+   "hours_note": "Pizza kitchen daily 11-8:30",
+   "description": "Brewery and Back of the Dragon motorcycle destination on Main Street in Tazewell, with locally brewed craft beer, a wood-fired 'Dragon Fired Pizza' kitchen, specialty coffee, food trucks, patio and a store; opened in 2020.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Brewery",
+   "source": "Back of the Dragon website; Town of Tazewell directory; Tazewell Today directory; Visit Tazewell County dining pages (visittazewellcounty.org)",
+   "source_url": "https://backofthedragon.com/brewery/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurant Week lists it at 592 West Main Street and a Backroads page lists a Back of the Dragon welcome center with Bearded Dragon at 524 West Main Street; the brewery's own site and the Tazewell directory give 592 Main Street.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site backofthedragon.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1038",
+   "slug": "bee-noodled-tazewell",
+   "name": "Bee Noodle'd",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "mac and cheese",
+    "downtown"
+   ],
+   "address": "124 Federal Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 385-7470",
+   "website": "https://beenoodled.com/",
+   "hours_note": "Sun 11-3, Tue-Thu 11-9, closed Mon",
+   "description": "Restaurant in downtown Tazewell known for mac and cheese dishes, noodles, burgers and pasta, with alcohol served; profiled by WDBJ in September 2026.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Bee Noodle'd website; WDBJ, Sept. 22, 2026; Tazewell Today business directory (taztoday.org); Visit Tazewell County dining pages (visittazewellcounty.org)",
+   "source_url": "https://beenoodled.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Restaurant Week 2025 gave 171 Main Street; the website, directory and WDBJ give 124 Federal Avenue. Phone numbers differ across sources (276-385-7470, 276-385-7420, 703-899-8646).",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site beenoodled.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1039",
+   "slug": "fiesta-jalisco-tazewell",
+   "name": "Fiesta Jalisco",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Mexican"
+   ],
+   "address": "230 Tazewell Mall Cir",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-4163",
+   "website": "http://www.fiestatazewell.com/",
+   "hours_note": "Mon-Sat 11-10, Sun 11-9",
+   "description": "Mexican restaurant at Tazewell Mall in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places); Visit Tazewell County dining pages (visittazewellcounty.org)",
+   "source_url": "https://www.restaurantji.com/va/tazewell/fiesta-jalisco-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Backroads lists it at 100 Tazewell Mall Circle.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site fiestatazewell.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1040",
+   "slug": "italian-village-tazewell",
+   "name": "Italian Village of Tazewell",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "Italian",
+    "pizza"
+   ],
+   "address": "817 E Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-6572",
+   "website": "https://www.facebook.com/175387493399627",
+   "hours_note": "Mon-Sat 11-8, closed Sun",
+   "description": "Italian restaurant on East Fincastle Turnpike in Tazewell, with the Bulldog Kreamery ice cream counter inside.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Restaurantji; Google Maps listing data (via Exa Places); Visit Tazewell County dining pages (visittazewellcounty.org)",
+   "source_url": "https://www.restaurantji.com/va/tazewell/italian-village-of-tazewell-2/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ1041",
+   "slug": "bulldog-kreamery-tazewell",
+   "name": "Bulldog Kreamery",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "ice cream",
+    "milkshakes"
+   ],
+   "address": "817 E Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-6572",
+   "website": "",
+   "hours_note": "",
+   "description": "Ice cream counter inside Italian Village in Tazewell serving Hershey's ice cream, milkshakes and frozen yogurt.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "IceCreamShop",
+   "source": "Heart of Appalachia listing; Restaurantji; Google Maps listing data (via Exa Places)",
+   "source_url": "https://heartofappalachia.com/places/bulldog-kreamery-tazewell/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares the building and phone of Italian Village of Tazewell.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories (Heart of Appalachia, Restaurantji)"
+  },
+  {
+   "id": "REAL-TZ1042",
+   "slug": "happy-goat-tazewell",
+   "name": "The Happy Goat",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "deli",
+    "sandwiches",
+    "downtown"
+   ],
+   "address": "216 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 245-7622",
+   "website": "https://thehappygoatonmain.com/",
+   "hours_note": "Mon-Fri 11-4, Sat 11:30-5, closed Sun",
+   "description": "Deli and sandwich restaurant on Main Street in downtown Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "The Happy Goat website; Tazewell Today business directory (taztoday.org); Visit Tazewell County dining pages (visittazewellcounty.org)",
+   "source_url": "https://thehappygoatonmain.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site thehappygoatonmain.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1043",
+   "slug": "the-well-coffee-shop-tazewell",
+   "name": "The Well Coffee Shop",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee",
+    "downtown"
+   ],
+   "address": "168 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 385-1103",
+   "website": "https://thewellcoffeebarandcafe.com/",
+   "hours_note": "Mon-Fri 7-5, Sat 7-2, closed Sun",
+   "description": "Coffee bar and caf\u00e9 on Main Street in downtown Tazewell with locally roasted coffee, specialty drinks and online ordering.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "The Well website; Tazewell Today business directory (taztoday.org); Visit Tazewell County dining pages (visittazewellcounty.org)",
+   "source_url": "https://thewellcoffeebarandcafe.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own domain thewellcoffeebarandcafe.com redirects to a Square site (thewellonwheels.square.site)"
+  },
+  {
+   "id": "REAL-TZ1044",
+   "slug": "front-porch-on-main-tazewell",
+   "name": "The Front Porch on Main",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "Southern",
+    "brunch",
+    "historic home",
+    "downtown"
+   ],
+   "address": "254 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-6093",
+   "website": "https://www.thefrontporchonmain.com/",
+   "hours_note": "Mon 5-9, Tue-Sat 11-9, closed Sun",
+   "description": "Southern fine-dining restaurant in a historic home on Main Street in Tazewell, serving breakfast, lunch, dinner and brunch with a full bar.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "The Front Porch on Main website; Visit SWVA; Visit Tazewell County dining pages (visittazewellcounty.org); WVVA, Mar. 31, 2024",
+   "source_url": "https://www.thefrontporchonmain.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site thefrontporchonmain.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1045",
+   "slug": "wayfarer-appalachia-tazewell",
+   "name": "Wayfarer Appalachia",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "live music",
+    "downtown"
+   ],
+   "address": "386 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 385-7016",
+   "website": "https://www.wayfarerappalachia.com/",
+   "hours_note": "Mon-Thu 11-9, Fri 11-12, Sat 7-12, Sun 9-7",
+   "description": "Live-music venue, restaurant and store on Main Street in Tazewell serving breakfast, lunch and dinner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Wayfarer Appalachia website; Tazewell Today business directory (taztoday.org); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.wayfarerappalachia.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Occupies 386 Main Street, formerly Painted Peak Brewing Company.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site wayfarerappalachia.com loaded when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-TZ1046",
+   "slug": "roscos-soul-food-tazewell",
+   "name": "Rosco's Soul Food",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "soul food",
+    "downtown"
+   ],
+   "address": "203 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-4005",
+   "website": "",
+   "hours_note": "Tue-Thu 11-8, Fri 11-9, Sat 12-9, Sun 12-5, closed Mon",
+   "description": "Soul food restaurant on Main Street in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Tazewell Today business directory (taztoday.org); MenuPix; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.taztoday.org/connections/88262-roscos-soul-food/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Tazewell Today directory lists 304-431-0322; MenuPix and Google list (276) 979-4005. Takes over 203 Main Street from the closed Old Virginia Chophouse.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories (Tazewell Today, MenuPix)"
+  },
+  {
+   "id": "REAL-TZ1047",
+   "slug": "fisher-company-tazewell",
+   "name": "Fisher & Company",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "lunch",
+    "daily specials"
+   ],
+   "address": "1735 State Rte 693 (Pisgah Rd)",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 385-1150",
+   "website": "https://www.facebook.com/Fisher-Company-183034755234120/",
+   "hours_note": "Mon-Fri 10:30-2",
+   "description": "Weekday lunch restaurant on Pisgah Road in Tazewell with daily specials.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Visit Tazewell County dining pages (visittazewellcounty.org); Heart of Appalachia Appalachian Backroads dining list; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.restaurantji.com/va/tazewell/fisher-and-company-/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-TZ1048",
+   "slug": "matties-place-burkes-garden",
+   "name": "Mattie's Place (Burke's Garden General Store)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bakeries"
+   ],
+   "tags": [
+    "Amish baked goods",
+    "general store",
+    "Burke's Garden"
+   ],
+   "address": "920 Gose Mill Rd (Burke's Garden)",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 472-2222",
+   "website": "",
+   "hours_note": "Mon-Thu 9-5, Fri 9-7, Sat 9-5, closed Sun",
+   "description": "Log-cabin general store in Burke's Garden serving Amish-prepared food and baked goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "The Crooked Road listing; Visit SWVA; Tripadvisor; Google Maps listing data (via Exa Places)",
+   "source_url": "https://thecrookedroadva.com/plan/matties-place/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Tripadvisor and MapQuest give 930 Gose Mill Road; the Crooked Road gives 920. Mailing ZIP is Tazewell 24651.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in directories (Crooked Road, Visit SWVA, Tripadvisor); Facebook page also exists"
+  },
+  {
+   "id": "REAL-TZ1049",
+   "slug": "hardees-tazewell",
+   "name": "Hardee's (Fincastle Turnpike, Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "2136 E Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-9500",
+   "website": "https://locations.hardees.com/va/tazewell/2136-fincastle-turnpike/",
+   "hours_note": "",
+   "description": "Hardee's fast-food restaurant on East Fincastle Turnpike in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Hardee's store locator; Restaurantji",
+   "source_url": "https://locations.hardees.com/va/tazewell/2136-fincastle-turnpike/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-TZ1050",
+   "slug": "mcdonalds-tazewell",
+   "name": "McDonald's (Tazewell Avenue, Tazewell)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [],
+   "address": "621 Tazewell Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-1115",
+   "website": "https://www.mcdonalds.com/us/en-us/location/va/tazewell/621-tazewell-ave/24879.html",
+   "hours_note": "",
+   "description": "McDonald's fast-food restaurant on Tazewell Avenue in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "McDonald's store locator; Restaurantji",
+   "source_url": "https://www.mcdonalds.com/us/en-us/location/va/tazewell/621-tazewell-ave/24879.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "UNVERIFIED-TZ1051",
+   "slug": "old-virginia-chophouse",
+   "name": "Old Virginia Chophouse",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [],
+   "address": "203 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "",
+   "source_url": "https://www.tripadvisor.ie/Restaurant_Review-g58241-d28235650-Reviews-Old_Virginia_Chophouse-Tazewell_Virginia.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Closed: Tripadvisor and Restaurantji mark Old Virginia Chophouse closed; Rosco's Soul Food now lists 203 Main Street. Still on a Backroads list.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-TZ1052",
+   "slug": "painted-peak-brewing-company",
+   "name": "Painted Peak Brewing Company",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Breweries, wineries & cideries",
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [],
+   "address": "386 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Brewery",
+   "source": "",
+   "source_url": "https://www.twobeerdudes.com/establishment/13243/painted-peak-brewing-company",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Closed: brewery databases list it permanently closed (operated 2017-2023); Wayfarer Appalachia now operates at 386 Main Street.",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
