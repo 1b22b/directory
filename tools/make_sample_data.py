@@ -111,7 +111,7 @@ PHOTO_ALT = {"pearisburg-wenonah":"U.S. Route 460 Business in Pearisburg","hero-
  "floyd-hills":"Rolling hills in Floyd County","pulaski-main":"Main Street in Pulaski","claytor-lake":"Claytor Lake State Park","blacksburg-main":"Main Street in Blacksburg",
  "radford-ingleside":"Ingleside, a historic house in Radford","floyd-corn-crib":"A corn crib in Floyd County"}
 ZIPNAMES = {"24134":"Pearisburg","24124":"Narrows","24136":"Pembroke","24147":"Rich Creek","24150":"Ripplemead","24301":"Pulaski","24084":"Dublin",
- "24060":"Blacksburg","24061":"Blacksburg","24073":"Christiansburg","24141":"Radford","24142":"Radford","24091":"Floyd","24701":"Bluefield","24740":"Princeton","24712":"Athens","24983":"Union","24963":"Peterstown","24951":"Lindside"}
+ "24060":"Blacksburg","24061":"Blacksburg","24073":"Christiansburg","24141":"Radford","24142":"Radford","24091":"Floyd","24701":"Bluefield","24740":"Princeton","24712":"Athens","24983":"Union","24963":"Peterstown","24951":"Lindside","24715":"Bramwell","24724":"Freeman"}
 
 def slugify(s): return re.sub(r"[^a-z0-9]+","-",s.lower()).strip("-")
 def esc(s): return html.escape(str(s), quote=True)

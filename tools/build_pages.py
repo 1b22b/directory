@@ -680,6 +680,8 @@ def main():
     if os.path.exists(zp):
         with open(zp, encoding="utf-8") as f:
             zips = json.load(f)
+        # keep the browser copy of the ZIP table in step with data/zips.json
+        write("data/zips.js", "window.NRV_ZIPS = " + json.dumps(zips) + ";\n")
     for l in listings:
         l.setdefault("state", "VA")
         # defaults so an entry promoted from "unverified" builds even if some fields are still missing
