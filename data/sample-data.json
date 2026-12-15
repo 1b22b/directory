@@ -71097,6 +71097,763 @@
    "lon": -80.8183,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TP001",
+   "slug": "clinch-valley-pharmacy",
+   "name": "Clinch Valley Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "160 Martingale Dr",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-4871",
+   "website": "https://www.clinchvalleypharmacy.com/",
+   "hours_note": "",
+   "description": "Independent pharmacy on Martingale Drive in Tazewell, serving the community since 1923.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; NPPES community pharmacy registry",
+   "source_url": "https://www.clinchvalleypharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-TP002",
+   "slug": "olde-virginia-pharmacy",
+   "name": "Olde Virginia Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "1592 Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-7977",
+   "website": "",
+   "hours_note": "",
+   "description": "Independent pharmacy on Fincastle Turnpike in Tazewell with delivery, a drive-up window, compounding and immunizations; a Tazewell Chamber of Commerce member.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Tazewell Chamber of Commerce directory; Healthgrades; NPPES community pharmacy registry",
+   "source_url": "https://www.tazewellchamber.com/connections/77579-olde-virginia-pharmacy-scott-cole/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from the chamber directory and pharmacy listings; no website found"
+  },
+  {
+   "id": "REAL-TP003",
+   "slug": "tazewell-community-health-center-pharmacy",
+   "name": "Tazewell Community Health Center Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "health center"
+   ],
+   "address": "386 Ben Bolt Ave",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-9899",
+   "website": "https://www.svchs.com/locations/tazewell-community-health/",
+   "hours_note": "",
+   "description": "Pharmacy inside the Southwest Virginia Community Health Systems health center on Ben Bolt Avenue, opened March 31, 2026.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Southwest Virginia Community Health Systems announcement (Apr 2026); NPPES community pharmacy registry",
+   "source_url": "https://www.svchs.com/blog/tazewell-community-health-center-pharmacy-now-open/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "web_presence": "own_site",
+   "web_presence_note": "Health system's own site (svchs.com) loads"
+  },
+  {
+   "id": "REAL-TP004",
+   "slug": "right-way-drug-tazewell-north-tazewell",
+   "name": "Right Way Drug Tazewell (formerly Hayes Drug)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "689 Freedom Ave",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-4414",
+   "website": "",
+   "hours_note": "",
+   "description": "Independent pharmacy on Freedom Avenue in North Tazewell with delivery, a drive-up window, compounding and immunizations; the NPPES registry also lists the address as Hayes Drug.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Healthgrades; RxWiki",
+   "source_url": "https://www.rxwiki.com/pharmacies/rx/right-way-drug-tazewell-north-tazewell-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from registries and pharmacy directories; no website found"
+  },
+  {
+   "id": "REAL-TP005",
+   "slug": "cvs-pharmacy-north-tazewell",
+   "name": "CVS Pharmacy (North Tazewell)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "265 Market St",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-6593",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on Market Street in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #6302); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/north-tazewell-va-pharmacies/265-market-st-north-tazewell-va-24630/storeid=6302",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-TP006",
+   "slug": "new-graham-pharmacy",
+   "name": "New Graham Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "566 Virginia Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1166",
+   "website": "https://www.newgrahampharmacy.com/",
+   "hours_note": "",
+   "description": "Independent pharmacy on Virginia Avenue in Bluefield, serving the corner since 1935.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; NPPES community pharmacy registry",
+   "source_url": "https://www.newgrahampharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-TP007",
+   "slug": "food-city-pharmacy-bluefield-va",
+   "name": "Food City Pharmacy (Bluefield)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1000 Leatherwood Crossing",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3835",
+   "website": "https://www.foodcity.com/stores/store-details/852/",
+   "hours_note": "",
+   "description": "Pharmacy inside the Food City store at Leatherwood Crossing in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Food City store page (pharmacy hours); NPPES community pharmacy registry",
+   "source_url": "https://www.foodcity.com/stores/store-details/852/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Food City chain store page"
+  },
+  {
+   "id": "REAL-TP008",
+   "slug": "walmart-pharmacy-bluefield-va",
+   "name": "Walmart Pharmacy (Bluefield, VA)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "4001 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3551",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Walmart Supercenter on College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Walmart store page (existing listings at this address)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/bluefield",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Walmart store pages show a robot check to automated fetches; chain pharmacy confirmed through the NPPES registry"
+  },
+  {
+   "id": "REAL-TP009",
+   "slug": "sams-club-pharmacy-bluefield-va",
+   "name": "Sam's Club Pharmacy (Bluefield, VA)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "601 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3834",
+   "website": "https://www.samsclub.com/club/6569-bluefield-va/pharmacy",
+   "hours_note": "",
+   "description": "Pharmacy inside the Sam's Club on Commerce Drive in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Sam's Club pharmacy page (club #6569); NPPES community pharmacy registry",
+   "source_url": "https://www.samsclub.com/club/6569-bluefield-va/pharmacy",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "chain",
+   "web_presence_note": "Sam's Club chain page"
+  },
+  {
+   "id": "REAL-TP010",
+   "slug": "food-city-pharmacy-claypool-hill-cedar-bluff",
+   "name": "Food City Pharmacy (Claypool Hill, Cedar Bluff)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1135 Claypool Hill Mall Rd",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-5748",
+   "website": "https://www.foodcity.com/stores/store-details/827",
+   "hours_note": "",
+   "description": "Pharmacy inside the Food City store on Claypool Hill Mall Road in Cedar Bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Food City store page (pharmacy hours); NPPES community pharmacy registry",
+   "source_url": "https://www.foodcity.com/stores/store-details/827",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "chain",
+   "web_presence_note": "Food City chain store page"
+  },
+  {
+   "id": "REAL-TP011",
+   "slug": "walmart-pharmacy-pounding-mill",
+   "name": "Walmart Pharmacy (Pounding Mill)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "13320 Gov G C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 596-9116",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Walmart Supercenter on Governor G. C. Peery Highway at Claypool Hill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Walmart store page (existing listings at this address)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/pounding-mill",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "chain",
+   "web_presence_note": "Walmart store pages show a robot check to automated fetches; chain pharmacy confirmed through the NPPES registry"
+  },
+  {
+   "id": "UNVERIFIED-TP012",
+   "slug": "claypool-hill-pharmacy",
+   "name": "Claypool Hill Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "12252 Gov George C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://pharmacylookup.com/registry/virginia/pounding-mill",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: NPPES record last updated in 2007; no current listing or website found.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-TP013",
+   "slug": "quantum-rx-specialty-care-rx-fashion-rd",
+   "name": "Quantum Rx / Specialty Care Rx",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "111 Fashion Rd, Suite ABC",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://pharmacylookup.com/registry/virginia/pounding-mill",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: NPPES-only records for what appears to be a specialty or compounding pharmacy; no public storefront or website found.",
+   "lat": 37.0611,
+   "lon": -81.7139,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TP014",
+   "slug": "richlands-pharmacy",
+   "name": "Richlands Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "2625 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-2115",
+   "website": "https://richlandspharmacy.com/",
+   "hours_note": "",
+   "description": "Retail pharmacy on Front Street in Richlands offering prescription counseling and over-the-counter products and supplements.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; NPPES community pharmacy registry",
+   "source_url": "https://richlandspharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads"
+  },
+  {
+   "id": "REAL-TP015",
+   "slug": "scottie-pharmacy",
+   "name": "Scottie Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "1951 2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-0284",
+   "website": "https://scottiepharmacy.com/",
+   "hours_note": "",
+   "description": "Independently owned pharmacy on Second Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website",
+   "source_url": "https://scottiepharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site loads; footer shows 2018"
+  },
+  {
+   "id": "REAL-TP016",
+   "slug": "life-well-pharmacy-richlands",
+   "name": "Life Well Pharmacy (Richlands; formerly Randy's Gateway Drug)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "3118 Cedar Valley Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 282-5422",
+   "website": "https://lifewellpharmacy.com/richlands-va",
+   "hours_note": "",
+   "description": "Life Well Pharmacy location on Cedar Valley Drive in Richlands, at the address long used by Randy's Gateway Drug.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website (Life Well Pharmacy); NPPES community pharmacy registry",
+   "source_url": "https://lifewellpharmacy.com/richlands-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "own_site",
+   "web_presence_note": "Regional pharmacy group site (Johnson City, Knoxville, Bristol, Richlands)"
+  },
+  {
+   "id": "REAL-TP017",
+   "slug": "medicine-shoppe-richlands",
+   "name": "The Medicine Shoppe (Richlands)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "3141 Cedar Valley Dr",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-4068",
+   "website": "",
+   "hours_note": "",
+   "description": "Medicine Shoppe pharmacy on Cedar Valley Drive in Richlands, in business about 68 years; the NPPES registry also lists the address under Wheeler Drug and Gateway Drug.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Yellow Pages listing; NPPES community pharmacy registry",
+   "source_url": "https://www.yellowpages.com/richlands-va/mip/medicine-shoppe-12400298",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and the NPPES registry; no website found"
+  },
+  {
+   "id": "REAL-TP018",
+   "slug": "cvs-pharmacy-richlands",
+   "name": "CVS Pharmacy (Richlands)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "2940 Clinch St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-4074",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on Clinch Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store #6303; NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/richlands-va-pharmacies/2940-clinch-st-richlands-va-24641/storeid=6303",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "UNVERIFIED-TP019",
+   "slug": "medical-plaza-pharmacy",
+   "name": "Medical Plaza Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "2951 Front St, Suite 1850",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://npino.com/pharmacy/1780699389-medical-plaza-pharmacy/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: NPPES record last updated in 2008; no current listing found.",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-TP020",
+   "slug": "raven-drug-company-raven",
+   "name": "Richlands Pharmacy Associates / Raven Drug Company",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "419 Raven Rd",
+   "town": "Raven",
+   "zip": "24639",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-9095",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy on Raven Road in Raven; the NPPES record is held by Richlands Pharmacy Associates, the company behind Richlands Pharmacy.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry (updated Sep 2025); prescriptions.plus listing",
+   "source_url": "https://pharmacylookup.com/registry/virginia/raven",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1742,
+   "lon": -81.9024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from registries only; no website of its own found"
+  },
+  {
+   "id": "UNVERIFIED-TP021",
+   "slug": "deskins-hometown-pharmacy-raven",
+   "name": "Deskins Hometown Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "6912 Riverside Dr, Suite 4",
+   "town": "Raven",
+   "zip": "24639",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://pharmacylookup.com/registry/virginia/raven",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: NPPES record (updated 2021) is the only source; no website or current listing found.",
+   "lat": 37.1742,
+   "lon": -81.9024,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
   }
  ]
 }
