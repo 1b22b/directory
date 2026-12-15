@@ -23,7 +23,7 @@ CATS = [
  ("home","Home, Building & Trades","#8a6a1f",'<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>',
   ["Plumbing","Handyman","Roofing","Electrical","HVAC","Carpentry & remodeling","Landscaping","Tree service","Pest control"]),
  ("pro","Professional & Financial Services","#4a4a6a",'<path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/>',
-  ["Legal","Accounting & tax","Tax preparation","Insurance","Real estate","Banks","Credit unions","IT & web"]),
+  ["Legal","Accounting & tax","Tax preparation","Insurance","Real estate","Banks","Credit unions","IT & web","Newspapers & media","Printing"]),
  ("health","Health & Wellness","#a23b4a",'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
   ["Clinics & doctors","Dentists","Pharmacies","Mental health","Fitness","Salons & barbers"]),
  ("farms","Farms & Markets","#4f7a2f",'<path d="M12 21v-9M12 12c0-4 3-6 7-6 0 4-3 6-7 6zM12 15c0-3-2-5-6-5 0 3 2 5 6 5z"/>',

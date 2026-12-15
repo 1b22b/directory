@@ -77,7 +77,9 @@
     "Real estate",
     "Banks",
     "Credit unions",
-    "IT & web"
+    "IT & web",
+    "Newspapers & media",
+    "Printing"
    ]
   },
   {
@@ -36014,6 +36016,719 @@
    "lat": 36.9198,
    "lon": -80.3213,
    "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-NP001",
+   "slug": "virginian-leader",
+   "name": "Virginian Leader",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [
+    "newspaper",
+    "weekly",
+    "local news"
+   ],
+   "address": "511 Mountain Lake Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3434",
+   "website": "https://www.virginianleader.com/",
+   "hours_note": "Mon & Thu 8:30-5, Tue & Fri 8:30-noon, closed Wed",
+   "description": "Weekly newspaper serving Giles and Monroe counties since 1857, published each Wednesday from its office on Mountain Lake Avenue in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "Newspaper contact page; Virginia Press Association member directory (Sept 2026) and listing; 2026 rate card",
+   "source_url": "https://www.virginianleader.com/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-NP002",
+   "slug": "the-floyd-press",
+   "name": "The Floyd Press",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [
+    "newspaper",
+    "weekly",
+    "local news"
+   ],
+   "address": "204-B Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2127",
+   "website": "https://swvatoday.com/news/community/floyd/",
+   "hours_note": "",
+   "description": "Weekly newspaper covering Floyd County, published Thursdays; listed by the Virginia Press Association at 204-B Floyd Highway South in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "Virginia Press Association member directory (Sept 2026) and member listing",
+   "source_url": "https://members.vpa.net/Active-Weekly/The-Floyd-Press-87",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Newspaper page on the Lee Enterprises swvatoday.com site"
+  },
+  {
+   "id": "REAL-NP003",
+   "slug": "floyd-times",
+   "name": "Floyd Times",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [
+    "newspaper",
+    "online news",
+    "nonprofit news"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-8463",
+   "website": "https://www.floydtimes.com/",
+   "hours_note": "",
+   "description": "Independent nonprofit community news source for Floyd County, launched online in August 2025, with occasional print editions.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "Floyd Times website (home and About pages); GiveLocalNRV story",
+   "source_url": "https://www.floydtimes.com/about/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP only.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-NP004",
+   "slug": "the-patriot-pulaski-county-patriot",
+   "name": "The Patriot (Pulaski County Patriot)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [
+    "newspaper",
+    "weekly",
+    "local news"
+   ],
+   "address": "7 5th St NE",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 808-3949",
+   "website": "https://pcpatriot.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Weekly print newspaper and website serving Pulaski County and Radford, published by Patriot Publishing from its office at 7 Fifth Street NE in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "Patriot Publishing website and contact page; Virginia Press Association member directory (Sept 2026)",
+   "source_url": "https://pcpatriot.com/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Office is inside the Home Town Realty building at Fifth Street and Washington Avenue.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-NP005",
+   "slug": "the-southwest-times",
+   "name": "The Southwest Times",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [
+    "newspaper",
+    "weekly",
+    "local news"
+   ],
+   "address": "7 5th St NE",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-5220",
+   "website": "https://www.southwesttimes.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Weekly newspaper for Pulaski County, bought by Patriot Publishing in 2023 and based with The Patriot at 7 Fifth Street NE in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "Patriot Publishing announcement (Nov 2023); Virginia Press Association member directory (Sept 2026); Patriot Publishing Facebook page",
+   "source_url": "https://pcpatriot.com/patriot-publishing-purchases-sw-times/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Shares an office with The Patriot.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-NP006",
+   "slug": "collegiate-times",
+   "name": "Collegiate Times",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [
+    "newspaper",
+    "student newspaper"
+   ],
+   "address": "365 Squires Student Center",
+   "town": "Blacksburg",
+   "zip": "24061",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 231-9865",
+   "website": "https://www.collegiatetimes.com/",
+   "hours_note": "",
+   "description": "Independent Virginia Tech student newspaper founded in 1903, published weekly; editorial offices are in 365 Squires Student Center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "Collegiate Times website (About and Advertising pages); Virginia Press Association member directory (Sept 2026)",
+   "source_url": "https://www.collegiatetimes.com/page/about-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2258,
+   "lon": -80.4262,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-NP007",
+   "slug": "the-tartan-radford-university",
+   "name": "The Tartan (Radford University)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [
+    "newspaper",
+    "student newspaper"
+   ],
+   "address": "229 Bonnie Hurlburt Student Center",
+   "town": "Radford",
+   "zip": "24142",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://rutartan.com/",
+   "hours_note": "",
+   "description": "Radford University's student-run newspaper, part of Highlander Student Media in Room 229 of the Bonnie Hurlburt Student Center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "Radford University Student Involvement page; The Tartan About page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://rutartan.com/about-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1382,
+   "lon": -80.5508,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-NP008",
+   "slug": "news-messenger-christiansburg",
+   "name": "News Messenger",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [],
+   "address": "302 W Main St Ste B",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: MapQuest marks the News Messenger office at 302 W Main St, Christiansburg as closed; the paper's contact page now gives 1633 W Main St, Salem, and the VPA directory a Salem P.O. box.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-NP009",
+   "slug": "radford-news-journal",
+   "name": "Radford News Journal",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the VPA once listed the Radford News Journal at 302 W Main St Suite B, Christiansburg (the News Messenger office, now marked closed); the current VPA directory gives only a Salem P.O. box.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-NP010",
+   "slug": "roanoke-times-nrv-bureau",
+   "name": "Roanoke Times New River Valley Bureau",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Newspapers & media"
+   ],
+   "tags": [],
+   "address": "110 Peppers Ferry Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NewsMediaOrganization",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directories list a Roanoke Times New River Valley bureau at 110 Peppers Ferry Rd or 158 N Franklin St, Christiansburg, but these appear to be old listings and no current bureau office was confirmed.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-PT001",
+   "slug": "wordsprint-blacksburg-office",
+   "name": "Wordsprint (Blacksburg office)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [
+    "printing",
+    "design",
+    "mailing"
+   ],
+   "address": "2200 Kraft Dr Ste 2050",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-9111",
+   "website": "https://www.wordsprint.com/",
+   "hours_note": "Lobby Mon-Fri 9-4:30",
+   "description": "Design, printing and mailing company with a Blacksburg office on Kraft Drive offering offset, digital and large-format printing, graphic design, logo design and direct mail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website (contact, printing and design pages); Virginia Tech printing options list (as Christiansburg Printing)",
+   "source_url": "https://www.wordsprint.com/contact.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PT002",
+   "slug": "jlp-print-er",
+   "name": "JLP Print-er+",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [
+    "printing",
+    "copies",
+    "shipping"
+   ],
+   "address": "3225 N Franklin St Ste 3",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0016",
+   "website": "https://www.jlpprint-er.com/",
+   "hours_note": "Mon-Fri 10-5",
+   "description": "Print shop on North Franklin Street in Christiansburg offering printing, copies, scanning, faxing, laminating, binding, notary and UPS shipping drop-off.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website; BBB profile",
+   "source_url": "https://www.jlpprint-er.com/print-services",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PT003",
+   "slug": "southern-printing-co",
+   "name": "Southern Printing Co.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [
+    "printing",
+    "commercial printing"
+   ],
+   "address": "1225 Roanoke St Ste A",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-8352",
+   "website": "https://printspco.com/",
+   "hours_note": "",
+   "description": "Commercial printer now located at 1225 Roanoke Street Suite A in Christiansburg, formerly on Industrial Park Road in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website; Google Maps listing data (via Exa Places); Virginia Tech printing options list",
+   "source_url": "https://printspco.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PT004",
+   "slug": "cardinal-blueprinters-cbi-inc",
+   "name": "Cardinal Blueprinters (CBI Inc.)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [
+    "printing",
+    "blueprints",
+    "large format"
+   ],
+   "address": "3913 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-4303",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Print and reprographics shop on South Main Street in Blacksburg offering large- and small-format copies, plotting, scanning, laminating, banners, graphic design and photo enlargements.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "DTS Reprographics page for Cardinal Blueprinters; Yellow Pages; Google Maps listing data",
+   "source_url": "https://dts-repro.com/cardinal-blueprinters-inc.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Company page on parent company site (DTS Reprographics)"
+  },
+  {
+   "id": "REAL-PT005",
+   "slug": "old-town-printing",
+   "name": "Old Town Printing",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [
+    "printing",
+    "signs",
+    "promotional products"
+   ],
+   "address": "6598 New River Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-6793",
+   "website": "https://www.otprint.com/",
+   "hours_note": "",
+   "description": "Women-owned printing company, formerly on West Main Street in Christiansburg, now at 6598 New River Road in Fairlawn, offering printing, signs, posters, banners and promotional items.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website (home and contact pages); Montgomery County Chamber listing (former Christiansburg address); Virginia Tech printing options list",
+   "source_url": "https://www.otprint.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Moved from 19 W Main St Suite E, Christiansburg, to Fairlawn; Fairlawn is in Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PT006",
+   "slug": "virginia-blue-star-printing",
+   "name": "Virginia Blue Star Printing",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [
+    "printing",
+    "yard signs"
+   ],
+   "address": "6003 Belspring Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 505-0618",
+   "website": "https://www.vabluestar.com/",
+   "hours_note": "",
+   "description": "Printing company on Belspring Road in Fairlawn offering business cards, yard signs, union printing and other print products.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website and contact page; Facebook page; Alignable profile",
+   "source_url": "https://www.vabluestar.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PT007",
+   "slug": "mantz-printing",
+   "name": "Mantz Printing",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [
+    "printing",
+    "commercial printing"
+   ],
+   "address": "2740 Lantern Rd",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-4511",
+   "website": "",
+   "hours_note": "",
+   "description": "Commercial printing business on Lantern Road in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Virginia Tech printing options list; AllPages; business directories",
+   "source_url": "https://www.research.undergraduate.vt.edu/funding-and-support/student-funding-and-support/poster-printing/printing-options.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-PT008",
+   "slug": "dlr-printing",
+   "name": "DLR Printing",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [
+    "printing"
+   ],
+   "address": "3710 Eugene St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-6182",
+   "website": "",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Printing business on Eugene Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "411.info; MapQuest; AllPages; business directories",
+   "source_url": "https://411.info/business/D-L-R-Printing-Pulaski-VA-253577",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found; directories differ on the street address (3710 Eugene St or 3750 Dowell Ln).",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-PT009",
+   "slug": "m-p-copy-and-ship-center",
+   "name": "M & P Copy and Ship Center",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [],
+   "address": "1715 Pratt Dr Ste 1150",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed on the Virginia Tech printing options list and in directories at 1715 Pratt Dr Ste 1150, but the LLC registration is dissolved (2014) and current operation was not confirmed.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-PT010",
+   "slug": "rite-print-shoppe-supplies",
+   "name": "Rite Print Shoppe & Supplies",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Printing"
+   ],
+   "tags": [],
+   "address": "112 N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directories list Rite Print Shoppe & Supplies at 112 N Locust St, Floyd, but the corporation was dissolved in 2015 and current operation was not confirmed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }

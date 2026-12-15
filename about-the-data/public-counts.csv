@@ -19,11 +19,11 @@ top category,"Home, Building & Trades",,"Pulaski County, Virginia",6
 top category,"Home, Building & Trades",,"Montgomery County, Virginia",28
 top category,"Home, Building & Trades",,"Floyd County, Virginia",11
 top category,"Home, Building & Trades",,"City of Radford, Virginia",3
-top category,Professional & Financial Services,,"Giles County, Virginia",14
-top category,Professional & Financial Services,,"Pulaski County, Virginia",19
-top category,Professional & Financial Services,,"Montgomery County, Virginia",58
-top category,Professional & Financial Services,,"Floyd County, Virginia",9
-top category,Professional & Financial Services,,"City of Radford, Virginia",16
+top category,Professional & Financial Services,,"Giles County, Virginia",15
+top category,Professional & Financial Services,,"Pulaski County, Virginia",24
+top category,Professional & Financial Services,,"Montgomery County, Virginia",63
+top category,Professional & Financial Services,,"Floyd County, Virginia",11
+top category,Professional & Financial Services,,"City of Radford, Virginia",18
 top category,Health & Wellness,,"Giles County, Virginia",5
 top category,Health & Wellness,,"Pulaski County, Virginia",6
 top category,Health & Wellness,,"Montgomery County, Virginia",12
@@ -254,6 +254,16 @@ subcategory,Professional & Financial Services,IT & web,"Pulaski County, Virginia
 subcategory,Professional & Financial Services,IT & web,"Montgomery County, Virginia",0
 subcategory,Professional & Financial Services,IT & web,"Floyd County, Virginia",0
 subcategory,Professional & Financial Services,IT & web,"City of Radford, Virginia",0
+subcategory,Professional & Financial Services,Newspapers & media,"Giles County, Virginia",1
+subcategory,Professional & Financial Services,Newspapers & media,"Pulaski County, Virginia",2
+subcategory,Professional & Financial Services,Newspapers & media,"Montgomery County, Virginia",1
+subcategory,Professional & Financial Services,Newspapers & media,"Floyd County, Virginia",2
+subcategory,Professional & Financial Services,Newspapers & media,"City of Radford, Virginia",1
+subcategory,Professional & Financial Services,Printing,"Giles County, Virginia",0
+subcategory,Professional & Financial Services,Printing,"Pulaski County, Virginia",3
+subcategory,Professional & Financial Services,Printing,"Montgomery County, Virginia",4
+subcategory,Professional & Financial Services,Printing,"Floyd County, Virginia",0
+subcategory,Professional & Financial Services,Printing,"City of Radford, Virginia",1
 subcategory,Health & Wellness,Clinics & doctors,"Giles County, Virginia",4
 subcategory,Health & Wellness,Clinics & doctors,"Pulaski County, Virginia",3
 subcategory,Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",5
