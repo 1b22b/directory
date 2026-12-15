@@ -497,43 +497,6 @@
    "web_presence_note": "Sample data (invented)"
   },
   {
-   "id": "SAMPLE-0022",
-   "slug": "sample-pharmacy",
-   "name": "Sample Pharmacy",
-   "categories": [
-    "health"
-   ],
-   "subcategories": [
-    "Pharmacies"
-   ],
-   "tags": [
-    "prescriptions",
-    "delivery",
-    "vaccines"
-   ],
-   "address": "254 Sample Street",
-   "town": "Narrows",
-   "zip": "24124",
-   "county": "Giles",
-   "state": "VA",
-   "lat": 37.2859,
-   "lon": -80.886,
-   "online_only": false,
-   "phone": "(540) 555-0122",
-   "website": "https://example.com/sample-pharmacy",
-   "hours_note": "Sample hours: Mon-Fri 9-5, Sat 9-1",
-   "description": "Placeholder for an independent pharmacy. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "Pharmacy",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
    "id": "SAMPLE-0025",
    "slug": "sample-orchard-cider",
    "name": "Sample Orchard & Cider",
@@ -64796,6 +64759,1479 @@
    "lon": -81.8024,
    "web_presence": "directory_only",
    "web_presence_note": "Known from directories and map listings; no website found"
+  },
+  {
+   "id": "REAL-RX001",
+   "slug": "giles-pharmacy",
+   "name": "Giles Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "1615 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-3000",
+   "website": "https://gilespharmacy.com/",
+   "hours_note": "",
+   "description": "Independent pharmacy on Wenonah Avenue in Pearisburg offering prescriptions, a drive-through, immunizations, compounding and delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; NPPES community pharmacy registry via prescriptions.plus",
+   "source_url": "https://gilespharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-RX002",
+   "slug": "walgreens-pearisburg",
+   "name": "Walgreens (Pearisburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "121 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1284",
+   "website": "https://www.walgreens.com/locator/walgreens-121+n+main+st-pearisburg-va-24134/id=17869",
+   "hours_note": "",
+   "description": "Walgreens pharmacy and drugstore at the corner of North Main Street and Wenonah Avenue in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Walgreens store locator; NPPES registry via prescriptions.plus",
+   "source_url": "https://www.walgreens.com/locator/walgreens-121+n+main+st-pearisburg-va-24134/id=17869",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-RX003",
+   "slug": "walmart-pharmacy-pearisburg",
+   "name": "Walmart Pharmacy (Pearisburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "160 Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Walmart Supercenter on Kinter Way in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry via prescriptions.plus; Walmart store page (existing grocery listing)",
+   "source_url": "https://prescriptions.plus/pharmacies/virginia/pearisburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Walmart store pages show a robot check to automated fetches; chain pharmacy confirmed through the NPPES registry"
+  },
+  {
+   "id": "REAL-RX004",
+   "slug": "smiths-super-aid-pharmacy",
+   "name": "Smith's Super-Aid Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "247 Old Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2993",
+   "website": "",
+   "hours_note": "",
+   "description": "Independent pharmacy on Old Virginia Avenue in Rich Creek, in business about 41 years; offers delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "BBB profile; Yellow Pages; NPPES community pharmacy registry",
+   "source_url": "https://pharmacylookup.com/registry/virginia/rich-creek",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and the NPPES registry; no website found"
+  },
+  {
+   "id": "REAL-RX005",
+   "slug": "walgreens-rich-creek",
+   "name": "Walgreens (Rich Creek)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1561 Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-7911",
+   "website": "https://www.walgreens.com/locator/walgreens-1561+virginia+avenue-rich+creek-va-24147/id=18304",
+   "hours_note": "",
+   "description": "Walgreens pharmacy at 1561 Virginia Avenue in Rich Creek, in the former Rite Aid store. Some older directories list this address under Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Walgreens store locator; NPPES community pharmacy registry",
+   "source_url": "https://pharmacylookup.com/registry/virginia/rich-creek",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "UNVERIFIED-RX006",
+   "slug": "hometown-pharmacy",
+   "name": "Hometown Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "204 Main St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://a.assets.dandb.com/businessdirectory/hometownpharmacycompanyinc-narrows-va-31600812.html",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: older directory listings only; not in the current NPPES community pharmacy registry for the area.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-RX007",
+   "slug": "blacksburg-pharmacy",
+   "name": "Blacksburg Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "1445 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-3000",
+   "website": "https://blacksburgpharmacy.com/",
+   "hours_note": "",
+   "description": "Independent pharmacy on North Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; NPPES community pharmacy registry",
+   "source_url": "https://blacksburgpharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-RX008",
+   "slug": "counts-family-pharmacy",
+   "name": "Counts Family Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "301 S Main St, Suite 107",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 605-7721",
+   "website": "",
+   "hours_note": "",
+   "description": "Independent family pharmacy in suite 107 at 301 S Main Street in downtown Blacksburg; registered as New River Pharmacy LLC.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "BBB profile; RxLocal pharmacy finder; NPPES community pharmacy registry",
+   "source_url": "https://pharmacylookup.com/registry/virginia/blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "broken",
+   "web_presence_note": "countspharmacy.com now shows a domain-expired page (checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-RX009",
+   "slug": "genoa-healthcare-nrvcs-montgomery-center",
+   "name": "Genoa Healthcare (NRVCS Montgomery Center)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "behavioral health"
+   ],
+   "address": "700 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 232-9022",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy at the New River Valley Community Services Montgomery Center on University City Boulevard in Blacksburg, serving behavioral health clients with prescriptions and pre-sorted medication packs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NRVCS pharmacy page; NPPES community pharmacy registry",
+   "source_url": "https://pharmacylookup.com/registry/virginia/blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Genoa Healthcare chain; listed on the NRVCS site"
+  },
+  {
+   "id": "REAL-RX010",
+   "slug": "kroger-pharmacy-university-city-blacksburg",
+   "name": "Kroger Pharmacy (University City, Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "903 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-4136",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Kroger store on University City Boulevard in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Kroger store page (existing grocery listing)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Kroger chain pharmacy; kroger.com did not load from the checking machine"
+  },
+  {
+   "id": "REAL-RX011",
+   "slug": "kroger-pharmacy-gables-blacksburg",
+   "name": "Kroger Pharmacy (Gables, Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1322 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-0600",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Kroger store at Gables on South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Kroger store page (existing grocery listing)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Kroger chain pharmacy; kroger.com did not load from the checking machine"
+  },
+  {
+   "id": "REAL-RX012",
+   "slug": "cvs-pharmacy-south-main-street-blacksburg",
+   "name": "CVS Pharmacy (South Main Street, Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1775 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-8595",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on South Main Street in Blacksburg, with a drive-through pharmacy.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #6329); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/blacksburg-va-pharmacies/1775-south-main-st-blacksburg-va-24060/storeid=6329",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-RX013",
+   "slug": "cvs-pharmacy-university-city-boulevard-blacksburg",
+   "name": "CVS Pharmacy (University City Boulevard, Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "600 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-4911",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on University City Boulevard in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #3460); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/blacksburg-va-pharmacies/600-university-city-blvd-blacksburg-va-24060/storeid=3460",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-RX014",
+   "slug": "moog-inhealth-pharmacy-blacksburg",
+   "name": "Moog Inhealth Pharmacy (Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1301 N Main St, Suite 100RX",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 553-8793",
+   "website": "",
+   "hours_note": "",
+   "description": "Moog Inhealth pharmacy in suite 100RX at 1301 N Main Street in Blacksburg, operated by Walgreens; weekday hours.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; pharmacy directories (RxWiki, Healthgrades)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Walgreens-operated pharmacy under the Moog Inhealth name"
+  },
+  {
+   "id": "REAL-RX015",
+   "slug": "christiansburg-pharmacy",
+   "name": "Christiansburg Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "470 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-9000",
+   "website": "https://christiansburgpharmacy.com/",
+   "hours_note": "",
+   "description": "Independent pharmacy on North Franklin Street in Christiansburg offering prescriptions, a drive-through and immunizations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; NPPES community pharmacy registry",
+   "source_url": "https://christiansburgpharmacy.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-RX016",
+   "slug": "davidsons-pharmacy",
+   "name": "Davidson's Pharmacy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "1500 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-9345",
+   "website": "https://davidsonspharmacy.weebly.com/",
+   "hours_note": "",
+   "description": "Independent pharmacy on North Franklin Street in Christiansburg with online refill requests, a drive-up window and delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; BBB profile; NPPES community pharmacy registry",
+   "source_url": "https://davidsonspharmacy.weebly.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Platform-hosted site (weebly.com)"
+  },
+  {
+   "id": "REAL-RX017",
+   "slug": "carilion-clinic-pharmacy-new-river-valley",
+   "name": "Carilion Clinic Pharmacy - New River Valley",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "2900 Lamb Cir",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-1647",
+   "website": "https://www.carilionclinic.org/locations/carilion-clinic-pharmacy-new-river-valley",
+   "hours_note": "",
+   "description": "Carilion Clinic outpatient pharmacy in Christiansburg; flu and strep testing offered. Carilion lists the address as 2900 Lamb Circle, while the NPPES registry gives 2900 Tyler Rd, Suite 1890.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Carilion Clinic locations page; NPPES community pharmacy registry",
+   "source_url": "https://www.carilionclinic.org/locations/carilion-clinic-pharmacy-new-river-valley",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Carilion Clinic location page"
+  },
+  {
+   "id": "REAL-RX018",
+   "slug": "kroger-pharmacy-christiansburg",
+   "name": "Kroger Pharmacy (Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "555 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-8713",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Kroger store on North Franklin Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Kroger store page (existing grocery listing)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Kroger chain pharmacy; kroger.com did not load from the checking machine"
+  },
+  {
+   "id": "REAL-RX019",
+   "slug": "martins-pharmacy-of-christiansburg",
+   "name": "Martin's Pharmacy of Christiansburg",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "2145 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 299-1177",
+   "website": "https://www.martinsrx.com/christiansburg",
+   "hours_note": "",
+   "description": "Martin's Pharmacy location on Roanoke Street in Christiansburg, part of the regional Martin's Pharmacy group.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Martin's Pharmacy locations page; NPPES community pharmacy registry",
+   "source_url": "https://www.martinsrx.com/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Regional pharmacy group site (four locations)"
+  },
+  {
+   "id": "REAL-RX020",
+   "slug": "cvs-pharmacy-conston-avenue-christiansburg",
+   "name": "CVS Pharmacy (Conston Avenue, Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "195 Conston Ave",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-4037",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy on Conston Avenue in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #16636); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/christiansburg-va-pharmacies/195-conston-ave-christiansburg-va-24073/storeid=16636",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-RX021",
+   "slug": "cvs-pharmacy-north-franklin-street-christiansburg",
+   "name": "CVS Pharmacy (North Franklin Street, Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "550 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-1153",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on North Franklin Street in Christiansburg, with a MinuteClinic.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #7543); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/christiansburg-va-pharmacies/550-n-franklin-st-christiansburg-va-24073/storeid=7543",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-RX022",
+   "slug": "walmart-pharmacy-christiansburg",
+   "name": "Walmart Pharmacy (Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "2400 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0882",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Walmart Supercenter on North Franklin Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Walmart store page (existing grocery listing)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Walmart store pages show a robot check to automated fetches; chain pharmacy confirmed through the NPPES registry"
+  },
+  {
+   "id": "REAL-RX023",
+   "slug": "walgreens-christiansburg",
+   "name": "Walgreens (Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "2460 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-9374",
+   "website": "https://www.walgreens.com/locator/Walgreens-2460-N-FRANKLIN-ST-CHRISTIANSBURG-VA-24073/id=7606",
+   "hours_note": "",
+   "description": "Walgreens pharmacy and drugstore at the corner of North Franklin Street and Peppers Ferry Road in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Walgreens store locator (store #7606); NPPES community pharmacy registry",
+   "source_url": "https://www.walgreens.com/locator/Walgreens-2460-N-FRANKLIN-ST-CHRISTIANSBURG-VA-24073/id=7606",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "UNVERIFIED-RX024",
+   "slug": "rite-aid-university-city-boulevard-blacksburg",
+   "name": "Rite Aid (University City Boulevard, Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "850 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://www.mystore411.com/store/view/82361/Rite-Aid-Blacksburg",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Rite Aid store #1181 listed as permanently closed; the NPPES record is now under Walgreen Co but no Walgreens store is shown at this address.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-RX025",
+   "slug": "the-medicine-shoppe-christiansburg",
+   "name": "The Medicine Shoppe (Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "16 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://www.mapquest.com/us/virginia/the-medicine-shoppe-365013983",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory listings only; the NPPES record was last updated in 2009 and current operation could not be confirmed.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-RX026",
+   "slug": "martins-pharmacy-pulaski",
+   "name": "Martin's Pharmacy (Pulaski)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "400 N Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-4060",
+   "website": "https://www.martinsrx.com/",
+   "hours_note": "",
+   "description": "Independent neighborhood pharmacy on North Washington Avenue in downtown Pulaski, serving the area since 1911.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Martin's Pharmacy locations page; NPPES community pharmacy registry",
+   "source_url": "https://www.martinsrx.com/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site",
+   "web_presence_note": "Regional pharmacy group site (four locations)"
+  },
+  {
+   "id": "REAL-RX027",
+   "slug": "food-city-pharmacy-pulaski",
+   "name": "Food City Pharmacy (Pulaski)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1201 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-9368",
+   "website": "https://www.foodcity.com/stores/store-details/859/",
+   "hours_note": "",
+   "description": "Pharmacy inside the Food City store on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Food City store page",
+   "source_url": "https://pharmacylookup.com/registry/virginia/pulaski",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-RX028",
+   "slug": "cvs-pharmacy-pulaski",
+   "name": "CVS Pharmacy (Pulaski)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1351 Bob White Blvd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-8470",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on Bob White Boulevard in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #3503); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/pulaski-va-pharmacies/1351-bob-white-blvd-pulaski-va-24301/storeid=3503",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-RX029",
+   "slug": "walgreens-pulaski",
+   "name": "Walgreens (Pulaski)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "901 Memorial Dr",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-0146",
+   "website": "https://www.walgreens.com/locator/walgreens-901+memorial+dr-pulaski-va-24301/id=10924",
+   "hours_note": "",
+   "description": "Walgreens pharmacy and drugstore at the corner of Memorial Drive and US 11 in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Walgreens store locator (store #10924); NPPES community pharmacy registry",
+   "source_url": "https://www.walgreens.com/locator/walgreens-901+memorial+dr-pulaski-va-24301/id=10924",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-RX030",
+   "slug": "martins-pharmacy-dublin",
+   "name": "Martin's Pharmacy (Dublin)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "180 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 518-7088",
+   "website": "https://www.martinsrx.com/dublin",
+   "hours_note": "",
+   "description": "Martin's Pharmacy location on Broad Street in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Martin's Pharmacy Dublin page; map listings",
+   "source_url": "https://www.martinsrx.com/dublin",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Regional pharmacy group site (four locations)"
+  },
+  {
+   "id": "REAL-RX031",
+   "slug": "walmart-pharmacy-dublin",
+   "name": "Walmart Pharmacy (Dublin)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "5225 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Walmart Supercenter on Alexander Road in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Walmart store page (existing grocery listing)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/dublin",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Walmart store pages show a robot check to automated fetches; chain pharmacy confirmed through the NPPES registry"
+  },
+  {
+   "id": "REAL-RX032",
+   "slug": "new-river-economy-drug",
+   "name": "New River Economy Drug",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "7331 Peppers Ferry Blvd, Suites A & B",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 838-2023",
+   "website": "",
+   "hours_note": "",
+   "description": "Independent pharmacy in suites A and B at 7331 Peppers Ferry Boulevard in Fairlawn, with a drive-up window.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; pharmacy directories (RxWiki, Healthgrades)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/fairlawn",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and the NPPES registry; no website found"
+  },
+  {
+   "id": "REAL-RX033",
+   "slug": "kroger-pharmacy-fairlawn",
+   "name": "Kroger Pharmacy (Fairlawn)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "7480 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-6710",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Kroger store on Lee Highway in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Kroger store page (existing grocery listing)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/fairlawn",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Kroger chain pharmacy; kroger.com did not load from the checking machine"
+  },
+  {
+   "id": "REAL-RX034",
+   "slug": "walmart-pharmacy-fairlawn",
+   "name": "Walmart Pharmacy (Fairlawn)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "7373 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4033",
+   "website": "",
+   "hours_note": "",
+   "description": "Pharmacy inside the Walmart Supercenter on Peppers Ferry Boulevard in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "NPPES community pharmacy registry; Walmart store page (existing grocery listing)",
+   "source_url": "https://pharmacylookup.com/registry/virginia/fairlawn",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Walmart store pages show a robot check to automated fetches; chain pharmacy confirmed through the NPPES registry"
+  },
+  {
+   "id": "UNVERIFIED-RX035",
+   "slug": "dublin-pharmacy-medicine-shoppe",
+   "name": "Dublin Pharmacy (Medicine Shoppe)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "703 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://pharmacylookup.com/registry/virginia/dublin",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: NPPES record last updated in 2008; no current listing found (Martin's Pharmacy is now at 180 Broad St).",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-RX036",
+   "slug": "employees-pharmacy-volvo-family-health-center",
+   "name": "Employees Pharmacy (Volvo Family Health Center)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [],
+   "address": "4881 Cougar Trail Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "",
+   "source_url": "https://www.rxwiki.com/pharmacies/rx/volvo-family-health-center-dublin-va",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified as a public pharmacy: appears to be the pharmacy at the Volvo Family Health Center for employees.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-RX037",
+   "slug": "radford-drug",
+   "name": "Radford Drug",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "243 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3996",
+   "website": "https://radforddrug.com/",
+   "hours_note": "",
+   "description": "Family-owned drugstore and pharmacy on West Main Street in Radford, serving the city for over 97 years; offers delivery.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; NPPES community pharmacy registry",
+   "source_url": "https://radforddrug.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-RX038",
+   "slug": "cvs-pharmacy-radford",
+   "name": "CVS Pharmacy (Radford)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "31 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-9533",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on West Main Street in Radford, with a MinuteClinic.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #7592); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/radford-va-pharmacies/31-w-main-st-radford-va-24141/storeid=7592",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
+  },
+  {
+   "id": "REAL-RX039",
+   "slug": "food-city-pharmacy-radford",
+   "name": "Food City Pharmacy (Radford)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "1701 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.foodcity.com/stores/store-details/858",
+   "hours_note": "",
+   "description": "Pharmacy inside the Food City store on Tyler Avenue in Radford, with a drive-up window.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Food City store page (pharmacy hours); NPPES community pharmacy registry",
+   "source_url": "https://www.foodcity.com/stores/store-details/858",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location page"
+  },
+  {
+   "id": "REAL-RX040",
+   "slug": "the-pharm-house",
+   "name": "The Pharm House",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions",
+    "independent"
+   ],
+   "address": "311 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-3333",
+   "website": "https://thepharmhouserx.com/",
+   "hours_note": "",
+   "description": "Independent full-service hometown pharmacy on East Main Street in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "Business website; NPPES community pharmacy registry",
+   "source_url": "https://thepharmhouserx.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-RX041",
+   "slug": "cvs-pharmacy-floyd",
+   "name": "CVS Pharmacy (Floyd)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Pharmacies"
+   ],
+   "tags": [
+    "pharmacy",
+    "prescriptions"
+   ],
+   "address": "709 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2177",
+   "website": "",
+   "hours_note": "",
+   "description": "CVS pharmacy and drugstore on East Main Street in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Pharmacy",
+   "source": "CVS store locator (store #10440); NPPES community pharmacy registry",
+   "source_url": "https://www.cvs.com/store-locator/floyd-va-pharmacies/709-e-main-st-floyd-va-24091/storeid=10440",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "CVS chain store page (cvs.com returns 403 to automated fetches)"
   }
  ]
 }
