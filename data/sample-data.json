@@ -30575,10 +30575,12 @@
    "slug": "corner-market-country-store",
    "name": "Corner Market Country Store",
    "categories": [
-    "shopping"
+    "shopping",
+    "auto"
    ],
    "subcategories": [
-    "Grocery stores"
+    "Grocery stores",
+    "Gas stations"
    ],
    "tags": [
     "grocery",
@@ -30602,7 +30604,7 @@
    "source_url": "https://newrivervalleybest.com/business/ChIJz8DNxxZ2TogRPGtVAoQXgdQ",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "Has a Facebook page only. Some listings also call it a fuel station; listed here as the local grocery.",
+   "note": "Has a Facebook page only. Some listings also call it a fuel station; listed here as the local grocery. Also listed under Gas stations. Sells Marathon fuel (GasBuddy lists it as a Marathon station; map data categorizes it as a grocery store and fuel station).",
    "lat": 37.4015,
    "lon": -80.8236,
    "web_presence": "social_only",
@@ -31779,11 +31781,13 @@
    "slug": "smiths-grocery-hardware",
    "name": "Smith's Grocery & Hardware",
    "categories": [
-    "shopping"
+    "shopping",
+    "auto"
    ],
    "subcategories": [
     "Grocery stores",
-    "Hardware & home improvement"
+    "Hardware & home improvement",
+    "Gas stations"
    ],
    "tags": [
     "grocery",
@@ -31807,7 +31811,7 @@
    "source_url": "https://www.loc8nearme.com/virginia/copper-hill/smith-grocery/2428616/",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "A Hunt Brothers Pizza counter inside was reported but not confirmed. Also listed under Hardware & home improvement.",
+   "note": "A Hunt Brothers Pizza counter inside was reported but not confirmed. Also listed under Hardware & home improvement. Also listed under Gas stations. Sells gas (GasBuddy station page and reviews).",
    "lat": 37.0534,
    "lon": -80.1508,
    "web_presence": "directory_only",
@@ -31818,10 +31822,12 @@
    "slug": "country-store-of-check",
    "name": "Country Store of Check",
    "categories": [
-    "shopping"
+    "shopping",
+    "auto"
    ],
    "subcategories": [
-    "Grocery stores"
+    "Grocery stores",
+    "Gas stations"
    ],
    "tags": [
     "grocery",
@@ -31845,7 +31851,7 @@
    "source_url": "https://floydfoodguide.org/country-store-of-check/",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "Sells gas as well; listed because it is the local grocery in Check.",
+   "note": "Sells gas as well; listed because it is the local grocery in Check. Also listed under Gas stations. Sells gas (Floyd County visitor guide: 'groceries, gas, & hardware'); GasBuddy lists the address as a Pure station.",
    "lat": 37.042,
    "lon": -80.2424,
    "web_presence": "directory_only",
@@ -31856,10 +31862,12 @@
    "slug": "midway-grocery",
    "name": "Midway Grocery",
    "categories": [
-    "shopping"
+    "shopping",
+    "auto"
    ],
    "subcategories": [
-    "Grocery stores"
+    "Grocery stores",
+    "Gas stations"
    ],
    "tags": [
     "grocery",
@@ -31883,7 +31891,7 @@
    "source_url": "https://www.loc8nearme.com/virginia/floyd/midway-grocery-and-oil-co/2312289/",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "Also sells fuel and is a U-Haul dealer; listed because map data and directories classify it as a grocery.",
+   "note": "Also sells fuel and is a U-Haul dealer; listed because map data and directories classify it as a grocery. Also listed under Gas stations. Sells fuel (listed as a gas station on GasBuddy and as a Pure station in a truck-stop directory).",
    "lat": 36.9198,
    "lon": -80.3213,
    "web_presence": "directory_only",
@@ -31894,10 +31902,12 @@
    "slug": "willis-village-mart",
    "name": "Willis Village Mart",
    "categories": [
-    "shopping"
+    "shopping",
+    "auto"
    ],
    "subcategories": [
-    "Grocery stores"
+    "Grocery stores",
+    "Gas stations"
    ],
    "tags": [
     "grocery",
@@ -31921,7 +31931,7 @@
    "source_url": "https://visitfloydva.com/business/willis-village-mart-inc/",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "Map data calls it a convenience store and it sells gas; listed as the local grocery for Willis. Second source limited.",
+   "note": "Map data calls it a convenience store and it sells gas; listed as the local grocery for Willis. Second source limited. Also listed under Gas stations. Sells no-ethanol gas (Visit Floyd Virginia listing); listed as a gas station on GasBuddy and GasWiser.",
    "lat": 36.8597,
    "lon": -80.5088,
    "web_presence": "directory_only",
@@ -32732,10 +32742,12 @@
    "slug": "g-j-ingram-son",
    "name": "G. J. Ingram & Son",
    "categories": [
-    "shopping"
+    "shopping",
+    "auto"
    ],
    "subcategories": [
-    "Hardware & home improvement"
+    "Hardware & home improvement",
+    "Gas stations"
    ],
    "tags": [
     "hardware",
@@ -32759,7 +32771,7 @@
    "source_url": "https://floydfoodguide.org/g-j-ingram-son/",
    "date_verified": "2026-12-14",
    "status": "real",
-   "note": "No own website found; sells gasoline.",
+   "note": "No own website found; sells gasoline. Also listed under Gas stations. Sells gasoline (A Guide to Floyd Food; GasBuddy; listed as Marathon Gas - G J Ingram and Son).",
    "lat": 36.9198,
    "lon": -80.3213,
    "web_presence": "directory_only",
@@ -32795,6 +32807,3208 @@
    "schema_type": "HardwareStore",
    "source": "Business website (home and contact pages)",
    "source_url": "https://www.willsridge.com/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-GS001",
+   "slug": "76-pearisburg",
+   "name": "76 (City Corp), Pearisburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "76"
+   ],
+   "address": "220 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 998-1251",
+   "website": "",
+   "hours_note": "",
+   "description": "76 fuel station on North Main Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Phillips 66/76 station locator; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/104259",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS002",
+   "slug": "clover-dew-market",
+   "name": "Clover Dew Market",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "505 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-1943",
+   "website": "",
+   "hours_note": "Mon-Sat 5-11:30, Sun 6-11:30",
+   "description": "Convenience store and fuel station on North Main Street in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Google Maps listing data (via Exa Places); MapQuest (older Citgo listing)",
+   "source_url": "https://www.gasbuddy.com/station/104369",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "An older MapQuest listing shows Citgo at this address.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS003",
+   "slug": "exxon-wenonah-ave-pearisburg",
+   "name": "Exxon, Wenonah Avenue, Pearisburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "1325 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-2089",
+   "website": "",
+   "hours_note": "Mon-Sat 7-8, Sun 8-7",
+   "description": "Exxon fuel station on Wenonah Avenue in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; 2findlocal gas station listing; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200322915",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS004",
+   "slug": "empire-fast-fuels-pearisburg",
+   "name": "Empire Fast Fuels, Pearisburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "165 Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 921-0106",
+   "website": "",
+   "hours_note": "",
+   "description": "Fuel station on Kinter Way near the Pearisburg Walmart, listed under Shell and Sunoco in fuel-price listings.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy (Sunoco); Shell station locator; Giles County business directory (AlphaSite)",
+   "source_url": "https://www.gasbuddy.com/station/107250",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Fuel-price sites list this address as Sunoco and Shell; the Giles County business directory names it Empire Fast Fuels. Also listed as Pearisburg Fast Fuels Sunoco.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS005",
+   "slug": "marathon-narrows",
+   "name": "Marathon, Narrows",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "2771 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-7425",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Marathon fuel station and convenience store on Virginia Avenue in Narrows, next to Burger King.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Google Maps listing data (via Exa Places); Giles County business directory (AlphaSite)",
+   "source_url": "https://www.gasbuddy.com/station/105503",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS006",
+   "slug": "exxon-rw-lights-narrows",
+   "name": "Exxon (R. W. Lights), Narrows",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "2841 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3376",
+   "website": "",
+   "hours_note": "Mon-Fri 6-6",
+   "description": "Exxon fuel station on Virginia Avenue in Narrows, listed by Exxon as R. W. Lights.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; GasBuddy; Giles County business directory (AlphaSite)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200327642",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Giles County business directory also shows a BP entry at this address and phone.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS007",
+   "slug": "super-val-u-convenience-store-narrows",
+   "name": "Super Val-U Convenience Store (Sunoco), Narrows",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Sunoco"
+   ],
+   "address": "2713 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-8070",
+   "website": "",
+   "hours_note": "Store 6-11:30",
+   "description": "Convenience store and Sunoco fuel station on Virginia Avenue in Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sunoco station locator; Google Maps listing data (via Exa Places); Giles County business directory (AlphaSite)",
+   "source_url": "https://www.sunoco.com/locations/store/highway-460-w-narrows-va-0291180800",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS008",
+   "slug": "stop-in-shell-rich-creek",
+   "name": "Stop In Food Store (Shell), Rich Creek",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Shell",
+    "Stop In"
+   ],
+   "address": "505 Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3900",
+   "website": "",
+   "hours_note": "",
+   "description": "Stop In convenience store and Shell fuel station on Virginia Avenue in Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; GasBuddy; Yellow Pages",
+   "source_url": "https://www.shell.us/shell-stations/station-locator/shell-stations.html/10005429-505-virginia-ave",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Some directories give the address as 505 Old Virginia Ave; one directory lists a Stop In at 955 Federal St.",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS009",
+   "slug": "rich-creek-mini-mart-citgo",
+   "name": "Rich Creek Mini Mart (Citgo)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Citgo"
+   ],
+   "address": "403 Old Virginia Ave",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-2323",
+   "website": "",
+   "hours_note": "",
+   "description": "Citgo fuel station and convenience store on Old Virginia Avenue in Rich Creek, with Hunt Brothers Pizza.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Google Maps listing data (via Exa Places); MapQuest; Hunt Brothers Pizza listing",
+   "source_url": "https://www.gasbuddy.com/station/65951",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4015,
+   "lon": -80.8236,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS010",
+   "slug": "neighbors-exxon-glen-lyn",
+   "name": "Neighbors Exxon, Glen Lyn",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "100 Ball Ave",
+   "town": "Glen Lyn",
+   "zip": "24093",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3528",
+   "website": "",
+   "hours_note": "Daily 6-10",
+   "description": "Exxon fuel station on Ball Avenue in Glen Lyn, listed by Exxon as Neighbors Exxon.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/exxon-swiftwater-pa-orionmarket-200315221/glenlyn-va-neighborsexxon-200314496",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3851,
+   "lon": -80.8687,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS011",
+   "slug": "state-line-market-valero-glen-lyn",
+   "name": "State Line Market (Valero), Glen Lyn",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero"
+   ],
+   "address": "104 Davis Ave",
+   "town": "Glen Lyn",
+   "zip": "24093",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 726-3203",
+   "website": "",
+   "hours_note": "Mon-Sat 6-10, Sun 8-8",
+   "description": "Valero fuel station and convenience store on Davis Avenue in Glen Lyn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/104-DAVIS-AVE-GLEN-LYN-VA-24093-3000/0000009250",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3851,
+   "lon": -80.8687,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS012",
+   "slug": "little-giant-grocery-mobil-pembroke",
+   "name": "Little Giant Grocery (Mobil), Pembroke",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Mobil",
+    "convenience store"
+   ],
+   "address": "5813 Virginia Ave",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7600",
+   "website": "",
+   "hours_note": "Mon-Fri 5-9, Sat 5-9, Sun 7-8 (per Mobil locator)",
+   "description": "Convenience store and Mobil fuel station on Virginia Avenue in Pembroke, with groceries, produce and fishing supplies.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "ExxonMobil station locator; BBB profile; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/mobil-pembroke-va-littlegiantgrocery-200327791",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Skipped earlier as a grocery because it is mainly a convenience store and gas station; listed here under Gas stations. GasBuddy shows Citgo at this address.",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS013",
+   "slug": "exxon-cascade-dr-pembroke",
+   "name": "Exxon, Cascade Drive, Pembroke",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "201 Cascade Dr",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-4569",
+   "website": "",
+   "hours_note": "Mon-Sat 6-9, Sun 7-9",
+   "description": "Exxon fuel station on Cascade Drive in Pembroke, at the Tangent Outfitters building.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; Google Maps listing data (via Exa Places); Giles County business directory (AlphaSite)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200322700",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS014",
+   "slug": "sandys-service-station-pembroke",
+   "name": "Sandy's Service Station, Pembroke",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "5419 Virginia Ave",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-5495",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5, Sat-Sun closed",
+   "description": "Full-service gas station on Virginia Avenue in Pembroke offering fuel, tire sales, state inspections and vehicle maintenance.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "BBB profile; Google Maps listing data (via Exa Places); Loc8NearMe; gas-usa.nears.me",
+   "source_url": "https://www.bbb.org/us/va/pembroke/profile/gas-station/sandys-service-station-0613-90041875",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "BBB lists the phone as (540) 626-3364; map listings give (540) 626-5495. Its website is a STIHL dealer page.",
+   "lat": 37.3161,
+   "lon": -80.6128,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "REAL-GS015",
+   "slug": "hilltop-grocery-exxon-newport",
+   "name": "Hilltop Grocery (Exxon), Newport",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon",
+    "convenience store"
+   ],
+   "address": "7887 Virginia Ave",
+   "town": "Newport",
+   "zip": "24128",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 626-7682",
+   "website": "",
+   "hours_note": "Mon-Sat 5-10, Sun 6-9",
+   "description": "Grocery, deli and Exxon fuel station on Route 460 in Newport; the deli is listed separately as Hilltop Deli.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator (Hilltop Deli); GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxon.com/en/find-station/200312466/exxon-newport-va-hilltopdeli-200324872",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.34,
+   "lon": -80.4825,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS016",
+   "slug": "super-val-u-grocery-exxon-newport",
+   "name": "Super Val-U Grocery (Exxon), Newport",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon",
+    "convenience store"
+   ],
+   "address": "109 Blue Grass Trail",
+   "town": "Newport",
+   "zip": "24128",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 544-7702",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Small country grocery and Exxon fuel station on Blue Grass Trail in Newport, with local produce and homemade baked goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; GasBuddy (via Exa Places); MapQuest",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200326844",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.34,
+   "lon": -80.4825,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS017",
+   "slug": "sheetz-blacksburg-s-main",
+   "name": "Sheetz #805, Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Sheetz"
+   ],
+   "address": "1704 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 739-3049",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Sheetz convenience store and fuel station on South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sheetz store page; sheetzmenunearme.us store list; Google Maps listing data (via Exa Places)",
+   "source_url": "https://orders.sheetz.com/findASheetz/store/805",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS018",
+   "slug": "kroger-fuel-center-gables-blacksburg",
+   "name": "Kroger Fuel Center (Gables), Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Kroger"
+   ],
+   "address": "1356 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-7004",
+   "website": "",
+   "hours_note": "Daily 6-11",
+   "description": "Kroger fuel center on South Main Street in Blacksburg, near the Gables Kroger store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Kroger fuel station list for Blacksburg; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kroger.com/stores/fuel/va/blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS019",
+   "slug": "kroger-fuel-center-university-city-blacksburg",
+   "name": "Kroger Fuel Center (University City), Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Kroger"
+   ],
+   "address": "830 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-3045",
+   "website": "",
+   "hours_note": "Daily 6-11",
+   "description": "Kroger fuel center on University City Boulevard in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Kroger fuel station list for Blacksburg; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kroger.com/stores/fuel/va/blacksburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS020",
+   "slug": "speedway-s-main-blacksburg",
+   "name": "Speedway, South Main Street, Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Speedway"
+   ],
+   "address": "2211 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-0698",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Speedway fuel station and convenience store on South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Speedway location page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.speedway.com/locations/VA/Blacksburg/2211-S.-Main-Street",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS021",
+   "slug": "exxon-bsr-food-fuel-blacksburg",
+   "name": "Exxon (BSR Food & Fuel), Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "3620 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-5952",
+   "website": "",
+   "hours_note": "Daily 6-midnight",
+   "description": "Exxon fuel station on South Main Street in south Blacksburg, listed by Exxon as BSR Food & Fuel.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/exxon-swiftwater-pa-orionmarket-200315221/blacksburg-va-bsrfoodfuelinc-200322080",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS022",
+   "slug": "bp-prices-fork-rd-blacksburg",
+   "name": "bp, Prices Fork Road, Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "bp"
+   ],
+   "address": "1710 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-2365",
+   "website": "",
+   "hours_note": "Daily 6-midnight",
+   "description": "bp fuel station on Prices Fork Road in west Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "bp station locator; Google Maps listing data (via Exa Places); Carslyst",
+   "source_url": "https://map.bp.com/en-US/US/gas-station/blacksburg/bp/56442205077102406000100000000000",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS023",
+   "slug": "shell-n-main-blacksburg",
+   "name": "Shell, North Main Street, Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Shell"
+   ],
+   "address": "600 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-0384",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Shell fuel station on North Main Street in downtown Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://find.shell.com/us/fuel/10058655-600-n-main-st/en_US",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "GasBuddy lists the phone as (540) 951-7398.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS024",
+   "slug": "exxon-glade-rd-blacksburg",
+   "name": "Exxon, Glade Road, Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "809 Glade Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-1899",
+   "website": "",
+   "hours_note": "Mon-Fri 6-10, Sat-Sun 7-10",
+   "description": "Exxon fuel station on Glade Road in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200328588",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS025",
+   "slug": "marathon-toms-creek-rd-blacksburg",
+   "name": "Marathon, Toms Creek Road, Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "1211 Toms Creek Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-4477",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station and convenience store on Toms Creek Road in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/27837",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "GasBuddy lists the phone as (540) 961-0825 and tags the station Marathon and 76.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS026",
+   "slug": "7-eleven-toms-creek-rd-blacksburg",
+   "name": "7-Eleven, Toms Creek Road, Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "7-Eleven"
+   ],
+   "address": "1201 Toms Creek Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-6385",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "7-Eleven convenience store with fuel on Toms Creek Road in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "7-Eleven store page; GasBuddy; FuelFi",
+   "source_url": "https://www.gasbuddy.com/station/27908",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "UNVERIFIED-GS027",
+   "slug": "prices-service-center-blacksburg",
+   "name": "Price's Service Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "1107 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: a fuel station and repair shop at 1107 N Main St appears in Google Maps listing data, but no second independent source was checked.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-GS028",
+   "slug": "speedway-3980-s-main-blacksburg",
+   "name": "Speedway, 3980 S Main St, Blacksburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "3980 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Loc8NearMe reports this Speedway location has closed; 7-Eleven lists a store at the same address.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "REAL-GS029",
+   "slug": "sheetz-n-franklin-christiansburg",
+   "name": "Sheetz, North Franklin Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Sheetz"
+   ],
+   "address": "2000 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-0598",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Sheetz fuel station and convenience store on North Franklin Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sheetz Virginia store list; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.storeshours.com/sheetz/virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS030",
+   "slug": "sheetz-roanoke-st-christiansburg",
+   "name": "Sheetz #750, Roanoke Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Sheetz"
+   ],
+   "address": "2390 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-3566",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Sheetz convenience store and fuel station on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Sheetz store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://orders.sheetz.com/findASheetz/store/750",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS031",
+   "slug": "kroger-fuel-center-christiansburg",
+   "name": "Kroger Fuel Center, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Kroger"
+   ],
+   "address": "555 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-9968",
+   "website": "",
+   "hours_note": "Daily 6-11",
+   "description": "Kroger fuel center at the Christiansburg Kroger on North Franklin Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/27927",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS032",
+   "slug": "speedway-roanoke-st-christiansburg",
+   "name": "Speedway, Roanoke Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Speedway"
+   ],
+   "address": "204 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-8546",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Speedway fuel station and convenience store (former 7-Eleven) on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Speedway location page; 7-Eleven store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.speedway.com/locations/va/christiansburg/204-roanoke-street-45977",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The 7-Eleven site still lists this address as a 7-Eleven.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS033",
+   "slug": "exxon-w-main-christiansburg",
+   "name": "Exxon, West Main Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "1250 W Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 260-9012",
+   "website": "",
+   "hours_note": "Mon-Thu 5-11, Fri-Sat 5/6-midnight, Sun 6-11",
+   "description": "Exxon fuel station on West Main Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200328585",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS034",
+   "slug": "marathon-peppers-ferry-rd-christiansburg",
+   "name": "Marathon, Peppers Ferry Road NW, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "895 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-2288",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station on Peppers Ferry Road NW in Christiansburg, with the Little Market convenience store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/105451",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS035",
+   "slug": "bp-roanoke-st-christiansburg",
+   "name": "bp, Roanoke Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "bp"
+   ],
+   "address": "820 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-0806",
+   "website": "",
+   "hours_note": "Daily 6-9",
+   "description": "bp fuel station on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "bp station locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://map.bp.com/en-US/US/gas-station/christiansburg/bp/40924718328202407300100000000000",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS036",
+   "slug": "mobil-roanoke-st-christiansburg",
+   "name": "Mobil, Roanoke Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Mobil"
+   ],
+   "address": "4120 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-3813",
+   "website": "",
+   "hours_note": "Mon-Sat 6-10, Sun 7-10",
+   "description": "Mobil fuel station on Roanoke Street at the east end of Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "ExxonMobil station locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200328586",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS037",
+   "slug": "shell-roanoke-st-christiansburg",
+   "name": "Shell, Roanoke Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Shell"
+   ],
+   "address": "2655 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-7420",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Shell fuel station on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; Google Maps listing data (via Exa Places)",
+   "source_url": "https://find.shell.com/us/fuel/10012882-2655-roanoke-st/en_US",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS038",
+   "slug": "liberty-7-eleven-n-franklin-christiansburg",
+   "name": "Liberty (7-Eleven), North Franklin Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Liberty",
+    "7-Eleven"
+   ],
+   "address": "3250 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Store open 24 hours",
+   "description": "Liberty fuel station at the 7-Eleven on North Franklin Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "7-Eleven store page; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.7-eleven.com/locations/va/christiansburg/3250-n-franklin-st-39896",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS039",
+   "slug": "liberty-7-eleven-roanoke-st-christiansburg",
+   "name": "Liberty (7-Eleven), Roanoke Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Liberty",
+    "7-Eleven"
+   ],
+   "address": "2370 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-8503",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Liberty fuel station at a 7-Eleven on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Christiansburg gas price listings",
+   "source_url": "https://www.gasbuddy.com/station/27954",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS040",
+   "slug": "joco-mart-christiansburg",
+   "name": "Joco Mart, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "1935 Cambria St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-7863",
+   "website": "",
+   "hours_note": "Mon-Fri 6-10, Sat 7-10, Sun 8-9",
+   "description": "Convenience store, deli and fuel station on Cambria Street NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Google Maps listing data (via Exa Places); store business site",
+   "source_url": "http://joco-mart.business.site",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site",
+   "web_presence_note": "Platform-hosted page (joco-mart.business.site)"
+  },
+  {
+   "id": "REAL-GS041",
+   "slug": "marathon-roanoke-st-christiansburg",
+   "name": "Marathon, Roanoke Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "1225 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2322",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station and convenience store on Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Christiansburg gas price listings",
+   "source_url": "https://www.gasbuddy.com/station/65820",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS042",
+   "slug": "valero-nrv-mini-mart-christiansburg",
+   "name": "Valero (NRV Mini Mart), Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero"
+   ],
+   "address": "2753 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-2000",
+   "website": "",
+   "hours_note": "",
+   "description": "Valero fuel station and NRV Mini Mart on Peppers Ferry Road NW in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; GasBuddy",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/2753-Peppers-Ferry-Rd-NW-Christiansburg-VA-24073-6715/0000031530",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS043",
+   "slug": "bp-tyler-rd-christiansburg",
+   "name": "bp, Tyler Road, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "bp"
+   ],
+   "address": "2395 Tyler Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-4973",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "bp fuel station on Tyler Road in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "bp station locator (Christiansburg list and station page)",
+   "source_url": "https://map.bp.com/en-US/US/gas-station/va/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS044",
+   "slug": "bp-n-franklin-christiansburg",
+   "name": "bp, North Franklin Street, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "bp"
+   ],
+   "address": "255 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-4824",
+   "website": "",
+   "hours_note": "",
+   "description": "bp fuel station on North Franklin Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "bp station locator (Christiansburg list and station page)",
+   "source_url": "https://map.bp.com/en-US/US/gas-station/va/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS045",
+   "slug": "christys-corner-market-peppers-ferry",
+   "name": "Christy's Corner Market, Peppers Ferry Road",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "3410 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24141",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4930",
+   "website": "",
+   "hours_note": "Mon-Fri 4-10, Sat-Sun 5:30-11",
+   "description": "Convenience store and fuel station on Peppers Ferry Road in the Centerville area, listed as Christie's or Christys Corner Market.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Yellow Pages; Exa Places",
+   "source_url": "https://www.gasbuddy.com/station/85293",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing addresses vary (Christiansburg or Radford 24141). Listed under Montgomery because the Centerville area along Peppers Ferry Road is in Montgomery County; fuel brand is listed as Marathon by GasBuddy and Citgo in a Citgo station list.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS046",
+   "slug": "walmart-fuel-station-christiansburg",
+   "name": "Walmart Fuel Station, Christiansburg",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Walmart"
+   ],
+   "address": "2400 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Walmart fuel station at the Christiansburg Walmart Supercenter on North Franklin Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasWiser; Walmart Gas Guide",
+   "source_url": "https://www.gaswiser.com/station/christiansburg-va/2400-n-franklin-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS047",
+   "slug": "shell-eagle-xpress-riner",
+   "name": "Shell (Eagle Xpress), Riner",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Shell"
+   ],
+   "address": "4330 Riner Rd",
+   "town": "Riner",
+   "zip": "24149",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2988",
+   "website": "",
+   "hours_note": "Mon-Sat 5-9, Sun 6-8",
+   "description": "Shell fuel station and Eagle Xpress convenience store on Riner Road in Riner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://find.shell.com/us/fuel/10005036-4330-riner-road/en_US",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0186,
+   "lon": -80.4336,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS048",
+   "slug": "riner-food-center",
+   "name": "Riner Food Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "4031 Riner Rd",
+   "town": "Riner",
+   "zip": "24149",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-3217",
+   "website": "",
+   "hours_note": "Mon-Sat 4:30-9, Sun 5-9",
+   "description": "Convenience store and fuel station on Riner Road in Riner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/91015",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0186,
+   "lon": -80.4336,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS049",
+   "slug": "marathon-elliston",
+   "name": "Marathon, Elliston",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "10446 Roanoke Rd",
+   "town": "Elliston",
+   "zip": "24087",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 268-1703",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station and deli on Roanoke Road in Elliston.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi (Lafayette listing); Exa Places",
+   "source_url": "https://www.gasbuddy.com/station/171010",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Some listings give the town as Lafayette.",
+   "lat": 37.2215,
+   "lon": -80.2389,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS050",
+   "slug": "valero-whitecreek-market-shawsville",
+   "name": "Valero (Whitecreek Market), Shawsville",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Valero"
+   ],
+   "address": "6691 Roanoke Rd",
+   "town": "Shawsville",
+   "zip": "24162",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 268-2199",
+   "website": "",
+   "hours_note": "",
+   "description": "Valero fuel station and Whitecreek Market convenience store on Roanoke Road in Shawsville.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Valero station locator; GasBuddy; Exa Places",
+   "source_url": "https://locations.valero.com/en-us/LocationDetails/Index/6691-ROANOKE-RD-SHAWSVILLE-VA-24162-2012/0000006296",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1294,
+   "lon": -80.2497,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS051",
+   "slug": "pilot-travel-center-elliston",
+   "name": "Pilot Travel Center (ONE9), Elliston",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Pilot",
+    "truck stop"
+   ],
+   "address": "5151 N Fork Rd",
+   "town": "Elliston",
+   "zip": "24087",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 268-9500",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Pilot truck stop at I-81 exit 128 in Elliston, listed as ONE9 Dealer #1414, with diesel and auto fuel.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Pilot Company location page; Apple Maps; Carrier Atlas",
+   "source_url": "https://pilotcompany.com/locations/us/va/elliston/5151-n-fork-rd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2215,
+   "lon": -80.2389,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS052",
+   "slug": "speedway-pulaski",
+   "name": "Speedway, East Main Street, Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Speedway"
+   ],
+   "address": "640 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-3421",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Speedway fuel station and convenience store on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Speedway location page; FuelFi; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.speedway.com/locations/VA/Pulaski/640-E.-Main-Street",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS053",
+   "slug": "exxon-e-main-pulaski",
+   "name": "Exxon, East Main Street, Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "521 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-6722",
+   "website": "",
+   "hours_note": "",
+   "description": "Exxon fuel station on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200311391",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "GasBuddy lists the phone as (540) 980-5467.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS054",
+   "slug": "food-city-gas-n-go-pulaski",
+   "name": "Food City Gas 'N Go, Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Food City"
+   ],
+   "address": "1201 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-9336",
+   "website": "",
+   "hours_note": "Daily 7-10",
+   "description": "Food City fuel station at the Pulaski Food City on East Main Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Food City store page; FuelFi; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.foodcity.com/stores/store-details/859/?utm_source=google&utm_medium=organic&utm_campaign=google-business&utm_content=859-fuel",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS055",
+   "slug": "bp-e-main-pulaski",
+   "name": "bp, East Main Street, Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "bp"
+   ],
+   "address": "611 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-4035",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "bp fuel station, convenience store and car wash on East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "FuelFi (listed as Marathon at this address); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.mybpstation.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "FuelFi lists this address as Marathon.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS056",
+   "slug": "fast-shop-s-washington-pulaski",
+   "name": "Fast Shop, South Washington Avenue, Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "128 S Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-2389",
+   "website": "",
+   "hours_note": "",
+   "description": "Convenience store and fuel station on South Washington Avenue in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/141204",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS057",
+   "slug": "fast-shop-2-pulaski",
+   "name": "Fast Shop #2, Lee Highway, Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "1245 Lee Hwy N",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 440-8344",
+   "website": "",
+   "hours_note": "",
+   "description": "Convenience store and fuel station on Lee Highway in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi; USDA SNAP retailer list",
+   "source_url": "https://www.gasbuddy.com/station/124424",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS058",
+   "slug": "joy-mart-pulaski",
+   "name": "Joy Mart (Exxon), Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "1865 Bob White Blvd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-1164",
+   "website": "",
+   "hours_note": "",
+   "description": "Convenience store and fuel station on Bob White Boulevard in Pulaski, listed as Exxon/Marathon.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/132116",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS059",
+   "slug": "gas-n-go-bob-white-pulaski",
+   "name": "Gas 'N Go, Bob White Boulevard, Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Food City"
+   ],
+   "address": "1400 Bob White Blvd",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-9336",
+   "website": "",
+   "hours_note": "",
+   "description": "Gas 'N Go fuel station on Bob White Boulevard in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi",
+   "source_url": "https://www.gasbuddy.com/station/132115",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS060",
+   "slug": "cougar-xpress-pulaski",
+   "name": "Cougar Xpress, Pulaski",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "4381 Lee Hwy",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-1151",
+   "website": "",
+   "hours_note": "",
+   "description": "Convenience store and fuel station on Lee Highway in Pulaski County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi; ChamberofCommerce.com listing; USDA SNAP retailer list",
+   "source_url": "https://www.gasbuddy.com/station/109259",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS061",
+   "slug": "saimart-1-citgo-draper",
+   "name": "SaiMart 1 (Citgo), Draper",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Citgo"
+   ],
+   "address": "4086 Kirby Rd",
+   "town": "Draper",
+   "zip": "24324",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-0458",
+   "website": "",
+   "hours_note": "",
+   "description": "Citgo fuel station and convenience store on Kirby Road near I-81 exit 92 in Draper.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; GasWiser; Exa Places; store Facebook page (via convenience1.com)",
+   "source_url": "https://www.gasbuddy.com/station/65995",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Roadtrippers lists the phone as (540) 440-8679.",
+   "lat": 36.9741,
+   "lon": -80.7765,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-GS062",
+   "slug": "sheetz-dublin",
+   "name": "Sheetz, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Sheetz"
+   ],
+   "address": "4405 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Sheetz fuel station and convenience store on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi",
+   "source_url": "https://www.gasbuddy.com/station/215869",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS063",
+   "slug": "bp-cleburne-blvd-dublin",
+   "name": "bp, Cleburne Boulevard, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "bp"
+   ],
+   "address": "4442 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "bp fuel station on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "bp station locator (Dublin list); FuelFi",
+   "source_url": "https://map.bp.com/en-US/US/gas-station/va/dublin",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS064",
+   "slug": "bp-broad-st-dublin",
+   "name": "bp, Broad Street, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "bp"
+   ],
+   "address": "629 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "bp fuel station on Broad Street in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "bp station locator (Dublin list); FuelFi",
+   "source_url": "https://map.bp.com/en-US/US/gas-station/va/dublin",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS065",
+   "slug": "liberty-dublin",
+   "name": "Liberty, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Liberty"
+   ],
+   "address": "4625 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 643-4000",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Liberty fuel station on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi",
+   "source_url": "https://www.gasbuddy.com/station/105748",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS066",
+   "slug": "marathon-4861-cleburne-dublin",
+   "name": "Marathon, 4861 Cleburne Boulevard, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "4861 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-6730",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi; GasWiser",
+   "source_url": "https://www.gasbuddy.com/station/105185",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS067",
+   "slug": "marathon-4418-cleburne-dublin",
+   "name": "Marathon, 4418 Cleburne Boulevard, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "4418 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4463",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station on Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi",
+   "source_url": "https://www.gasbuddy.com/station/109868",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS068",
+   "slug": "marathon-broad-st-dublin",
+   "name": "Marathon, Broad Street, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "16 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-2748",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station on Broad Street in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi",
+   "source_url": "https://www.gasbuddy.com/station/109867",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS069",
+   "slug": "marathon-wright-ave-dublin",
+   "name": "Marathon, Wright Avenue, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "6011 Wright Ave",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1050",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station on Wright Avenue in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi",
+   "source_url": "https://www.gasbuddy.com/station/137607",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS070",
+   "slug": "mobil-quick-pause-dublin",
+   "name": "Mobil (Quick Pause), Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Mobil"
+   ],
+   "address": "129 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-6572",
+   "website": "",
+   "hours_note": "Daily 6-11",
+   "description": "Mobil fuel station and Quick Pause store on Broad Street in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "ExxonMobil station locator; GasBuddy; FuelFi; GasWiser",
+   "source_url": "https://www.exxonmobilfuels.com/en/mobil/mobilgas/find-gas-station/mobil-dublin-va-quickpause-200329204",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS071",
+   "slug": "shell-state-park-rd-dublin",
+   "name": "Shell, State Park Road, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Shell"
+   ],
+   "address": "5150 State Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-4552",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Shell fuel station on State Park Road near I-81 exit 98 in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Shell station locator; FuelFi",
+   "source_url": "https://www.shell.us/shell-stations/station-locator/shell-stations.html/10047162-5150-state-park-rd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "UNVERIFIED-GS072",
+   "slug": "shell-4622-cleburne-dublin",
+   "name": "Shell, 4622 Cleburne Boulevard, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "4622 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed by FuelFi only; no second source checked.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-GS073",
+   "slug": "circle-k-state-park-rd-dublin",
+   "name": "Circle K, State Park Road, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "5149 State Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the Circle K station page for 5149 State Park Rd shows 'Station closed down'.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-GS074",
+   "slug": "walmart-fuel-station-dublin",
+   "name": "Walmart Fuel Station, Dublin",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Walmart"
+   ],
+   "address": "5225 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Walmart fuel station at the Dublin Walmart Supercenter on Alexander Road.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Walmart Gas Guide; Dublin Walmart store listings",
+   "source_url": "https://www.themartgasprices.us/station/us/5225-alexander-rd",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS075",
+   "slug": "sheetz-fairlawn",
+   "name": "Sheetz, Fairlawn",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Sheetz"
+   ],
+   "address": "7335 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-4903",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Sheetz fuel station and convenience store on Lee Highway in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; Sheetz Virginia store list (as Sheetz - Radford)",
+   "source_url": "https://www.gasbuddy.com/station/65852",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Sheetz lists the store as 'Sheetz - Radford'; Fairlawn is in Pulaski County, so it is listed under Pulaski.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS076",
+   "slug": "bp-peppers-ferry-blvd-fairlawn",
+   "name": "bp, Peppers Ferry Boulevard, Fairlawn",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "bp"
+   ],
+   "address": "7554 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-6646",
+   "website": "",
+   "hours_note": "Mon-Fri 5:30-9, Sat from 6",
+   "description": "bp fuel station on Peppers Ferry Boulevard in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "bp station locator; FuelFi",
+   "source_url": "https://map.bp.com/en-US/US/gas-station/fairlawn/bp/53023250015542414100100000244848",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS077",
+   "slug": "walmart-fuel-fairlawn",
+   "name": "Walmart Fuel & Convenience, Fairlawn",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Walmart"
+   ],
+   "address": "7373 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Walmart fuel station at the Fairlawn Walmart Supercenter on Peppers Ferry Boulevard.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "FuelFi; Exa Places",
+   "source_url": "https://fuelfi.ca/gas-prices/dublin-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS078",
+   "slug": "kroger-fuel-center-fairlawn",
+   "name": "Kroger Fuel Center, Fairlawn",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Kroger"
+   ],
+   "address": "7480 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-0311",
+   "website": "",
+   "hours_note": "",
+   "description": "Kroger fuel center at the Fairlawn Kroger on Lee Highway.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Kroger fuel station list for Fairlawn; GasBuddy; FuelFi",
+   "source_url": "https://www.kroger.com/stores/fuel/va/fairlawn",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "UNVERIFIED-GS079",
+   "slug": "speedway-fairlawn",
+   "name": "Speedway, Lee Highway, Fairlawn",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "7455 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed by FuelFi only; no second source checked.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Corporate or chain location"
+  },
+  {
+   "id": "UNVERIFIED-GS080",
+   "slug": "pure-7447-lee-hwy-fairlawn",
+   "name": "Pure, 7447 Lee Highway, Fairlawn",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "7447 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: listed by FuelFi and MapQuest (as Radford); not confirmed as currently operating.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-GS081",
+   "slug": "food-city-gas-n-go-radford",
+   "name": "Food City Gas 'N Go, Radford",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Food City"
+   ],
+   "address": "1701 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 744-3376",
+   "website": "",
+   "hours_note": "Daily 6-11:30",
+   "description": "Food City fuel station at the Radford Food City on Tyler Avenue.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Food City store page; FuelFi; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.foodcity.com/stores/store-details/858/?utm_source=google&utm_medium=organic&utm_campaign=google-business&utm_content=858-fuel",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS082",
+   "slug": "amoco-e-main-radford",
+   "name": "Amoco, East Main Street, Radford",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Amoco"
+   ],
+   "address": "1800 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-0319",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Amoco fuel station on East Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "bp/Amoco station locator; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://map.bp.com/en-US/US/gas-station/radford/amoco/62601084258002414100100000000000",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Also listed as LIBERTY at the same address and phone.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS083",
+   "slug": "speedway-radford",
+   "name": "Speedway, West Main Street, Radford",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Speedway"
+   ],
+   "address": "1102 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-0942",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Speedway fuel station and convenience store on West Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Speedway location page; FuelFi; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.speedway.com/locations/va/radford/1102-west-main-street-45974",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS084",
+   "slug": "exxon-w-main-radford",
+   "name": "Exxon, West Main Street, Radford",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Exxon"
+   ],
+   "address": "2307 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-9554",
+   "website": "",
+   "hours_note": "Mon-Sat 6-11, Sun 7-11",
+   "description": "Exxon fuel station on West Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Exxon station locator; FuelFi; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.exxonmobilfuels.com/en/find-gas-station/200328590",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS085",
+   "slug": "marathon-tyler-ave-radford",
+   "name": "Marathon (Gobble Stop), Tyler Avenue, Radford",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Marathon"
+   ],
+   "address": "1401 Tyler Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-3837",
+   "website": "",
+   "hours_note": "",
+   "description": "Marathon fuel station on Tyler Avenue in Radford, also listed as Gobble Stop 13.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "GasBuddy; FuelFi; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.gasbuddy.com/station/113727",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS086",
+   "slug": "buckos-pantry-radford",
+   "name": "Bucko's Pantry, West Main Street, Radford",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "1700 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-2094",
+   "website": "",
+   "hours_note": "Mon-Fri 5:30-9, Sat 6-9:30, Sun 7-8",
+   "description": "Convenience store and fuel station on West Main Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "FuelFi (Marathon); Google Maps listing data (via Exa Places)",
+   "source_url": "https://fuelfi.ca/gas-prices/dublin-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "UNVERIFIED-GS087",
+   "slug": "exxon-little-river-dam-rd",
+   "name": "Exxon, Little River Dam Road",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [],
+   "address": "2947 Little River Dam Rd",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Google Maps listing data (via Exa Places) describes the station at 2947 Little River Dam Rd as permanently closed.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-GS088",
+   "slug": "circle-k-floyd",
+   "name": "Circle K #101 (Exxon), Floyd",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station",
+    "Circle K",
+    "Exxon"
+   ],
+   "address": "407 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-2235",
+   "website": "",
+   "hours_note": "Daily about 5-10",
+   "description": "Circle K convenience store and Exxon fuel station on East Main Street in Floyd, operated by Clark Gas & Oil.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Clark Gas & Oil convenience store list; Exxon station locator; Circle K station page",
+   "source_url": "https://www.clarkgasandoil.com/convenience-stores",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "chain",
+   "web_presence_note": "Chain brand station page"
+  },
+  {
+   "id": "REAL-GS089",
+   "slug": "floyd-xpress-market",
+   "name": "Floyd Xpress Market",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Gas stations"
+   ],
+   "tags": [
+    "gas station"
+   ],
+   "address": "609 E Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-4900",
+   "website": "http://floydxpress.com/",
+   "hours_note": "Mon-Thu 5:30-11, Fri-Sat 5:30-midnight, Sun 6-11",
+   "description": "Convenience store and fuel station on East Main Street in Floyd selling gasoline, diesel, non-ethanol fuel and kerosene.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GasStation",
+   "source": "Business website; GasBuddy; Google Maps listing data (via Exa Places)",
+   "source_url": "https://floydxpress.com/local-gas-station/",
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 36.9198,

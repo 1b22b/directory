@@ -146,11 +146,11 @@ Auto,Car washes,"Floyd County, Virginia",0,0,0,
 Auto,Car washes,"City of Radford, Virginia",0,0,1,
 Auto,Car washes,"Mercer County, West Virginia",0,0,0,
 Auto,Car washes,"Monroe County, West Virginia",0,0,0,
-Auto,Gas stations,"Giles County, Virginia",0,0,0,
-Auto,Gas stations,"Pulaski County, Virginia",0,0,0,
-Auto,Gas stations,"Montgomery County, Virginia",0,0,0,
-Auto,Gas stations,"Floyd County, Virginia",0,0,0,
-Auto,Gas stations,"City of Radford, Virginia",0,0,0,
+Auto,Gas stations,"Giles County, Virginia",17,0,0,2026-12-14
+Auto,Gas stations,"Pulaski County, Virginia",25,4,0,2026-12-14
+Auto,Gas stations,"Montgomery County, Virginia",33,2,0,2026-12-14
+Auto,Gas stations,"Floyd County, Virginia",7,0,0,2026-12-14
+Auto,Gas stations,"City of Radford, Virginia",6,1,0,2026-12-14
 Auto,Gas stations,"Mercer County, West Virginia",0,0,0,
 Auto,Gas stations,"Monroe County, West Virginia",0,0,0,
 "Home, Building & Trades",Plumbing,"Giles County, Virginia",2,3,0,2026-12-14
