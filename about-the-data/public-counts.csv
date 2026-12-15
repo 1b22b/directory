@@ -7,13 +7,13 @@ top category,Food & Drink,,"City of Radford, Virginia",32
 top category,Food & Drink,,"Tazewell County, Virginia",84
 top category,Food & Drink,,"Mercer County, West Virginia",121
 top category,Food & Drink,,"Monroe County, West Virginia",16
-top category,Shopping & Retail,,"Giles County, Virginia",11
-top category,Shopping & Retail,,"Pulaski County, Virginia",11
-top category,Shopping & Retail,,"Montgomery County, Virginia",25
+top category,Shopping & Retail,,"Giles County, Virginia",12
+top category,Shopping & Retail,,"Pulaski County, Virginia",13
+top category,Shopping & Retail,,"Montgomery County, Virginia",30
 top category,Shopping & Retail,,"Floyd County, Virginia",11
 top category,Shopping & Retail,,"City of Radford, Virginia",4
-top category,Shopping & Retail,,"Tazewell County, Virginia",9
-top category,Shopping & Retail,,"Mercer County, West Virginia",21
+top category,Shopping & Retail,,"Tazewell County, Virginia",13
+top category,Shopping & Retail,,"Mercer County, West Virginia",28
 top category,Shopping & Retail,,"Monroe County, West Virginia",10
 top category,Auto,,"Giles County, Virginia",26
 top category,Auto,,"Pulaski County, Virginia",25
@@ -215,6 +215,14 @@ subcategory,Shopping & Retail,Hardware & home improvement,"City of Radford, Virg
 subcategory,Shopping & Retail,Hardware & home improvement,"Tazewell County, Virginia",0
 subcategory,Shopping & Retail,Hardware & home improvement,"Mercer County, West Virginia",0
 subcategory,Shopping & Retail,Hardware & home improvement,"Monroe County, West Virginia",2
+subcategory,Shopping & Retail,Pawn shops,"Giles County, Virginia",1
+subcategory,Shopping & Retail,Pawn shops,"Pulaski County, Virginia",2
+subcategory,Shopping & Retail,Pawn shops,"Montgomery County, Virginia",5
+subcategory,Shopping & Retail,Pawn shops,"Floyd County, Virginia",0
+subcategory,Shopping & Retail,Pawn shops,"City of Radford, Virginia",0
+subcategory,Shopping & Retail,Pawn shops,"Tazewell County, Virginia",4
+subcategory,Shopping & Retail,Pawn shops,"Mercer County, West Virginia",7
+subcategory,Shopping & Retail,Pawn shops,"Monroe County, West Virginia",0
 subcategory,Shopping & Retail,(no subcategory),"Giles County, Virginia",0
 subcategory,Shopping & Retail,(no subcategory),"Pulaski County, Virginia",0
 subcategory,Shopping & Retail,(no subcategory),"Montgomery County, Virginia",0

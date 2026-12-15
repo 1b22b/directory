@@ -29,7 +29,8 @@
     "Books",
     "Specialty stores",
     "Grocery stores",
-    "Hardware & home improvement"
+    "Hardware & home improvement",
+    "Pawn shops"
    ]
   },
   {
@@ -63455,6 +63456,934 @@
    "lon": -81.3749,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-PW001",
+   "slug": "dannys-pawn-shop",
+   "name": "Danny's Pawn Shop",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans",
+    "gold & silver"
+   ],
+   "address": "1595 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 384-4080",
+   "website": "https://www.dannyspawn.com/",
+   "hours_note": "",
+   "description": "Pawn shop on Roanoke Street in Christiansburg that buys and sells tools, firearms, vehicles and large items, electronics, instruments, and gold, silver and bullion.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website; map listings",
+   "source_url": "https://www.dannyspawn.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PW002",
+   "slug": "bargain-pawn",
+   "name": "Bargain Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "891 Radford St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-0777",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop on Radford Street in Christiansburg, in business about 18 years; buys and sells metals, electronics and tools.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "BBB profile; Yellow Pages; Nextdoor business page",
+   "source_url": "https://www.bbb.org/us/va/christiansburg/profile/pawnbroker/bargain-pawn-0613-90027373",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed site bargainpawncburg.com resolves but did not load when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-PW003",
+   "slug": "american-gun-and-loan",
+   "name": "American Gun and Loan",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans",
+    "firearms"
+   ],
+   "address": "1695 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-3118",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop and licensed firearms dealer on North Franklin Street in Christiansburg; holds a federal pawnbroker firearms license.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "ATF federal firearms license registry (pawnbroker license, expires 2029); map listings",
+   "source_url": "https://www.fflregistry.com/FFL-Dealer/Christiansburg/VA/American-Gun-And-Loan-LLC/American-Gun-And-Loan-LLC/222206.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook"
+  },
+  {
+   "id": "REAL-PW004",
+   "slug": "jnd-pawnbrokers",
+   "name": "JND Pawnbrokers",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans",
+    "buys gold"
+   ],
+   "address": "891 Kabrich St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-0820",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop on Kabrich Street in Blacksburg dealing in firearms, tools, music equipment and retro gaming systems; buys gold.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "BBB profile; map listings (MapQuest, pawnstores.net)",
+   "source_url": "https://www.bbb.org/us/va/blacksburg/profile/second-hand-stores/jnd-pawnbrokers-llc-0613-9003715",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "REAL-PW005",
+   "slug": "a-pawn-cash",
+   "name": "A Pawn & Cash",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "3956 S Main St, Suite 4",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-2274",
+   "website": "https://apawnandcash.com/",
+   "hours_note": "",
+   "description": "Pawn shop in suite 4 at 3956 S Main Street in Blacksburg selling jewelry, diamonds, coins, firearms, electronics and games; member of the National Pawnbrokers Association.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website; ATF federal firearms license registry via fairgoldprice.com (checked Nov 2026)",
+   "source_url": "https://apawnandcash.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PW006",
+   "slug": "1st-pawn-pearisburg",
+   "name": "1st Pawn Pearisburg",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "328 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 787-5006",
+   "website": "https://www.1stpawnllc.com/",
+   "hours_note": "",
+   "description": "Pawn shop on North Main Street in Pearisburg, one of the 1st Pawn stores (with Pulaski and Wytheville); pawn loans, firearms and pre-owned merchandise.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "1st Pawn website (store list)",
+   "source_url": "https://www.1stpawnllc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "chain",
+   "web_presence_note": "Multi-store 1st Pawn chain page"
+  },
+  {
+   "id": "UNVERIFIED-PW007",
+   "slug": "new-river-valley-pawn-llc",
+   "name": "New River Valley Pawn LLC",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [],
+   "address": "2721 Virginia Ave",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "",
+   "source_url": "https://www.mapquest.com/us/virginia/new-river-valley-pawn-llc-410247599",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: the Virginia LLC was dissolved in 2013 and a review site marks it closed; directory listings conflict (2721 vs 2733 Virginia Ave).",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-PW008",
+   "slug": "yasou-pawn-country",
+   "name": "Yasou Pawn & Country",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [],
+   "address": "110 S Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "",
+   "source_url": "https://www.pawnshops.net/store/Yasou-Pawn-and-Country-Inc/6873",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: older directory and firearms-license listings only; no recent reviews or activity found.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-PW009",
+   "slug": "1st-pawn-pulaski",
+   "name": "1st Pawn Pulaski",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "34 5th St NE",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 980-4687",
+   "website": "https://www.1stpawnllc.com/",
+   "hours_note": "",
+   "description": "Pawn shop at 34 5th St NE in Pulaski, one of the 1st Pawn stores; the company's contact page also shows the former Pulaski Pawn N Coin address, 37 W Main St.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "1st Pawn website (store list); Facebook (posts Sept-Oct 2026)",
+   "source_url": "https://www.1stpawnllc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "chain",
+   "web_presence_note": "Multi-store 1st Pawn chain page"
+  },
+  {
+   "id": "REAL-PW010",
+   "slug": "1st-pawn-fairlawn",
+   "name": "1st Pawn Fairlawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "7381 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-1990",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned pawn shop at 7381 Lee Highway in Fairlawn, Pulaski County. Also listed as 1st Pawn-Radford, iPawn Radford, Radford Pawn & Coin and Dublin Pawn LLC; Dublin Pawn moved here from Dublin in 2022.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Facebook page (1st Pawn-Radford); pawnshops.net; chamberofcommerce.com",
+   "source_url": "https://www.pawnshops.net/store/1st-Pawn/1217",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Mailing address uses Radford 24141, but the store is in Fairlawn, Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook (1st Pawn-Radford); not listed on the 1st Pawn company site"
+  },
+  {
+   "id": "UNVERIFIED-PW011",
+   "slug": "dublin-pawn-former-dublin-location",
+   "name": "Dublin Pawn (former Dublin location)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [],
+   "address": "615 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "",
+   "source_url": "https://pawnbat.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: moved to 7381 Lee Hwy, Fairlawn in March 2022 (now 1st Pawn Fairlawn).",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-PW012",
+   "slug": "c-d-pawn",
+   "name": "C & D Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [],
+   "address": "214 Floyd Hwy S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "",
+   "source_url": "https://www.pawnshops.net/store/C-and-D-Pawn/10491",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directory listings only; the LLC was dissolved in 2014 and current operation could not be confirmed.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-PW013",
+   "slug": "godfathers-pawn",
+   "name": "Godfathers Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "407 Rogers St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-7296",
+   "website": "https://www.gfpwv.com/",
+   "hours_note": "",
+   "description": "Pawn shop on Rogers Street in Princeton selling jewelry, tools, electronics and firearms.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website; ATF federal firearms license registry via fairgoldprice.com (checked Nov 2026)",
+   "source_url": "https://www.gfpwv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-PW014",
+   "slug": "cash-n-pawn",
+   "name": "Cash N Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "134 Rainbow Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-2620",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned pawn shop on Rainbow Road in Princeton (Green Valley area), in business since 1988 and at this location since 2002.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Facebook page; ATF federal firearms license registry via fairgoldprice.com (checked Nov 2026); Henry dealer listing",
+   "source_url": "https://fairgoldprice.com/directory/west-virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "REAL-PW015",
+   "slug": "e-z-sales-pawn",
+   "name": "E Z Sales & Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "3580 Coal Heritage Rd",
+   "town": "Bluewell",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-3378",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop on Coal Heritage Road in Bluewell selling jewelry, tools, firearms and electronics; Henry firearms dealer.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Henry dealer listing; ATF federal firearms license registry via fairgoldprice.com (checked Nov 2026); map listings",
+   "source_url": "https://fairgoldprice.com/directory/west-virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "REAL-PW016",
+   "slug": "gold-n-pawn-princeton",
+   "name": "Gold 'n' Pawn (Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans",
+    "gold & silver"
+   ],
+   "address": "402 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-9109",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop on Mercer Street in downtown Princeton, a Gold 'n' Pawn (HFO) store.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Yellow Pages; Bluefield Economic Development Authority listing",
+   "source_url": "https://www.yellowpages.com/princeton-wv/mip/gold-n-pawn-13292333",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "social_only",
+   "web_presence_note": "gold-n-pawn.com redirects to the Gold 'N' Pawn Facebook page"
+  },
+  {
+   "id": "REAL-PW017",
+   "slug": "gold-n-pawn-bluefield",
+   "name": "Gold 'n' Pawn (Bluefield)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans",
+    "gold & silver"
+   ],
+   "address": "1000 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-9510",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop on Bluefield Avenue in Bluefield, WV, a Gold 'n' Pawn (HFO) store listed by the Bluefield Economic Development Authority.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Bluefield Economic Development Authority; Yellow Pages",
+   "source_url": "https://www.mybluefield.org/thingstodo",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "social_only",
+   "web_presence_note": "gold-n-pawn.com redirects to the Gold 'N' Pawn Facebook page"
+  },
+  {
+   "id": "REAL-PW018",
+   "slug": "princeton-pawn",
+   "name": "Princeton Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "635 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-2274",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop on Athens Road in Princeton; Princeton Pawn LLC holds a federal pawnbroker firearms license at 635 Athens Rd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "ATF federal firearms license registry; map listings (pawnspots.com, Loc8NearMe)",
+   "source_url": "https://fairgoldprice.com/directory/west-virginia",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and license listings; older listings give 514 Athens Rd"
+  },
+  {
+   "id": "REAL-PW019",
+   "slug": "cash-4-gold",
+   "name": "Cash 4 Gold",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "gold & silver"
+   ],
+   "address": "1279 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 922-2523",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn and gold-buying shop on Stafford Drive in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Map listings (Google place data, Loc8NearMe, pawnspots.com)",
+   "source_url": "https://pawnspots.com/west-virginia/princeton/cash-4-gold-princeton/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings"
+  },
+  {
+   "id": "UNVERIFIED-PW020",
+   "slug": "american-pawn-of-wv",
+   "name": "American Pawn of WV",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [],
+   "address": "3194 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "",
+   "source_url": "https://www.mapquest.com/us/west-virginia/american-pawn-of-wv-419270027",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: LLC suspended in 2015; directory listings only.",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-PW021",
+   "slug": "xtreme-sales-pawnshop",
+   "name": "Xtreme Sales & Pawnshop",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [],
+   "address": "3947 Matoaka Rd",
+   "town": "Rock",
+   "zip": "24747",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "",
+   "source_url": "https://www.pawnshops.net/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: old directory listing only.",
+   "lat": 37.4115,
+   "lon": -81.2165,
+   "web_presence": "own_site",
+   "web_presence_note": "Own site seen but not recorded as a website"
+  },
+  {
+   "id": "UNVERIFIED-PW022",
+   "slug": "doves-custom-guns-pawn",
+   "name": "Dove's Custom Guns & Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [],
+   "address": "325 Ingleside Rd",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "",
+   "source_url": "https://www.doveguns.com/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified as a pawn shop: now operates as Dove's Custom Guns, a gunsmith and gun shop; directories list cash loans.",
+   "lat": 37.3735,
+   "lon": -81.0048,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-PW023",
+   "slug": "city-cash-pawn",
+   "name": "City Cash & Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "31222 Gov G C Peery Hwy",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 979-0155",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop on Gov. G. C. Peery Highway in North Tazewell buying and selling jewelry, coin collections, electronics and other goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Map listings (Google place data); AllPages; pawnbat.com",
+   "source_url": "https://listings.allpages.com/va-93Q0007481-north-tazewell.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1768,
+   "lon": -81.4754,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings"
+  },
+  {
+   "id": "REAL-PW024",
+   "slug": "b-b-pawn",
+   "name": "B & B Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans",
+    "gold & silver"
+   ],
+   "address": "1514 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 963-5626",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop on Front Street in Richlands dealing in electronics, guns, jewelry, gold, silver and coins.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Map and directory listings (AllPages, pawnbat.com)",
+   "source_url": "https://listings.allpages.com/va-8A20010849-richlands.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and map listings"
+  },
+  {
+   "id": "REAL-PW025",
+   "slug": "rudys-computer-pawn",
+   "name": "Rudy's Computer & Pawn",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans",
+    "computers",
+    "gold & silver"
+   ],
+   "address": "739 Virginia Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3278",
+   "website": "",
+   "hours_note": "",
+   "description": "Computer sales and service business on Virginia Avenue in Bluefield, VA, that added a pawn shop in 2007; also listed as Fast Cash Pawn. Buys gold and coins.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Map listings (23 Google reviews); directory listings",
+   "source_url": "https://pawnspots.com/virginia/bluefield/rudys-computer-pawn-bluefield/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook only"
+  },
+  {
+   "id": "REAL-PW026",
+   "slug": "djs-of-claypool-hill",
+   "name": "DJ's of Claypool Hill",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Pawn shops"
+   ],
+   "tags": [
+    "pawn shop",
+    "loans"
+   ],
+   "address": "3785 Steelsburg Hwy",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 345-4688",
+   "website": "",
+   "hours_note": "",
+   "description": "Pawn shop at 3785 Steelsburg Highway in Cedar Bluff (Claypool Hill) that buys, sells and trades jewelry and other goods; holds a federal pawnbroker firearms license.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "ATF federal firearms license registry (pawnbroker license); pawnshops.net",
+   "source_url": "https://www.ffls.com/ffl/154185021f10550/woodward-betty",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories and license listings; Birdeye lists it as a car dealer"
   }
  ]
 }
