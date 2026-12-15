@@ -267,7 +267,7 @@ Professional & Financial Services,Credit unions,"Mercer County, West Virginia",0
 Professional & Financial Services,Credit unions,"Monroe County, West Virginia",0,0,0,
 Professional & Financial Services,IT & web,"Giles County, Virginia",0,0,0,
 Professional & Financial Services,IT & web,"Pulaski County, Virginia",0,0,0,
-Professional & Financial Services,IT & web,"Montgomery County, Virginia",0,0,1,
+Professional & Financial Services,IT & web,"Montgomery County, Virginia",0,0,0,
 Professional & Financial Services,IT & web,"Floyd County, Virginia",0,0,0,
 Professional & Financial Services,IT & web,"City of Radford, Virginia",0,0,0,
 Professional & Financial Services,IT & web,"Mercer County, West Virginia",0,0,0,
@@ -280,12 +280,68 @@ Professional & Financial Services,Newspapers & media,"City of Radford, Virginia"
 Professional & Financial Services,Newspapers & media,"Mercer County, West Virginia",0,0,0,
 Professional & Financial Services,Newspapers & media,"Monroe County, West Virginia",0,0,0,
 Professional & Financial Services,Printing,"Giles County, Virginia",0,0,0,
-Professional & Financial Services,Printing,"Pulaski County, Virginia",3,0,0,2026-12-14
-Professional & Financial Services,Printing,"Montgomery County, Virginia",4,1,0,2026-12-14
+Professional & Financial Services,Printing,"Pulaski County, Virginia",5,0,0,2026-12-14
+Professional & Financial Services,Printing,"Montgomery County, Virginia",9,1,0,2026-12-14
 Professional & Financial Services,Printing,"Floyd County, Virginia",0,1,0,
-Professional & Financial Services,Printing,"City of Radford, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Printing,"City of Radford, Virginia",3,0,0,2026-12-14
 Professional & Financial Services,Printing,"Mercer County, West Virginia",0,0,0,
 Professional & Financial Services,Printing,"Monroe County, West Virginia",0,0,0,
+Professional & Financial Services,Marketing & advertising,"Giles County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Marketing & advertising,"Pulaski County, Virginia",3,0,0,2026-12-14
+Professional & Financial Services,Marketing & advertising,"Montgomery County, Virginia",5,0,0,2026-12-14
+Professional & Financial Services,Marketing & advertising,"Floyd County, Virginia",2,0,0,2026-12-14
+Professional & Financial Services,Marketing & advertising,"City of Radford, Virginia",0,0,0,
+Professional & Financial Services,Marketing & advertising,"Mercer County, West Virginia",0,0,0,
+Professional & Financial Services,Marketing & advertising,"Monroe County, West Virginia",0,0,0,
+Professional & Financial Services,Graphic & logo design,"Giles County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Graphic & logo design,"Pulaski County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Graphic & logo design,"Montgomery County, Virginia",8,0,0,2026-12-14
+Professional & Financial Services,Graphic & logo design,"Floyd County, Virginia",2,0,0,2026-12-14
+Professional & Financial Services,Graphic & logo design,"City of Radford, Virginia",0,0,0,
+Professional & Financial Services,Graphic & logo design,"Mercer County, West Virginia",0,0,0,
+Professional & Financial Services,Graphic & logo design,"Monroe County, West Virginia",0,0,0,
+Professional & Financial Services,Web design,"Giles County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Web design,"Pulaski County, Virginia",2,0,0,2026-12-14
+Professional & Financial Services,Web design,"Montgomery County, Virginia",8,0,0,2026-12-14
+Professional & Financial Services,Web design,"Floyd County, Virginia",2,0,0,2026-12-14
+Professional & Financial Services,Web design,"City of Radford, Virginia",0,0,0,
+Professional & Financial Services,Web design,"Mercer County, West Virginia",0,0,0,
+Professional & Financial Services,Web design,"Monroe County, West Virginia",0,0,0,
+Professional & Financial Services,Signs & promotional products,"Giles County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Signs & promotional products,"Pulaski County, Virginia",4,0,0,2026-12-14
+Professional & Financial Services,Signs & promotional products,"Montgomery County, Virginia",8,0,0,2026-12-14
+Professional & Financial Services,Signs & promotional products,"Floyd County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Signs & promotional products,"City of Radford, Virginia",2,0,0,2026-12-14
+Professional & Financial Services,Signs & promotional products,"Mercer County, West Virginia",0,0,0,
+Professional & Financial Services,Signs & promotional products,"Monroe County, West Virginia",0,0,0,
+Professional & Financial Services,Business services & consulting,"Giles County, Virginia",0,0,0,
+Professional & Financial Services,Business services & consulting,"Pulaski County, Virginia",2,0,0,2026-12-14
+Professional & Financial Services,Business services & consulting,"Montgomery County, Virginia",4,0,0,2026-12-14
+Professional & Financial Services,Business services & consulting,"Floyd County, Virginia",2,0,0,2026-12-14
+Professional & Financial Services,Business services & consulting,"City of Radford, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Business services & consulting,"Mercer County, West Virginia",0,0,0,
+Professional & Financial Services,Business services & consulting,"Monroe County, West Virginia",0,0,0,
+Professional & Financial Services,Staffing,"Giles County, Virginia",0,0,0,
+Professional & Financial Services,Staffing,"Pulaski County, Virginia",3,0,0,2026-12-14
+Professional & Financial Services,Staffing,"Montgomery County, Virginia",3,0,0,2026-12-14
+Professional & Financial Services,Staffing,"Floyd County, Virginia",0,0,0,
+Professional & Financial Services,Staffing,"City of Radford, Virginia",0,0,0,
+Professional & Financial Services,Staffing,"Mercer County, West Virginia",0,0,0,
+Professional & Financial Services,Staffing,"Monroe County, West Virginia",0,0,0,
+Professional & Financial Services,"Copy, print & shipping","Giles County, Virginia",0,0,0,
+Professional & Financial Services,"Copy, print & shipping","Pulaski County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,"Copy, print & shipping","Montgomery County, Virginia",3,1,0,2026-12-14
+Professional & Financial Services,"Copy, print & shipping","Floyd County, Virginia",0,0,0,
+Professional & Financial Services,"Copy, print & shipping","City of Radford, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,"Copy, print & shipping","Mercer County, West Virginia",0,0,0,
+Professional & Financial Services,"Copy, print & shipping","Monroe County, West Virginia",0,0,0,
+Professional & Financial Services,Coworking spaces,"Giles County, Virginia",0,0,0,
+Professional & Financial Services,Coworking spaces,"Pulaski County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Coworking spaces,"Montgomery County, Virginia",3,0,0,2026-12-14
+Professional & Financial Services,Coworking spaces,"Floyd County, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Coworking spaces,"City of Radford, Virginia",1,0,0,2026-12-14
+Professional & Financial Services,Coworking spaces,"Mercer County, West Virginia",0,0,0,
+Professional & Financial Services,Coworking spaces,"Monroe County, West Virginia",0,0,0,
 Health & Wellness,Clinics & doctors,"Giles County, Virginia",4,0,0,2026-12-14
 Health & Wellness,Clinics & doctors,"Pulaski County, Virginia",3,0,0,2026-12-14
 Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",5,3,0,2026-12-14

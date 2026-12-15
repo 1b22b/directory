@@ -79,7 +79,15 @@
     "Credit unions",
     "IT & web",
     "Newspapers & media",
-    "Printing"
+    "Printing",
+    "Marketing & advertising",
+    "Graphic & logo design",
+    "Web design",
+    "Signs & promotional products",
+    "Business services & consulting",
+    "Staffing",
+    "Copy, print & shipping",
+    "Coworking spaces"
    ]
   },
   {
@@ -403,43 +411,6 @@
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "InsuranceAgency",
-   "source": "Invented sample data",
-   "date_verified": "2026-12-09",
-   "status": "sample",
-   "source_url": "",
-   "web_presence": "unknown",
-   "web_presence_note": "Sample data (invented)"
-  },
-  {
-   "id": "SAMPLE-0019",
-   "slug": "sample-web-design-studio",
-   "name": "Sample Web Design Studio",
-   "categories": [
-    "pro"
-   ],
-   "subcategories": [
-    "IT & web"
-   ],
-   "tags": [
-    "websites",
-    "small business",
-    "remote work"
-   ],
-   "address": "",
-   "town": "Blacksburg",
-   "zip": "24060",
-   "county": "Montgomery",
-   "state": "VA",
-   "lat": 37.2805,
-   "lon": -80.4127,
-   "online_only": true,
-   "phone": "(540) 555-0119",
-   "website": "https://example.com/sample-web-design-studio",
-   "hours_note": "Online; replies within a few days",
-   "description": "Placeholder for an online-only web designer who serves the whole region. Every detail on this page is invented to test the layout.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
-   "schema_type": "ProfessionalService",
    "source": "Invented sample data",
    "date_verified": "2026-12-09",
    "status": "sample",
@@ -36381,7 +36352,8 @@
     "pro"
    ],
    "subcategories": [
-    "Printing"
+    "Printing",
+    "Graphic & logo design"
    ],
    "tags": [
     "printing",
@@ -36417,7 +36389,8 @@
     "pro"
    ],
    "subcategories": [
-    "Printing"
+    "Printing",
+    "Copy, print & shipping"
    ],
    "tags": [
     "printing",
@@ -36525,7 +36498,8 @@
     "pro"
    ],
    "subcategories": [
-    "Printing"
+    "Printing",
+    "Signs & promotional products"
    ],
    "tags": [
     "printing",
@@ -36729,6 +36703,1910 @@
    "lon": -80.3213,
    "web_presence": "directory_only",
    "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-B2001",
+   "slug": "wild-country-studios",
+   "name": "Wild Country Studios",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Graphic & logo design",
+    "Web design",
+    "Marketing & advertising"
+   ],
+   "tags": [
+    "graphic design",
+    "web design",
+    "photography"
+   ],
+   "address": "",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 230-5216",
+   "website": "https://wildcountrystudios.com/",
+   "hours_note": "",
+   "description": "Full-service agency based in Narrows offering graphic design, logo design, WordPress web development, signage, social media graphics and photography; its contact page also lists an office at 1025 Oak Tree Blvd NW, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Studio website (contacts page and portfolio); web design directory listing",
+   "source_url": "https://wildcountrystudios.com/contacts/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address not shown publicly on the site; listed by town and ZIP. Contact page footer gives 1307 Clendennin Road, Narrows, but it is not clear whether that is a business address, so no street address is listed.",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2002",
+   "slug": "go-signs",
+   "name": "Go Signs",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "signs",
+    "banners",
+    "vehicle lettering"
+   ],
+   "address": "1000 Pulaski Giles Tpke",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 235-0034",
+   "website": "",
+   "hours_note": "",
+   "description": "Sign and advertising business on Pulaski Giles Turnpike in Pearisburg offering banners, vehicle lettering, magnetic and construction signs, decals and tee shirts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "AllPages; MerchantCircle; Virginia campaign finance vendor list (VPAP)",
+   "source_url": "https://listings.allpages.com/va-E00023EBJT-pearisburg.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No website found.",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "web_presence": "directory_only",
+   "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-B2003",
+   "slug": "brandspin",
+   "name": "BrandSpin",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Marketing & advertising",
+    "Web design"
+   ],
+   "tags": [
+    "digital marketing",
+    "agency"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://brand-spin.com/",
+   "hours_note": "",
+   "description": "Full-service digital agency headquartered in Blacksburg specializing in digital marketing, marketing automation, design and web work.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Agency website",
+   "source_url": "https://brand-spin.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The site gives only a mailing address (Box 10938 University Blvd, Blacksburg); listed by town and ZIP.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2004",
+   "slug": "aspire-marketing-agency",
+   "name": "Aspire Marketing Agency",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Marketing & advertising",
+    "Web design"
+   ],
+   "tags": [
+    "marketing",
+    "video",
+    "websites"
+   ],
+   "address": "105 Roanoke St E #101",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 558-9631",
+   "website": "https://teamwithaspire.com/",
+   "hours_note": "",
+   "description": "Marketing and media agency based in Blacksburg that builds websites, produces photo and video campaigns and offers marketing consulting.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Agency website; Montgomery County Chamber member listing",
+   "source_url": "https://teamwithaspire.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The chamber listing gives 2200 Kraft Drive, Suite 1050 #200F (at COgro); the agency site gives 105 Roanoke Street E #101.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2005",
+   "slug": "dr-pied-piper-marketing-services",
+   "name": "Dr. Pied Piper Marketing Services",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Marketing & advertising"
+   ],
+   "tags": [
+    "marketing"
+   ],
+   "address": "610 N Main St Ste 300",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 698-5552",
+   "website": "https://drpiedpiper.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Marketing services firm listed by the Montgomery County Chamber at 610 N Main St Suite 300, Blacksburg; its website says it is located in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Montgomery County Chamber member listing; business website",
+   "source_url": "https://business.montgomerycc.org/members/member/dr-pied-piper-marketing-services-21394",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Address conflict: chamber lists Blacksburg; website footer says Christiansburg.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site",
+   "web_presence_note": "Business website drpiedpiper.com"
+  },
+  {
+   "id": "REAL-B2006",
+   "slug": "nrv-marketing",
+   "name": "NRV Marketing",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Marketing & advertising",
+    "Web design"
+   ],
+   "tags": [
+    "marketing",
+    "websites"
+   ],
+   "address": "211 Roanoke St Ste 10",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 818-1965",
+   "website": "https://nrvmarketing.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Local marketing agency on Roanoke Street in Christiansburg offering marketing campaigns and website design since 2020.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Agency website and contact page; Town of Christiansburg new business list (May 2024); BBB profile",
+   "source_url": "https://nrvmarketing.com/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2007",
+   "slug": "soupbone-creative",
+   "name": "Soupbone Creative",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Marketing & advertising",
+    "Graphic & logo design",
+    "Web design"
+   ],
+   "tags": [
+    "advertising",
+    "branding",
+    "web design"
+   ],
+   "address": "125 N Main St Ste 500-241",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-230-9433",
+   "website": "https://soupbonecreative.com/",
+   "hours_note": "",
+   "description": "Creative studio in Blacksburg offering advertising, brand development, graphic design, marketing, SEO and website design.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Studio website; contact page; MapQuest; AllPages",
+   "source_url": "http://www.soupbonecreative.com/contact.htm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The suite number is a mailbox at The UPS Store at 125 N Main St.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2008",
+   "slug": "olio-workshop",
+   "name": "olio workshop",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Graphic & logo design",
+    "Web design",
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "logo design",
+    "graphic design"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://olioworkshop.com/",
+   "hours_note": "",
+   "description": "Blacksburg design studio offering logo design, graphic design, website design, signage and event design.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Studio website",
+   "source_url": "https://olioworkshop.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2009",
+   "slug": "gray-matters-graphic-design-photography",
+   "name": "Gray Matters Graphic Design & Photography",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Graphic & logo design",
+    "Web design"
+   ],
+   "tags": [
+    "logo design",
+    "branding",
+    "photography"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(757) 749-5010",
+   "website": "https://www.graymatte.rs/",
+   "hours_note": "",
+   "description": "Design studio based in Blacksburg offering logo design, branding, websites and photography for solo entrepreneurs and small businesses.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Studio website and contact page",
+   "source_url": "https://www.graymatte.rs/contact",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2010",
+   "slug": "thrive-exe",
+   "name": "Thrive.exe",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Web design",
+    "Graphic & logo design"
+   ],
+   "tags": [
+    "web design",
+    "branding"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 922-5789",
+   "website": "https://www.thrive-exe.com/",
+   "hours_note": "",
+   "description": "Design studio based in Blacksburg offering brand development, website development, website migration and graphic design.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Studio website",
+   "source_url": "https://www.thrive-exe.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site says it works remotely; no street address published, listed by town and ZIP.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2011",
+   "slug": "neutrino-design",
+   "name": "Neutrino Design",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Web design",
+    "Graphic & logo design"
+   ],
+   "tags": [
+    "web development",
+    "UI/UX"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://neutrinodesign.com/",
+   "hours_note": "",
+   "description": "UI/UX design and web development agency with a Blacksburg office, building websites, web applications and custom software.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Agency website",
+   "source_url": "https://neutrinodesign.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2012",
+   "slug": "signspot",
+   "name": "Signspot",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "signs",
+    "banners"
+   ],
+   "address": "3956 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 961-7768",
+   "website": "https://signspotva.com/",
+   "hours_note": "",
+   "description": "Sign company on South Main Street in Blacksburg offering yard signs, banners, trade show displays, real estate signs and building signs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Company website; Montgomery County Chamber member listing; BuildZoom; D&B",
+   "source_url": "https://signspotva.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2013",
+   "slug": "signarama-christiansburg",
+   "name": "Signarama Christiansburg",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "signs",
+    "franchise"
+   ],
+   "address": "30 Depot St NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-9444",
+   "website": "https://signarama.com/locations/va-christiansburg",
+   "hours_note": "",
+   "description": "Custom sign shop on Depot Street NW in Christiansburg making indoor and outdoor signs, banners, decals, vehicle graphics, yard signs and channel letters.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Signarama location page",
+   "source_url": "https://signarama.com/locations/va-christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Franchise location page on the Signarama site"
+  },
+  {
+   "id": "REAL-B2014",
+   "slug": "blouse-house-creative-sidesign",
+   "name": "Blouse House Creative (sidesign)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products",
+    "Graphic & logo design"
+   ],
+   "tags": [
+    "signs",
+    "graphics"
+   ],
+   "address": "203 1/2 Depot St NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-382-8222",
+   "website": "https://www.blousehouse.org/",
+   "hours_note": "",
+   "description": "Christiansburg creative studio on Depot Street NW offering interior and office signage, window graphics, wall graphics, event signs and custom prints.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Studio website and sidesign page",
+   "source_url": "https://www.blousehouse.org/side-sign",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2015",
+   "slug": "exper-ts",
+   "name": "Exper-T's",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products",
+    "Printing"
+   ],
+   "tags": [
+    "screen printing",
+    "embroidery",
+    "promotional products"
+   ],
+   "address": "100 Ardmore St Ste 801",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-961-1792",
+   "website": "https://exper-ts.com/",
+   "hours_note": "Mon-Fri 9-6",
+   "description": "Screen printing, embroidery and promotional products shop on Ardmore Street in Blacksburg, with a retail store of apparel and gifts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website (contact page); Montgomery County Chamber member listing; Yelp",
+   "source_url": "https://exper-ts.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2016",
+   "slug": "logo-hub",
+   "name": "Logo Hub",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "promotional products",
+    "apparel"
+   ],
+   "address": "600 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 260-3220",
+   "website": "http://yourlogoyourway.com",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Custom apparel and branding shop on Roanoke Street in Christiansburg offering logo apparel, embroidery and promotional products.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Logo Hub contact page; Montgomery County Chamber member listing",
+   "source_url": "https://logohub.espwebsite.com/ContactUs",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2017",
+   "slug": "green-eyed-designs",
+   "name": "Green-Eyed Designs",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Graphic & logo design",
+    "Signs & promotional products",
+    "Printing"
+   ],
+   "tags": [
+    "graphic design",
+    "promotional products"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-357-3807",
+   "website": "https://www.green-eyeddesigns.com/",
+   "hours_note": "",
+   "description": "Christiansburg business offering graphic design, printing, promotional products and decorated apparel.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website; Yellow Pages; business directories",
+   "source_url": "https://www.green-eyeddesigns.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Directories give 3325 Eaglebrook Rd, Christiansburg, which appears to be a residential address, so only town and ZIP are listed.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2018",
+   "slug": "integrity-shirts",
+   "name": "Integrity Shirts",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products",
+    "Printing"
+   ],
+   "tags": [
+    "screen printing",
+    "apparel"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://integrityshirts.com/",
+   "hours_note": "",
+   "description": "Blacksburg custom screen printing and DTF printing business serving brands, schools, local businesses and bands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website",
+   "source_url": "https://integrityshirts.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2019",
+   "slug": "whitescarver-photography-llc",
+   "name": "Whitescarver Photography, LLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Business services & consulting"
+   ],
+   "tags": [
+    "photography",
+    "commercial photography",
+    "business photographer"
+   ],
+   "address": "4 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-239-8794",
+   "website": "https://www.whitescarverphotographyllc.com/",
+   "hours_note": "",
+   "description": "Photography studio in downtown Christiansburg offering commercial, portrait, social media and real estate photography across the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website; gallery site; Yelp",
+   "source_url": "https://www.whitescarverphotographyllc.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2020",
+   "slug": "kristina-rose-photography",
+   "name": "Kristina Rose Photography",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Business services & consulting"
+   ],
+   "tags": [
+    "photography",
+    "headshots",
+    "business photographer"
+   ],
+   "address": "4 W Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-560-9639",
+   "website": "https://www.krosephoto.com/",
+   "hours_note": "",
+   "description": "Headshot and business branding photographer with a studio at 4 West Main Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website",
+   "source_url": "https://www.krosephoto.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2021",
+   "slug": "sage-consulting",
+   "name": "Sage Consulting",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Business services & consulting"
+   ],
+   "tags": [
+    "consulting",
+    "strategy"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.asksageconsulting.com/",
+   "hours_note": "",
+   "description": "Business strategy consulting firm in Blacksburg offering strategic planning, facilitation and organizational transformation.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website",
+   "source_url": "https://www.asksageconsulting.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2022",
+   "slug": "hr-navigator-llc",
+   "name": "HR Navigator, LLC",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Business services & consulting"
+   ],
+   "tags": [
+    "consulting",
+    "human resources"
+   ],
+   "address": "",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 251-4140",
+   "website": "",
+   "hours_note": "",
+   "description": "HR consulting firm for small and mid-size businesses, listed by the Montgomery County Chamber at 650 Atkinson Road, Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Montgomery County Chamber member listing; LinkedIn company page",
+   "source_url": "https://business.montgomerycc.org/list/member/hr-navigator-llc-21728.htm",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The listed domain hrnavigatorllc.com showed 'Domain Not Valid' when fetched; street address appears residential, so only town and ZIP are listed.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "broken",
+   "web_presence_note": "Listed domain hrnavigatorllc.com showed 'Domain Not Valid' when checked 2026-12-14"
+  },
+  {
+   "id": "REAL-B2023",
+   "slug": "express-employment-professionals-new-river-valley",
+   "name": "Express Employment Professionals - New River Valley",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Staffing"
+   ],
+   "tags": [
+    "staffing",
+    "franchise"
+   ],
+   "address": "3225 N Franklin St Ste 10",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-1692",
+   "website": "https://www.expresspros.com/us-virginia-new-river-valley/",
+   "hours_note": "",
+   "description": "Staffing office on North Franklin Street in Christiansburg providing temporary, temp-to-hire and permanent placement.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Express Employment Professionals location page",
+   "source_url": "https://www.expresspros.com/us-virginia-new-river-valley/contact-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Franchise location page on the Express Employment Professionals site"
+  },
+  {
+   "id": "REAL-B2024",
+   "slug": "elwood-staffing-christiansburg",
+   "name": "Elwood Staffing - Christiansburg",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Staffing"
+   ],
+   "tags": [
+    "staffing",
+    "chain"
+   ],
+   "address": "108 Oak Tree Blvd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-382-2400",
+   "website": "https://www.elwoodstaffing.com/contact-us-and-locations/va/christiansburg",
+   "hours_note": "",
+   "description": "Staffing branch on Oak Tree Boulevard in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Elwood Staffing location page",
+   "source_url": "https://www.elwoodstaffing.com/contact-us-and-locations/va/christiansburg",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the Elwood Staffing site"
+  },
+  {
+   "id": "REAL-B2025",
+   "slug": "saunders-staffing-blacksburg",
+   "name": "Saunders Staffing - Blacksburg",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Staffing"
+   ],
+   "tags": [
+    "staffing",
+    "chain"
+   ],
+   "address": "104 Faculty St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Staffing agency office at 104 Faculty Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "ClearlyRated listing; SuperPages listing (Personnel Pool of Virginia); job posting (Dec 2026)",
+   "source_url": "https://www.clearlyrated.com/staffing/va-usa/blacksburg-va/saunders-staffing-blacksburg-va",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The Saunders contact page lists Bluefield, Beckley, Charleston and Roanoke but not Blacksburg; other listings still show the Blacksburg office.",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Chain staffing agency; location known from directories"
+  },
+  {
+   "id": "REAL-B2026",
+   "slug": "the-ups-store-virginia-tech-blacksburg",
+   "name": "The UPS Store (Virginia Tech), Blacksburg",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Copy, print & shipping",
+    "Printing"
+   ],
+   "tags": [
+    "shipping",
+    "printing",
+    "copies"
+   ],
+   "address": "125 N Main St #500",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 953-9000",
+   "website": "https://locations.theupsstore.com/va/blacksburg/125-n-main-st",
+   "hours_note": "",
+   "description": "UPS Store on North Main Street in Blacksburg offering shipping, packing, printing, copies, banners, mailbox services and notary.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "The UPS Store location page",
+   "source_url": "https://locations.theupsstore.com/va/blacksburg/125-n-main-st",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "chain",
+   "web_presence_note": "Franchise location page on The UPS Store site"
+  },
+  {
+   "id": "REAL-B2027",
+   "slug": "fedex-office-print-ship-center-christiansburg",
+   "name": "FedEx Office Print & Ship Center, Christiansburg",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Copy, print & shipping",
+    "Printing"
+   ],
+   "tags": [
+    "shipping",
+    "printing",
+    "copies"
+   ],
+   "address": "2465 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-1730",
+   "website": "https://local.fedex.com/en-us/va/christiansburg/office-0132",
+   "hours_note": "",
+   "description": "FedEx Office print and ship center on North Franklin Street in Christiansburg offering printing, copies, banners, packing and shipping.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "FedEx Office location page",
+   "source_url": "https://local.fedex.com/en-us/va/christiansburg/office-0132",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "chain",
+   "web_presence_note": "Chain location page on the FedEx site"
+  },
+  {
+   "id": "REAL-B2028",
+   "slug": "qcowork",
+   "name": "QCowork",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Coworking spaces"
+   ],
+   "tags": [
+    "coworking"
+   ],
+   "address": "105 E Roanoke St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-577-6281",
+   "website": "https://qcowork.com/",
+   "hours_note": "",
+   "description": "Coworking community in downtown Blacksburg offering flexible memberships, day passes, virtual mailboxes and networking events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Coworking website",
+   "source_url": "https://qcowork.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2029",
+   "slug": "cogro-coworking-labs",
+   "name": "COgro Coworking + Labs",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Coworking spaces"
+   ],
+   "tags": [
+    "coworking"
+   ],
+   "address": "2200 Kraft Dr SW Ste 1050",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 961-3600",
+   "website": "https://www.vtcrc.com/coworking/",
+   "hours_note": "",
+   "description": "Coworking and lab space at the Virginia Tech Corporate Research Center on Kraft Drive in Blacksburg, with flexible coworking memberships and offices.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Virginia Tech Corporate Research Center coworking and COgro pages; Virginia SBDC listing",
+   "source_url": "https://www.vtcrc.com/coworking/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2030",
+   "slug": "skyward-studios",
+   "name": "Skyward Studios",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Coworking spaces"
+   ],
+   "tags": [
+    "coworking",
+    "event space"
+   ],
+   "address": "37 W Main St Ste B",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://skywardcoworking.com/",
+   "hours_note": "",
+   "description": "Coworking and event space at 37 W Main Street Suite B in downtown Christiansburg for freelancers, remote workers and entrepreneurs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Coworking website; Montgomery County Chamber member listing; People Incorporated press release (Sept 2025)",
+   "source_url": "https://skywardcoworking.com/about-us",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "UNVERIFIED-B2031",
+   "slug": "ups-store-christiansburg",
+   "name": "The UPS Store, Christiansburg",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Copy, print & shipping"
+   ],
+   "tags": [],
+   "address": "422 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "",
+   "source_url": "",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: Yelp marks The UPS Store at 422 Peppers Ferry Rd NW, Christiansburg as closed, and The UPS Store location page for that address returns 404.",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-B2032",
+   "slug": "bizpinpro",
+   "name": "BizPinPro",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Web design",
+    "Marketing & advertising"
+   ],
+   "tags": [
+    "web design",
+    "digital marketing"
+   ],
+   "address": "",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 320-0514",
+   "website": "https://bizpinpro.com/",
+   "hours_note": "",
+   "description": "Website designer and digital marketing service based in Dublin building and managing websites for small businesses across the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website",
+   "source_url": "https://bizpinpro.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2033",
+   "slug": "keybuzz-digital-marketing",
+   "name": "KeyBuzz Digital Marketing",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Marketing & advertising",
+    "Business services & consulting"
+   ],
+   "tags": [
+    "digital marketing",
+    "consulting"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.keybuzzdigital.com/",
+   "hours_note": "",
+   "description": "Digital marketing consultant based in Pulaski County helping small businesses with websites, local search and customer trust.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website",
+   "source_url": "https://www.keybuzzdigital.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Site says only 'based in Pulaski County'; listed under Pulaski by town and ZIP, with no street address.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2034",
+   "slug": "rnm-empire-design",
+   "name": "RnM Empire Design",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Graphic & logo design",
+    "Marketing & advertising",
+    "Web design"
+   ],
+   "tags": [
+    "graphic design",
+    "logo design",
+    "branding"
+   ],
+   "address": "426 1st St SE",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://rnmempire.com/",
+   "hours_note": "",
+   "description": "Veteran-owned graphic design and marketing business in Pulaski offering custom logos, branding, marketing materials and website design.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website; Google Maps listing data (via Exa Places); directory listings",
+   "source_url": "https://rnmempire.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2035",
+   "slug": "sign-systems-inc",
+   "name": "Sign Systems, Inc.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "signs"
+   ],
+   "address": "7084 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 639-0669",
+   "website": "https://signsystemsnrv.com/",
+   "hours_note": "",
+   "description": "Sign company on Lee Highway in Fairlawn offering sign fabrication, large-format printing and installation across the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Company website; BBB profile; Yellow Pages",
+   "source_url": "https://signsystemsnrv.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Website gives the address as Radford; Fairlawn is in Pulaski County, so it is listed under Pulaski.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2036",
+   "slug": "rdl-graphix",
+   "name": "RDL Graphix",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products",
+    "Printing"
+   ],
+   "tags": [
+    "signs",
+    "wraps",
+    "screen printing"
+   ],
+   "address": "1201 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-267-6640",
+   "website": "https://rdlgraphix.com/",
+   "hours_note": "",
+   "description": "Graphics shop offering screen printing, embroidery, signs, banners, magnets and vehicle wraps; its website lists 1201 West Main Street, Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website; Facebook pages; SCC registration",
+   "source_url": "https://rdlgraphix.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Facebook pages give 791 Broad St, Dublin; the website gives 1201 W Main St, Radford. Listed at the website address.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site",
+   "web_presence_note": "Business website rdlgraphix.com"
+  },
+  {
+   "id": "REAL-B2037",
+   "slug": "eleven-west-inc",
+   "name": "Eleven West, Inc.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products",
+    "Printing"
+   ],
+   "tags": [
+    "promotional products",
+    "screen printing",
+    "embroidery"
+   ],
+   "address": "6598 New River Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-639-9319",
+   "website": "https://elevenwest.com/",
+   "hours_note": "8:30-5",
+   "description": "Custom apparel and promotional products company on New River Road in Fairlawn offering screen printing, embroidery and custom drinkware.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Company contact page; Google Maps listing data; Virginia Tech licensee list",
+   "source_url": "https://elevenwest.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Contact page gives the town as Radford; Fairlawn is in Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2038",
+   "slug": "luttrell-staffing-radford-fairlawn",
+   "name": "Luttrell Staffing - Radford (Fairlawn)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Staffing"
+   ],
+   "tags": [
+    "staffing",
+    "chain"
+   ],
+   "address": "7393 Peppers Ferry Blvd Ste 9",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 674-1118",
+   "website": "https://www.luttrellstaffing.com/staffing-agency-radford/",
+   "hours_note": "",
+   "description": "Staffing branch on Peppers Ferry Boulevard in Fairlawn serving the Radford area.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Luttrell Staffing location page",
+   "source_url": "https://www.luttrellstaffing.com/staffing-agency-radford/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Called the Radford office by Luttrell; Fairlawn is in Pulaski County.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "chain",
+   "web_presence_note": "Branch page on the Luttrell Staffing site"
+  },
+  {
+   "id": "REAL-B2039",
+   "slug": "bright-services-pulaski",
+   "name": "Bright Services - Pulaski",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Staffing"
+   ],
+   "tags": [
+    "staffing"
+   ],
+   "address": "1026 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-980-1423",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Employment agency on East Main Street in Pulaski offering clerical and industrial staffing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Serving Tri-Cities provider listing; ClearlyRated; AllPages",
+   "source_url": "https://servingtricities.org/provider/575195",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed website brightservices.net did not load when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-B2040",
+   "slug": "valley-staffing-dublin",
+   "name": "Valley Staffing Inc.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Staffing"
+   ],
+   "tags": [
+    "staffing"
+   ],
+   "address": "6003 Wright Ave",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-674-3103",
+   "website": "https://www.valleystaffingjobs.com/",
+   "hours_note": "",
+   "description": "Full-service employment and staffing agency on Wright Avenue in Dublin serving the New River Valley since 2005.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Agency website; search listings",
+   "source_url": "https://www.valleystaffingjobs.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2041",
+   "slug": "nrvshipping-pulaski",
+   "name": "NRVShipping - Pulaski",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Copy, print & shipping",
+    "Printing"
+   ],
+   "tags": [
+    "shipping",
+    "printing"
+   ],
+   "address": "1168 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3204",
+   "website": "https://www.nrvspulaski.com/",
+   "hours_note": "Mon-Fri 9-6",
+   "description": "Packing, shipping, mailing and printing center on East Main Street in Pulaski, in the Food Lion shopping plaza.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "NRVShipping website and Pulaski location page",
+   "source_url": "https://www.nrvspulaski.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2042",
+   "slug": "pulaski-county-innovation-center",
+   "name": "Pulaski County Innovation Center",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Coworking spaces",
+    "Business services & consulting"
+   ],
+   "tags": [
+    "coworking",
+    "business center",
+    "small business support"
+   ],
+   "address": "6580 Valley Center Dr",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 235-1080",
+   "website": "https://www.innovatepcva.org/pcic",
+   "hours_note": "",
+   "description": "Pulaski County business center on Valley Center Drive in Fairlawn offering affordable workspace for entrepreneurs, remote professionals and small businesses, with business advising from Pulaski County Small Business Solutions.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Pulaski County Small Business Solutions site; Pulaski County economic development page; Virginia SBDC listing",
+   "source_url": "https://www.innovatepcva.org/pcic",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2043",
+   "slug": "langley-media-the-studio-aspect",
+   "name": "Langley Media & The Studio Aspect",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Business services & consulting"
+   ],
+   "tags": [
+    "photography",
+    "business photographer",
+    "studio"
+   ],
+   "address": "1143 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.langley-media.com/",
+   "hours_note": "",
+   "description": "Radford brand photography and commercial content business, with The Studio Aspect, a rentable studio for brand sessions, product photography and video, at 1143 E Main Street.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website and services page",
+   "source_url": "https://www.langley-media.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2044",
+   "slug": "ballpark-signs-inc",
+   "name": "Ballpark Signs, Inc.",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "signs"
+   ],
+   "address": "1051 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 239-7677",
+   "website": "https://ballparksigns.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Sign company at 1051 E Main Street in Radford offering professional signage, installation and maintenance.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Yellow Pages; cmac.ws; localsearch listing; company website",
+   "source_url": "https://www.yellowpages.com/radford-va/mip/ballpark-signs-inc-497893750",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "One directory says the shop is in Christiansburg; listings give the Radford address.",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2045",
+   "slug": "nrvshipping-radford",
+   "name": "NRVShipping - Radford",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Copy, print & shipping",
+    "Printing"
+   ],
+   "tags": [
+    "shipping",
+    "printing",
+    "copies"
+   ],
+   "address": "1804 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-3204",
+   "website": "https://www.nrvsradford.com/",
+   "hours_note": "Mon-Fri 9-6, Sat 9-1",
+   "description": "Packing, shipping, mailing, copying and printing center at 1804 E Main Street in downtown Radford; UPS and FedEx authorized shipping outlet.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "NRVShipping website and Radford location page; UPS and FedEx location pages",
+   "source_url": "https://www.nrvsradford.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2046",
+   "slug": "coworks-the-hub",
+   "name": "CoWorks @The HUB",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Coworking spaces"
+   ],
+   "tags": [
+    "coworking"
+   ],
+   "address": "1000 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 831-5995",
+   "website": "https://www.radford.edu/economic-development-corporate-education/economic-development-department/coworking.html",
+   "hours_note": "",
+   "description": "Radford University coworking space in The HUB at 1000 East Main Street in downtown Radford, with private offices, desks, meeting rooms and day passes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Radford University CoWorks page; Radford University news (May 2025); commercial listing",
+   "source_url": "https://www.radford.edu/economic-development-corporate-education/economic-development-department/coworking.html",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2047",
+   "slug": "studiothought-marketing-design",
+   "name": "StudioThought Marketing & Design",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Web design",
+    "Marketing & advertising",
+    "Graphic & logo design"
+   ],
+   "tags": [
+    "web design",
+    "marketing"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-239-3462",
+   "website": "https://www.studiothought.com/",
+   "hours_note": "",
+   "description": "Floyd marketing and design business, in business since 2009, offering small business website design, digital marketing, social media ad campaigns and email marketing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website and contact page; Floyd County Chamber board page",
+   "source_url": "https://www.studiothought.com/contact/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Only a P.O. box is published; listed by town and ZIP.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2048",
+   "slug": "trailhead-digital",
+   "name": "Trailhead Digital",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Marketing & advertising",
+    "Web design",
+    "Graphic & logo design"
+   ],
+   "tags": [
+    "SEO",
+    "web design",
+    "marketing"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.trailheaddigital.com/",
+   "hours_note": "",
+   "description": "Marketing and design studio based in Floyd building websites, designing brands and marketing materials, and providing SEO and digital marketing for small businesses.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Studio website (home, about and website design pages); LinkedIn company page",
+   "source_url": "https://www.trailheaddigital.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2049",
+   "slug": "hearts-media",
+   "name": "HEARTS Media",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Business services & consulting"
+   ],
+   "tags": [
+    "photography",
+    "video",
+    "business photographer"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "540-315-2050",
+   "website": "https://www.hearts-media.com/",
+   "hours_note": "",
+   "description": "Floyd photo and video production business offering headshots, product photos, lifestyle shoots, event coverage and branded video.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website",
+   "source_url": "https://www.hearts-media.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2050",
+   "slug": "finn-graphics",
+   "name": "Finn Graphics",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "signs",
+    "banners",
+    "vehicle graphics"
+   ],
+   "address": "108 W Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(719) 473-7821",
+   "website": "https://www.finngraphics.com/",
+   "hours_note": "",
+   "description": "Full-service sign and graphics company at 108 W Main Street in Floyd manufacturing signs, banners, vehicle graphics, decals and graphic overlays.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Company website (home, services and contact pages)",
+   "source_url": "https://www.finngraphics.com/contact-us/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The contact page lists a 719 (Colorado) phone number.",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "own_site"
+  },
+  {
+   "id": "REAL-B2051",
+   "slug": "floyd-innovation-center",
+   "name": "Floyd Innovation Center",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Coworking spaces",
+    "Business services & consulting"
+   ],
+   "tags": [
+    "coworking",
+    "business center"
+   ],
+   "address": "158 Pioneer Way",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Multi-tenant business center at 158 Pioneer Way in Floyd providing office and working space to technology-based businesses, with conference room memberships for entrepreneurs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Floyd County EDA pages; Floyd EDA available sites page",
+   "source_url": "https://yesfloydva.org/available-sites-and-spaces/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "web_presence": "directory_only",
+   "web_presence_note": "Listed on the Floyd County EDA sites page; no site of its own found"
+  },
+  {
+   "id": "REAL-B2052",
+   "slug": "rev-it-up-decals-more",
+   "name": "Rev It Up Decals & More",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Signs & promotional products"
+   ],
+   "tags": [
+    "custom printing",
+    "decals",
+    "shirts"
+   ],
+   "address": "",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 629-1515",
+   "website": "https://rev-it-up-decals-n-more.ueniweb.com/",
+   "hours_note": "",
+   "description": "Small custom printing business in Pulaski making custom t-shirts, signs, tumblers, bottles and decals.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ProfessionalService",
+   "source": "Business website (UENI site)",
+   "source_url": "https://rev-it-up-decals-n-more.ueniweb.com/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "No street address published; listed by town and ZIP.",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "web_presence": "own_site"
   }
  ]
 }
