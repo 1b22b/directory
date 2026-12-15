@@ -110,35 +110,35 @@ Auto,Repair & service,"Montgomery County, Virginia",10,0,0,2026-12-14
 Auto,Repair & service,"Floyd County, Virginia",5,7,0,2026-12-14
 Auto,Repair & service,"City of Radford, Virginia",0,0,0,
 Auto,Repair & service,"Mercer County, West Virginia",0,0,1,
-Auto,Repair & service,"Monroe County, West Virginia",0,0,0,
+Auto,Repair & service,"Monroe County, West Virginia",5,1,0,2026-12-14
 Auto,Dealers,"Giles County, Virginia",1,0,0,2026-12-14
 Auto,Dealers,"Pulaski County, Virginia",0,0,0,
 Auto,Dealers,"Montgomery County, Virginia",4,0,0,2026-12-14
 Auto,Dealers,"Floyd County, Virginia",2,0,0,2026-12-14
 Auto,Dealers,"City of Radford, Virginia",0,0,0,
 Auto,Dealers,"Mercer County, West Virginia",0,0,0,
-Auto,Dealers,"Monroe County, West Virginia",0,0,0,
+Auto,Dealers,"Monroe County, West Virginia",0,4,0,
 Auto,Auto parts,"Giles County, Virginia",1,0,0,2026-12-14
 Auto,Auto parts,"Pulaski County, Virginia",0,0,0,
 Auto,Auto parts,"Montgomery County, Virginia",4,0,0,2026-12-14
 Auto,Auto parts,"Floyd County, Virginia",1,0,0,2026-12-14
 Auto,Auto parts,"City of Radford, Virginia",0,0,0,
 Auto,Auto parts,"Mercer County, West Virginia",0,0,0,
-Auto,Auto parts,"Monroe County, West Virginia",0,0,0,
+Auto,Auto parts,"Monroe County, West Virginia",1,1,0,2026-12-14
 Auto,Tires,"Giles County, Virginia",2,0,0,2026-12-14
 Auto,Tires,"Pulaski County, Virginia",0,0,1,
 Auto,Tires,"Montgomery County, Virginia",3,0,0,2026-12-14
 Auto,Tires,"Floyd County, Virginia",2,0,0,2026-12-14
 Auto,Tires,"City of Radford, Virginia",0,0,0,
 Auto,Tires,"Mercer County, West Virginia",0,0,0,
-Auto,Tires,"Monroe County, West Virginia",0,0,0,
+Auto,Tires,"Monroe County, West Virginia",1,0,0,2026-12-14
 Auto,Towing,"Giles County, Virginia",2,0,0,2026-12-14
 Auto,Towing,"Pulaski County, Virginia",0,0,1,
 Auto,Towing,"Montgomery County, Virginia",3,0,0,2026-12-14
 Auto,Towing,"Floyd County, Virginia",1,0,0,2026-12-14
 Auto,Towing,"City of Radford, Virginia",0,0,0,
 Auto,Towing,"Mercer County, West Virginia",0,0,0,
-Auto,Towing,"Monroe County, West Virginia",0,0,0,
+Auto,Towing,"Monroe County, West Virginia",2,1,0,2026-12-14
 Auto,Car washes,"Giles County, Virginia",2,0,0,2026-12-14
 Auto,Car washes,"Pulaski County, Virginia",0,0,0,
 Auto,Car washes,"Montgomery County, Virginia",0,0,0,
@@ -159,35 +159,35 @@ Auto,Gas stations,"Monroe County, West Virginia",0,0,0,
 "Home, Building & Trades",Plumbing,"Floyd County, Virginia",2,0,0,2026-12-14
 "Home, Building & Trades",Plumbing,"City of Radford, Virginia",0,0,0,
 "Home, Building & Trades",Plumbing,"Mercer County, West Virginia",0,0,0,
-"Home, Building & Trades",Plumbing,"Monroe County, West Virginia",0,0,0,
+"Home, Building & Trades",Plumbing,"Monroe County, West Virginia",2,2,0,2026-12-14
 "Home, Building & Trades",Handyman,"Giles County, Virginia",1,5,0,2026-12-14
 "Home, Building & Trades",Handyman,"Pulaski County, Virginia",0,0,0,
 "Home, Building & Trades",Handyman,"Montgomery County, Virginia",2,4,0,2026-12-14
 "Home, Building & Trades",Handyman,"Floyd County, Virginia",1,2,0,2026-12-14
 "Home, Building & Trades",Handyman,"City of Radford, Virginia",0,0,0,
 "Home, Building & Trades",Handyman,"Mercer County, West Virginia",0,0,0,
-"Home, Building & Trades",Handyman,"Monroe County, West Virginia",0,0,0,
+"Home, Building & Trades",Handyman,"Monroe County, West Virginia",1,1,0,2026-12-14
 "Home, Building & Trades",Roofing,"Giles County, Virginia",2,2,0,2026-12-14
 "Home, Building & Trades",Roofing,"Pulaski County, Virginia",2,0,0,2026-12-14
 "Home, Building & Trades",Roofing,"Montgomery County, Virginia",3,0,0,2026-12-14
 "Home, Building & Trades",Roofing,"Floyd County, Virginia",1,0,0,2026-12-14
 "Home, Building & Trades",Roofing,"City of Radford, Virginia",2,0,0,2026-12-14
 "Home, Building & Trades",Roofing,"Mercer County, West Virginia",0,0,0,
-"Home, Building & Trades",Roofing,"Monroe County, West Virginia",0,0,0,
+"Home, Building & Trades",Roofing,"Monroe County, West Virginia",0,1,0,
 "Home, Building & Trades",Electrical,"Giles County, Virginia",1,1,0,2026-12-14
 "Home, Building & Trades",Electrical,"Pulaski County, Virginia",2,1,0,2026-12-14
 "Home, Building & Trades",Electrical,"Montgomery County, Virginia",7,0,0,2026-12-14
 "Home, Building & Trades",Electrical,"Floyd County, Virginia",1,1,0,2026-12-14
 "Home, Building & Trades",Electrical,"City of Radford, Virginia",0,3,0,
 "Home, Building & Trades",Electrical,"Mercer County, West Virginia",0,0,0,
-"Home, Building & Trades",Electrical,"Monroe County, West Virginia",0,0,0,
+"Home, Building & Trades",Electrical,"Monroe County, West Virginia",2,1,0,2026-12-14
 "Home, Building & Trades",HVAC,"Giles County, Virginia",1,1,0,2026-12-14
 "Home, Building & Trades",HVAC,"Pulaski County, Virginia",2,1,0,2026-12-14
 "Home, Building & Trades",HVAC,"Montgomery County, Virginia",5,0,0,2026-12-14
 "Home, Building & Trades",HVAC,"Floyd County, Virginia",3,0,0,2026-12-14
 "Home, Building & Trades",HVAC,"City of Radford, Virginia",1,0,0,2026-12-14
 "Home, Building & Trades",HVAC,"Mercer County, West Virginia",0,0,0,
-"Home, Building & Trades",HVAC,"Monroe County, West Virginia",0,0,0,
+"Home, Building & Trades",HVAC,"Monroe County, West Virginia",2,1,0,2026-12-14
 "Home, Building & Trades",Carpentry & remodeling,"Giles County, Virginia",0,0,0,
 "Home, Building & Trades",Carpentry & remodeling,"Pulaski County, Virginia",0,0,0,
 "Home, Building & Trades",Carpentry & remodeling,"Montgomery County, Virginia",0,0,0,
@@ -201,7 +201,7 @@ Auto,Gas stations,"Monroe County, West Virginia",0,0,0,
 "Home, Building & Trades",Landscaping,"Floyd County, Virginia",3,0,0,2026-12-14
 "Home, Building & Trades",Landscaping,"City of Radford, Virginia",0,1,0,
 "Home, Building & Trades",Landscaping,"Mercer County, West Virginia",0,0,0,
-"Home, Building & Trades",Landscaping,"Monroe County, West Virginia",0,0,0,
+"Home, Building & Trades",Landscaping,"Monroe County, West Virginia",0,2,0,
 "Home, Building & Trades",Tree service,"Giles County, Virginia",2,0,0,2026-12-14
 "Home, Building & Trades",Tree service,"Pulaski County, Virginia",2,0,0,2026-12-14
 "Home, Building & Trades",Tree service,"Montgomery County, Virginia",3,0,0,2026-12-14
@@ -348,14 +348,14 @@ Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",5,3,0,2026-12-
 Health & Wellness,Clinics & doctors,"Floyd County, Virginia",4,0,0,2026-12-14
 Health & Wellness,Clinics & doctors,"City of Radford, Virginia",3,1,0,2026-12-14
 Health & Wellness,Clinics & doctors,"Mercer County, West Virginia",0,0,1,
-Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",1,0,0,2026-12-14
+Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",5,0,0,2026-12-14
 Health & Wellness,Dentists,"Giles County, Virginia",0,0,0,
 Health & Wellness,Dentists,"Pulaski County, Virginia",0,0,1,
 Health & Wellness,Dentists,"Montgomery County, Virginia",0,0,0,
 Health & Wellness,Dentists,"Floyd County, Virginia",0,0,0,
 Health & Wellness,Dentists,"City of Radford, Virginia",0,0,0,
 Health & Wellness,Dentists,"Mercer County, West Virginia",0,0,0,
-Health & Wellness,Dentists,"Monroe County, West Virginia",0,0,0,
+Health & Wellness,Dentists,"Monroe County, West Virginia",1,0,0,2026-12-14
 Health & Wellness,Pharmacies,"Giles County, Virginia",0,0,1,
 Health & Wellness,Pharmacies,"Pulaski County, Virginia",0,0,0,
 Health & Wellness,Pharmacies,"Montgomery County, Virginia",0,0,0,
@@ -369,7 +369,7 @@ Health & Wellness,Mental health,"Montgomery County, Virginia",0,0,0,
 Health & Wellness,Mental health,"Floyd County, Virginia",0,0,0,
 Health & Wellness,Mental health,"City of Radford, Virginia",0,0,0,
 Health & Wellness,Mental health,"Mercer County, West Virginia",0,0,0,
-Health & Wellness,Mental health,"Monroe County, West Virginia",0,0,0,
+Health & Wellness,Mental health,"Monroe County, West Virginia",1,0,0,2026-12-14
 Health & Wellness,Fitness,"Giles County, Virginia",0,0,0,
 Health & Wellness,Fitness,"Pulaski County, Virginia",0,0,0,
 Health & Wellness,Fitness,"Montgomery County, Virginia",0,0,0,
@@ -383,7 +383,7 @@ Health & Wellness,Salons & barbers,"Montgomery County, Virginia",7,2,0,2026-12-1
 Health & Wellness,Salons & barbers,"Floyd County, Virginia",4,1,0,2026-12-14
 Health & Wellness,Salons & barbers,"City of Radford, Virginia",3,1,0,2026-12-14
 Health & Wellness,Salons & barbers,"Mercer County, West Virginia",0,0,0,
-Health & Wellness,Salons & barbers,"Monroe County, West Virginia",0,0,0,
+Health & Wellness,Salons & barbers,"Monroe County, West Virginia",4,1,0,2026-12-14
 Farms & Markets,Farmers markets,"Giles County, Virginia",2,0,0,2026-12-14
 Farms & Markets,Farmers markets,"Pulaski County, Virginia",1,0,0,2026-12-14
 Farms & Markets,Farmers markets,"Montgomery County, Virginia",2,0,0,2026-12-14

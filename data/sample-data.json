@@ -40898,6 +40898,1232 @@
    "lon": -80.661,
    "web_presence": "directory_only",
    "web_presence_note": "Known from directories, lists or registries"
+  },
+  {
+   "id": "REAL-MW3001",
+   "slug": "monroe-service-center-body-shop-union",
+   "name": "Monroe Service Center & Body Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "mechanic",
+    "body shop",
+    "brakes"
+   ],
+   "address": "400 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3764",
+   "website": "",
+   "hours_note": "",
+   "description": "Mechanical and body shop on Main Street in Union handling domestic cars and trucks: brakes, exhaust, tune-ups and collision work.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Birdeye business profile; Cylex and 411 business directories",
+   "source_url": "https://reviews.birdeye.com/monroe-service-center-and-body-shop-166062727359725",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "One directory lists a website (www.monroe.com) that does not appear to belong to the shop; not recorded.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site seen; listed in review and business directories"
+  },
+  {
+   "id": "REAL-MW3002",
+   "slug": "bucks-service-center-peterstown",
+   "name": "Buck's Service Center",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "inspection",
+    "mechanic"
+   ],
+   "address": "300 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-9901",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30-5",
+   "description": "Auto repair shop on Market Street in Peterstown offering general repairs, state inspections and tire rotation.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Monroe County WV community directory (monroecountywv.net); Google Maps listing data (via Exa Places)",
+   "source_url": "https://exa.ai/library/place/1dpmbh7xtj9",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in a county directory and map/review directories"
+  },
+  {
+   "id": "REAL-MW3003",
+   "slug": "vz-engines-union",
+   "name": "VZ Engines",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "engine rebuilding",
+    "machine shop"
+   ],
+   "address": "42 Diamond Hill Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5252",
+   "website": "http://www.vzengines.com/",
+   "hours_note": "Mon-Fri 9-5",
+   "description": "Engine repair, machine shop and automotive service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Google Maps listing data (via Exa Places, with website vzengines.com); Loc8NearMe and Manta business directories",
+   "source_url": "https://exa.ai/library/places?ids=z844hnp925x%2C0wbzvf92j1h%2C43wvzqksxz0%2Cysqy1893ngl%2C41063nmjdhj%2C4lb33tbq67x%2C85k16vnjnz8%2Cdqcsjr9s861%2C7xwnqjb0br1%2C57xx8xzrrd2",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Older directories list the shop at 9220 Sweet Springs Valley Rd, Gap Mills (same phone); the Google-based listing gives 42 Diamond Hill Rd with a Union ZIP.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "unknown",
+   "web_presence_note": "Listed site vzengines.com did not load from here when checked 2026-12-14; not confirmed broken"
+  },
+  {
+   "id": "REAL-MW3004",
+   "slug": "campbells-auto-service-towing-peterstown",
+   "name": "Campbell's Auto Service and Towing",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "repair"
+   ],
+   "address": "4157 Ballard-Red Sulphur Pkwy",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-9471",
+   "website": "",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Auto repair and towing service on the Ballard-Red Sulphur Parkway near Peterstown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Loc8NearMe, CarHQ and US-Locations business directories",
+   "source_url": "https://www.loc8nearme.com/west-virginia/peterstown/campbells-auto-services-center/4304455/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site seen; listed in map and business directories"
+  },
+  {
+   "id": "REAL-MW3005",
+   "slug": "parkers-tire-muffler-union",
+   "name": "Parker's Tire & Muffler Shop",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "muffler",
+    "exhaust"
+   ],
+   "address": "385 South St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3081",
+   "website": "",
+   "hours_note": "",
+   "description": "Tire and muffler shop on South Street in Union.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Monroe County WV community directory (as Circle Service Station, Elwood Parker, owner); MapQuest",
+   "source_url": "https://www.mapquest.com/us/west-virginia/parkers-tire-muffler-shop-351365306",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "The county directory lists it as Circle Service Station (muffler & tire shop, South St); phone matches the MapQuest listing.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site seen; listed in a county directory and MapQuest"
+  },
+  {
+   "id": "REAL-MW3006",
+   "slug": "napa-wilson-brothers-union",
+   "name": "NAPA Auto Parts - Wilson Brothers Auto Parts",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "NAPA",
+    "parts",
+    "batteries"
+   ],
+   "address": "435 Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3036",
+   "website": "http://www.napaonline.com/wv/union",
+   "hours_note": "Mon-Fri 7:30-6, Sat 8-3",
+   "description": "NAPA-affiliated parts store on Main Street in Union with same-day delivery, battery recycling and parts for cars, heavy trucks and farm equipment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "NAPA store page (napaonline.com); Monroe County WV community directory; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.napaonline.com/en/WV/Union/store/27968",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "chain",
+   "web_presence_note": "NAPA store page on napaonline.com (local independent owner)"
+  },
+  {
+   "id": "REAL-MW3007",
+   "slug": "clarkson-towing-union",
+   "name": "Clarkson Towing LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing"
+   ],
+   "tags": [
+    "towing",
+    "wrecker"
+   ],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4743",
+   "website": "",
+   "hours_note": "",
+   "description": "Towing service based in Union, registered as an interstate motor carrier.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "FMCSA SAFER company snapshot (USDOT 2169502); Hub.biz business listing",
+   "source_url": "https://safer.fmcsa.dot.gov/query.asp?query_param=USDOT&query_string=2169502&query_type=queryCarrierSnapshot&searchtype=ANY",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based: street address withheld (listed on Mill Field Rd). FMCSA reports 1 power unit and 1 driver.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site seen; federal carrier record and a business directory"
+  },
+  {
+   "id": "UNVERIFIED-MW3008",
+   "slug": "whites-towing-auto-repair-peterstown",
+   "name": "Whites Towing & Auto Repair, LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Towing",
+    "Repair & service"
+   ],
+   "tags": [],
+   "address": "141 Chincapin Ln",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://opengovus.com/west-virginia-business/469702",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only as a WV Secretary of State entity (#469702); no phone, site or other source for current operation found.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3009",
+   "slug": "hess-garage-gap-mills",
+   "name": "Hess Garage Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [],
+   "address": "Route 3",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "",
+   "source_url": "https://www.carunion.org/company-hess-garage-in-gap-mills-wv-1565",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used and rebuilt auto parts business (phone 304-772-3309, Cary Hess) known only from old aggregator business lists; no current source found.",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3010",
+   "slug": "walts-used-auto-sales-peterstown",
+   "name": "Walt's Used Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "119 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.carunion.org/company-walts-used-auto-sales-in-peterstown-wv-67648",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: directories disagree (119 Market St, Peterstown, 304-753-5300 versus 22928 Seneca Trl S, Union, 304-772-5775); no current source found.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3011",
+   "slug": "neels-auto-sales-union",
+   "name": "Neel's Auto Sales",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "HC 76 Box 82A",
+   "town": "Union",
+   "zip": "24976",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cardealership.com/dealer/neels-auto-sales-union-wv/",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: used-car dealer (304-772-5090) listed only on a dealer aggregator as unclaimed; rural-route address, no current source.",
+   "lat": 37.5733,
+   "lon": -80.4986,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3012",
+   "slug": "atkins-used-autos-union",
+   "name": "Atkins Used Autos",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "RR 4",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.cars24.cc/company-atkins-used-autos-in-union-wv-24097",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in an old aggregator business list with a rural-route address.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3013",
+   "slug": "j-and-d-used-auto-lindside",
+   "name": "J & D Used Auto",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [],
+   "address": "Route 2",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "",
+   "source_url": "https://www.carunion.org/company-j-d-used-auto-in-lindside-wv-81185",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in an old aggregator business list with a rural-route address.",
+   "lat": 37.4952,
+   "lon": -80.6241,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW3014",
+   "slug": "hillegas-contracting-consulting-union",
+   "name": "Hillegas Contracting & Consulting LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical",
+    "Plumbing"
+   ],
+   "tags": [
+    "electrician",
+    "plumber",
+    "radon"
+   ],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 667-8376",
+   "website": "https://www.hillegaspro.com/",
+   "hours_note": "Mon-Fri 8-6",
+   "description": "Licensed electrical and plumbing contractor in Union serving residential and light commercial work, including radon testing and mitigation, across Monroe and Greenbrier counties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "Company website (hillegaspro.com); Greenbrier County Chamber of Commerce member page; WV contractor license record via BuildZoom",
+   "source_url": "https://business.greenbrierwvchamber.org/members/member/hillegas-contracting-consulting-672",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based: street address withheld. The website lists 215 Dunlap St, the chamber page 215 Dunlap St, and the license record 141 Green Hill Rd, all Union.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website hillegaspro.com (page content seen through search; the site returned a server error to one direct fetch on 2026-12-14)"
+  },
+  {
+   "id": "REAL-MW3015",
+   "slug": "mccraw-electric-handyman-sinks-grove",
+   "name": "McCraw Electric & Handyman, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical",
+    "Handyman"
+   ],
+   "tags": [
+    "electrician",
+    "handyman"
+   ],
+   "address": "",
+   "town": "Sinks Grove",
+   "zip": "24976",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 661-2823",
+   "website": "",
+   "hours_note": "",
+   "description": "Master electrician and handyman service in Sinks Grove serving Monroe and Greenbrier counties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "WV Secretary of State entity #613163 (formed 2026-01-12); WV contractor license record via BuildZoom; Facebook business page",
+   "source_url": "https://www.contractors1000.com/US/Sinks-Grove/1029493223574080/McCraw-Electric-%26-Handyman%2C-LLC",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based: street address withheld.",
+   "lat": 37.5733,
+   "lon": -80.4986,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-MW3016",
+   "slug": "bradley-construction-plumbing-peterstown",
+   "name": "Bradley Construction and Plumbing LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [
+    "plumber",
+    "general contractor"
+   ],
+   "address": "",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 660-7612",
+   "website": "",
+   "hours_note": "",
+   "description": "General contractor and residential plumber in Peterstown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "WV Secretary of State entity #343678; WV license WV053738 (plumbing, residential); Facebook business page",
+   "source_url": "https://connect.srene.io/c/650877",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based: street address withheld. Also holds a Virginia plumbing/gas contractor license (#162405) per a license aggregator.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page only"
+  },
+  {
+   "id": "REAL-MW3017",
+   "slug": "monroe-heating-air-conditioning-gap-mills",
+   "name": "Monroe Heating & Air Conditioning Inc",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "heat pumps",
+    "generators"
+   ],
+   "address": "",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 536-4766",
+   "website": "",
+   "hours_note": "",
+   "description": "Residential and commercial heating and cooling contractor: installation, service, heat pumps, gas logs and generators.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "WV Secretary of State entity record; WV license WV037533 via eHardhat; MerchantCircle",
+   "source_url": "https://www.ehardhat.com/directory/hvac/WV/gap-mills/monroe-heating-and-air-conditioning/2190049",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based: street address withheld. MerchantCircle files it under Union; the license record uses a Gap Mills rural-route address.",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; state license and business directories"
+  },
+  {
+   "id": "REAL-MW3018",
+   "slug": "vinsons-heating-cooling-gap-mills",
+   "name": "Vinson's Heating & Cooling, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "HVAC"
+   ],
+   "tags": [
+    "HVAC",
+    "sheet metal"
+   ],
+   "address": "",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5219",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned heating and cooling contractor serving Monroe and Greenbrier counties: residential and commercial installation, service and sheet-metal fabrication.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HVACBusiness",
+   "source": "Dun & Bradstreet business record; MerchantCircle; 411.info",
+   "source_url": "https://www.merchantcircle.com/vinsons-heating-cooling-union-wv",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Home-based: street address withheld. Directories give two phones (304-772-5219 and 304-647-8249) and a Zenith Rd address in Gap Mills or Union.",
+   "lat": 37.5863,
+   "lon": -80.351,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; business directories only"
+  },
+  {
+   "id": "UNVERIFIED-MW3019",
+   "slug": "pine-grove-roofing-peterstown",
+   "name": "Pine Grove Roofing, LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Roofing"
+   ],
+   "tags": [],
+   "address": "679 Broyles Cemetery Rd",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "RoofingContractor",
+   "source": "",
+   "source_url": "https://opengovus.com/west-virginia-business/610401",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only as a WV Secretary of State entity; no phone, site or other source found.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3020",
+   "slug": "olivers-handyman-landscaping-union",
+   "name": "Oliver's Handyman & Landscaping Services LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Handyman",
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "10205 Zenith Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://exa.ai/library/legal/entity/n9lx1vzfz9c",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: WV Secretary of State shows the LLC (formed 2016) as dissolved; no other source found.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3021",
+   "slug": "prestige-plumbing-peterstown",
+   "name": "Prestige Plumbing LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Plumbing"
+   ],
+   "tags": [],
+   "address": "695 Broyles Cemetery Rd",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Plumber",
+   "source": "",
+   "source_url": "https://opencorpdata.com/us-wv/613538",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only as a WV Secretary of State entity formed 2026-01-21; no other source found.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3022",
+   "slug": "clarkson-lawn-care-landscaping-peterstown",
+   "name": "Clarkson Lawn Care & Landscaping LLC",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Landscaping"
+   ],
+   "tags": [],
+   "address": "148 Mountain Rd",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HomeAndConstructionBusiness",
+   "source": "",
+   "source_url": "https://opencorpdata.com/us-wv/613867",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only as a WV Secretary of State entity formed 2026-01-24; no other source found.",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "UNVERIFIED-MW3023",
+   "slug": "thompson-electric-union",
+   "name": "Thompson Electric",
+   "categories": [
+    "home"
+   ],
+   "subcategories": [
+    "Electrical",
+    "HVAC",
+    "Plumbing"
+   ],
+   "tags": [],
+   "address": "",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Electrician",
+   "source": "",
+   "source_url": "https://connect.srene.io/c/643057",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: appears only in a WV contractor-license listing (WV007865); no address, phone or site found.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
+  },
+  {
+   "id": "REAL-MW3024",
+   "slug": "monroe-health-center-union",
+   "name": "Monroe Health Center - Union Clinic",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "primary care",
+    "community health center"
+   ],
+   "address": "200 Health Center Dr",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3064",
+   "website": "https://monroehealthcenters.com/",
+   "hours_note": "Mon-Fri 7:30-6",
+   "description": "Primary care clinic of Monroe Health Center, a community health center serving Monroe County and nearby areas, with a sliding fee scale and school wellness centers.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Monroe Health Center website (locations page); Google Maps listing data (via Exa Places)",
+   "source_url": "https://monroehealthcenters.com/home/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Separate from the Monroe County Health Department. Business office at 21 Health Center Dr.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website monroehealthcenters.com (loaded when checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-MW3025",
+   "slug": "monroe-health-center-peterstown",
+   "name": "Monroe Health Center - Peterstown Clinic",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "primary care"
+   ],
+   "address": "2869 Seneca Trail S",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-4336",
+   "website": "https://monroehealthcenters.com/",
+   "hours_note": "Mon-Fri 7:30-6",
+   "description": "Peterstown primary care clinic of Monroe Health Center, on US 219.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Monroe Health Center website (locations page); WebMD provider listing",
+   "source_url": "https://monroehealthcenters.com/home/locations/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website monroehealthcenters.com (loaded when checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-MW3026",
+   "slug": "miller-family-practice-peterstown",
+   "name": "Miller Family Practice",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "family medicine",
+    "rural health clinic"
+   ],
+   "address": "3921 Seneca Trail S",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-9100",
+   "website": "",
+   "hours_note": "",
+   "description": "Family medicine and rural health clinic on Seneca Trail South in Peterstown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "Monroe County WV community directory (Stephen M. Miller, DO); Healthgrades; Vitadox",
+   "source_url": "https://www.healthgrades.com/group-directory/wv-west-virginia/peterstown/miller-family-practice-x6ct3w",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site seen; listed in provider directories"
+  },
+  {
+   "id": "REAL-MW3027",
+   "slug": "kilcollin-dental-union",
+   "name": "Kilcollin Dental - Union",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Dentists"
+   ],
+   "tags": [
+    "dentist",
+    "family dentistry"
+   ],
+   "address": "247 Health Center Dr",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3333",
+   "website": "https://www.kilcollindental.com/",
+   "hours_note": "Mon-Thu 8:30-4:30",
+   "description": "Family dental office in Union run by three Union-native Kilcollin dentists; the practice also has a Lewisburg office.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Dentist",
+   "source": "Kilcollin Dental website (Union location page); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.kilcollindental.com/locations-union",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Own website kilcollindental.com (loaded when checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-MW3028",
+   "slug": "trinity-physical-therapy-union",
+   "name": "Trinity Physical Therapy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Clinics & doctors"
+   ],
+   "tags": [
+    "physical therapy"
+   ],
+   "address": "76 Bud Ridge Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5639",
+   "website": "https://www.h2health.com/locations/greenbrier-valley-physical-therapy/trinity-wv/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Outpatient physical therapy clinic in Union, a Greenbrier Valley Physical Therapy / H2Health location; the county directory also lists massage and chiropractic.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PhysicalTherapy",
+   "source": "H2Health location page; Monroe County WV community directory; Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.h2health.com/locations/greenbrier-valley-physical-therapy/trinity-wv/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Google-based data gives the address as 76 Co Rd 219/6; the county directory says 76 Bud Ridge Rd.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "chain",
+   "web_presence_note": "Location page on the H2Health group site"
+  },
+  {
+   "id": "REAL-MW3029",
+   "slug": "fmrs-health-systems-union",
+   "name": "FMRS Health Systems - Union Office",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Mental health"
+   ],
+   "tags": [
+    "behavioral health"
+   ],
+   "address": "50 Middle St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-5452",
+   "website": "https://www.fmrs.org/",
+   "hours_note": "Mon-Fri 8-5",
+   "description": "Monroe County office of FMRS Health Systems, a behavioral-health agency serving Fayette, Monroe, Raleigh and Summers counties.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "MedicalClinic",
+   "source": "FMRS Health Systems website (service area and office statement); Google Maps listing data (via Exa Places)",
+   "source_url": "https://www.fmrs.org/",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Street address and phone come from map data; the agency's own site confirms an office in Monroe County but its contact page did not load.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "own_site",
+   "web_presence_note": "Agency website fmrs.org (loaded when checked 2026-12-14)"
+  },
+  {
+   "id": "REAL-MW3030",
+   "slug": "mane-street-salon-union",
+   "name": "Mane Street Salon",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "hair",
+    "esthetics"
+   ],
+   "address": "S Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4118",
+   "website": "",
+   "hours_note": "Tue-Fri 10-6",
+   "description": "Hair salon on South Main Street in Union with estheticians on staff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BeautySalon",
+   "source": "Birdeye business profile; BestProsInTown; Google Maps listing data (via Exa Places)",
+   "source_url": "https://reviews.birdeye.com/mane-street-salon-170204504787326",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in review directories"
+  },
+  {
+   "id": "REAL-MW3031",
+   "slug": "bella-soul-salon-spa-union",
+   "name": "Bella Soul Salon & Spa",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "hair",
+    "nails",
+    "waxing",
+    "spa"
+   ],
+   "address": "385 S Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-4213",
+   "website": "",
+   "hours_note": "",
+   "description": "Salon and spa in Union offering haircuts, waxing, manicures, pedicures and nail fills.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BeautySalon",
+   "source": "Yelp; Google Maps listing data (via Exa Places); Facebook page",
+   "source_url": "https://www.yelp.com/biz/bella-soul-salon-and-spa-union",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Yelp gives 385 S Main St; Google-based data gives 282 Main St (also the address recorded for Queen's Pizza & Subs).",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "social_only",
+   "web_presence_note": "Facebook page (about 350 followers)"
+  },
+  {
+   "id": "REAL-MW3032",
+   "slug": "color-me-crazy-salon-spa-peterstown",
+   "name": "Color Me Crazy Salon and Spa",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "hair",
+    "nails",
+    "spa"
+   ],
+   "address": "105 Market St",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-2012",
+   "website": "",
+   "hours_note": "Mon, Thu-Fri 9-7, Sat 9-2",
+   "description": "Hair salon and spa on Market Street in Peterstown offering hair and nail services.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BeautySalon",
+   "source": "Chamber of Commerce directory; BestProsInTown; Localitybiz",
+   "source_url": "https://www.chamberofcommerce.com/business-directory/west-virginia/peterstown/beauty-salon/2029473965-color-me-crazy-salon-and-spa",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; listed in business and review directories"
+  },
+  {
+   "id": "REAL-MW3033",
+   "slug": "hair-design-beauty-salon-lindside",
+   "name": "Hair Design Beauty Salon",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "hair",
+    "tanning"
+   ],
+   "address": "Route 219",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 753-9210",
+   "website": "",
+   "hours_note": "",
+   "description": "Beauty salon on US 219 in Lindside offering hair coloring, cutting, styling and tanning.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BeautySalon",
+   "source": "Monroe County WV community directory; WV Secretary of State entity #381116 (sole proprietor); Local Directory Online",
+   "source_url": "https://opengovus.com/west-virginia-business/381116",
+   "date_verified": "2026-12-14",
+   "status": "real",
+   "note": "Registry address is P.O. Box 84, Rt 219, Lindside.",
+   "lat": 37.4952,
+   "lon": -80.6241,
+   "web_presence": "directory_only",
+   "web_presence_note": "No own site or social page seen; county directory and registry only"
+  },
+  {
+   "id": "UNVERIFIED-MW3034",
+   "slug": "bambrams-fashion-flair-union",
+   "name": "Bambram's Fashion Flair",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [],
+   "address": "Maple Leaf Plaza",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BeautySalon",
+   "source": "",
+   "source_url": "https://www.wellness.com/dir/2551375/salon/bambram-s-fashion-flair/union/wv",
+   "date_verified": "",
+   "status": "unverified",
+   "note": "Unverified: one wellness-directory listing only; no phone, site or recent source.",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "web_presence": "directory_only",
+   "web_presence_note": "Seen only in a list, directory or search result"
   }
  ]
 }
