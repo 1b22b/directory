@@ -18,13 +18,15 @@ import html
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://nrvdirectory.com"
 PLACEHOLDER = "img/placeholder-nrv-business.svg"
 PLACEHOLDER_THUMB = "img/placeholder-nrv-business-thumb.svg"
 PLACEHOLDER_ALT = "NRV Business: no photo yet"
-NOINDEX = True   # sample data: set to False for launch (removes the noindex meta tag)
+PRIVATE_FIELDS = ("note", "web_presence", "web_presence_note")   # internal; kept in the private store outside the repo
+NOINDEX = False   # True adds a noindex meta tag to every generated page (the static pitch pages always stay noindex)
 
 # slug -> page details. "county" must match the "county" field in the data.
 LOCALITIES = [
@@ -136,7 +138,7 @@ def icon(cid, size=22):
 
 
 def robots_meta():
-    return '<meta name="robots" content="noindex"><!-- sample data: set NOINDEX = False in tools/build_pages.py for launch -->\n' if NOINDEX else ""
+    return '<meta name="robots" content="noindex"><!-- set NOINDEX = False in tools/build_pages.py to allow indexing -->\n' if NOINDEX else ""
 
 
 # ---------------------------------------------------------------- shared page pieces
@@ -524,17 +526,15 @@ def write_data_page(data):
 
 # ---------------------------------------------------------------- main
 def write_coverage(data):
-    """Writes reports/coverage.csv and reports/coverage.md: counts by subcategory and locality, holes, and the
-    unverified list. The reports folder is kept out of the sitemap and disallowed in robots.txt."""
+    """Writes reports/coverage.csv and reports/coverage.md from the public data only: counts of real listings by
+    subcategory and locality, and holes. Hidden listings, internal notes and web_presence live in the private store
+    outside the repo; the private reports are written by that store's private_reports.py."""
     import csv
     import io
     cats = data["categories"]
-    cat_name = dict((c["id"], c["name"]) for c in cats)
     locs = [(loc["county"], loc["state"], loc["full"]) for loc in LOCALITIES]
     NO_SUB = "(no subcategory)"
-
-    def status(l):
-        return l.get("status") or "sample"
+    real = [l for l in data["listings"] if l.get("status") == "real"]
 
     def in_loc(l, county, state):
         return l.get("county") == county and l.get("state", "VA") == state
@@ -551,57 +551,46 @@ def write_coverage(data):
             return not any(x in own for x in subs)
         return sub in subs
 
-    rows = []          # (top name, sub, locality label, real, unverified, sample, latest)
-    sub_rows = {}      # (cid, sub) -> list of (label, real, unverified, sample)
+    rows = []
+    sub_rows = {}      # (cid, sub) -> list of (label, real)
     for c in cats:
         subs = list(c.get("subcategories", []))
-        if any(has_sub(l, c["id"], NO_SUB) and status(l) != "unverified" for l in data["listings"]):
+        if any(has_sub(l, c["id"], NO_SUB) for l in real):
             subs.append(NO_SUB)
         for sub in subs:
             sub_rows[(c["id"], sub)] = []
             for county, state, label in locs:
-                mine = [l for l in data["listings"] if in_loc(l, county, state) and has_sub(l, c["id"], sub)]
-                n = dict((st, sum(1 for l in mine if status(l) == st)) for st in ("real", "unverified", "sample"))
-                dates = [l.get("date_verified") for l in mine if status(l) == "real" and l.get("date_verified")]
-                latest = max(dates) if dates else ""
-                rows.append([c["name"], sub, label, n["real"], n["unverified"], n["sample"], latest])
-                sub_rows[(c["id"], sub)].append((label, n["real"], n["unverified"], n["sample"]))
+                mine = [l for l in real if in_loc(l, county, state) and has_sub(l, c["id"], sub)]
+                dates = [l.get("date_verified") for l in mine if l.get("date_verified")]
+                rows.append([c["name"], sub, label, len(mine), max(dates) if dates else ""])
+                sub_rows[(c["id"], sub)].append((label, len(mine)))
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
-    w.writerow(["top_category", "subcategory", "locality", "real", "unverified", "sample", "latest_date_verified"])
+    w.writerow(["top_category", "subcategory", "locality", "real", "latest_date_verified"])
     w.writerows(rows)
     write("reports/coverage.csv", buf.getvalue())
 
-    # top category x locality
     grid = {}
     for c in cats:
         for county, state, label in locs:
-            mine = [l for l in data["listings"] if in_loc(l, county, state) and c["id"] in l.get("categories", [])]
-            grid[(c["id"], label)] = tuple(sum(1 for l in mine if status(l) == st) for st in ("real", "unverified", "sample"))
+            grid[(c["id"], label)] = sum(1 for l in real if in_loc(l, county, state) and c["id"] in l.get("categories", []))
     short = [county if county != "Radford" else "Radford city" for county, state, label in locs]
     out = ["# Coverage report", "",
            "Regenerated by `python3 tools/build_pages.py` from `data/sample-data.json`. Do not edit by hand.",
-           "Counts are real / unverified unless a column says otherwise. Unverified entries are hidden on the site.", ""]
-    tot = dict((st, sum(1 for l in data["listings"] if status(l) == st)) for st in ("real", "unverified", "sample"))
-    out += ["Totals: %d real, %d unverified (hidden), %d sample." % (tot["real"], tot["unverified"], tot["sample"]), ""]
-    out += ["## 1. Top category by locality (real/unverified)", "",
+           "Counts are real, verified public listings.", "",
+           "Total: %d real listings." % len(real), ""]
+    out += ["## 1. Top category by locality", "",
             "| Top category | " + " | ".join(short) + " | Total |",
             "|---|" + "---:|" * (len(short) + 1)]
     for c in cats:
-        cells = ["%d/%d" % grid[(c["id"], label)][:2] for county, state, label in locs]
-        r = sum(grid[(c["id"], label)][0] for county, state, label in locs)
-        u = sum(grid[(c["id"], label)][1] for county, state, label in locs)
-        out.append("| %s | %s | %d/%d |" % (c["name"], " | ".join(cells), r, u))
-    cells = []
-    for county, state, label in locs:
-        mine = [l for l in data["listings"] if in_loc(l, county, state)]
-        cells.append("%d/%d" % (sum(1 for l in mine if status(l) == "real"), sum(1 for l in mine if status(l) == "unverified")))
-    out += ["| **All listings** | " + " | ".join("**%s**" % x for x in cells) + " | **%d/%d** |" % (tot["real"], tot["unverified"]), ""]
+        cells = [str(grid[(c["id"], label)]) for county, state, label in locs]
+        out.append("| %s | %s | %d |" % (c["name"], " | ".join(cells), sum(grid[(c["id"], label)] for county, state, label in locs)))
+    cells = [sum(1 for l in real if in_loc(l, county, state)) for county, state, label in locs]
+    out += ["| **All listings** | " + " | ".join("**%d**" % x for x in cells) + " | **%d** |" % len(real), ""]
 
-    # holes
     out += ["## 2. Holes", "", "### Top categories with 0 real listings in a locality", ""]
     for c in cats:
-        miss = [label for county, state, label in locs if grid[(c["id"], label)][0] == 0]
+        miss = [label for county, state, label in locs if grid[(c["id"], label)] == 0]
         if miss:
             out.append("- %s: %s" % (c["name"], ", ".join(miss)))
     out += ["", "### Subcategories with 0 real listings in a locality", ""]
@@ -609,63 +598,9 @@ def write_coverage(data):
         for sub in [k[1] for k in sub_rows if k[0] == c["id"]]:
             miss = [x[0] for x in sub_rows[(c["id"], sub)] if x[1] == 0]
             if miss:
-                where = "all 7 localities" if len(miss) == len(locs) else ", ".join(miss)
+                where = "all %d localities" % len(locs) if len(miss) == len(locs) else ", ".join(miss)
                 out.append("- %s > %s: %s" % (c["name"], sub, where))
-    out += ["", "### Still on sample data", ""]
-    samples = sorted([l for l in data["listings"] if status(l) == "sample"], key=lambda l: (l.get("county", ""), l["name"].lower()))
-    if not samples:
-        out.append("- none")
-    for county, state, label in locs:
-        mine = [l for l in samples if in_loc(l, county, state)]
-        if mine:
-            out.append("- %s (%d): %s" % (label, len(mine), "; ".join(
-                "%s [%s]" % (l["name"], ", ".join(cat_name.get(x, x) for x in l.get("categories", []))) for l in mine)))
     out.append("")
-
-    # unverified
-    hidden = [l for l in data["listings"] if status(l) == "unverified"]
-    out += ["## 3. Unverified entries (hidden), by locality", "",
-            "%d entries. Each note says why it is unverified and where it was seen." % len(hidden), ""]
-    for county, state, label in locs:
-        mine = sorted([l for l in hidden if in_loc(l, county, state)], key=lambda l: l["name"].lower())
-        if not mine:
-            continue
-        out += ["### %s (%d)" % (label, len(mine)), ""]
-        for l in mine:
-            cats_txt = ", ".join(cat_name.get(x, x) for x in l.get("categories", []))
-            subs_txt = ", ".join(l.get("subcategories") or [])
-            out.append("- **%s** (%s%s, %s): %s" % (l["name"], cats_txt, " / " + subs_txt if subs_txt else "", l.get("town", ""),
-                                                    (l.get("note") or "(no note)").replace("\n", " ")))
-        out.append("")
-
-    # web presence (real and unverified listings; sample data is invented and left out)
-    WP = ["own_site", "chain", "social_only", "directory_only", "broken", "unknown"]
-    real_unv = [l for l in data["listings"] if status(l) in ("real", "unverified")]
-    out += ["## 4. Web presence", "",
-            "`web_presence` is an internal field (never shown on the site): `own_site` = a working site of its own; `chain` = corporate or chain location page; "
-            "`social_only` = Facebook or social media only; `directory_only` = known only from directories, lists or registries; `broken` = site dead, for sale, spam or not loading; "
-            "`unknown`. Counts cover real and unverified listings; sample data is left out.", "",
-            "| Locality | " + " | ".join(WP) + " | Total |", "|---|" + "---:|" * (len(WP) + 1)]
-    for county, state, label in locs:
-        mine = [l for l in real_unv if in_loc(l, county, state)]
-        cnt = dict((k, sum(1 for l in mine if l.get("web_presence", "unknown") == k)) for k in WP)
-        out.append("| %s | %s | %d |" % (label, " | ".join(str(cnt[k]) for k in WP), len(mine)))
-    cnt = dict((k, sum(1 for l in real_unv if l.get("web_presence", "unknown") == k)) for k in WP)
-    out += ["| **All** | " + " | ".join("**%d**" % cnt[k] for k in WP) + " | **%d** |" % len(real_unv), "",
-            "### Pitch list: non-chain listings that are social_only, directory_only or broken", "",
-            "Format: name (category / subcategory, town) [real or unverified] web presence: note.", ""]
-    for county, state, label in locs:
-        mine = sorted([l for l in real_unv if in_loc(l, county, state) and l.get("web_presence") in ("social_only", "directory_only", "broken")],
-                      key=lambda l: (l.get("categories", [""])[0], l["name"].lower()))
-        if not mine:
-            continue
-        out += ["#### %s (%d)" % (label, len(mine)), ""]
-        for l in mine:
-            subs_txt = ", ".join(l.get("subcategories") or [])
-            out.append("- %s (%s%s, %s) [%s] %s%s" % (
-                l["name"], cat_name.get(l["categories"][0], l["categories"][0]) if l.get("categories") else "", " / " + subs_txt if subs_txt else "",
-                l.get("town", ""), status(l), l.get("web_presence"), (": " + l["web_presence_note"]) if l.get("web_presence_note") else ""))
-        out.append("")
     write("reports/coverage.md", "\n".join(out))
 
 
@@ -675,10 +610,15 @@ def main():
     CAT.clear()
     for c in data["categories"]:
         CAT[c["id"]] = c
-    # status "unverified" = kept in the data for Brian to check later, never shown on the site.
-    # Change its status to "real" and rebuild to publish it.
-    hidden = [l for l in data["listings"] if l.get("status") == "unverified"]
-    listings = sorted([l for l in data["listings"] if l.get("status") != "unverified"], key=lambda l: l["name"].lower())
+    # The public data holds only real listings with public fields. Hidden (status "unverified") listings and the internal
+    # fields note, web_presence and web_presence_note live in the private store outside the repo. If any of them turns up
+    # here (for example from an old data file), stop rather than publish it.
+    bad_status = [l.get("slug") for l in data["listings"] if l.get("status") != "real"]
+    bad_fields = [l.get("slug") for l in data["listings"] if any(k in l for k in PRIVATE_FIELDS)]
+    if bad_status or bad_fields:
+        sys.exit("data/sample-data.json must hold only real listings and public fields. Not real: %s. With private fields (%s): %s"
+                 % (", ".join(map(str, bad_status[:10])) or "none", ", ".join(PRIVATE_FIELDS), ", ".join(map(str, bad_fields[:10])) or "none"))
+    listings = sorted([dict(l) for l in data["listings"]], key=lambda l: l["name"].lower())
     zips = {}
     zp = os.path.join(ROOT, "data", "zips.json")
     if os.path.exists(zp):
@@ -716,24 +656,22 @@ def main():
     urls.append("%s/%s/" % (DOMAIN, DATA_PAGE))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join("  <url><loc>%s</loc></url>\n" % u for u in urls) + "</urlset>\n")
-    write("robots.txt", "# Prototype with sample data: pages carry noindex. For launch, set NOINDEX = False in tools/build_pages.py and keep the line below.\n"
+    write("robots.txt", "# NRV Directory. Search engines may crawl the site.\n"
           "User-agent: *\nAllow: /\nDisallow: /reports/\nSitemap: %s/sitemap.xml\n" % DOMAIN)
     write_coverage(data)
-    # the browser copy of the data leaves out unverified entries; data/sample-data.json keeps them
+    # the browser copy of the data (only real listings and public fields, like data/sample-data.json)
     public = dict(data)
-    # web_presence and web_presence_note are internal (used by reports/coverage.md) and stay out of the browser copy
-    public["listings"] = [dict((k, v) for k, v in l.items() if k not in ("web_presence", "web_presence_note"))
-                          for l in data["listings"] if l.get("status") != "unverified"]
+    public["listings"] = [dict((k, v) for k, v in l.items() if k not in PRIVATE_FIELDS) for l in listings]
     write("data/sample-data.js", "window.NRV_DATA = " + json.dumps(public) + ";\n")
-    # remove listing pages left over from entries that are now unverified or deleted
+    # remove listing pages left over from entries that are now hidden or deleted
     keep = set(l["slug"] + ".html" for l in listings) | set(["pitch-a.html", "pitch-b.html", "pitch-c.html"])
     ldir = os.path.join(ROOT, "listing")
     for fn in sorted(os.listdir(ldir)):
         if fn.endswith(".html") and fn not in keep:
             os.remove(os.path.join(ldir, fn))
             print("removed stale listing/%s" % fn)
-    print("Built index.html, %d county pages, %d listing pages, sitemap.xml (%d URLs). Hidden unverified entries: %d."
-          % (len(LOCALITIES), len(listings), len(urls), len(hidden)))
+    print("Built index.html, %d county pages, %d listing pages, sitemap.xml (%d URLs)."
+          % (len(LOCALITIES), len(listings), len(urls)))
 
 
 if __name__ == "__main__":

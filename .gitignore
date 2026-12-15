@@ -2,3 +2,11 @@ __pycache__/
 *.pyc
 tools/2025_Gaz_zcta_national.txt
 screenshots/
+
+# private data and private reports must never be committed (they live outside the repo, in /workspace/directory-private/)
+directory-private/
+private-data.json
+private_reports.py
+gro-48-*
+reports/private/
+*.private.json

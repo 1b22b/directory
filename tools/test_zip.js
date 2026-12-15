@@ -79,28 +79,41 @@ const rf=c=>real.filter(l=>l.categories.includes('food')&&l.county===c).length; 
 ok(data.listings.every(l=>l.status==='real'),'every public listing is marked real');
 ok(!allListings.some(l=>l.status==='sample')&&!fs.readdirSync(path.join(root,'listing')).some(f=>f.startsWith('sample-')),'no sample listings remain in the data, and no sample listing pages remain');
 real.forEach(l=>{ if(!fs.existsSync(path.join(root,'listing',l.slug+'.html'))) throw new Error('no page for '+l.slug); }); ok(true,'every real listing has a listing page');
-// 11. unverified entries are kept in the data but hidden everywhere on the site
-const unv=allListings.filter(l=>l.status==='unverified');
-ok(unv.length>=1||true,unv.length+' unverified entries are kept in data/sample-data.json');
-ok(unv.every(l=>l.note),'every unverified entry has a note');
+// 11. private data stays out of the public repo: no unverified listings, no internal fields (note, web_presence, web_presence_note)
+const PRIV=['note','web_presence','web_presence_note'];
+const tracked=require('child_process').execSync('git ls-files -z',{cwd:root}).toString().split('\0').filter(Boolean);
+const isText=f=>/\.(json|js|html|md|csv|txt|xml|py|svg|css)$/.test(f)||f==='.gitignore';
+const readT=f=>fs.readFileSync(path.join(root,f),'utf8');
+ok(allListings.every(l=>l.status==='real')&&!allListings.some(l=>String(l.id).startsWith('UNVERIFIED-')),'public data/sample-data.json has no unverified (or sample) listings: all '+allListings.length+' are real');
+ok(allListings.every(l=>PRIV.every(k=>!(k in l))),'public data/sample-data.json has no web_presence, web_presence_note or note fields');
+const privLeak=tracked.filter(f=>/^data\//.test(f)&&isText(f)&&(/"(web_presence|web_presence_note|note)"\s*:/.test(readT(f))||/"status"\s*:\s*"unverified"/.test(readT(f))||/UNVERIFIED-/.test(readT(f))));
+ok(privLeak.length===0,'no tracked file in data/ holds unverified listings, notes or web_presence'+(privLeak.length?': '+privLeak:''));
+const unvLeak=tracked.filter(f=>isText(f)&&f!=="tools/test_zip.js"&&/UNVERIFIED-/.test(readT(f)));
+ok(unvLeak.length===0,'no tracked file names a hidden listing id or carries an unverified status'+(unvLeak.length?': '+unvLeak:''));
 const pub=fs.readFileSync(path.join(root,'data/sample-data.js'),'utf8');
-const pages=['index.html','sitemap.xml'].concat(fs.readdirSync(root).filter(f=>fs.existsSync(path.join(root,f,'index.html'))).map(f=>f+'/index.html'));
-unv.forEach(l=>{
-  const hit=pages.filter(p=>fs.readFileSync(path.join(root,p),'utf8').includes(l.slug));
-  if(hit.length||pub.includes(l.slug)||fs.existsSync(path.join(root,'listing',l.slug+'.html'))) throw new Error('unverified entry visible: '+l.slug+' '+hit);
-});
-ok(true,'no unverified entry appears in index.html, county pages, sitemap.xml, data/sample-data.js, or as a listing page');
-ok(!S.search(allListings&&{listings:allListings},zips,{radius:0}).results.some(x=>x.listing.status==='unverified'),'search never returns unverified entries');
-// 12. coverage report is rebuilt, and kept out of the sitemap; robots.txt disallows it
+ok(!/unverified/i.test(pub)&&!pub.includes('web_presence'),'data/sample-data.js has no unverified entries and no web_presence');
+// 12. coverage report is rebuilt from public data only (no hidden counts, notes or web presence), and kept out of the sitemap
 const cov=fs.readFileSync(path.join(root,'reports/coverage.csv'),'utf8').trim().split('\n');
-ok(cov[0]==='top_category,subcategory,locality,real,unverified,sample,latest_date_verified'&&cov.length>500,'reports/coverage.csv exists with header and '+ (cov.length-1)+' rows');
+ok(cov[0]==='top_category,subcategory,locality,real,latest_date_verified'&&cov.length>500,'reports/coverage.csv has the public header (no unverified/sample columns) and '+(cov.length-1)+' rows');
 const md=fs.readFileSync(path.join(root,'reports/coverage.md'),'utf8');
-ok(md.includes('## 1. Top category by locality')&&md.includes('## 2. Holes')&&md.includes('## 3. Unverified entries')&&allListings.filter(l=>l.status==='unverified').every(l=>md.includes('**'+l.name+'**')),'reports/coverage.md has the three parts and lists every unverified entry');
+const repLeak=tracked.filter(f=>/^reports\//.test(f)&&/unverified|web_presence|hidden|pitch list|UNVERIFIED-/i.test(readT(f)));
+ok(md.includes('## 1. Top category by locality')&&md.includes('## 2. Holes')&&repLeak.length===0,'reports/coverage.md has the public parts and reports/ mentions no hidden listings, notes or web presence'+(repLeak.length?': '+repLeak:''));
 ok(!sitemap.includes('/reports/')&&fs.readFileSync(path.join(root,'robots.txt'),'utf8').includes('Disallow: /reports/'),'reports/ is out of the sitemap and disallowed in robots.txt');
-// 13. web_presence is set on every listing, valid, and not exposed in the browser copy
-const WPV=['own_site','chain','social_only','directory_only','broken','unknown'];
-ok(allListings.every(l=>WPV.includes(l.web_presence)),'every listing (real, unverified) has a valid web_presence');
-ok(!pub.includes('web_presence')&&!md.includes('undefined'),'web_presence stays out of data/sample-data.js; report has a Web presence section: '+md.includes('## 4. Web presence'));
+ok(!tracked.some(f=>/(^|\/)(private-data\.json|gro-48-.*|private_reports\.py)$/.test(f)),'no private store or GRO-48 report file is tracked');
+// 13. search engines: indexing on, robots.txt allows crawling and names the sitemap, canonical/og URLs on https://nrvdirectory.com/
+const robotsTxt=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
+ok(/NOINDEX = False/.test(fs.readFileSync(path.join(root,'tools/build_pages.py'),'utf8')),'NOINDEX is False in tools/build_pages.py');
+const publicPages=['index.html','about-the-data/index.html'].concat(Object.keys(loc).map(k=>k+'/index.html')).concat(data.listings.map(l=>'listing/'+l.slug+'.html'));
+const stillNoindex=publicPages.filter(f=>/noindex/i.test(readT(f)));
+ok(stillNoindex.length===0,'none of the '+publicPages.length+' public pages carries noindex'+(stillNoindex.length?': '+stillNoindex.slice(0,5):''));
+ok(/^User-agent: \*\s*$/m.test(robotsTxt)&&/^Allow: \/\s*$/m.test(robotsTxt)&&!/^Disallow: \/\s*$/m.test(robotsTxt)&&robotsTxt.includes('Sitemap: https://nrvdirectory.com/sitemap.xml'),'robots.txt allows crawling and points to https://nrvdirectory.com/sitemap.xml');
+const locs=(sitemap.match(/<loc>([^<]+)<\/loc>/g)||[]).map(x=>x.slice(5,-6));
+ok(locs.length>0&&locs.every(u=>u.startsWith('https://nrvdirectory.com/'))&&!locs.some(u=>/pitch/.test(u)),'all '+locs.length+' sitemap URLs use https://nrvdirectory.com/, and no pitch page is listed');
+const badCanon=publicPages.filter(f=>{const h=readT(f);const m=h.match(/<link rel="canonical" href="([^"]*)">/);const o=h.match(/<meta property="og:url" content="([^"]*)">/);return !m||!m[1].startsWith('https://nrvdirectory.com/')||(o&&!o[1].startsWith('https://nrvdirectory.com/'));});
+ok(badCanon.length===0,'every public page has a canonical URL on https://nrvdirectory.com/ (and og:url too where present)'+(badCanon.length?': '+badCanon.slice(0,5):''));
+ok(['pitches.html','listing/pitch-a.html','listing/pitch-b.html','listing/pitch-c.html'].every(f=>readT(f).includes('noindex')),'the design pitch pages stay noindex');
+const rootLinks=publicPages.filter(f=>/(href|src|action)="\//.test(readT(f).replace(/(href|src|action)="\/\//g,'')));
+ok(rootLinks.length===0,'no public page uses a root-relative link that would break if the site were served from a subfolder'+(rootLinks.length?': '+rootLinks.slice(0,5):''));
 // 14. public data page: real counts only, no unverified names, no web_presence; footer link on the pages; header tagline removed
 const dp=fs.readFileSync(path.join(root,'about-the-data/index.html'),'utf8');
 const dcsv=fs.readFileSync(path.join(root,'about-the-data/public-counts.csv'),'utf8');
@@ -111,7 +124,7 @@ ok(!dp.includes('web_presence')&&!dcsv.includes('web_presence')&&!/unverified/i.
 const realN=allListings.filter(l=>l.status==='real').length;
 const topRows=dcsv.trim().split('\n').slice(1).filter(r=>r.startsWith('top category,'));
 ok(topRows.reduce((a,r)=>a+Number(r.split(',').pop()),0)>=realN&&dp.includes('<td>'+realN+'</td>'),'data CSV top-category counts cover the '+realN+' real listings (a listing can be in more than one category) and the page total equals '+realN);
-ok(dp.includes('noindex')&&sitemap.includes('/about-the-data/</loc>'),'data page is noindex and is in sitemap.xml');
+ok(!dp.includes('noindex')&&sitemap.includes('/about-the-data/</loc>'),'data page is indexable and is in sitemap.xml');
 ok(['index.html','giles/index.html','listing/'+allListings.find(l=>l.status==='real').slug+'.html'].every(f=>fs.readFileSync(path.join(root,f),'utf8').includes('href="../about-the-data/"')||fs.readFileSync(path.join(root,f),'utf8').includes('href="about-the-data/"')),'footer link to the data page is on the home, county and listing pages');
 ok(!fs.readFileSync(path.join(root,'index.html'),'utf8').includes('class="tag"')&&!fs.readFileSync(path.join(root,'giles/index.html'),'utf8').includes('class="tag"'),'header tagline/intro text is removed from the home and county pages');
 console.log('\nAll '+n+' checks passed.');
