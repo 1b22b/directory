@@ -1,7 +1,7 @@
 /* NRV Directory prototype. Palette and type follow the GCHS/NRG document viewer. */
 @font-face { font-family: Garamond12R; src: url('../fonts/Garamond1R.woff') format('woff'); font-style: normal; font-weight: normal; }
 @font-face { font-family: Garamond12R; src: url('../fonts/EBGaramond-Italic.woff2') format('woff2'); font-style: italic; font-weight: normal; }
-:root { --parch:#e9e1cd; --paper:#fbf7ec; --ink:#1f1b16; --muted:#5a4f40; --red:#8a1f12; --blue:#2f6f9f; --green:#3d5a3a; --rule:#b8a37a; }
+:root { --parch:#CDE9DB; --paper:#ECFBFB; --ink:#1f1b16; --muted:#405A40; --red:#8a1f12; --blue:#2f6f9f; --green:#3d5a3a; --rule:#b8a37a; }
 *,*::before,*::after { box-sizing:border-box; }
 html { -webkit-text-size-adjust:100%; }
 body { margin:0; font:18px/1.5 Garamond12R, "EB Garamond", Garamond, Georgia, serif; color:var(--ink); background:var(--parch); }
