@@ -15,7 +15,7 @@ a { color:var(--green); } a:hover { color:#0a3fd0; }
 .cat-dot svg { width:62%; height:62%; }
 
 /* ----- landing ----- */
-.masthead { position:relative; text-align:center; padding:12px 16px 10px; background:linear-gradient(rgba(233,225,205,.80),rgba(233,225,205,.93)), url("../images/hero-new-river-trail.jpg") center 40%/cover; border-bottom:1px solid var(--rule); }
+.masthead { position:relative; text-align:center; padding:12px 16px 10px; background:linear-gradient(rgba(233,225,205,.80),rgba(233,225,205,.93)), url("../images/bg.jpg") center 40%/cover; border-bottom:1px solid var(--rule); }
 .masthead .logo { width:min(420px,86vw); margin:0 auto; }
 .masthead .tag { margin:8px auto 0; max-width:640px; font-size:19px; color:#3b342b; }
 .wavy { display:block; width:min(560px,90%); height:14px; margin:14px auto 0; opacity:.55; }
