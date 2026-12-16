@@ -6,7 +6,7 @@
 html { -webkit-text-size-adjust:100%; }
 body { margin:0; font:18px/1.5 Garamond12R, "EB Garamond", Garamond, Georgia, serif; color:var(--ink); background:var(--parch); }
 img { max-width:100%; display:block; }
-a { color:var(--red); } a:hover { color:#0a3fd0; }
+a { color:var(--green); } a:hover { color:#0a3fd0; }
 :focus-visible { outline:3px solid var(--red); outline-offset:2px; }
 .sample-bar { background:#fdf4c7; border-bottom:1px solid #d9c987; text-align:center; font:14px/1.4 Arial, Helvetica, sans-serif; padding:6px 10px; color:#4a3d10; }
 .sample-bar a { color:#4a3d10; }
