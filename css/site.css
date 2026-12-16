@@ -38,7 +38,7 @@ h2.sec::after { content:""; display:block; width:56px; border-top:2px solid var(
 .field { display:flex; flex-direction:column; font:700 13px Arial, Helvetica, sans-serif; color:#5a3d1c; gap:3px; }
 .field input, .field select { font:17px Garamond12R, Georgia, serif; padding:6px 8px; border:1px solid #888; border-radius:3px; background:#fff; min-width:120px; }
 .field input.zip { width:110px; min-width:0; letter-spacing:1px; }
-.btn { font:700 14px Arial, Helvetica, sans-serif; background:#f4efe3; color:#222; border:1px solid #888; border-radius:3px; padding:8px 12px; cursor:pointer; }
+.btn { font:700 14px Arial, Helvetica, sans-serif; background:#E5FFDE; color:#222; border:1px solid #888; border-radius:3px; padding:8px 12px; cursor:pointer; }
 .btn:hover { background:var(--parch); } .btn.primary { background:var(--red); color:#fff; border-color:var(--red); }
 .check { display:flex; gap:8px; align-items:center; font:15px Arial, Helvetica, sans-serif; margin-top:10px; }
 .status { margin:12px 0 4px; font:15px Arial, Helvetica, sans-serif; color:#3b342b; min-height:1.3em; }
