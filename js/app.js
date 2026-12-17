@@ -93,7 +93,7 @@
   $('random').addEventListener('click', function () {
     if (!lastResult.length) return;
     var x = lastResult[Math.floor(Math.random() * lastResult.length)].listing, node = $(x.slug);
-    if (node) { node.scrollIntoView({ behavior: 'smooth', block: 'center' }); node.style.outline = '3px solid #8a1f12'; setTimeout(function () { node.style.outline = ''; }, 2500); }
+    if (node) { node.scrollIntoView({ behavior: 'smooth', block: 'center' }); node.style.outline = '3px solid #2f627f'; setTimeout(function () { node.style.outline = ''; }, 2500); }
   });
   $('reset').addEventListener('click', function () { $('zip').value = ''; $('q').value = ''; $('radius').value = DEFAULT_RADIUS; $('online').checked = false; state.geo = null; setCategory('', false); });
 

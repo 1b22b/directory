@@ -9,11 +9,11 @@
 .tscroll { overflow-x:auto; margin:6px 0 10px; }
 .dtable { border-collapse:collapse; width:100%; background:var(--paper); font:15px Arial, Helvetica, sans-serif; }
 .dtable th, .dtable td { border:1px solid var(--rule); padding:6px 10px; text-align:right; }
-.dtable thead th { background:rgba(233,225,205,.7); text-align:right; font-weight:bold; }
+.dtable thead th { background:#e6efe9; text-align:right; font-weight:bold; }
 .dtable th:first-child, .dtable thead th:first-child { text-align:left; }
 .dtable tbody th { font-weight:normal; }
 .dtable tbody th .cat-dot { margin-right:6px; vertical-align:middle; }
-.dtable tfoot th, .dtable tfoot td { font-weight:bold; background:rgba(233,225,205,.45); }
+.dtable tfoot th, .dtable tfoot td { font-weight:bold; background:#eef4f0; }
 .data h3 { font-weight:normal; font-size:24px; margin:22px 0 6px; display:flex; align-items:center; gap:8px; }
 .data .jump { list-style:none; margin:8px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:4px 16px; font:14px Arial, Helvetica, sans-serif; }
 .footband .data-link { margin:10px 0 0; font-size:13px; }
