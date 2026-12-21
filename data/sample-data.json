@@ -59383,6 +59383,268 @@
    "status": "real",
    "lat": 37.5863,
    "lon": -80.351
+  },
+  {
+   "id": "REAL-BOWL001",
+   "slug": "its-game-time-at-the-superbowl",
+   "name": "It's Game Time at the Superbowl",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "bowling",
+    "laser tag",
+    "arcade",
+    "axe throwing",
+    "leagues",
+    "bar & grill"
+   ],
+   "address": "375 Arbor Dr NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-5525",
+   "website": "https://nrvsuperbowl.net/",
+   "hours_note": "",
+   "description": "Family entertainment center on Arbor Drive in Christiansburg with bowling lanes for open and league bowling, laser tag, axe throwing, a redemption arcade and a bar and grill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BowlingAlley",
+   "source": "Business website (nrvsuperbowl.net); Macaroni KID New River Valley listing",
+   "source_url": "https://nrvsuperbowl.net/",
+   "date_verified": "2026-12-21",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-BOWL002",
+   "slug": "b-roll-bowling-blacksburg",
+   "name": "B-Roll Bowling (B&B Theatres Blacksburg 11)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "bowling",
+    "movie theater",
+    "arcade",
+    "lane reservations"
+   ],
+   "address": "1614 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 616-2126",
+   "website": "https://www.bbtheatres.com/bowling-blacksburg/",
+   "hours_note": "",
+   "description": "Bowling alley inside B&B Theatres Blacksburg 11 on South Main Street in Blacksburg, with lane reservations, shoe rental and group rates, alongside the movie theaters, arcade and sports bar.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BowlingAlley",
+   "source": "B&B Theatres B-Roll Bowling page; Visit SWVA",
+   "source_url": "https://www.bbtheatres.com/bowling-blacksburg/",
+   "date_verified": "2026-12-21",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-BOWL003",
+   "slug": "breakzone-virginia-tech",
+   "name": "Breakzone (Virginia Tech)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "bowling",
+    "billiards",
+    "table tennis",
+    "cosmic bowling",
+    "Virginia Tech"
+   ],
+   "address": "117 Squires Student Center, 290 College Ave",
+   "town": "Blacksburg",
+   "zip": "24061",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 231-4476",
+   "website": "https://campuslife.vt.edu/student_centers/Squires/BreakZone.html",
+   "hours_note": "",
+   "description": "Virginia Tech's recreation center in Squires Student Center in Blacksburg, with bowling lanes, billiards and table tennis, cosmic and moonlight bowling nights, and tournaments. Open to students, faculty, guests and alumni.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BowlingAlley",
+   "source": "Virginia Tech Student Engagement and Campus Life, Breakzone page",
+   "source_url": "https://campuslife.vt.edu/student_centers/Squires/BreakZone.html",
+   "date_verified": "2026-12-21",
+   "status": "real",
+   "lat": 37.2258,
+   "lon": -80.4262
+  },
+  {
+   "id": "REAL-BOWL004",
+   "slug": "bonnie-bowling-and-game-room",
+   "name": "Bonnie Bowling & Game Room (Radford University)",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "bowling",
+    "cosmic bowling",
+    "billiards",
+    "ping pong",
+    "arcade",
+    "Radford University"
+   ],
+   "address": "Hurlburt Student Center (The Bonnie), Jefferson St",
+   "town": "Radford",
+   "zip": "24142",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 831-5492",
+   "website": "https://www.radford.edu/student-involvement/facilities.html",
+   "hours_note": "",
+   "description": "Game room in Radford University's Hurlburt Student Center (\"The Bonnie\") on Jefferson Street in Radford, with eight regulation bowling lanes with cosmic bowling, plus billiards, ping pong and video games. Renovated and reopened in October 2025.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BowlingAlley",
+   "source": "Radford University Student Involvement facilities page; WSLS (Oct 23, 2025); uscity.net listing (listed as RU Game Room, 2020 E Main St)",
+   "source_url": "https://www.radford.edu/student-involvement/facilities.html",
+   "date_verified": "2026-12-21",
+   "status": "real",
+   "lat": 37.1382,
+   "lon": -80.5508
+  },
+  {
+   "id": "REAL-BOWL005",
+   "slug": "mountaineer-bowling-lanes",
+   "name": "Mountaineer Bowling Lanes",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "bowling",
+    "leagues",
+    "tournaments",
+    "billiards",
+    "pro shop",
+    "arcade",
+    "birthday parties"
+   ],
+   "address": "3224 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-7037",
+   "website": "https://www.mountaineerbowling.com/",
+   "hours_note": "",
+   "description": "Synthetic 28-lane bowling center on East Cumberland Road in Bluefield, West Virginia, with automatic scoring, leagues, tournaments, kids leagues, birthday parties, a snack bar, billiard tables, a pro shop and a game room. Home of the Mountaineer Sports Lounge.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BowlingAlley",
+   "source": "Business website (mountaineerbowling.com)",
+   "source_url": "https://www.mountaineerbowling.com/",
+   "date_verified": "2026-12-21",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049
+  },
+  {
+   "id": "REAL-BOWL006",
+   "slug": "green-valley-bowling-center",
+   "name": "Green Valley Bowling Center",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "bowling",
+    "billiards",
+    "arcade",
+    "concessions",
+    "family"
+   ],
+   "address": "501 Airport Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 327-0481",
+   "website": "",
+   "hours_note": "",
+   "description": "Bowling center on Airport Road in the Green Valley area of Bluefield, West Virginia, with bowling lanes, a billiards room, video games and concessions.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BowlingAlley",
+   "source": "West Virginia Tourism listing; Strike Spots Bluefield bowling centers list; localitybiz listing",
+   "source_url": "https://wvtourism.com/company/green-valley-bowling-center-2/",
+   "date_verified": "2026-12-21",
+   "status": "real",
+   "lat": 37.306,
+   "lon": -81.2049
+  },
+  {
+   "id": "REAL-BOWL007",
+   "slug": "fireside-lanes-cedar-bluff",
+   "name": "Fireside Lanes",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "bowling",
+    "laser bowling",
+    "leagues",
+    "tournaments",
+    "birthday parties"
+   ],
+   "address": "146 Cordelia St",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-5408",
+   "website": "",
+   "hours_note": "",
+   "description": "Bowling alley on Cordelia Street in Cedar Bluff with open bowling, leagues, tournaments, birthday parties and laser bowling on Friday and Saturday nights. Food and drinks available.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BowlingAlley",
+   "source": "Heart of Appalachia listing; Visit SWVA listing",
+   "source_url": "https://heartofappalachia.com/places/fireside-lanes/",
+   "date_verified": "2026-12-21",
+   "status": "real",
+   "lat": 37.0161,
+   "lon": -81.7914
   }
  ]
 }
