@@ -487,10 +487,10 @@ Farms & Markets,Farmers markets,"City of Radford, Virginia",1,2026-12-14
 Farms & Markets,Farmers markets,"Tazewell County, Virginia",0,
 Farms & Markets,Farmers markets,"Mercer County, West Virginia",0,
 Farms & Markets,Farmers markets,"Monroe County, West Virginia",0,
-Farms & Markets,Farm stands,"Giles County, Virginia",0,
+Farms & Markets,Farm stands,"Giles County, Virginia",1,2026-12-21
 Farms & Markets,Farm stands,"Pulaski County, Virginia",0,
 Farms & Markets,Farm stands,"Montgomery County, Virginia",0,
-Farms & Markets,Farm stands,"Floyd County, Virginia",0,
+Farms & Markets,Farm stands,"Floyd County, Virginia",1,2026-12-21
 Farms & Markets,Farm stands,"City of Radford, Virginia",0,
 Farms & Markets,Farm stands,"Tazewell County, Virginia",0,
 Farms & Markets,Farm stands,"Mercer County, West Virginia",0,
@@ -519,22 +519,22 @@ Farms & Markets,Meat & dairy,"City of Radford, Virginia",0,
 Farms & Markets,Meat & dairy,"Tazewell County, Virginia",0,
 Farms & Markets,Meat & dairy,"Mercer County, West Virginia",0,
 Farms & Markets,Meat & dairy,"Monroe County, West Virginia",0,
-Farms & Markets,Nurseries,"Giles County, Virginia",0,
+Farms & Markets,Nurseries,"Giles County, Virginia",1,2026-12-21
 Farms & Markets,Nurseries,"Pulaski County, Virginia",0,
-Farms & Markets,Nurseries,"Montgomery County, Virginia",0,
-Farms & Markets,Nurseries,"Floyd County, Virginia",0,
+Farms & Markets,Nurseries,"Montgomery County, Virginia",1,2026-12-21
+Farms & Markets,Nurseries,"Floyd County, Virginia",2,2026-12-21
 Farms & Markets,Nurseries,"City of Radford, Virginia",0,
-Farms & Markets,Nurseries,"Tazewell County, Virginia",0,
-Farms & Markets,Nurseries,"Mercer County, West Virginia",0,
+Farms & Markets,Nurseries,"Tazewell County, Virginia",1,2026-12-21
+Farms & Markets,Nurseries,"Mercer County, West Virginia",1,2026-12-21
 Farms & Markets,Nurseries,"Monroe County, West Virginia",0,
-Farms & Markets,(no subcategory),"Giles County, Virginia",0,
+Farms & Markets,(no subcategory),"Giles County, Virginia",3,2026-12-21
 Farms & Markets,(no subcategory),"Pulaski County, Virginia",0,
-Farms & Markets,(no subcategory),"Montgomery County, Virginia",0,
-Farms & Markets,(no subcategory),"Floyd County, Virginia",0,
+Farms & Markets,(no subcategory),"Montgomery County, Virginia",2,2026-12-21
+Farms & Markets,(no subcategory),"Floyd County, Virginia",2,2026-12-21
 Farms & Markets,(no subcategory),"City of Radford, Virginia",0,
-Farms & Markets,(no subcategory),"Tazewell County, Virginia",0,
-Farms & Markets,(no subcategory),"Mercer County, West Virginia",1,2026-12-14
-Farms & Markets,(no subcategory),"Monroe County, West Virginia",0,
+Farms & Markets,(no subcategory),"Tazewell County, Virginia",2,2026-12-21
+Farms & Markets,(no subcategory),"Mercer County, West Virginia",2,2026-12-21
+Farms & Markets,(no subcategory),"Monroe County, West Virginia",1,2026-12-21
 Arts & Cultural Resources,Visual artists & galleries,"Giles County, Virginia",0,
 Arts & Cultural Resources,Visual artists & galleries,"Pulaski County, Virginia",1,2026-12-14
 Arts & Cultural Resources,Visual artists & galleries,"Montgomery County, Virginia",0,
