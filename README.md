@@ -28,7 +28,7 @@ Tests: `node tools/test_zip.js` (distance sorting, online checkbox, West Virgini
 - `data/sample-data.json` the public listings (real listings only, public fields only) and the 12 categories. Each listing has a `state` (VA or WV), `photos` (empty = show the placeholder) and `photo` (list thumbnail)
 - `data/zips.json` ZIP centroids for the region, including Mercer and Monroe counties, WV, and Tazewell County, VA (Census 2025 ZCTA gazetteer, public domain; Tazewell ZIPs chosen with the Census 2020 ZCTA-county relationship file); `data/*.js` copies so pages also work from disk
 - `data/listing-spreadsheet-template.{xlsx,csv}` the spreadsheet for gathering real listing data
-- `img/placeholder-nrv-business.{svg,png,webp}` 3:2 "NRV Business" placeholder (1200x800); `...-thumb.*` the 528x368 version for list thumbnails (same shape as the 132x92 thumbnail slot, so nothing is letterboxed)
+- `img/placeholder-nrv-business.{svg,png,webp}` 3:2 "Your Listing Image Here" placeholder (1200x800); `...-thumb.*` the 528x368 compact version for list thumbnails (same shape as the 132x92 thumbnail slot, so nothing is letterboxed)
 - `js/search.js` haversine and filtering; `js/app.js` page behaviour (county pages set `window.NRV_SCOPE`)
 - `tools/make_sample_data.py` old dev tool that regenerated the sample data (needs the Census gazetteer text file, which is not in git). Do not run it now: it would overwrite the real listings
 - `listing/pitch-a|b|c.html`, `pitches.html` the three Draft 3 design pitches, kept for reference (static, not rebuilt)
