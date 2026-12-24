@@ -236,6 +236,9 @@ def landing_page(listings, loc=None):
 %(robots)s<link rel="canonical" href="%(canon)s">
 <meta property="og:type" content="website"><meta property="og:title" content="%(title)s">
 <meta property="og:description" content="%(meta)s"><meta property="og:url" content="%(canon)s">
+<link rel="icon" href="%(base)sfavicon.ico" sizes="any">
+<link rel="icon" href="%(base)sfavicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="%(base)sapple-touch-icon.png">
 <link rel="stylesheet" href="%(base)scss/site.css"><link rel="stylesheet" href="%(base)scss/landing.css">
 %(ld)s</head>
 <body>
@@ -379,6 +382,9 @@ def listing_page(l):
 %(robots)s<link rel="canonical" href="%(domain)s/listing/%(slug)s.html">
 <meta property="og:type" content="website"><meta property="og:title" content="%(title)s">
 <meta property="og:description" content="%(desc)s">%(ogimg)s
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../css/site.css"><link rel="stylesheet" href="../css/listing.css"><link rel="stylesheet" href="../css/listing-draft4.css">
 <script type="application/ld+json">%(ld)s</script>
 <script type="application/ld+json">%(bc)s</script>
@@ -502,6 +508,9 @@ def write_data_page(data):
 <title>%(title)s</title>
 <meta name="description" content="%(meta)s">
 %(robots)s<link rel="canonical" href="%(domain)s/%(page)s/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../css/site.css"><link rel="stylesheet" href="../css/listing.css"><link rel="stylesheet" href="../css/landing.css"><link rel="stylesheet" href="../css/data.css">
 </head>
 <body class="datapage"><header class="topbar">%(mini)s<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <span>About the data</span></nav></header>
