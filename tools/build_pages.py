@@ -149,9 +149,9 @@ def locales_nav(base, current=None):
     items = []
     for loc in LOCALITIES:
         if loc["slug"] == current:
-            items.append('<li><span aria-current="page">%s</span></li>' % esc(loc["name"]))
+            items.append('<li><span aria-current="page">%s</span></li>' % esc(loc["county"]))
         else:
-            items.append('<li><a href="%s%s/">%s</a></li>' % (base, loc["slug"], esc(loc["name"])))
+            items.append('<li><a href="%s%s/">%s</a></li>' % (base, loc["slug"], esc(loc["county"])))
     return '<nav class="locales" aria-label="Counties and cities"><ul>%s</ul></nav>' % "".join(items)
 
 
