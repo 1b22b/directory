@@ -181,7 +181,7 @@ def doc_li(l, base, sample):
     # A bare name still means images/thumbs/<name>-320.jpg.
     thumb = photo if "/" in photo else "images/thumbs/%s-320.jpg" % photo
     tags = "".join("<li>%s</li>" % esc(t) for t in l["tags"] + l["subcategories"])
-    return ('<li class="doc" style="--c:%s" id="%s"><a class="th" href="%slisting/%s.html" tabindex="-1" aria-hidden="true"><img src="%s%s" alt="" loading="lazy"></a>'
+    return ('<li class="doc" style="--c:%s" id="%s"><a class="th" href="%slisting/%s.html" tabindex="-1" aria-hidden="true"><img src="%s%s" alt="" loading="lazy" decoding="async"></a>'
             '<div class="bd"><h3><a href="%slisting/%s.html">%s</a></h3><p class="meta">%s%s</p><p class="meta">%s</p><p class="desc">%s.</p><ul class="tags">%s</ul></div></li>'
             % (c["color"], esc(l["slug"]), base, esc(l["slug"]), base, thumb, base, esc(l["slug"]), esc(l["name"]),
                '<span class="pill">Sample</span>' if not is_real(l) else "", where, cats,

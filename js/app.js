@@ -16,7 +16,7 @@
     return '<span class="cat-dot" style="background:' + c.color + '"><svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + c.icon + '</svg></span>';
   }
   var state = { category: '', geo: null };
-  function thumbSrc(l) { return base + (l.photo.indexOf('img/') === 0 ? l.photo : 'images/thumbs/' + l.photo + '-320.jpg'); }
+  function thumbSrc(l) { return base + (l.photo.indexOf('/') !== -1 ? l.photo : 'images/thumbs/' + l.photo + '-320.jpg'); }
   function countyLabel(l) { return (l.county === 'Radford' ? 'City of Radford' : l.county + ' County') + ', ' + (l.state || 'VA'); }
 
   /* ---- category tiles (pre-rendered in the HTML; bind clicks) ---- */
@@ -70,7 +70,7 @@
       var cats = l.categories.map(function (id) { return iconHtml(id, 12) + '<span>' + esc(CATS[id].name) + '</span>'; }).join(' ');
       var where = l.online_only ? '<span class="pill online">Online</span><span>Serves the area; based in ' + esc(l.town) + '</span>' : '<span>' + esc(l.county === 'Radford' && l.town === 'Radford' ? 'Radford, ' + (l.state || 'VA') : l.town + ', ' + countyLabel(l)) + '</span>';
       var dist = x.distance != null ? '<span class="dist">' + miles(x.distance) + (x.beyond ? ' (shown regardless of distance)' : '') + '</span>' : '';
-      li.innerHTML = '<a class="th" href="' + base + 'listing/' + l.slug + '.html" tabindex="-1" aria-hidden="true"><img src="' + thumbSrc(l) + '" alt="" loading="lazy"></a>' +
+      li.innerHTML = '<a class="th" href="' + base + 'listing/' + l.slug + '.html" tabindex="-1" aria-hidden="true"><img src="' + thumbSrc(l) + '" alt="" loading="lazy" decoding="async"></a>' +
         '<div class="bd"><h3><a href="' + base + 'listing/' + l.slug + '.html">' + esc(l.name) + '</a></h3>' +
         '<p class="meta">' + (l.status !== 'real' ? '<span class="pill">Sample</span>' : '') + where + dist + '</p>' +
         '<p class="meta">' + cats + '</p>' +
