@@ -2037,8 +2037,10 @@
    "website": "https://www.622north.com/",
    "hours_note": "",
    "description": "Restaurant, bar, and wine lounge on North Main Street in Blacksburg with three dining rooms, a wine bar, and a patio.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/622-north-restaurant-wine-bar.webp"
+   ],
+   "photo": "images/listings/622-north-restaurant-wine-bar-thumb.webp",
    "schema_type": "Restaurant",
    "source": "Business website; Montgomery County VA Regional Tourism Office restaurant list",
    "source_url": "https://www.622north.com/",
