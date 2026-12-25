@@ -33,3 +33,13 @@ node tools/test_zip.js
 ```
 
 Image resizing uses Pillow if installed, otherwise ImageMagick (`convert` or `magick`), otherwise `ffmpeg`. On Linux Mint, `sudo apt install python3-pil` is enough.
+
+## Adding extra gallery photos (`--append`)
+
+To add a 2nd, 3rd, or 4th current photo to a listing's gallery strip without replacing the primary photo or thumbnail:
+
+```bash
+python3 tools/add_photo.py /path/to/second-photo.jpg --slug SLUG --append --push
+```
+
+The script saves the extra photo as `images/listings/<slug>-2.webp` (then `-3.webp`, etc.) and appends it to `photos` in `data/sample-data.json`.

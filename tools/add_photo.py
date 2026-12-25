@@ -182,6 +182,7 @@ def main():
     group.add_argument("--id", dest="listing_id", help="Listing id, for example REAL-0001")
     parser.add_argument("--date", help="Photo date YYYY-MM-DD (default: today)")
     parser.add_argument("--caption", default="", help="Optional caption stored with an archived photo")
+    parser.add_argument("--append", action="store_true", help="Add as an extra gallery photo without replacing the primary photo")
     parser.add_argument("--push", action="store_true", help="Commit and push to origin main")
     parser.add_argument("--no-build", action="store_true", help="Skip rebuild and tests")
     args = parser.parse_args()
@@ -198,41 +199,61 @@ def main():
     listing = find_listing(data, args.listing_id, args.slug)
     slug = listing["slug"]
 
-    full_rel = "images/listings/%s.webp" % slug
-    thumb_rel = "images/listings/%s-thumb.webp" % slug
-    full_abs = os.path.join(ROOT, full_rel)
-    thumb_abs = os.path.join(ROOT, thumb_rel)
-
     old = current_full(listing)
+    existing_photos = [x for x in (listing.get("photos") or []) if x and not is_placeholder(x)]
     archived = None
-    if old and not is_placeholder(old):
-        old_abs = os.path.join(ROOT, old)
-        if os.path.isfile(old_abs):
-            archive_dir = os.path.join(ROOT, "images", "listings", "archive")
-            if not os.path.isdir(archive_dir):
-                os.makedirs(archive_dir)
-            dest = archive_name(slug, date, archive_dir)
-            shutil.copy2(old_abs, dest)
-            archived = os.path.relpath(dest, ROOT).replace(os.sep, "/")
-            history = listing.get("photo_history")
-            if not isinstance(history, list):
-                history = []
-            entry = {"src": archived, "date": date}
-            if args.caption:
-                entry["caption"] = args.caption
-            history.append(entry)
-            listing["photo_history"] = history
-            print("Archived previous photo to %s" % archived)
-        else:
-            print("Previous photo %s is recorded but the file is missing; nothing archived." % old)
+    added_files = []
 
-    tool = resize_to(args.photo, full_abs, FULL_SIZE)
-    resize_to(args.photo, thumb_abs, THUMB_SIZE)
-    listing["photos"] = [full_rel]
-    listing["photo"] = thumb_rel
-    save_data(data)
-    print("Wrote %s (%dx%d) and %s (%dx%d) using %s" % (
-        full_rel, FULL_SIZE[0], FULL_SIZE[1], thumb_rel, THUMB_SIZE[0], THUMB_SIZE[1], tool))
+    if args.append and existing_photos:
+        n = 2
+        while True:
+            extra_rel = "images/listings/%s-%d.webp" % (slug, n)
+            extra_abs = os.path.join(ROOT, extra_rel)
+            if not os.path.exists(extra_abs) and extra_rel not in existing_photos:
+                break
+            n += 1
+        tool = resize_to(args.photo, extra_abs, FULL_SIZE)
+        existing_photos.append(extra_rel)
+        listing["photos"] = existing_photos
+        added_files = [extra_rel]
+        save_data(data)
+        print("Appended gallery photo %s (%dx%d) using %s (%d photos total)" % (
+            extra_rel, FULL_SIZE[0], FULL_SIZE[1], tool, len(existing_photos)))
+    else:
+        full_rel = "images/listings/%s.webp" % slug
+        thumb_rel = "images/listings/%s-thumb.webp" % slug
+        full_abs = os.path.join(ROOT, full_rel)
+        thumb_abs = os.path.join(ROOT, thumb_rel)
+
+        if old and not is_placeholder(old):
+            old_abs = os.path.join(ROOT, old)
+            if os.path.isfile(old_abs):
+                archive_dir = os.path.join(ROOT, "images", "listings", "archive")
+                if not os.path.isdir(archive_dir):
+                    os.makedirs(archive_dir)
+                dest = archive_name(slug, date, archive_dir)
+                shutil.copy2(old_abs, dest)
+                archived = os.path.relpath(dest, ROOT).replace(os.sep, "/")
+                history = listing.get("photo_history")
+                if not isinstance(history, list):
+                    history = []
+                entry = {"src": archived, "date": date}
+                if args.caption:
+                    entry["caption"] = args.caption
+                history.append(entry)
+                listing["photo_history"] = history
+                print("Archived previous photo to %s" % archived)
+            else:
+                print("Previous photo %s is recorded but the file is missing; nothing archived." % old)
+
+        tool = resize_to(args.photo, full_abs, FULL_SIZE)
+        resize_to(args.photo, thumb_abs, THUMB_SIZE)
+        listing["photos"] = [full_rel]
+        listing["photo"] = thumb_rel
+        added_files = [full_rel, thumb_rel]
+        save_data(data)
+        print("Wrote %s (%dx%d) and %s (%dx%d) using %s" % (
+            full_rel, FULL_SIZE[0], FULL_SIZE[1], thumb_rel, THUMB_SIZE[0], THUMB_SIZE[1], tool))
 
     if not args.no_build:
         code = subprocess.call([sys.executable, os.path.join(ROOT, "tools", "build_pages.py")], cwd=ROOT)
@@ -247,7 +268,7 @@ def main():
             print("Note: 'node' not found on this machine; skipping tools/test_zip.js.")
 
     if args.push:
-        paths = ["data/sample-data.json", "data/sample-data.js", full_rel, thumb_rel]
+        paths = ["data/sample-data.json", "data/sample-data.js"] + added_files
         if archived:
             paths.append(archived)
         code, text = git(["add", "--"] + paths)
@@ -261,7 +282,7 @@ def main():
         if not text.strip():
             print("Nothing to commit.")
             return
-        msg = "Add listing photo for %s" % slug
+        msg = ("Add gallery photo for %s" if (args.append and len(added_files) == 1) else "Add listing photo for %s") % slug
         code, text = git(["commit", "-m", msg])
         if code != 0:
             die(text)
