@@ -176,7 +176,10 @@ def doc_li(l, base, sample):
         where = '<span class="pill online">Online</span><span>Serves the area; based in %s</span>' % esc(l["town"])
     else:
         where = '<span>%s</span>' % esc(place(l))
-    thumb = l["photo"] if l["photo"].startswith("img/") else "images/thumbs/%s-320.jpg" % l["photo"]
+    photo = l.get("photo") or PLACEHOLDER_THUMB
+    # A path (contains "/") is used as-is, so custom listing photos can live under images/listings/.
+    # A bare name still means images/thumbs/<name>-320.jpg.
+    thumb = photo if "/" in photo else "images/thumbs/%s-320.jpg" % photo
     tags = "".join("<li>%s</li>" % esc(t) for t in l["tags"] + l["subcategories"])
     return ('<li class="doc" style="--c:%s" id="%s"><a class="th" href="%slisting/%s.html" tabindex="-1" aria-hidden="true"><img src="%s%s" alt="" loading="lazy"></a>'
             '<div class="bd"><h3><a href="%slisting/%s.html">%s</a></h3><p class="meta">%s%s</p><p class="meta">%s</p><p class="desc">%s.</p><ul class="tags">%s</ul></div></li>'
@@ -346,7 +349,66 @@ def facts_dl(l):
     return '<dl class="facts">' + "".join("<dt>%s</dt><dd>%s</dd>" % (k, v) for k, v in rows) + "</dl>"
 
 
+
+def former_businesses_html(l):
+    """Optional 'Formerly at this location' section. Empty or missing renders nothing."""
+    items = l.get("former_businesses") or []
+    if not isinstance(items, list):
+        items = [items]
+    lis = []
+    for item in items:
+        if isinstance(item, dict):
+            name = (item.get("name") or "").strip()
+            years = (item.get("years") or "").strip()
+            note = (item.get("note") or "").strip()
+            if not (name or years or note):
+                continue
+            bits = []
+            if name:
+                bits.append("<b>%s</b>" % esc(name))
+            if years:
+                bits.append(esc(years))
+            text = " ".join(bits)
+            if note:
+                text = (text + " &mdash; " if text else "") + esc(note)
+            lis.append("<li>%s</li>" % text)
+        else:
+            text = str(item).strip()
+            if text:
+                lis.append("<li>%s</li>" % esc(text))
+    if not lis:
+        return ""
+    return '<section class="former-businesses"><h2>Formerly at this location</h2><ul>%s</ul></section>' % "".join(lis)
+
+
+def photo_history_html(l):
+    """Optional historical photo strip. Empty or missing renders nothing."""
+    items = l.get("photo_history") or []
+    if not isinstance(items, list):
+        return ""
+    figs = []
+    for item in items:
+        if isinstance(item, dict):
+            src = (item.get("src") or "").strip()
+            date = (item.get("date") or "").strip()
+            caption = (item.get("caption") or "").strip()
+        else:
+            src = str(item).strip()
+            date = ""
+            caption = ""
+        if not src:
+            continue
+        label = " &mdash; ".join(esc(x) for x in (date, caption) if x)
+        alt = caption or date or "Earlier photo"
+        figs.append('<figure><a href="../%s"><img src="../%s" alt="%s" loading="lazy"></a>%s</figure>'
+                    % (esc(src), esc(src), esc(alt), ("<figcaption>%s</figcaption>" % label) if label else ""))
+    if not figs:
+        return ""
+    return '<section class="photo-history"><h2>Historical Photos</h2><div class="photo-history-strip">%s</div></section>' % "".join(figs)
+
+
 def listing_page(l):
+
     cname = CAT[l["categories"][0]]["name"]
     sub = l["subcategories"][0] if l["subcategories"] else CAT[l["categories"][0]]["name"]
     loc = loc_for(l)
@@ -395,7 +457,7 @@ def listing_page(l):
 <figure class="%(cls)s"><img id="gmain" src="%(m0)s" alt="%(a0)s">%(cap)s</figure>
 %(thumbs)s
 <h2>About</h2><p class="lede">%(d)s</p><h2>Also listed as</h2>%(tags)s
-</article>
+%(former)s%(history)s</article>
 <aside class="side paper"><h2>Details</h2>%(facts)s<p class="side-note">Have a photo of this business? It can be added later.</p></aside></main>
 %(script)s<footer class="foot">%(foot)s</footer></body></html>
 ''' % dict(title=esc(title), desc=esc(desc), robots=robots_meta(), domain=DOMAIN, slug=esc(l["slug"]),
@@ -404,6 +466,7 @@ def listing_page(l):
            samplebar='<div class="sample-bar">Sample listing for design testing. Not a real business.</div>' if not is_real(l) else "",
            mini=mini, crumb=crumb, sub=esc(sub), name=esc(l["name"]), badges=badges, cls=cls, m0=imgs[0][0], a0=esc(imgs[0][1]), cap=cap,
            thumbs=thumbs, d=esc(l["description"]), tags=tags, facts=facts_dl(l), script=script,
+           former=former_businesses_html(l), history=photo_history_html(l),
            foot=('Prototype with invented sample data. The listing image is the "NRV Business" placeholder until a real photo is added.' if not is_real(l)
                  else 'The listing image is the "NRV Business" placeholder until a photo is added.') + ' <a href="../about-the-data/">About the data</a>')
 

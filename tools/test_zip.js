@@ -86,7 +86,19 @@ const isText=f=>/\.(json|js|html|md|csv|txt|xml|py|svg|css)$/.test(f)||f==='.git
 const readT=f=>fs.readFileSync(path.join(root,f),'utf8');
 ok(allListings.every(l=>l.status==='real')&&!allListings.some(l=>String(l.id).startsWith('UNVERIFIED-')),'public data/sample-data.json has no unverified (or sample) listings: all '+allListings.length+' are real');
 ok(allListings.every(l=>PRIV.every(k=>!(k in l))),'public data/sample-data.json has no web_presence, web_presence_note or note fields');
-const privLeak=tracked.filter(f=>/^data\//.test(f)&&isText(f)&&(/"(web_presence|web_presence_note|note)"\s*:/.test(readT(f))||/"status"\s*:\s*"unverified"/.test(readT(f))||/UNVERIFIED-/.test(readT(f))));
+function listingHasPrivateField(text, file){
+  let obj;
+  try{
+    if(file.endsWith('.js')){
+      const i=text.indexOf('{');
+      obj=JSON.parse(text.slice(i).replace(/;\s*$/,''));
+    }else if(file.endsWith('.json')) obj=JSON.parse(text);
+    else return /"(web_presence|web_presence_note|note)"\s*:/.test(text);
+  }catch(e){ return /"(web_presence|web_presence_note|note)"\s*:/.test(text); }
+  const listings=(obj&&obj.listings)||[];
+  return listings.some(l=>PRIV.some(k=>Object.prototype.hasOwnProperty.call(l,k)));
+}
+const privLeak=tracked.filter(f=>/^data\//.test(f)&&isText(f)&&(listingHasPrivateField(readT(f),f)||/"status"\s*:\s*"unverified"/.test(readT(f))||/UNVERIFIED-/.test(readT(f))));
 ok(privLeak.length===0,'no tracked file in data/ holds unverified listings, notes or web_presence'+(privLeak.length?': '+privLeak:''));
 const unvLeak=tracked.filter(f=>isText(f)&&f!=="tools/test_zip.js"&&/UNVERIFIED-/.test(readT(f)));
 ok(unvLeak.length===0,'no tracked file names a hidden listing id or carries an unverified status'+(unvLeak.length?': '+unvLeak:''));

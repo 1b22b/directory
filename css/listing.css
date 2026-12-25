@@ -31,3 +31,11 @@
 .vC .strip { list-style:none; display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:0; margin:12px 0; } .vC .strip img { width:100%; aspect-ratio:4/3; object-fit:cover; border:1px solid #b9c7c0; }
 .vC .facts { font-size:17px; } .vC .lede { font-size:18px; }
 @media (max-width:560px) { .facts { grid-template-columns:1fr; gap:0; } .facts dt { margin-top:8px; } .vC .strip { grid-template-columns:repeat(2,1fr); } }
+
+/* Optional sections, rendered only when a listing has former businesses or archived photos. */
+.former-businesses, .photo-history { margin-top: 18px; }
+.former-businesses ul { margin: 6px 0 0 18px; padding: 0; }
+.photo-history-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.photo-history-strip figure { margin: 0; width: 180px; }
+.photo-history-strip img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border: 1px solid #b9c7c0; background: #e3ebe6; }
+.photo-history-strip figcaption { font: 12px Arial, Helvetica, sans-serif; color: var(--muted); margin-top: 3px; }
