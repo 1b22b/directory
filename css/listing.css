@@ -39,3 +39,36 @@
 .photo-history-strip figure { margin: 0; width: 180px; }
 .photo-history-strip img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border: 1px solid #b9c7c0; background: #e3ebe6; }
 .photo-history-strip figcaption { font: 12px Arial, Helvetica, sans-serif; color: var(--muted); margin-top: 3px; }
+
+/* County map on listing pages (drawn by js/nrv-map.js). */
+.nrv-map-block { margin-top: 22px; }
+.nrv-map-block .nrv-listing-map { max-width: 620px; }
+.nrv-listing-map { margin-top: 8px; background: #fbfdfc; border: 1px solid var(--line); border-radius: 3px; }
+.nrv-listing-map svg { display: block; width: 100%; height: auto; }
+.nrv-map-caption { margin: 6px 0 0; }
+.nrv-map-county { stroke: #6f8a7d; stroke-width: 1.1; stroke-linejoin: round; }
+.nrv-map-county.live { fill: #c3d8cb; }
+.nrv-map-county.planned { fill: #f4f7f5; }
+.nrv-map-county.here { fill: #8fb59f; stroke: #23402a; stroke-width: 3; }
+.nrv-map-county.planned.here { fill: #dfe8e3; }
+a.nrv-map-link { cursor: pointer; }
+a.nrv-map-link:focus { outline: none; }
+a.nrv-map-link:hover .nrv-map-county.live, a.nrv-map-link:focus .nrv-map-county.live { fill: #7aa98c; stroke: #3d5a3a; stroke-width: 2.4; }
+a.nrv-map-link:hover .nrv-map-county.here, a.nrv-map-link:focus .nrv-map-county.here { fill: #6f9f82; stroke: #1b3322; stroke-width: 3.2; }
+.nrv-map-enclave { fill: #f4f7f5; stroke: #6f8a7d; stroke-width: 0.8; }
+.nrv-map-outline { fill: none; stroke: #4f6b5e; stroke-width: 2.2; stroke-linejoin: round; pointer-events: none; }
+.nrv-map-state { fill: none; stroke: #3d5a3a; stroke-width: 2.8; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; }
+.nrv-map-river { fill: none; stroke: #2f627f; stroke-width: 2.8; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; }
+.nrv-map-river-casing { fill: none; stroke: #ffffff; stroke-width: 5.4; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; opacity: .7; }
+.nrv-map-label, .nrv-map-count { font-family: Garamond12R, "EB Garamond", Garamond, Georgia, serif; pointer-events: none; paint-order: stroke; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; }
+.nrv-map-label { font-size: 30px; fill: #1f2724; }
+.nrv-map-label.planned { fill: #5d6d66; font-style: italic; }
+.nrv-map-label.small { font-size: 24px; }
+.nrv-map-label.here { font-weight: bold; }
+.nrv-map-count { font-size: 19px; fill: #3d5a3a; }
+.nrv-map-leader { stroke: #1f2724; stroke-width: 1.1; pointer-events: none; }
+.nrv-map-leader-dot { fill: #1f2724; pointer-events: none; }
+.nrv-map-pin { pointer-events: none; }
+.nrv-map-pin-halo { fill: #ffffff; stroke: #ffffff; stroke-width: 5; stroke-linejoin: round; }
+.nrv-map-pin-body { fill: #b3261e; stroke: #6e120d; stroke-width: 1; stroke-linejoin: round; }
+.nrv-map-pin-hole { fill: #ffffff; }

@@ -407,6 +407,40 @@ def photo_history_html(l):
     return '<section class="photo-history"><h2>Historical Photos</h2><div class="photo-history-strip">%s</div></section>' % "".join(figs)
 
 
+def listing_map_html(l):
+    """Shared 13-locality county map (drawn by js/nrv-map.js) with a pin for this listing, if located."""
+    attrs = ' data-county="%s" data-state="%s"' % (esc(l.get("county", "")), esc(l.get("state", "VA")))
+    lat, lon = l.get("lat"), l.get("lon")
+    if isinstance(lat, (int, float)) and isinstance(lon, (int, float)) and not isinstance(lat, bool) and not isinstance(lon, bool):
+        attrs += ' data-lat="%s" data-lng="%s"' % (repr(float(lat)), repr(float(lon)))
+    cap = "Pin marks this listing's location." if "data-lat" in attrs else "Location not mapped for this listing."
+    return ('<section class="nrv-map-block"><h2>On the map</h2>'
+            '<div class="nrv-listing-map"%s data-base="../"></div>'
+            '<p class="side-note nrv-map-caption">%s Select a county to open its directory.</p></section>' % (attrs, cap))
+
+
+def update_map_live(listings):
+    """Rewrite the live-county block in js/nrv-map.js with current slugs and listing counts."""
+    path = os.path.join(ROOT, "js", "nrv-map.js")
+    if not os.path.exists(path):
+        return
+    live = {}
+    for loc in LOCALITIES:
+        n = sum(1 for l in listings if l.get("county") == loc["county"] and l.get("state", "VA") == loc["state"]
+                and l.get("status", "real") == "real")
+        if n:
+            live[loc["county"]] = {"slug": loc["slug"], "n": n}
+    with open(path, encoding="utf-8") as f:
+        js = f.read()
+    start, end = "/* NRV_MAP_LIVE_START */", "/* NRV_MAP_LIVE_END */"
+    i, j = js.find(start), js.find(end)
+    if i < 0 or j < 0:
+        return
+    js = js[:i + len(start)] + "\n  var LIVE = " + json.dumps(live, separators=(",", ":")) + ";\n  " + js[j:]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(js)
+
+
 def listing_page(l):
 
     cname = CAT[l["categories"][0]]["name"]
@@ -457,9 +491,10 @@ def listing_page(l):
 <figure class="%(cls)s"><img id="gmain" src="%(m0)s" alt="%(a0)s">%(cap)s</figure>
 %(thumbs)s
 <h2>About</h2><p class="lede">%(d)s</p><h2>Also listed as</h2>%(tags)s
-%(former)s%(history)s</article>
+%(former)s%(history)s
+%(map)s</article>
 <aside class="side paper"><h2>Details</h2>%(facts)s<p class="side-note">Have a photo of this business? It can be added later.</p></aside></main>
-%(script)s<footer class="foot">%(foot)s</footer></body></html>
+%(script)s%(mapscript)s<footer class="foot">%(foot)s</footer></body></html>
 ''' % dict(title=esc(title), desc=esc(desc), robots=robots_meta(), domain=DOMAIN, slug=esc(l["slug"]),
            ogimg=('<meta property="og:image" content="%s">' % abs_img) if abs_img else "",
            ld=json.dumps(jsonld(l, abs_img), indent=2), bc=json.dumps(breadcrumb(l), indent=2),
@@ -467,6 +502,7 @@ def listing_page(l):
            mini=mini, crumb=crumb, sub=esc(sub), name=esc(l["name"]), badges=badges, cls=cls, m0=imgs[0][0], a0=esc(imgs[0][1]), cap=cap,
            thumbs=thumbs, d=esc(l["description"]), tags=tags, facts=facts_dl(l), script=script,
            former=former_businesses_html(l), history=photo_history_html(l),
+           map=listing_map_html(l), mapscript='<script src="../js/nrv-map.js" defer></script>',
            foot=('Prototype with invented sample data. The listing image is the "NRV Business" placeholder until a real photo is added.' if not is_real(l)
                  else 'The listing image is the "NRV Business" placeholder until a photo is added.') + ' <a href="../about-the-data/">About the data</a>')
 
@@ -723,6 +759,7 @@ def main():
     for l in listings:
         write("listing/%s.html" % l["slug"], listing_page(l))
         urls.append("%s/listing/%s.html" % (DOMAIN, l["slug"]))
+    update_map_live(listings)
     write_data_page(data)
     urls.append("%s/%s/" % (DOMAIN, DATA_PAGE))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
