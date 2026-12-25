@@ -47,6 +47,14 @@ Food & Drink,Food trucks,"City of Radford, Virginia",0,
 Food & Drink,Food trucks,"Tazewell County, Virginia",1,2026-12-14
 Food & Drink,Food trucks,"Mercer County, West Virginia",0,
 Food & Drink,Food trucks,"Monroe County, West Virginia",0,
+Food & Drink,(no subcategory),"Giles County, Virginia",3,2026-12-24
+Food & Drink,(no subcategory),"Pulaski County, Virginia",1,2026-12-24
+Food & Drink,(no subcategory),"Montgomery County, Virginia",0,
+Food & Drink,(no subcategory),"Floyd County, Virginia",0,
+Food & Drink,(no subcategory),"City of Radford, Virginia",0,
+Food & Drink,(no subcategory),"Tazewell County, Virginia",0,
+Food & Drink,(no subcategory),"Mercer County, West Virginia",0,
+Food & Drink,(no subcategory),"Monroe County, West Virginia",0,
 Shopping & Retail,Downtown shops,"Giles County, Virginia",0,
 Shopping & Retail,Downtown shops,"Pulaski County, Virginia",0,
 Shopping & Retail,Downtown shops,"Montgomery County, Virginia",0,
@@ -207,6 +215,14 @@ Auto,Car rentals,"City of Radford, Virginia",0,
 Auto,Car rentals,"Tazewell County, Virginia",2,2026-12-14
 Auto,Car rentals,"Mercer County, West Virginia",3,2026-12-14
 Auto,Car rentals,"Monroe County, West Virginia",0,
+Auto,(no subcategory),"Giles County, Virginia",1,2026-12-24
+Auto,(no subcategory),"Pulaski County, Virginia",0,
+Auto,(no subcategory),"Montgomery County, Virginia",0,
+Auto,(no subcategory),"Floyd County, Virginia",0,
+Auto,(no subcategory),"City of Radford, Virginia",0,
+Auto,(no subcategory),"Tazewell County, Virginia",0,
+Auto,(no subcategory),"Mercer County, West Virginia",0,
+Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Plumbing,"Giles County, Virginia",2,2026-12-14
 "Home, Building & Trades",Plumbing,"Pulaski County, Virginia",0,
 "Home, Building & Trades",Plumbing,"Montgomery County, Virginia",6,2026-12-14
@@ -463,7 +479,7 @@ Health & Wellness,Fitness,"City of Radford, Virginia",0,
 Health & Wellness,Fitness,"Tazewell County, Virginia",0,
 Health & Wellness,Fitness,"Mercer County, West Virginia",0,
 Health & Wellness,Fitness,"Monroe County, West Virginia",0,
-Health & Wellness,Salons & barbers,"Giles County, Virginia",1,2026-12-14
+Health & Wellness,Salons & barbers,"Giles County, Virginia",2,2026-12-24
 Health & Wellness,Salons & barbers,"Pulaski County, Virginia",3,2026-12-14
 Health & Wellness,Salons & barbers,"Montgomery County, Virginia",7,2026-12-14
 Health & Wellness,Salons & barbers,"Floyd County, Virginia",4,2026-12-14
@@ -727,7 +743,7 @@ Government Offices & Services,Law enforcement,"City of Radford, Virginia",2,2026
 Government Offices & Services,Law enforcement,"Tazewell County, Virginia",0,
 Government Offices & Services,Law enforcement,"Mercer County, West Virginia",0,
 Government Offices & Services,Law enforcement,"Monroe County, West Virginia",2,2026-12-14
-Government Offices & Services,Post offices,"Giles County, Virginia",1,2026-12-14
+Government Offices & Services,Post offices,"Giles County, Virginia",3,2026-12-24
 Government Offices & Services,Post offices,"Pulaski County, Virginia",0,
 Government Offices & Services,Post offices,"Montgomery County, Virginia",1,2026-12-14
 Government Offices & Services,Post offices,"Floyd County, Virginia",5,2026-12-14
