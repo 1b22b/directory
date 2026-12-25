@@ -238,9 +238,13 @@ def main():
         code = subprocess.call([sys.executable, os.path.join(ROOT, "tools", "build_pages.py")], cwd=ROOT)
         if code != 0:
             die("build_pages.py failed")
-        code = subprocess.call(["node", os.path.join(ROOT, "tools", "test_zip.js")], cwd=ROOT)
-        if code != 0:
-            die("test_zip.js failed")
+        node_bin = shutil.which("node")
+        if node_bin:
+            code = subprocess.call([node_bin, os.path.join(ROOT, "tools", "test_zip.js")], cwd=ROOT)
+            if code != 0:
+                die("test_zip.js failed")
+        else:
+            print("Note: 'node' not found on this machine; skipping tools/test_zip.js.")
 
     if args.push:
         paths = ["data/sample-data.json", "data/sample-data.js", full_rel, thumb_rel]
