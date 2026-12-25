@@ -220,7 +220,7 @@ def landing_page(listings, loc=None):
         ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "NRV Directory", "url": canon}
         bc = None
     radius_opts = "".join('<option value="%s"%s>%s</option>' % (v, " selected" if v == default_radius else "", t) for v, t in
-                          [(5, "5 miles"), (10, "10 miles"), (25, "25 miles"), (50, "50 miles"), (0, "Any distance")])
+                          [(5, "Within 5 mi"), (10, "Within 10 mi"), (25, "Within 25 mi"), (50, "Within 50 mi"), (0, "Any distance")])
     ld_tags = '<script type="application/ld+json">%s</script>\n' % json.dumps(ld, indent=1)
     if bc:
         ld_tags += '<script type="application/ld+json">%s</script>\n' % json.dumps(bc, indent=1)
@@ -250,10 +250,16 @@ def landing_page(listings, loc=None):
 %(head)s
 <div class="riverbar">%(wavy)s
 <form class="hero-search" id="hero-search" role="search">
+<label class="sr-only" for="radius">Within distance</label>
+<select class="hero-sel" id="radius" aria-label="Within distance">%(radius)s</select>
 <label class="sr-only" for="zip">ZIP code</label>
-<input class="zip" id="zip" inputmode="numeric" maxlength="5" placeholder="Enter your ZIP code" autocomplete="postal-code">
+<input class="zip" id="zip" inputmode="numeric" maxlength="5" placeholder="ZIP code" autocomplete="postal-code">
+<label class="sr-only" for="category">Category</label>
+<select class="hero-sel hero-cat" id="category" aria-label="Category"></select>
+<label class="sr-only" for="q">Keyword or Name</label>
+<input class="hero-q" id="q" placeholder="Keyword / Name">
 <button class="btn go" type="submit">Search</button>
-<button class="btn" id="locate" type="button">Use my location</button>
+<button class="btn locate" id="locate" type="button">Use my location</button>
 </form></div>
 %(locales)s
 </header>
@@ -261,15 +267,12 @@ def landing_page(listings, loc=None):
 %(crumbs)s<ul class="tiles" id="tiles">%(tiles)s</ul>
 
 <h2 class="sec" id="search" style="margin-top:22px">Find what is closest</h2>
-<section class="search" aria-label="Search">
+<section class="search" aria-label="Search options">
 <div class="controls">
-<label class="field">Distance<select id="radius">%(radius)s</select></label>
-<label class="field">Category<select id="category"></select></label>
-<label class="field">Name or keyword<input id="q" placeholder="plumber, pottery, camping"></label>
-<button class="btn" id="random" type="button">Random local find</button>
+<button class="btn" id="random" type="button">Random Local Find!</button>
 <button class="btn" id="reset" type="button">Reset</button>
+<label class="check" style="margin-top:0"><input type="checkbox" id="online"> Include online listings regardless of distance</label>
 </div>
-<label class="check"><input type="checkbox" id="online"> Include online listings regardless of distance</label>
 </section>
 <p class="status" id="status" aria-live="polite">%(status)s</p>
 <ul class="doc-list" id="results">%(items)s</ul>
