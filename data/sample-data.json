@@ -2038,7 +2038,8 @@
    "hours_note": "",
    "description": "Restaurant, bar, and wine lounge on North Main Street in Blacksburg with three dining rooms, a wine bar, and a patio.",
    "photos": [
-    "images/listings/622-north-restaurant-wine-bar.webp"
+    "images/listings/622-north-restaurant-wine-bar.webp",
+    "images/listings/622-north-restaurant-wine-bar-2.webp"
    ],
    "photo": "images/listings/622-north-restaurant-wine-bar-thumb.webp",
    "schema_type": "Restaurant",
@@ -6104,7 +6105,7 @@
   {
    "id": "REAL-RF014",
    "slug": "la-caba-a-mexican-grill",
-   "name": "La Cabaña Mexican Grill",
+   "name": "La Caba\u00f1a Mexican Grill",
    "categories": [
     "food"
    ],
@@ -38858,7 +38859,7 @@
   {
    "id": "REAL-TZ1021",
    "slug": "gathering-place-cafe-bluefield-va",
-   "name": "The Gathering Place Café",
+   "name": "The Gathering Place Caf\u00e9",
    "categories": [
     "food"
    ],
@@ -38880,11 +38881,11 @@
    "phone": "(276) 322-7062",
    "website": "https://thegatheringplacecafe.us/",
    "hours_note": "Mon-Sat 7-2",
-   "description": "Coffee shop and café in downtown Bluefield, Virginia, with breakfast, daily lunch specials and coffee with chicory; opened in February 2026.",
+   "description": "Coffee shop and caf\u00e9 in downtown Bluefield, Virginia, with breakfast, daily lunch specials and coffee with chicory; opened in February 2026.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "CafeOrCoffeeShop",
-   "source": "The Gathering Place Café website; WVVA, Feb. 23, 2026; Restaurantji",
+   "source": "The Gathering Place Caf\u00e9 website; WVVA, Feb. 23, 2026; Restaurantji",
    "source_url": "https://thegatheringplacecafe.us/home-1",
    "date_verified": "2026-12-14",
    "status": "real",
@@ -39473,7 +39474,7 @@
    "phone": "(276) 385-1103",
    "website": "https://thewellcoffeebarandcafe.com/",
    "hours_note": "Mon-Fri 7-5, Sat 7-2, closed Sun",
-   "description": "Coffee bar and café on Main Street in downtown Tazewell with locally roasted coffee, specialty drinks and online ordering.",
+   "description": "Coffee bar and caf\u00e9 on Main Street in downtown Tazewell with locally roasted coffee, specialty drinks and online ordering.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "CafeOrCoffeeShop",
