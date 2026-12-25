@@ -185,7 +185,7 @@ def doc_li(l, base, sample):
             '<div class="bd"><h3><a href="%slisting/%s.html">%s</a></h3><p class="meta">%s%s</p><p class="meta">%s</p><p class="desc">%s.</p><ul class="tags">%s</ul></div></li>'
             % (c["color"], esc(l["slug"]), base, esc(l["slug"]), base, thumb, base, esc(l["slug"]), esc(l["name"]),
                '<span class="pill">Sample</span>' if not is_real(l) else "", where, cats,
-               esc(l["description"].split(". ")[0]), tags))
+               esc(l["description"].split(". ")[0].rstrip(".")), tags))
 
 
 def landing_page(listings, loc=None):

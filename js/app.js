@@ -74,7 +74,7 @@
         '<div class="bd"><h3><a href="' + base + 'listing/' + l.slug + '.html">' + esc(l.name) + '</a></h3>' +
         '<p class="meta">' + (l.status !== 'real' ? '<span class="pill">Sample</span>' : '') + where + dist + '</p>' +
         '<p class="meta">' + cats + '</p>' +
-        '<p class="desc">' + esc((l.description || '').split('. ')[0]) + '.</p>' +
+        '<p class="desc">' + esc((l.description || '').split('. ')[0].replace(/\.+$/, '')) + '.</p>' +
         '<ul class="tags">' + (l.tags || []).concat(l.subcategories || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';
       list.appendChild(li);
     });
