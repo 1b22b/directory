@@ -2038,8 +2038,7 @@
    "hours_note": "",
    "description": "Restaurant, bar, and wine lounge on North Main Street in Blacksburg with three dining rooms, a wine bar, and a patio.",
    "photos": [
-    "images/listings/622-north-restaurant-wine-bar.webp",
-    "images/listings/622-north-restaurant-wine-bar-2.webp"
+    "images/listings/622-north-restaurant-wine-bar.webp"
    ],
    "photo": "images/listings/622-north-restaurant-wine-bar-thumb.webp",
    "schema_type": "Restaurant",
@@ -2048,7 +2047,14 @@
    "date_verified": "2026-12-14",
    "status": "real",
    "lat": 37.2605,
-   "lon": -80.4167
+   "lon": -80.4167,
+   "photo_history": [
+    {
+     "src": "images/listings/archive/622-north-restaurant-wine-bar-2026-12-25.webp",
+     "date": "2026-12-25",
+     "caption": "622 North Restaurant"
+    }
+   ]
   },
   {
    "id": "REAL-MF002",
