@@ -1591,41 +1591,6 @@
       "lon": -80.7776
     },
     {
-      "id": "REAL-GF014",
-      "slug": "the-iron-skillet",
-      "name": "The Iron Skillet",
-      "categories": [
-        "food"
-      ],
-      "subcategories": [
-        "Restaurants"
-      ],
-      "tags": [
-        "barbecue",
-        "buffet",
-        "catering"
-      ],
-      "address": "100 Monroe St",
-      "town": "Narrows",
-      "zip": "24124",
-      "county": "Giles",
-      "state": "VA",
-      "online_only": false,
-      "phone": "(540) 726-3545",
-      "website": "",
-      "hours_note": "",
-      "description": "Restaurant in downtown Narrows serving smoked barbecue, sandwiches, and a daily buffet, with catering.",
-      "photos": [],
-      "photo": "img/placeholder-nrv-business-thumb.svg",
-      "schema_type": "Restaurant",
-      "source": "Giles County tourism articles (Aug 2025, Feb 2026); restaurants10 directory",
-      "source_url": "https://www.restaurants10.org/US/Narrows/319540997915143/The-Iron-Skillet",
-      "date_verified": "2026-12-14",
-      "status": "real",
-      "lat": 37.3059,
-      "lon": -80.866
-    },
-    {
       "id": "REAL-GF015",
       "slug": "finleys-diner",
       "name": "Finley's Diner",
