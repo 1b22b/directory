@@ -6104,7 +6104,7 @@
   {
    "id": "REAL-RF014",
    "slug": "la-caba-a-mexican-grill",
-   "name": "La Caba\u00f1a Mexican Grill",
+   "name": "La Cabaña Mexican Grill",
    "categories": [
     "food"
    ],
@@ -30103,10 +30103,12 @@
    "slug": "pickaway-pickins-restaurant",
    "name": "Pickaway Pickins Restaurant, Antiques & More",
    "categories": [
-    "food"
+    "food",
+    "shopping"
    ],
    "subcategories": [
-    "Restaurants"
+    "Restaurants",
+    "Antiques & thrift"
    ],
    "tags": [
     "buffet",
@@ -36243,10 +36245,12 @@
    "slug": "pipestem-trading-post-athens",
    "name": "Pipestem Trading Post",
    "categories": [
-    "food"
+    "food",
+    "shopping"
    ],
    "subcategories": [
-    "Restaurants"
+    "Restaurants",
+    "Gifts & crafts"
    ],
    "tags": [
     "family restaurant",
@@ -38854,7 +38858,7 @@
   {
    "id": "REAL-TZ1021",
    "slug": "gathering-place-cafe-bluefield-va",
-   "name": "The Gathering Place Caf\u00e9",
+   "name": "The Gathering Place Café",
    "categories": [
     "food"
    ],
@@ -38876,11 +38880,11 @@
    "phone": "(276) 322-7062",
    "website": "https://thegatheringplacecafe.us/",
    "hours_note": "Mon-Sat 7-2",
-   "description": "Coffee shop and caf\u00e9 in downtown Bluefield, Virginia, with breakfast, daily lunch specials and coffee with chicory; opened in February 2026.",
+   "description": "Coffee shop and café in downtown Bluefield, Virginia, with breakfast, daily lunch specials and coffee with chicory; opened in February 2026.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "CafeOrCoffeeShop",
-   "source": "The Gathering Place Caf\u00e9 website; WVVA, Feb. 23, 2026; Restaurantji",
+   "source": "The Gathering Place Café website; WVVA, Feb. 23, 2026; Restaurantji",
    "source_url": "https://thegatheringplacecafe.us/home-1",
    "date_verified": "2026-12-14",
    "status": "real",
@@ -39469,7 +39473,7 @@
    "phone": "(276) 385-1103",
    "website": "https://thewellcoffeebarandcafe.com/",
    "hours_note": "Mon-Fri 7-5, Sat 7-2, closed Sun",
-   "description": "Coffee bar and caf\u00e9 on Main Street in downtown Tazewell with locally roasted coffee, specialty drinks and online ordering.",
+   "description": "Coffee bar and café on Main Street in downtown Tazewell with locally roasted coffee, specialty drinks and online ordering.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "CafeOrCoffeeShop",
@@ -60510,6 +60514,1975 @@
    "source": "The Conery page on Draper is for Dreamers; confirmed by Brian Bray, December 2026",
    "source_url": "https://draperisfordreamers.com/dine/the-conery/",
    "date_verified": "2026-12-24",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH001",
+   "slug": "pearis-mercantile-pearisburg",
+   "name": "Pearis Mercantile",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts",
+    "local artisan products",
+    "jewelry",
+    "stained glass"
+   ],
+   "address": "200 N Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "online_only": false,
+   "phone": "(540) 921-2260",
+   "website": "",
+   "hours_note": "",
+   "description": "Gift shop on North Main Street in Pearisburg selling giftware and local artisan products, including jewelry, soaps, stained glass, flags, and baby and wedding gifts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; The Crooked Road",
+   "source_url": "https://visitswva.org/shop/pearis-mercantile/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH002",
+   "slug": "simply-charming-boutique-pearisburg",
+   "name": "Simply Charming Boutique",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "children's clothing",
+    "boutique",
+    "shoes",
+    "jewelry"
+   ],
+   "address": "110 S Main St",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "online_only": false,
+   "phone": "",
+   "website": "https://simplycharmingboutique.com/",
+   "hours_note": "Tuesday-Friday 10 AM-6 PM; Saturday 10 AM-2 PM",
+   "description": "Women's and children's clothing boutique on South Main Street in Pearisburg, with shoes, jewelry, accessories, and gifts. The shop carries sizes from XS to 3XL.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Yahoo Local; LocalityBiz",
+   "source_url": "https://local.yahoo.com/info-240832038-simply-charming-boutique-pearisburg/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH003",
+   "slug": "goodwill-pearisburg",
+   "name": "Goodwill Store and Donation Center (Pearisburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "thrift store",
+    "donations",
+    "clothing",
+    "household goods"
+   ],
+   "address": "186 Boxwood Ln",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.2479,
+   "lon": -80.7776,
+   "online_only": false,
+   "phone": "(540) 921-3333",
+   "website": "https://www.goodwillvalleys.com/",
+   "hours_note": "Monday-Saturday 10 AM-7 PM; Sunday 12-6 PM",
+   "description": "Goodwill thrift store and donation center on Boxwood Lane in Pearisburg, selling donated clothing and household goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "ThriftStores.net; Localmint",
+   "source_url": "https://www.thriftstores.net/store/25174/goodwill-store-and-donation-center/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH004",
+   "slug": "narrows-flower-and-gift-shop",
+   "name": "Narrows Flower & Gift Shop",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "florist",
+    "gifts"
+   ],
+   "address": "362 Main St",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.3059,
+   "lon": -80.866,
+   "online_only": false,
+   "phone": "(540) 726-2478",
+   "website": "",
+   "hours_note": "Monday-Friday 9 AM-5 PM; Saturday 9 AM-2 PM",
+   "description": "Flower and gift shop at 362 Main Street in Narrows.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Town of Narrows business list; Smith Mountain Lake business listing",
+   "source_url": "https://smithmountainlake.com/places/shopping/flowers_gifts/florists/narrows-flower-gift-shop-llc/business_862c2781-8603-5969-91aa-ffffdd0a925b.html",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH005",
+   "slug": "antiques-on-main-christiansburg",
+   "name": "Antiques on Main",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "antiques",
+    "collectibles",
+    "vendors",
+    "furniture",
+    "china"
+   ],
+   "address": "4 W Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 381-0539",
+   "website": "",
+   "hours_note": "",
+   "description": "Multi-vendor antique store in two adjoining historic buildings in downtown Christiansburg, with china, antique furniture, artwork, primitives, and collectibles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Montgomery County tourism antiquing page; Yahoo Local",
+   "source_url": "https://gotomontva.com/blogposts/shop-til-you-drop-antiquing/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH006",
+   "slug": "cambria-station-antiques-christiansburg",
+   "name": "Cambria Station Antiques",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "antiques",
+    "vintage",
+    "books",
+    "records",
+    "dealers"
+   ],
+   "address": "596 Depot St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 251-3408",
+   "website": "https://www.cambriastationantiques.com/",
+   "hours_note": "Monday-Friday 11 AM-6 PM; Saturday 10 AM-6 PM; Sunday 12-6 PM",
+   "description": "Three-floor antique and vintage store in a historic general store across from the Cambria depot in Christiansburg, with more than 30 dealers, a used bookstore, and a record shop.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Cambria Station Antiques website; Yahoo Local",
+   "source_url": "https://www.cambriastationantiques.com/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH007",
+   "slug": "sugar-magnolia-blacksburg",
+   "name": "Sugar Magnolia",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts",
+    "stationery",
+    "greeting cards",
+    "candy"
+   ],
+   "address": "102 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 739-3724",
+   "website": "https://sugarmagnoliashops.com/",
+   "hours_note": "",
+   "description": "Gift shop on North Main Street in downtown Blacksburg with stationery, greeting cards, journals, candles, gifts, and sweet treats.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; Step Into Blacksburg",
+   "source_url": "https://visitswva.org/shop/sugar-magnolia/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH008",
+   "slug": "310-rosemont-blacksburg",
+   "name": "310 Rosemont",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "men's clothing",
+    "women's clothing",
+    "boutique"
+   ],
+   "address": "208 N Main St, Ste B",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 961-5326",
+   "website": "https://www.310rosemont.com/",
+   "hours_note": "Monday-Saturday 10 AM-6 PM; Sunday 12-4 PM",
+   "description": "Contemporary clothing boutique for men and women at 208 North Main Street, Suite B, in downtown Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "310 Rosemont locations page; Step Into Blacksburg",
+   "source_url": "https://www.310rosemont.com/pages/locations",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH009",
+   "slug": "fringe-benefit-blacksburg",
+   "name": "Fringe Benefit",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "boutique"
+   ],
+   "address": "105 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 951-9777",
+   "website": "https://fringebenefitva.com/",
+   "hours_note": "",
+   "description": "Locally owned women's clothing store on North Main Street in downtown Blacksburg, in business since 1972.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Step Into Blacksburg; AllBiz listing",
+   "source_url": "https://stepintoblacksburg.org/typetax/shopping/page/3/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH010",
+   "slug": "apricot-lane-boutique-blacksburg",
+   "name": "Apricot Lane Boutique (Blacksburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "boutique",
+    "accessories"
+   ],
+   "address": "876 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 443-9289",
+   "website": "https://apricotlaneboutique.com/store/blacksburg/",
+   "hours_note": "Monday-Saturday 11 AM-7 PM; Sunday 11 AM-5 PM",
+   "description": "Locally owned women's clothing boutique at University Crossroads, 876 Prices Fork Road in Blacksburg, selling clothing and accessories.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Apricot Lane Boutique Blacksburg store page",
+   "source_url": "https://apricotlaneboutique.com/store/blacksburg/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH011",
+   "slug": "matrix-gallery-fine-crafts-blacksburg",
+   "name": "Matrix Gallery Fine Crafts",
+   "categories": [
+    "shopping",
+    "arts"
+   ],
+   "subcategories": [
+    "Gifts & crafts",
+    "Craft makers"
+   ],
+   "tags": [
+    "handmade crafts",
+    "pottery",
+    "jewelry",
+    "gifts"
+   ],
+   "address": "115 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 951-3566",
+   "website": "",
+   "hours_note": "Monday-Saturday 10:30 AM-5:30 PM; closed Sunday",
+   "description": "Craft gallery and gift shop on North Main Street in downtown Blacksburg featuring handmade American crafts, including pottery, glass, jewelry, woodwork, and leather.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Step Into Blacksburg boutique and gift shop list; Yahoo Local",
+   "source_url": "https://stepintoblacksburg.org/typetax/boutique-gift-shop/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH012",
+   "slug": "original-frameworks-blacksburg",
+   "name": "Original Frameworks",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift",
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "antiques",
+    "custom framing",
+    "gift shop",
+    "art"
+   ],
+   "address": "1344 S Main St, Ste 4",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 953-1655",
+   "website": "",
+   "hours_note": "",
+   "description": "Custom frame shop, art gallery, and antique store at 1344 South Main Street in Blacksburg, with a gift shop of items from local artists and craftspeople.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Step Into Blacksburg; Loc8NearMe",
+   "source_url": "https://www.loc8nearme.com/virginia/blacksburg/original-frameworks/5107328/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH013",
+   "slug": "ymca-thrift-shop-blacksburg",
+   "name": "YMCA at Virginia Tech Thrift Shop",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift",
+    "Clothing"
+   ],
+   "tags": [
+    "thrift store",
+    "clothing",
+    "books",
+    "donations"
+   ],
+   "address": "1000 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 552-2633",
+   "website": "",
+   "hours_note": "",
+   "description": "Nonprofit thrift shop run by the YMCA at Virginia Tech at 1000 North Main Street in Blacksburg, selling donated clothing, furniture, housewares, and books.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Step Into Blacksburg; ThriftStores.net",
+   "source_url": "https://www.thriftstores.net/store/25243/ymca-at-virginiatech-thrift-shop-donations/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH014",
+   "slug": "goodwill-blacksburg",
+   "name": "Goodwill Store and Donation Center (Blacksburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "thrift store",
+    "donations",
+    "clothing"
+   ],
+   "address": "1411 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 951-0215",
+   "website": "https://www.goodwillvalleys.com/",
+   "hours_note": "Monday-Saturday 10 AM-7 PM; Sunday 12-6 PM",
+   "description": "Goodwill thrift store and donation center at 1411 North Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Goodwill Industries of the Valleys locations page; Step Into Blacksburg",
+   "source_url": "https://www.goodwillvalleys.com/locations",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH015",
+   "slug": "goodwill-christiansburg",
+   "name": "Goodwill Store and Donation Center (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "thrift store",
+    "donations",
+    "clothing"
+   ],
+   "address": "255 Peppers Ferry Rd NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 381-1544",
+   "website": "https://www.goodwillvalleys.com/",
+   "hours_note": "Monday-Saturday 10 AM-7 PM; Sunday 12-6 PM",
+   "description": "Goodwill thrift store and donation center at 255 Peppers Ferry Road Northeast in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Goodwill Industries of the Valleys locations page",
+   "source_url": "https://www.goodwillvalleys.com/locations",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH016",
+   "slug": "uptown-cheapskate-christiansburg",
+   "name": "Uptown Cheapskate (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing",
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "resale clothing",
+    "thrift",
+    "shoes"
+   ],
+   "address": "2735 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1347,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 385-3340",
+   "website": "https://www.uptowncheapskate.com/location/christiansburg/",
+   "hours_note": "Monday-Saturday 10 AM-8 PM; Sunday 12-7 PM",
+   "description": "Resale and thrift clothing store at 2735 Market Street Northeast in Christiansburg, buying and selling gently used clothing, shoes, and accessories.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Uptown Cheapskate Christiansburg store page",
+   "source_url": "https://www.uptowncheapskate.com/location/christiansburg/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH017",
+   "slug": "blacksburg-vintage-collective",
+   "name": "Blacksburg Vintage Collective",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing",
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "vintage clothing",
+    "thrift",
+    "accessories"
+   ],
+   "address": "208 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.2605,
+   "lon": -80.4167,
+   "online_only": false,
+   "phone": "(540) 505-7786",
+   "website": "",
+   "hours_note": "",
+   "description": "Vintage clothing shop on North Main Street in downtown Blacksburg, across from Joe's Diner, selling vintage apparel, accessories, and related vintage goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Collegiate Times, March 5, 2026; Yahoo Local",
+   "source_url": "https://www.collegiatetimes.com/article/blacksburg-vintage-collective-expands-in-downtown-blacksburg-20260305",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH018",
+   "slug": "swva-antique-collectables-craft-mall-pulaski",
+   "name": "SWVA Antique Collectables and Craft Mall",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift",
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "antiques",
+    "collectibles",
+    "crafts",
+    "vendors"
+   ],
+   "address": "821 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "online_only": false,
+   "phone": "(540) 577-1884",
+   "website": "https://swvaantiques.com/",
+   "hours_note": "Monday-Saturday 10 AM-6 PM; Sunday 12-5 PM",
+   "description": "Family-owned antique, collectibles, and craft mall at 821 East Main Street in Pulaski, with antiques, vintage finds, and handmade items from vendors.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website",
+   "source_url": "https://swvaantiques.com/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH019",
+   "slug": "upstairs-downstairs-pulaski",
+   "name": "Upstairs/Downstairs",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "antiques",
+    "vintage",
+    "furniture",
+    "glassware"
+   ],
+   "address": "27 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "online_only": false,
+   "phone": "(540) 980-4809",
+   "website": "",
+   "hours_note": "",
+   "description": "Antique and vintage shop at 27 West Main Street in Pulaski, with antique furniture, glassware, and collectibles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia",
+   "source_url": "https://visitswva.org/shop/upstairs-downstairs/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH020",
+   "slug": "johns-stuff-emporium-dublin",
+   "name": "John's Stuff Emporium",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "antiques",
+    "collectibles",
+    "vintage",
+    "records"
+   ],
+   "address": "301 E Main St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "online_only": false,
+   "phone": "(540) 440-1366",
+   "website": "https://www.visitjohn.com/",
+   "hours_note": "",
+   "description": "Collectibles and curiosities shop at 301 East Main Street in Dublin, with antiques, vintage items, vinyl records, and a changing mix of new and pre-owned goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website; AntiqueStoresNearby",
+   "source_url": "https://www.visitjohn.com/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH021",
+   "slug": "the-antique-shed-dublin",
+   "name": "The Antique Shed",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "antique mall",
+    "vendors",
+    "collectibles"
+   ],
+   "address": "112 Trade Cir",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.1676,
+   "lon": -80.7176,
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.facebook.com/p/Antique-Shed-61574629982979/",
+   "hours_note": "",
+   "description": "Multi-vendor antique mall at 112 Trade Circle in Dublin, opened August 1, 2025, with booths of antiques and collectibles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Patriot Publishing, September 26, 2025; Yelp listing updated November 2026",
+   "source_url": "https://pcpatriot.com/the-antique-shed-antiques-from-a-z-and-more/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH022",
+   "slug": "goodwill-fairlawn",
+   "name": "Goodwill Store and Donation Center (Fairlawn)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "thrift store",
+    "donations",
+    "clothing"
+   ],
+   "address": "7489 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "online_only": false,
+   "phone": "(540) 731-1360",
+   "website": "https://www.goodwillvalleys.com/",
+   "hours_note": "Monday-Saturday 10 AM-7 PM; Sunday 12-6 PM",
+   "description": "Goodwill thrift store and donation center at 7489 Lee Highway in Fairlawn, Pulaski County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "ThriftStores.net",
+   "source_url": "https://www.thriftstores.net/store/25266/goodwill-store-and-donation-center/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH023",
+   "slug": "main-street-boutique-pulaski",
+   "name": "Main Street Boutique",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "boutique",
+    "clothing",
+    "accessories"
+   ],
+   "address": "28 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.065,
+   "lon": -80.8183,
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.facebook.com/mainstreetpulaskiboutique",
+   "hours_note": "",
+   "description": "Clothing and accessories boutique at 28 West Main Street in downtown Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Pulaski on Main shop local page; Playeasy listing",
+   "source_url": "https://www.pulaskionmain.org/shop-local",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH024",
+   "slug": "chics-antiques-floyd",
+   "name": "Chic's Antiques",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "antique mall",
+    "vendors",
+    "collectibles",
+    "furniture"
+   ],
+   "address": "125 W Main St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 745-4627",
+   "website": "http://www.chicsantiquesandvariety.com/",
+   "hours_note": "Monday-Saturday 9 AM-5 PM; Sunday 12-5 PM",
+   "description": "Large multi-vendor antique mall at 125 West Main Street in downtown Floyd, with antiques, collectibles, furniture, glassware, and vintage goods on three floors.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; Chic's Antiques website; Visit Floyd shopping page",
+   "source_url": "https://visitswva.org/shop/chics-antiques-of-floyd/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH025",
+   "slug": "new-mountain-mercantile-floyd",
+   "name": "New Mountain Mercantile",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts",
+    "Clothing"
+   ],
+   "tags": [
+    "local crafts",
+    "gifts",
+    "clothing",
+    "jewelry"
+   ],
+   "address": "114-A S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 745-4278",
+   "website": "",
+   "hours_note": "",
+   "description": "Downtown Floyd shop representing area artists and crafters, with locally made art, clothing, jewelry, pottery, soaps, candles, and home and garden accessories.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; Visit Floyd shopping page",
+   "source_url": "https://visitswva.org/shop/new-mountain-mercantile-of-floyd/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH026",
+   "slug": "republic-of-floyd-emporium",
+   "name": "Republic of Floyd Emporium",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts",
+    "souvenirs",
+    "local art",
+    "gourmet foods"
+   ],
+   "address": "114-B S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 745-2898",
+   "website": "https://republicoffloyd.com/",
+   "hours_note": "",
+   "description": "Gift emporium at 114-B South Locust Street in downtown Floyd, with gifts, gourmet snacks, and T-shirts, hats, and prints by local artists.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; Visit Floyd shopping page",
+   "source_url": "https://visitswva.org/shop/republic-of-floyd-emporium/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH027",
+   "slug": "bell-gallery-and-garden-floyd",
+   "name": "Bell Gallery and Garden",
+   "categories": [
+    "shopping",
+    "arts"
+   ],
+   "subcategories": [
+    "Gifts & crafts",
+    "Craft makers"
+   ],
+   "tags": [
+    "gallery",
+    "regional crafts",
+    "jewelry",
+    "gifts"
+   ],
+   "address": "112 N Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 745-4494",
+   "website": "https://bellgalleryandgarden.com/",
+   "hours_note": "",
+   "description": "Gallery and gift shop at 112 North Locust Street in downtown Floyd, featuring handmade work by local and regional artists and craftspeople, including pottery, jewelry, glass, and photography.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Bell Gallery and Garden website; Visit Floyd shopping page",
+   "source_url": "https://bellgalleryandgarden.com/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH028",
+   "slug": "troika-crafts-floyd",
+   "name": "Troika Crafts",
+   "categories": [
+    "shopping",
+    "arts"
+   ],
+   "subcategories": [
+    "Gifts & crafts",
+    "Craft makers"
+   ],
+   "tags": [
+    "craft gallery",
+    "regional crafts",
+    "gifts"
+   ],
+   "address": "203 S Locust St, Suite A",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 745-8764",
+   "website": "",
+   "hours_note": "",
+   "description": "Fine craft gallery in Suite A of The Station at 203 South Locust Street in Floyd, representing local and regional craft artists.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; The Station business list",
+   "source_url": "https://visitswva.org/shop/troika-crafts/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH030",
+   "slug": "heathers-of-floyd",
+   "name": "Heathers of Floyd",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "boutique",
+    "women's clothing",
+    "resale clothing"
+   ],
+   "address": "203 S Locust St, Suite F",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 577-6703",
+   "website": "",
+   "hours_note": "",
+   "description": "Boutique in Suite F of The Station on South Locust Street in Floyd, selling new and new-to-you fashions.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "The Station business list; Yahoo Local; Visit Floyd shopping page",
+   "source_url": "https://thefloydstation.com/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH031",
+   "slug": "jeanie-oneill-originals-floyd",
+   "name": "Jeanie O'Neill Originals",
+   "categories": [
+    "shopping",
+    "arts"
+   ],
+   "subcategories": [
+    "Clothing",
+    "Craft makers"
+   ],
+   "tags": [
+    "women's clothing",
+    "handmade clothing",
+    "boutique",
+    "gallery"
+   ],
+   "address": "203 S Locust St, Suites D & E",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 230-7546",
+   "website": "",
+   "hours_note": "",
+   "description": "Boutique and gallery in Suites D and E of The Station in Floyd, with women's clothing, handbags, jewelry, accessories, and paintings by Jeanie O'Neill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "The Station business list; Visit Floyd shopping page",
+   "source_url": "https://thefloydstation.com/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH032",
+   "slug": "emmas-loft-floyd",
+   "name": "Emma's Loft",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "boutique"
+   ],
+   "address": "203 S Locust St, Suite G",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 250-0889",
+   "website": "",
+   "hours_note": "",
+   "description": "Women's clothing boutique in Suite G of The Station at 203 South Locust Street in downtown Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "The Station business list",
+   "source_url": "https://thefloydstation.com/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH033",
+   "slug": "angels-in-the-attic-floyd",
+   "name": "Angels in the Attic",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift",
+    "Clothing"
+   ],
+   "tags": [
+    "thrift store",
+    "resale clothing",
+    "nonprofit",
+    "antiques"
+   ],
+   "address": "210 S Locust St",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.9198,
+   "lon": -80.3213,
+   "online_only": false,
+   "phone": "(540) 745-4500",
+   "website": "https://angelsintheattic.org/",
+   "hours_note": "",
+   "description": "Nonprofit thrift store at 210 South Locust Street in downtown Floyd, with donated household goods. Adjacent Angels Boutique carries collectibles, resale clothing, and antiques.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Angels in the Attic website; VirginiaNavigator",
+   "source_url": "https://angelsintheattic.org/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH035",
+   "slug": "megs-and-garretts-radford",
+   "name": "Meg's & Garrett's",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "men's clothing",
+    "suits",
+    "boutique"
+   ],
+   "address": "1132 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "online_only": false,
+   "phone": "(540) 639-3841",
+   "website": "",
+   "hours_note": "Monday-Saturday 10 AM-6 PM; closed Sunday",
+   "description": "Men's and women's clothing store at 1132 East Main Street in downtown Radford. Garrett's sells menswear, and Meg's sells specialty womenswear.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; The Crooked Road; Brighton retailer listing",
+   "source_url": "https://visitswva.org/shop/megs-garretts/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH036",
+   "slug": "lamours-boutique-radford",
+   "name": "Lamour's Boutique",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing",
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "boutique",
+    "clothing",
+    "jewelry",
+    "gifts"
+   ],
+   "address": "1023 E Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "online_only": false,
+   "phone": "(540) 577-0571",
+   "website": "",
+   "hours_note": "",
+   "description": "Boutique at 1023 East Main Street in Radford selling clothing, jewelry, and gifts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Loc8NearMe, with a review dated June 2026",
+   "source_url": "https://www.loc8nearme.com/virginia/radford/lamours-boutique/2938550/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH037",
+   "slug": "goodwill-radford",
+   "name": "Goodwill (Radford)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "thrift store",
+    "clothing",
+    "donations"
+   ],
+   "address": "103 Duncan Ln",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "lat": 37.1072,
+   "lon": -80.5619,
+   "online_only": false,
+   "phone": "(540) 639-9027",
+   "website": "",
+   "hours_note": "",
+   "description": "Goodwill thrift store at 103 Duncan Lane in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Hours Guide; Yelp listing updated September 2026",
+   "source_url": "https://www.hoursguide.com/goodwill/radford/5327031/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH039",
+   "slug": "between-friends-gifts-tazewell",
+   "name": "Between Friends Gifts",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts",
+    "gift baskets",
+    "monogramming",
+    "locally made goods"
+   ],
+   "address": "293 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "online_only": false,
+   "phone": "(276) 988-8235",
+   "website": "",
+   "hours_note": "",
+   "description": "Gift shop at 293 Main Street in Tazewell offering gifts, gift baskets, monogramming, and locally made goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; Visit Tazewell County",
+   "source_url": "https://visitswva.org/shop/between-friends-gifts/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH040",
+   "slug": "m-and-e-antiques-and-more-tazewell",
+   "name": "M & E Antiques and More",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "antique mall",
+    "vendors",
+    "furniture"
+   ],
+   "address": "262 Tazewell Mall Cir",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "online_only": false,
+   "phone": "(276) 964-3041",
+   "website": "",
+   "hours_note": "",
+   "description": "Antique and vendor mall at 262 Tazewell Mall Circle in Tazewell, with booths of antiques, furniture, and gifts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Tazewell County; Loc8NearMe, with reviews from 2026",
+   "source_url": "https://www.loc8nearme.com/virginia/tazewell/m-and-e-antiques-and-more/9627795/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH041",
+   "slug": "clothing-palette-and-more-tazewell",
+   "name": "Clothing Palette and More",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing",
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "boutique clothing",
+    "vendors",
+    "gifts",
+    "handmade jewelry"
+   ],
+   "address": "273 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "online_only": false,
+   "phone": "(276) 696-6456",
+   "website": "",
+   "hours_note": "",
+   "description": "Boutique at 273 Main Street in Tazewell with clothing, home decor, handmade jewelry, and gifts from local small businesses and artisans.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Virginia.org listing; Yahoo Local; Visit Tazewell County",
+   "source_url": "https://www.virginia.org/listing/clothing-palette-and-more/20694/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH042",
+   "slug": "the-classy-closet-richlands",
+   "name": "The Classy Closet",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "boutique"
+   ],
+   "address": "1517-1 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "online_only": false,
+   "phone": "(276) 598-4062",
+   "website": "",
+   "hours_note": "Tuesday-Friday 11 AM-6 PM; Saturday 10 AM-3 PM",
+   "description": "Women's clothing boutique at 1517-1 Front Street in Richlands, with sizes from small to 3XL.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia; Visit Tazewell County",
+   "source_url": "https://visitswva.org/shop/the-classy-closet/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH043",
+   "slug": "simple-pleasures-gift-shop-richlands",
+   "name": "Simple Pleasures Gift Shop",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts"
+   ],
+   "address": "1929 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "online_only": false,
+   "phone": "(276) 202-2314",
+   "website": "",
+   "hours_note": "",
+   "description": "Gift shop at 1929 Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Visit Southwest Virginia",
+   "source_url": "https://visitswva.org/shop/simple-pleasures-gift-shop/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH044",
+   "slug": "whiskey-fields-boutique-richlands",
+   "name": "Whiskey Fields Boutique",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "boutique",
+    "clothing",
+    "accessories"
+   ],
+   "address": "357 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.1118,
+   "lon": -81.8024,
+   "online_only": false,
+   "phone": "(276) 345-4231",
+   "website": "",
+   "hours_note": "",
+   "description": "Clothing and accessories boutique at 357 Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Yahoo Local",
+   "source_url": "https://local.yahoo.com/info-233471238-whiskey-fields-boutique-richlands/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH045",
+   "slug": "welcome-back-kollectables-tazewell",
+   "name": "Welcome Back Kollectables",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts",
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "collectibles",
+    "gifts",
+    "vintage"
+   ],
+   "address": "236 Tazewell Mall Cir",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.0755,
+   "lon": -81.5031,
+   "online_only": false,
+   "phone": "(276) 245-7587",
+   "website": "",
+   "hours_note": "",
+   "description": "Collectibles and gift shop at 236 Tazewell Mall Circle in Tazewell, with dishware, furniture, comics, games, trading cards, and nostalgic collectibles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Loc8NearMe",
+   "source_url": "https://www.loc8nearme.com/virginia/tazewell/welcome-back-kollectables/6872234/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH046",
+   "slug": "blue-mountain-rustic-bluefield-va",
+   "name": "Blue Mountain Rustic",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift",
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "antiques",
+    "vintage",
+    "rustic decor",
+    "gifts"
+   ],
+   "address": "38425 Gov George C. Peery Hwy",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "online_only": false,
+   "phone": "(276) 322-2058",
+   "website": "https://www.bluemountainrusticva.com/",
+   "hours_note": "",
+   "description": "Antique and rustic decor shop at 38425 Governor George C. Peery Highway in Bluefield, Virginia, with vintage goods, antiques, garden art, and a gem mine.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Business website; Yahoo Local",
+   "source_url": "https://www.bluemountainrusticva.com/contact/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH047",
+   "slug": "nancys-downtown-boutique-bluefield-va",
+   "name": "Nancy's Downtown Boutique",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "boutique",
+    "jewelry"
+   ],
+   "address": "532 Virginia Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.2351,
+   "lon": -81.3749,
+   "online_only": false,
+   "phone": "(276) 322-7582",
+   "website": "",
+   "hours_note": "",
+   "description": "Women's clothing boutique at 532 Virginia Avenue in downtown Bluefield, Virginia, with clothing, jewelry, handbags, and footwear.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "WVVA, December 16, 2026; Visit Tazewell County; VCEDA",
+   "source_url": "https://www.wvva.com/2026/12/16/bluefield-virginia-announces-downtown-decorating-contest-winners/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH048",
+   "slug": "blue-moon-gifts-bramwell",
+   "name": "Blue Moon Gifts",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts",
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "gifts",
+    "antiques"
+   ],
+   "address": "208 Main St",
+   "town": "Bramwell",
+   "zip": "24715",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.3352,
+   "lon": -81.3334,
+   "online_only": false,
+   "phone": "(304) 248-7414",
+   "website": "",
+   "hours_note": "",
+   "description": "Gift and antique shop in a Victorian storefront at 208 Main Street in historic Bramwell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Mercer County CVB shopping page",
+   "source_url": "https://visitmercercounty.com/company/blue-moon-gifts/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH049",
+   "slug": "magnolia-on-jefferson-bluefield-wv",
+   "name": "Magnolia on Jefferson",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts",
+    "housewares",
+    "gourmet foods"
+   ],
+   "address": "1711 Jefferson St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "online_only": false,
+   "phone": "(304) 327-6166",
+   "website": "",
+   "hours_note": "",
+   "description": "Gift shop at 1711 Jefferson Street in Bluefield, West Virginia, with special-occasion gifts, housewares, holiday decorations, and gourmet foods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Mercer County CVB shopping page",
+   "source_url": "https://visitmercercounty.com/company/magnolia-on-jefferson/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH050",
+   "slug": "ye-ugly-duckling-antique-shop-bluefield-wv",
+   "name": "Ye Ugly Duckling Antique Shop",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift"
+   ],
+   "tags": [
+    "antiques",
+    "vintage",
+    "collectibles"
+   ],
+   "address": "301 Federal St",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "online_only": false,
+   "phone": "(304) 449-4950",
+   "website": "",
+   "hours_note": "",
+   "description": "Antique shop at 301 Federal Street in downtown Bluefield, West Virginia, with vintage goods and collectibles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Mercer County CVB; AntiqueStoresNearby",
+   "source_url": "https://visitmercercounty.com/company/the-ugly-duckling-antique-shop/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH051",
+   "slug": "just-the-thing-gift-shop-bluefield-wv",
+   "name": "Just The Thing Gift Shop",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts",
+    "collectibles",
+    "gift wrapping"
+   ],
+   "address": "2924 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "online_only": false,
+   "phone": "(304) 325-7121",
+   "website": "",
+   "hours_note": "",
+   "description": "Gift shop at 2924 East Cumberland Road in Bluefield, West Virginia, with gifts, collectibles, gourmet foods, and gift wrapping.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Mercer County CVB shopping page",
+   "source_url": "https://visitmercercounty.com/company/goodykoontz-drug-store/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH052",
+   "slug": "west-virginia-crafts-and-gifts-princeton",
+   "name": "West Virginia Crafts and Gifts",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "West Virginia crafts",
+    "gifts",
+    "souvenirs"
+   ],
+   "address": "186 Greasy Ridge Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "online_only": false,
+   "phone": "(304) 487-2214",
+   "website": "",
+   "hours_note": "",
+   "description": "Craft and gift shop inside the Princeton tourist information center at 186 Greasy Ridge Road, with handmade items by West Virginia artisans, local foods, and souvenirs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Mercer County CVB shopping page",
+   "source_url": "https://visitmercercounty.com/company/west-virginia-crafts-and-gifts/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH053",
+   "slug": "sweet-pea-hill-boutique-princeton",
+   "name": "Sweet Pea Hill Boutique",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "boutique"
+   ],
+   "address": "1304 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "online_only": false,
+   "phone": "(304) 320-7401",
+   "website": "",
+   "hours_note": "",
+   "description": "Women's clothing boutique at 1304 Athens Road in Princeton, with a range of styles and sizes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Mercer County CVB shopping page",
+   "source_url": "https://visitmercercounty.com/company/sweet-pea-hill-boutique/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH054",
+   "slug": "wayward-mercantile-princeton",
+   "name": "Wayward Mercantile",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts",
+    "souvenirs",
+    "West Virginia",
+    "cryptids"
+   ],
+   "address": "868 Mercer St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.4034,
+   "lon": -81.1065,
+   "online_only": false,
+   "phone": "(304) 308-0525",
+   "website": "",
+   "hours_note": "",
+   "description": "Gift shop at 868 Mercer Street in downtown Princeton, with Appalachian merchandise, cryptid collectibles, apparel, and West Virginia souvenirs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Mercer County CVB shopping page",
+   "source_url": "https://visitmercercounty.com/company/wayward-mercantile/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH055",
+   "slug": "goodwill-bluefield-wv",
+   "name": "Goodwill (Bluefield, WV)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Antiques & thrift",
+    "Clothing"
+   ],
+   "tags": [
+    "thrift store",
+    "clothing",
+    "donations"
+   ],
+   "address": "3977 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.306,
+   "lon": -81.2049,
+   "online_only": false,
+   "phone": "(304) 589-8428",
+   "website": "",
+   "hours_note": "",
+   "description": "Goodwill thrift store at 3977 East Cumberland Road in Bluefield, West Virginia, selling donated clothing and household goods.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "ThriftStores.net, with a review dated November 2026",
+   "source_url": "https://www.thriftstores.net/store/25941/goodwill/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH056",
+   "slug": "aldersons-store-alderson",
+   "name": "Alderson's Store",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts",
+    "Antiques & thrift",
+    "Clothing"
+   ],
+   "tags": [
+    "gifts",
+    "antiques",
+    "jewelry",
+    "clothing",
+    "historic store"
+   ],
+   "address": "320 Monroe St S",
+   "town": "Alderson",
+   "zip": "24910",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.7371,
+   "lon": -80.661,
+   "online_only": false,
+   "phone": "(304) 445-2851",
+   "website": "",
+   "hours_note": "",
+   "description": "Historic general store at 320 Monroe Street South in Alderson, on the Monroe County side of town, selling gifts, jewelry, books, clothing, vintage items, and antiques.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Travel Monroe shopping page; Greenbrier Valley listing; Yahoo Local",
+   "source_url": "https://travelmonroe.com/shopping/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH057",
+   "slug": "butterflies-and-bouquets-peterstown",
+   "name": "Butterflies and Bouquets",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "florist",
+    "gifts",
+    "gift baskets"
+   ],
+   "address": "7616 Seneca Trail S",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.4364,
+   "lon": -80.7585,
+   "online_only": false,
+   "phone": "(304) 753-9120",
+   "website": "",
+   "hours_note": "",
+   "description": "Family-owned flower and gift shop at 7616 Seneca Trail South in Peterstown, offering custom gift baskets.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Travel Monroe shopping page",
+   "source_url": "https://travelmonroe.com/shopping/",
+   "date_verified": "2026-12-25",
+   "status": "real"
+  },
+  {
+   "id": "REAL-SH058",
+   "slug": "rustic-lux-decor-and-staging-union",
+   "name": "Rustic Lux Decor and Staging",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Gifts & crafts"
+   ],
+   "tags": [
+    "gifts",
+    "home decor",
+    "souvenirs"
+   ],
+   "address": "2560 Greenville Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.5961,
+   "lon": -80.5065,
+   "online_only": false,
+   "phone": "(304) 832-6038",
+   "website": "",
+   "hours_note": "",
+   "description": "Small retail and staging store at 2560 Greenville Road near Union, with gifts, souvenirs, books, and decor.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Travel Monroe shopping page",
+   "source_url": "https://travelmonroe.com/shopping/",
+   "date_verified": "2026-12-25",
    "status": "real"
   }
  ]
