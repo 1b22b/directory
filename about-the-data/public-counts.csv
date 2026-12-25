@@ -7,14 +7,14 @@ top category,Food & Drink,,"City of Radford, Virginia",32
 top category,Food & Drink,,"Tazewell County, Virginia",84
 top category,Food & Drink,,"Mercer County, West Virginia",121
 top category,Food & Drink,,"Monroe County, West Virginia",16
-top category,Shopping & Retail,,"Giles County, Virginia",14
-top category,Shopping & Retail,,"Pulaski County, Virginia",13
-top category,Shopping & Retail,,"Montgomery County, Virginia",33
-top category,Shopping & Retail,,"Floyd County, Virginia",13
-top category,Shopping & Retail,,"City of Radford, Virginia",5
-top category,Shopping & Retail,,"Tazewell County, Virginia",14
-top category,Shopping & Retail,,"Mercer County, West Virginia",30
-top category,Shopping & Retail,,"Monroe County, West Virginia",10
+top category,Shopping & Retail,,"Giles County, Virginia",18
+top category,Shopping & Retail,,"Pulaski County, Virginia",19
+top category,Shopping & Retail,,"Montgomery County, Virginia",46
+top category,Shopping & Retail,,"Floyd County, Virginia",22
+top category,Shopping & Retail,,"City of Radford, Virginia",8
+top category,Shopping & Retail,,"Tazewell County, Virginia",23
+top category,Shopping & Retail,,"Mercer County, West Virginia",39
+top category,Shopping & Retail,,"Monroe County, West Virginia",14
 top category,Auto,,"Giles County, Virginia",27
 top category,Auto,,"Pulaski County, Virginia",25
 top category,Auto,,"Montgomery County, Virginia",50
@@ -57,8 +57,8 @@ top category,Farms & Markets,,"Mercer County, West Virginia",3
 top category,Farms & Markets,,"Monroe County, West Virginia",1
 top category,Arts & Cultural Resources,,"Giles County, Virginia",4
 top category,Arts & Cultural Resources,,"Pulaski County, Virginia",7
-top category,Arts & Cultural Resources,,"Montgomery County, Virginia",11
-top category,Arts & Cultural Resources,,"Floyd County, Virginia",6
+top category,Arts & Cultural Resources,,"Montgomery County, Virginia",12
+top category,Arts & Cultural Resources,,"Floyd County, Virginia",9
 top category,Arts & Cultural Resources,,"City of Radford, Virginia",3
 top category,Arts & Cultural Resources,,"Tazewell County, Virginia",5
 top category,Arts & Cultural Resources,,"Mercer County, West Virginia",4
@@ -167,30 +167,30 @@ subcategory,Shopping & Retail,Malls & shopping centers,"City of Radford, Virgini
 subcategory,Shopping & Retail,Malls & shopping centers,"Tazewell County, Virginia",9
 subcategory,Shopping & Retail,Malls & shopping centers,"Mercer County, West Virginia",10
 subcategory,Shopping & Retail,Malls & shopping centers,"Monroe County, West Virginia",0
-subcategory,Shopping & Retail,Gifts & crafts,"Giles County, Virginia",0
-subcategory,Shopping & Retail,Gifts & crafts,"Pulaski County, Virginia",0
-subcategory,Shopping & Retail,Gifts & crafts,"Montgomery County, Virginia",0
-subcategory,Shopping & Retail,Gifts & crafts,"Floyd County, Virginia",0
-subcategory,Shopping & Retail,Gifts & crafts,"City of Radford, Virginia",0
-subcategory,Shopping & Retail,Gifts & crafts,"Tazewell County, Virginia",0
-subcategory,Shopping & Retail,Gifts & crafts,"Mercer County, West Virginia",0
-subcategory,Shopping & Retail,Gifts & crafts,"Monroe County, West Virginia",0
-subcategory,Shopping & Retail,Antiques & thrift,"Giles County, Virginia",0
-subcategory,Shopping & Retail,Antiques & thrift,"Pulaski County, Virginia",0
-subcategory,Shopping & Retail,Antiques & thrift,"Montgomery County, Virginia",0
-subcategory,Shopping & Retail,Antiques & thrift,"Floyd County, Virginia",0
-subcategory,Shopping & Retail,Antiques & thrift,"City of Radford, Virginia",0
-subcategory,Shopping & Retail,Antiques & thrift,"Tazewell County, Virginia",0
-subcategory,Shopping & Retail,Antiques & thrift,"Mercer County, West Virginia",0
-subcategory,Shopping & Retail,Antiques & thrift,"Monroe County, West Virginia",0
-subcategory,Shopping & Retail,Clothing,"Giles County, Virginia",0
-subcategory,Shopping & Retail,Clothing,"Pulaski County, Virginia",0
-subcategory,Shopping & Retail,Clothing,"Montgomery County, Virginia",0
-subcategory,Shopping & Retail,Clothing,"Floyd County, Virginia",0
-subcategory,Shopping & Retail,Clothing,"City of Radford, Virginia",0
-subcategory,Shopping & Retail,Clothing,"Tazewell County, Virginia",0
-subcategory,Shopping & Retail,Clothing,"Mercer County, West Virginia",0
-subcategory,Shopping & Retail,Clothing,"Monroe County, West Virginia",0
+subcategory,Shopping & Retail,Gifts & crafts,"Giles County, Virginia",2
+subcategory,Shopping & Retail,Gifts & crafts,"Pulaski County, Virginia",1
+subcategory,Shopping & Retail,Gifts & crafts,"Montgomery County, Virginia",3
+subcategory,Shopping & Retail,Gifts & crafts,"Floyd County, Virginia",4
+subcategory,Shopping & Retail,Gifts & crafts,"City of Radford, Virginia",1
+subcategory,Shopping & Retail,Gifts & crafts,"Tazewell County, Virginia",5
+subcategory,Shopping & Retail,Gifts & crafts,"Mercer County, West Virginia",6
+subcategory,Shopping & Retail,Gifts & crafts,"Monroe County, West Virginia",3
+subcategory,Shopping & Retail,Antiques & thrift,"Giles County, Virginia",1
+subcategory,Shopping & Retail,Antiques & thrift,"Pulaski County, Virginia",5
+subcategory,Shopping & Retail,Antiques & thrift,"Montgomery County, Virginia",8
+subcategory,Shopping & Retail,Antiques & thrift,"Floyd County, Virginia",2
+subcategory,Shopping & Retail,Antiques & thrift,"City of Radford, Virginia",1
+subcategory,Shopping & Retail,Antiques & thrift,"Tazewell County, Virginia",3
+subcategory,Shopping & Retail,Antiques & thrift,"Mercer County, West Virginia",3
+subcategory,Shopping & Retail,Antiques & thrift,"Monroe County, West Virginia",2
+subcategory,Shopping & Retail,Clothing,"Giles County, Virginia",1
+subcategory,Shopping & Retail,Clothing,"Pulaski County, Virginia",1
+subcategory,Shopping & Retail,Clothing,"Montgomery County, Virginia",6
+subcategory,Shopping & Retail,Clothing,"Floyd County, Virginia",5
+subcategory,Shopping & Retail,Clothing,"City of Radford, Virginia",2
+subcategory,Shopping & Retail,Clothing,"Tazewell County, Virginia",4
+subcategory,Shopping & Retail,Clothing,"Mercer County, West Virginia",2
+subcategory,Shopping & Retail,Clothing,"Monroe County, West Virginia",1
 subcategory,Shopping & Retail,Books,"Giles County, Virginia",0
 subcategory,Shopping & Retail,Books,"Pulaski County, Virginia",0
 subcategory,Shopping & Retail,Books,"Montgomery County, Virginia",0
@@ -657,8 +657,8 @@ subcategory,Arts & Cultural Resources,Visual artists & galleries,"Mercer County,
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Monroe County, West Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Pulaski County, Virginia",0
-subcategory,Arts & Cultural Resources,Craft makers,"Montgomery County, Virginia",0
-subcategory,Arts & Cultural Resources,Craft makers,"Floyd County, Virginia",0
+subcategory,Arts & Cultural Resources,Craft makers,"Montgomery County, Virginia",1
+subcategory,Arts & Cultural Resources,Craft makers,"Floyd County, Virginia",3
 subcategory,Arts & Cultural Resources,Craft makers,"City of Radford, Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Tazewell County, Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Mercer County, West Virginia",0
