@@ -66,7 +66,7 @@
       var here = c.label === county && (!state || !c.st || c.st === state);
       path = el("path", {
         d: pathOf(c.r, true),
-        "class": "nrv-map-county " + (live ? "live" : "planned") + (here ? " here" : ""),
+        "class": "nrv-map-county " + (live ? "live" : "planned") + (here ? " here" : ""), fill: live ? (here ? "#8fb59f" : "#c3d8cb") : "#dfe4e1", stroke: "#6f8a7d",
         "data-county": c.label
       });
       if (live) {
@@ -83,11 +83,11 @@
       }
     }
     svg.appendChild(g);
-    if (GEO.enclave) svg.appendChild(el("path", { d: pathOf(GEO.enclave, true), "class": "nrv-map-enclave", "aria-hidden": "true" }));
-    svg.appendChild(el("path", { d: pathsOf(GEO.outline, true), "class": "nrv-map-outline" }));
-    svg.appendChild(el("path", { d: pathsOf(GEO.state, false), "class": "nrv-map-state" }));
-    svg.appendChild(el("path", { d: pathsOf(GEO.river, false), "class": "nrv-map-river-casing" }));
-    svg.appendChild(el("path", { d: pathsOf(GEO.river, false), "class": "nrv-map-river" }));
+    if (GEO.enclave) svg.appendChild(el("path", { d: pathOf(GEO.enclave, true), "class": "nrv-map-enclave", fill: "#dfe4e1", stroke: "#8a958f", "aria-hidden": "true" }));
+    svg.appendChild(el("path", { d: pathsOf(GEO.outline, true), "class": "nrv-map-outline", fill: "none", stroke: "#4f6b5e" }));
+    svg.appendChild(el("path", { d: pathsOf(GEO.state, false), "class": "nrv-map-state", fill: "none", stroke: "#3d5a3a" }));
+    svg.appendChild(el("path", { d: pathsOf(GEO.river, false), "class": "nrv-map-river-casing", fill: "none", stroke: "#ffffff" }));
+    svg.appendChild(el("path", { d: pathsOf(GEO.river, false), "class": "nrv-map-river", fill: "none", stroke: "#2f627f" }));
 
     var labels = el("g", { "class": "nrv-map-labels", "aria-hidden": "true" });
     for (i = 0; i < GEO.counties.length; i++) {
@@ -127,9 +127,9 @@
       if (pt[0] >= -m && pt[0] <= GEO.w + m && pt[1] >= -m && pt[1] <= GEO.h + m) {
         var pin = el("g", { "class": "nrv-map-pin", transform: "translate(" + pt[0].toFixed(1) + " " + pt[1].toFixed(1) + ")", "aria-hidden": "true" });
         var tip = "M0 0C-2.2-4.2-9-10.2-9-16.5A9 9 0 0 1 9-16.5C9-10.2 2.2-4.2 0 0Z";
-        pin.appendChild(el("path", { d: tip, "class": "nrv-map-pin-halo" }));
-        pin.appendChild(el("path", { d: tip, "class": "nrv-map-pin-body" }));
-        pin.appendChild(el("circle", { cx: 0, cy: -16.5, r: 3.4, "class": "nrv-map-pin-hole" }));
+        pin.appendChild(el("path", { d: tip, "class": "nrv-map-pin-halo", fill: "#ffffff", stroke: "#ffffff" }));
+        pin.appendChild(el("path", { d: tip, "class": "nrv-map-pin-body", fill: "#b3261e", stroke: "#6e120d" }));
+        pin.appendChild(el("circle", { cx: 0, cy: -16.5, r: 3.4, "class": "nrv-map-pin-hole", fill: "#ffffff" }));
         svg.appendChild(pin);
         pinned = true;
       }

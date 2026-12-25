@@ -10,7 +10,7 @@ Total: 1769 real listings.
 | Top category | Giles | Pulaski | Montgomery | Floyd | Radford city | Tazewell | Mercer | Monroe | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Food & Drink | 29 | 54 | 54 | 18 | 32 | 84 | 121 | 16 | 408 |
-| Shopping & Retail | 13 | 13 | 33 | 13 | 5 | 14 | 30 | 10 | 131 |
+| Shopping & Retail | 14 | 13 | 33 | 13 | 5 | 14 | 30 | 10 | 132 |
 | Auto | 27 | 25 | 50 | 14 | 6 | 87 | 113 | 13 | 335 |
 | Home, Building & Trades | 11 | 6 | 28 | 11 | 3 | 0 | 0 | 5 | 64 |
 | Professional & Financial Services | 17 | 35 | 91 | 16 | 23 | 0 | 0 | 11 | 193 |
@@ -47,7 +47,7 @@ Total: 1769 real listings.
 - Shopping & Retail > Hardware & home improvement: Tazewell County, Virginia, Mercer County, West Virginia
 - Shopping & Retail > Pawn shops: Floyd County, Virginia, City of Radford, Virginia, Monroe County, West Virginia
 - Shopping & Retail > Precious metals & coins: Monroe County, West Virginia
-- Shopping & Retail > (no subcategory): Giles County, Virginia, Pulaski County, Virginia, Montgomery County, Virginia, Floyd County, Virginia, City of Radford, Virginia, Tazewell County, Virginia
+- Shopping & Retail > (no subcategory): Pulaski County, Virginia, Montgomery County, Virginia, Floyd County, Virginia, City of Radford, Virginia, Tazewell County, Virginia
 - Auto > Repair & service: Pulaski County, Virginia, City of Radford, Virginia
 - Auto > Dealers: Pulaski County, Virginia, City of Radford, Virginia, Monroe County, West Virginia
 - Auto > Auto parts: Pulaski County, Virginia, City of Radford, Virginia
