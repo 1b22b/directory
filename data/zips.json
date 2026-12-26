@@ -590,7 +590,7 @@
 "24935": {
 "lat": 37.5661,
 "lon": -80.8056,
-"town": "",
+"town": "Forest Hill",
 "state": "WV"
 },
 "24941": {
@@ -611,6 +611,12 @@
 "town": "Lindside",
 "state": "WV"
 },
+"24962": {
+"lat": 37.6624,
+"lon": -80.7184,
+"town": "Pence Springs",
+"state": "WV"
+},
 "24963": {
 "lat": 37.4364,
 "lon": -80.7585,
@@ -627,6 +633,12 @@
 "lat": 37.5733,
 "lon": -80.4986,
 "town": "",
+"state": "WV"
+},
+"24981": {
+"lat": 37.6329,
+"lon": -80.7357,
+"town": "Talcott",
 "state": "WV"
 },
 "24983": {
@@ -707,16 +719,52 @@
 "town": "",
 "state": "WV"
 },
+"25951": {
+"lat": 37.6552,
+"lon": -80.8755,
+"town": "Hinton",
+"state": "WV"
+},
+"25966": {
+"lat": 37.8056,
+"lon": -80.7562,
+"town": "Green Sulphur Springs",
+"state": "WV"
+},
+"25969": {
+"lat": 37.6112,
+"lon": -81.0052,
+"town": "Jumping Branch",
+"state": "WV"
+},
 "25971": {
 "lat": 37.4774,
 "lon": -80.9774,
 "town": "",
 "state": "WV"
 },
+"25977": {
+"lat": 37.7978,
+"lon": -80.9066,
+"town": "Meadow Creek",
+"state": "WV"
+},
+"25978": {
+"lat": 37.633,
+"lon": -80.9412,
+"town": "Nimitz",
+"state": "WV"
+},
 "25979": {
 "lat": 37.5109,
 "lon": -80.9135,
-"town": "",
+"town": "Pipestem",
+"state": "WV"
+},
+"25985": {
+"lat": 37.7567,
+"lon": -80.8333,
+"town": "Sandstone",
 "state": "WV"
 }
 }

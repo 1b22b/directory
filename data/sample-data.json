@@ -73853,6 +73853,3154 @@
       "source_url": "https://youseemore.com/bcpl/directory.asp",
       "date_verified": "2026-12-26",
       "status": "real"
+    },
+    {
+      "id": "REAL-SU001",
+      "name": "The Market on Courthouse Square",
+      "slug": "market-on-courthouse-square-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "pizza",
+        "sandwiches",
+        "salads"
+      ],
+      "address": "200 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-6626",
+      "website": "https://www.themarketwv.com/",
+      "hours_note": "Closed Wednesdays",
+      "description": "Restaurant at 200 Ballengee Street in Hinton serving wood-fired pizza, salads, sandwiches, and desserts.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU002",
+      "name": "Coley's Cafe & Pop Shop",
+      "slug": "coleys-cafe-and-pop-shop-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Cafes & coffee",
+        "Restaurants"
+      ],
+      "tags": [
+        "cafe",
+        "pop shop"
+      ],
+      "address": "213 2nd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4952",
+      "website": "",
+      "hours_note": "Monday-Saturday 8 AM-9 PM, Sunday 9 AM-7 PM, closed Thursday",
+      "description": "Cafe and pop shop at 213 2nd Avenue in downtown Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU003",
+      "name": "Dairy Queen (Hinton)",
+      "slug": "dairy-queen-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "dairy queen",
+        "slaw dog",
+        "ice cream"
+      ],
+      "address": "240 Hinton Bypass",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1700",
+      "website": "",
+      "hours_note": "",
+      "description": "Dairy Queen at 240 Hinton Bypass in Hinton, known locally for slaw dogs and ice cream.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FastFoodRestaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU004",
+      "name": "Our Place (formerly Kirk's)",
+      "slug": "our-place-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "breakfast",
+        "diner"
+      ],
+      "address": "130 Hinton Bypass",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-5353",
+      "website": "",
+      "hours_note": "Wednesday-Monday 7 AM-7 PM, closed Tuesday",
+      "description": "Breakfast, lunch, and dinner restaurant at 130 Hinton Bypass in Hinton, formerly Kirk's.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU005",
+      "name": "Rustic Roots Diner",
+      "slug": "rustic-roots-diner-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "diner",
+        "breakfast"
+      ],
+      "address": "320 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 860-2031",
+      "website": "",
+      "hours_note": "Tuesday-Saturday 7 AM-5 PM, closed Sunday and Monday",
+      "description": "Diner at 320 Temple Street in Hinton serving breakfast, lunch, and dinner.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU006",
+      "name": "Otter Cafe",
+      "slug": "otter-cafe-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Cafes & coffee"
+      ],
+      "tags": [
+        "coffee",
+        "espresso"
+      ],
+      "address": "302 2nd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4870",
+      "website": "https://www.otterandoak.com/",
+      "hours_note": "Monday-Friday 8 AM-6 PM, Saturday-Sunday 10 AM-6 PM",
+      "description": "Coffee shop upstairs at Otter & Oak, 302 2nd Avenue in downtown Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "CafeOrCoffeeShop",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU007",
+      "name": "El Azteca",
+      "slug": "el-azteca-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "mexican"
+      ],
+      "address": "600 Stokes Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-5811",
+      "website": "",
+      "hours_note": "",
+      "description": "Mexican restaurant at 600 Stokes Drive in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU008",
+      "name": "Cantrell's River City Grill",
+      "slug": "cantrells-river-city-grill-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants",
+        "Bars"
+      ],
+      "tags": [
+        "grill",
+        "pub"
+      ],
+      "address": "422 Hinton Bypass",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 309-4064",
+      "website": "",
+      "hours_note": "",
+      "description": "Pub and grill at 422 Hinton Bypass in Hinton with waterfront deck seating.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU009",
+      "name": "Hawg Jaws BBQ",
+      "slug": "hawg-jaws-bbq-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "barbecue"
+      ],
+      "address": "846 Hinton Bypass",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 309-4019",
+      "website": "",
+      "hours_note": "Wednesday-Sunday 11 AM-9 PM, closed Monday and Tuesday",
+      "description": "Veteran-owned barbecue restaurant at 846 Hinton Bypass in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU010",
+      "name": "McDonald's (Hinton)",
+      "slug": "mcdonalds-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "fast food"
+      ],
+      "address": "517 Stokes Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-0084",
+      "website": "",
+      "hours_note": "",
+      "description": "McDonald's restaurant at 517 Stokes Drive in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FastFoodRestaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU011",
+      "name": "Pizza Hut (Hinton)",
+      "slug": "pizza-hut-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "pizza"
+      ],
+      "address": "698 Stokes Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-0245",
+      "website": "",
+      "hours_note": "",
+      "description": "Pizza Hut at 698 Stokes Drive in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FastFoodRestaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU012",
+      "name": "Subway (Hinton)",
+      "slug": "subway-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "sandwiches"
+      ],
+      "address": "",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Subway on the Hinton Bypass in Hinton. Street address omitted because sources give only the bypass, and the phone is omitted because the City of Hinton and Explore Summers County disagree.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FastFoodRestaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU013",
+      "name": "Black Bear Grill & Lounge",
+      "slug": "black-bear-grill-and-lounge-pipestem",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants",
+        "Bars"
+      ],
+      "tags": [
+        "pizza",
+        "lounge"
+      ],
+      "address": "3405 Pipestem Drive",
+      "town": "Pipestem",
+      "zip": "25979",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.5109,
+      "lon": -80.9135,
+      "online_only": false,
+      "phone": "(304) 207-4845",
+      "website": "",
+      "hours_note": "",
+      "description": "Grill and lounge inside Pipestem Resort State Park at 3405 Pipestem Drive, serving specialty pizzas and draft beer.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU014",
+      "name": "Bluestone Dining Room",
+      "slug": "bluestone-dining-room-pipestem",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "dining room"
+      ],
+      "address": "3405 Pipestem Drive",
+      "town": "Pipestem",
+      "zip": "25979",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.5109,
+      "lon": -80.9135,
+      "online_only": false,
+      "phone": "(304) 466-1800",
+      "website": "https://wvstateparks.com/parks/pipestem-state-park/lodging/lodge-at-pipestem-state-park/",
+      "hours_note": "",
+      "description": "Dining room in McKeever Lodge at Pipestem Resort State Park, serving breakfast, lunch, and dinner with views of the Bluestone Gorge.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "West Virginia State Parks",
+      "source_url": "https://wvstateparks.com/parks/pipestem-state-park/lodging/lodge-at-pipestem-state-park/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU015",
+      "name": "Talcott Tavern",
+      "slug": "talcott-tavern",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants",
+        "Bars"
+      ],
+      "tags": [
+        "tavern"
+      ],
+      "address": "51 Kessler Lane",
+      "town": "Talcott",
+      "zip": "24981",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6329,
+      "lon": -80.7357,
+      "online_only": false,
+      "phone": "(304) 254-4910",
+      "website": "",
+      "hours_note": "",
+      "description": "Tavern at 51 Kessler Lane in Talcott.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU016",
+      "name": "Ice Cream Shack",
+      "slug": "ice-cream-shack-hinton",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "ice cream",
+        "hot dogs"
+      ],
+      "address": "250 Greenbrier Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 992-6834",
+      "website": "",
+      "hours_note": "",
+      "description": "Ice cream shop at 250 Greenbrier Drive in Hinton, also serving hot dogs and barbecue.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU017",
+      "name": "Kroger (Hinton)",
+      "slug": "kroger-hinton",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Grocery stores"
+      ],
+      "tags": [
+        "grocery",
+        "kroger"
+      ],
+      "address": "307 Stokes Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "",
+      "website": "https://www.kroger.com/",
+      "hours_note": "",
+      "description": "Kroger grocery store at 307 Stokes Drive in Hinton. Phone omitted because the directory phone found for this store does not use the local 466 exchange.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GroceryStore",
+      "source": "Store listing",
+      "source_url": "https://www.localmint.com/us/kroger-hinton-hours-199020",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU018",
+      "name": "Hinton Hardware",
+      "slug": "hinton-hardware",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Hardware & home improvement"
+      ],
+      "tags": [
+        "hardware"
+      ],
+      "address": "",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-2011",
+      "website": "",
+      "hours_note": "",
+      "description": "Hardware store in Hinton for home improvement and DIY supplies. Street address omitted because Explore Summers County lists 107 Maple Avenue and MapQuest lists 107 Maple Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HardwareStore",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU019",
+      "name": "Otter & Oak",
+      "slug": "otter-and-oak-hinton",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Clothing",
+        "Gifts & crafts"
+      ],
+      "tags": [
+        "boutique",
+        "outdoor apparel",
+        "gifts"
+      ],
+      "address": "302 2nd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4870",
+      "website": "https://www.otterandoak.com/",
+      "hours_note": "",
+      "description": "Boutique at 302 2nd Avenue in downtown Hinton selling clothing, footwear, outdoor gear, and gifts.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "ClothingStore",
+      "source": "Business website",
+      "source_url": "https://www.otterandoak.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU020",
+      "name": "Hinton Floral & Gifts",
+      "slug": "hinton-floral-and-gifts",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Gifts & crafts"
+      ],
+      "tags": [
+        "florist",
+        "gifts"
+      ],
+      "address": "209 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-3282",
+      "website": "",
+      "hours_note": "",
+      "description": "Flower and gift shop at 209 Ballengee Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Florist",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU021",
+      "name": "Hinton Outfitters",
+      "slug": "hinton-outfitters",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Gifts & crafts",
+        "Specialty stores"
+      ],
+      "tags": [
+        "souvenirs",
+        "gifts"
+      ],
+      "address": "221 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 396-8366",
+      "website": "",
+      "hours_note": "",
+      "description": "Souvenir and gift shop at 221 Temple Street in downtown Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU022",
+      "name": "Rindercellas",
+      "slug": "rindercellas-hinton",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Antiques & thrift"
+      ],
+      "tags": [
+        "antiques",
+        "vintage"
+      ],
+      "address": "407 2nd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Antique and vintage shop at 407 2nd Avenue in historic downtown Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU023",
+      "name": "News Stand Antiques & Collectables",
+      "slug": "news-stand-antiques-hinton",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Antiques & thrift"
+      ],
+      "tags": [
+        "antiques",
+        "collectables"
+      ],
+      "address": "210 Second Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 575-8189",
+      "website": "",
+      "hours_note": "",
+      "description": "Antique store at 210 Second Avenue in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU024",
+      "name": "Pence Springs Flea Market",
+      "slug": "pence-springs-flea-market",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Antiques & thrift"
+      ],
+      "tags": [
+        "flea market",
+        "antiques"
+      ],
+      "address": "",
+      "town": "Pence Springs",
+      "zip": "24962",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6624,
+      "lon": -80.7184,
+      "online_only": false,
+      "phone": "(304) 667-2950",
+      "website": "https://pencespringsfleamarket.com/",
+      "hours_note": "Sundays, April through October",
+      "description": "Seasonal flea market in Pence Springs with antiques, books, clothing, and local produce. Street address omitted because the market website lists 8361 State Route 3 & 12 and Explore Summers County lists 80 Route 3/12.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website",
+      "source_url": "https://pencespringsfleamarket.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU025",
+      "name": "Wake Robin Gallery",
+      "slug": "wake-robin-gallery-forest-hill",
+      "categories": [
+        "shopping",
+        "arts"
+      ],
+      "subcategories": [
+        "Gifts & crafts",
+        "Visual artists & galleries"
+      ],
+      "tags": [
+        "pottery",
+        "gallery"
+      ],
+      "address": "15704 State Route 12",
+      "town": "Forest Hill",
+      "zip": "24935",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.5661,
+      "lon": -80.8056,
+      "online_only": false,
+      "phone": "(304) 466-2227",
+      "website": "",
+      "hours_note": "",
+      "description": "Gallery at 15704 State Route 12 in Forest Hill featuring hand-thrown pottery and Appalachian crafts.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU026",
+      "name": "The 211 Gallery",
+      "slug": "the-211-gallery-hinton",
+      "categories": [
+        "shopping",
+        "arts"
+      ],
+      "subcategories": [
+        "Gifts & crafts",
+        "Visual artists & galleries"
+      ],
+      "tags": [
+        "artisan",
+        "gifts"
+      ],
+      "address": "215 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Artisan outlet and gift shop at 215 Temple Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU027",
+      "name": "Hinton Tobacco & Vape",
+      "slug": "hinton-tobacco-and-vape",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco",
+        "vape"
+      ],
+      "address": "211 Main Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 309-4252",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 211 Main Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yahoo Local",
+      "source_url": "https://local.yahoo.com/info-232650907-hinton-tobacco-vape-hinton/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU028",
+      "name": "Jack's Bargain Barn",
+      "slug": "jacks-bargain-barn-hinton",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "discount store"
+      ],
+      "address": "204 Main Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(681) 207-7347",
+      "website": "",
+      "hours_note": "",
+      "description": "Discount store at 204 Main Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU029",
+      "name": "WaterDawg",
+      "slug": "waterdawg-hinton",
+      "categories": [
+        "shopping",
+        "recreation"
+      ],
+      "subcategories": [
+        "Specialty stores",
+        "Outfitters & rentals"
+      ],
+      "tags": [
+        "fishing",
+        "camping",
+        "outdoor supplies"
+      ],
+      "address": "794 Hinton Bypass",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 900-6000",
+      "website": "",
+      "hours_note": "",
+      "description": "Outdoor supply store at 794 Hinton Bypass in Hinton for fishing, camping, and outdoor gear.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/outfitters",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU030",
+      "name": "Big Four Drug Store",
+      "slug": "big-four-drug-store-hinton",
+      "categories": [
+        "shopping",
+        "health"
+      ],
+      "subcategories": [
+        "Specialty stores",
+        "Pharmacies"
+      ],
+      "tags": [
+        "pharmacy",
+        "drugstore"
+      ],
+      "address": "300 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-2323",
+      "website": "",
+      "hours_note": "",
+      "description": "Drugstore and pharmacy at 300 Temple Street in Hinton, serving the community since the 1940s.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Pharmacy",
+      "source": "NPI registry",
+      "source_url": "https://npiprofile.com/npi/1659358513",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU031",
+      "name": "The Guest House Inn on Courthouse Square",
+      "slug": "guest-house-inn-hinton",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Bed & breakfasts",
+        "Hotels & motels"
+      ],
+      "tags": [
+        "inn",
+        "historic district"
+      ],
+      "address": "419 2nd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-8100",
+      "website": "https://www.guesthousewv.com/",
+      "hours_note": "",
+      "description": "Historic suites and vacation-style lodging at 419 2nd Avenue on Courthouse Square in downtown Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LodgingBusiness",
+      "source": "City of Hinton",
+      "source_url": "https://www.hintonwva.com/explore_hinton/stay.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU032",
+      "name": "Three Rivers Studios",
+      "slug": "three-rivers-studios-hinton",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Cabins & rentals"
+      ],
+      "tags": [
+        "extended stay",
+        "studios"
+      ],
+      "address": "211 3rd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 923-1089",
+      "website": "https://threeriversstudios.us/",
+      "hours_note": "",
+      "description": "Studio apartments for nightly, weekly, and monthly stays at 211 3rd Avenue in downtown Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LodgingBusiness",
+      "source": "City of Hinton",
+      "source_url": "https://www.hintonwva.com/explore_hinton/stay.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU033",
+      "name": "Pipestem Resort State Park Lodging",
+      "slug": "pipestem-resort-state-park-lodging",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Hotels & motels",
+        "Cabins & rentals",
+        "Campgrounds (lodging)"
+      ],
+      "tags": [
+        "lodge",
+        "cabins",
+        "camping"
+      ],
+      "address": "3405 Pipestem Drive",
+      "town": "Pipestem",
+      "zip": "25979",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.5109,
+      "lon": -80.9135,
+      "online_only": false,
+      "phone": "(304) 466-1800",
+      "website": "https://wvstateparks.com/parks/pipestem-state-park/lodging/lodge-at-pipestem-state-park/",
+      "hours_note": "",
+      "description": "Lodging at Pipestem Resort State Park, including McKeever Lodge, the seasonal Mountain Creek Lodge, cabins, and campsites. Census geocoding places 3405 Pipestem Drive in Summers County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LodgingBusiness",
+      "source": "West Virginia State Parks",
+      "source_url": "https://wvstateparks.com/parks/pipestem-state-park/lodging/lodge-at-pipestem-state-park/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU034",
+      "name": "Bluestone State Park Cabins and Campground",
+      "slug": "bluestone-state-park-lodging",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Cabins & rentals",
+        "Campgrounds (lodging)"
+      ],
+      "tags": [
+        "cabins",
+        "camping"
+      ],
+      "address": "2104 Bluestone Park Road",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-2805",
+      "website": "https://wvstateparks.com/parks/bluestone-state-park/lodging/cabins-at-bluestone-state-park/",
+      "hours_note": "Campgrounds open spring through fall, weather permitting",
+      "description": "Cabin rentals and campgrounds at Bluestone State Park, 2104 Bluestone Park Road near Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Campground",
+      "source": "West Virginia State Parks",
+      "source_url": "https://wvstateparks.com/park/bluestone-state-park/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU035",
+      "name": "Sandman Motel",
+      "slug": "sandman-motel-hinton",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Hotels & motels"
+      ],
+      "tags": [
+        "motel"
+      ],
+      "address": "240 Hinton Bypass",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1700",
+      "website": "",
+      "hours_note": "",
+      "description": "Motel at 240 Hinton Bypass in Hinton, on the bank of the New River.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Motel",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/accommodations",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU036",
+      "name": "New River Gateway Convention & Visitors Bureau",
+      "slug": "new-river-gateway-cvb-hinton",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Visitor centers"
+      ],
+      "tags": [
+        "visitor center",
+        "tourism"
+      ],
+      "address": "300 2nd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-5420",
+      "website": "https://www.exploresummerscounty.com/",
+      "hours_note": "Monday-Saturday 9 AM-4 PM",
+      "description": "Visitor bureau for Summers County at 300 2nd Avenue in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "TouristInformationCenter",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/contact-us",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU037",
+      "name": "Pipestem Resort State Park",
+      "slug": "pipestem-resort-state-park",
+      "categories": [
+        "recreation"
+      ],
+      "subcategories": [
+        "Parks",
+        "Sports & recreation centers"
+      ],
+      "tags": [
+        "state park",
+        "golf",
+        "tram",
+        "hiking"
+      ],
+      "address": "3405 Pipestem Drive",
+      "town": "Pipestem",
+      "zip": "25979",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.5109,
+      "lon": -80.9135,
+      "online_only": false,
+      "phone": "(304) 466-1800",
+      "website": "https://wvstateparks.com/parks/pipestem-state-park/lodging/lodge-at-pipestem-state-park/",
+      "hours_note": "",
+      "description": "Resort state park at 3405 Pipestem Drive on the Bluestone Gorge, with golf, an aerial tram, trails, and lake recreation. Census geocoding places the park address in Summers County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Park",
+      "source": "West Virginia State Parks",
+      "source_url": "https://wvstateparks.com/parks/pipestem-state-park/lodging/lodge-at-pipestem-state-park/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU038",
+      "name": "Bluestone State Park",
+      "slug": "bluestone-state-park",
+      "categories": [
+        "recreation"
+      ],
+      "subcategories": [
+        "Parks",
+        "River & lake access",
+        "Campgrounds"
+      ],
+      "tags": [
+        "state park",
+        "bluestone lake",
+        "fishing"
+      ],
+      "address": "2104 Bluestone Park Road",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-2805",
+      "website": "https://wvstateparks.com/park/bluestone-state-park/",
+      "hours_note": "8 AM-5 PM",
+      "description": "State park at 2104 Bluestone Park Road near Hinton, on Bluestone Lake, with boating, fishing, hiking, cabins, and camping.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Park",
+      "source": "West Virginia State Parks",
+      "source_url": "https://wvstateparks.com/park/bluestone-state-park/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU039",
+      "name": "Willowwood Country Club",
+      "slug": "willowwood-country-club-hinton",
+      "categories": [
+        "recreation"
+      ],
+      "subcategories": [
+        "Sports & recreation centers"
+      ],
+      "tags": [
+        "golf"
+      ],
+      "address": "171 Elks Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-3220",
+      "website": "",
+      "hours_note": "",
+      "description": "Nine-hole golf course at 171 Elks Drive in Hinton, along the Greenbrier River, open to the public.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GolfCourse",
+      "source": "Golf Digest",
+      "source_url": "https://www.golfdigest.com/courses/wv/willowwood-country-club-willowwood",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU040",
+      "name": "Wildwater Express",
+      "slug": "wildwater-express-hinton",
+      "categories": [
+        "recreation"
+      ],
+      "subcategories": [
+        "Sports & recreation centers"
+      ],
+      "tags": [
+        "pool",
+        "waterslide"
+      ],
+      "address": "400 Front Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1600",
+      "website": "",
+      "hours_note": "Seasonal, Memorial Day to mid-August",
+      "description": "City pool and waterslide at 400 Front Street in Hinton, open seasonally.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "SportsActivityLocation",
+      "source": "City of Hinton",
+      "source_url": "https://www.hintonwva.com/explore_hinton/toursim_and_recreation.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU041",
+      "name": "Bluestone Lake Marina",
+      "slug": "bluestone-lake-marina-hinton",
+      "categories": [
+        "recreation"
+      ],
+      "subcategories": [
+        "Outfitters & rentals",
+        "River & lake access"
+      ],
+      "tags": [
+        "marina",
+        "boat rental",
+        "fishing"
+      ],
+      "address": "661 Marina Lane",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1010",
+      "website": "",
+      "hours_note": "",
+      "description": "Marina at 661 Marina Lane near Hinton, renting pontoons, jon boats, canoes, and fishing gear for Bluestone Lake.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "SportsActivityLocation",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/outfitters",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU042",
+      "name": "New River Gorge Outfitters",
+      "slug": "new-river-gorge-outfitters-hinton",
+      "categories": [
+        "recreation"
+      ],
+      "subcategories": [
+        "Outfitters & rentals"
+      ],
+      "tags": [
+        "kayak",
+        "tube rental",
+        "fishing"
+      ],
+      "address": "126 Bridge Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 763-1499",
+      "website": "",
+      "hours_note": "",
+      "description": "Outfitter at 126 Bridge Street in Hinton offering kayak and tube rentals and guided fishing trips.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "SportsActivityLocation",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/outfitters",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU043",
+      "name": "Sandstone Falls Boardwalk",
+      "slug": "sandstone-falls-boardwalk",
+      "categories": [
+        "recreation"
+      ],
+      "subcategories": [
+        "Parks",
+        "River & lake access"
+      ],
+      "tags": [
+        "waterfall",
+        "boardwalk",
+        "new river gorge"
+      ],
+      "address": "",
+      "town": "Sandstone",
+      "zip": "25985",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.7567,
+      "lon": -80.8333,
+      "online_only": false,
+      "phone": "",
+      "website": "https://www.nps.gov/neri/",
+      "hours_note": "",
+      "description": "Boardwalk at Sandstone Falls, the largest waterfall on the New River, in the New River Gorge National Park and Preserve near Sandstone.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Park",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/attractions",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU044",
+      "name": "The Ritz Theatre",
+      "slug": "ritz-theatre-hinton",
+      "categories": [
+        "arts"
+      ],
+      "subcategories": [
+        "Theaters & venues"
+      ],
+      "tags": [
+        "theater",
+        "movies",
+        "performing arts"
+      ],
+      "address": "211 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-6700",
+      "website": "https://www.ritzwv.com/",
+      "hours_note": "",
+      "description": "Restored theater at 211 Ballengee Street in Hinton showing movies and hosting plays and live music.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "MovieTheater",
+      "source": "Visit Southern West Virginia",
+      "source_url": "https://visitwv.com/locations/the-ritz-theatre-cinema-and-performing-arts/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU045",
+      "name": "Hinton Railroad Museum",
+      "slug": "hinton-railroad-museum",
+      "categories": [
+        "arts"
+      ],
+      "subcategories": [
+        "Museums"
+      ],
+      "tags": [
+        "railroad",
+        "museum",
+        "c&o"
+      ],
+      "address": "206 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-6100",
+      "website": "",
+      "hours_note": "Saturday 10 AM-3 PM",
+      "description": "Railroad museum at 206 Temple Street in Hinton's historic district, with Chesapeake & Ohio Railway artifacts. Admission is free.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Museum",
+      "source": "City of Hinton",
+      "source_url": "https://www.hintonwva.com/explore_hinton/arts_and_entertainment.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU046",
+      "name": "Hinton Veterans Museum",
+      "slug": "hinton-veterans-museum",
+      "categories": [
+        "arts"
+      ],
+      "subcategories": [
+        "Museums"
+      ],
+      "tags": [
+        "veterans",
+        "museum"
+      ],
+      "address": "419 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4443",
+      "website": "",
+      "hours_note": "Saturday 11 AM-3 PM",
+      "description": "Veterans museum at 419 Ballengee Street in Hinton with artifacts from major conflicts.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Museum",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/museum-historical-sites",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU047",
+      "name": "Campbell-Flannagan-Murrell House Museum",
+      "slug": "campbell-flannagan-murrell-house-museum",
+      "categories": [
+        "arts"
+      ],
+      "subcategories": [
+        "Museums"
+      ],
+      "tags": [
+        "historic house",
+        "museum"
+      ],
+      "address": "422 Summers Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 445-5769",
+      "website": "http://www.cfm-fmh.org/",
+      "hours_note": "May-December Saturday 1-4 PM; appointments available all year",
+      "description": "Museum in Hinton's oldest standing residence, built about 1875, at 422 Summers Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Museum",
+      "source": "Museum website",
+      "source_url": "http://www.cfm-fmh.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU048",
+      "name": "John Henry Historical Park",
+      "slug": "john-henry-historical-park-talcott",
+      "categories": [
+        "arts",
+        "recreation"
+      ],
+      "subcategories": [
+        "Museums",
+        "Parks"
+      ],
+      "tags": [
+        "john henry",
+        "historic park"
+      ],
+      "address": "3262 State Route 3/12",
+      "town": "Talcott",
+      "zip": "24981",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6329,
+      "lon": -80.7357,
+      "online_only": false,
+      "phone": "(304) 466-5420",
+      "website": "https://www.johnhenrypark.com/",
+      "hours_note": "Open daily 9 AM-5 PM",
+      "description": "Historical park at 3262 State Route 3/12 in Talcott, at the site associated with the legend of John Henry, with kiosks, walking trails, a picnic shelter, and a stage.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Park",
+      "source": "Park website",
+      "source_url": "https://www.johnhenrypark.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU049",
+      "name": "John Henry Museum",
+      "slug": "john-henry-museum-talcott",
+      "categories": [
+        "arts"
+      ],
+      "subcategories": [
+        "Museums"
+      ],
+      "tags": [
+        "john henry",
+        "museum"
+      ],
+      "address": "21 Pat Ball Road",
+      "town": "Talcott",
+      "zip": "24981",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6329,
+      "lon": -80.7357,
+      "online_only": false,
+      "phone": "(304) 466-0444",
+      "website": "",
+      "hours_note": "June-September Saturday 11 AM-4 PM, Sunday 1-4 PM",
+      "description": "Museum at 21 Pat Ball Road in Talcott about the legend of John Henry.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Museum",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/museum-historical-sites",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU050",
+      "name": "Graham House",
+      "slug": "graham-house-pence-springs",
+      "categories": [
+        "arts"
+      ],
+      "subcategories": [
+        "Museums"
+      ],
+      "tags": [
+        "historic house",
+        "lowell"
+      ],
+      "address": "",
+      "town": "Pence Springs",
+      "zip": "24962",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6624,
+      "lon": -80.7184,
+      "online_only": false,
+      "phone": "(304) 716-6430",
+      "website": "",
+      "hours_note": "Saturday 11 AM-5 PM, Sunday 1-5 PM, Memorial Day through September, or by appointment",
+      "description": "Historic log house built about 1770 for Col. James Graham, near Pence Springs and Lowell. Street address omitted because sources give only Graham House Road or WV-12.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Museum",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/museum-historical-sites",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU051",
+      "name": "Pipestem Elementary School Museum",
+      "slug": "pipestem-elementary-school-museum",
+      "categories": [
+        "arts"
+      ],
+      "subcategories": [
+        "Museums"
+      ],
+      "tags": [
+        "museum",
+        "community center"
+      ],
+      "address": "118 True Road",
+      "town": "Pipestem",
+      "zip": "25979",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.5109,
+      "lon": -80.9135,
+      "online_only": false,
+      "phone": "(304) 961-0349",
+      "website": "",
+      "hours_note": "Thursday-Sunday 11 AM-4 PM",
+      "description": "Local heritage museum and community center at 118 True Road in Pipestem.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Museum",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/museum-historical-sites",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU052",
+      "name": "Summers County ARH Hospital",
+      "slug": "summers-county-arh-hospital",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "hospital",
+        "emergency"
+      ],
+      "address": "115 Summers Hospital Road",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1000",
+      "website": "https://providers.arh.org/location/summers-county-arh-hospital/loc0000132847",
+      "hours_note": "Open 24 hours",
+      "description": "25-bed acute care hospital at 115 Summers Hospital Road in Hinton, part of Appalachian Regional Healthcare.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Hospital",
+      "source": "ARH provider directory",
+      "source_url": "https://providers.arh.org/location/summers-county-arh-hospital/loc0000132847",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU053",
+      "name": "Summers County Health Department",
+      "slug": "summers-county-health-department",
+      "categories": [
+        "health",
+        "gov"
+      ],
+      "subcategories": [
+        "Clinics & doctors",
+        "Health departments"
+      ],
+      "tags": [
+        "health department",
+        "public health"
+      ],
+      "address": "151 Pleasant Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-3388",
+      "website": "https://www.summerscountywv.gov/healthdepartment",
+      "hours_note": "Monday-Friday 8 AM-4 PM, closed noon-1 PM",
+      "description": "County health department at 151 Pleasant Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Summers County Commission",
+      "source_url": "https://www.summerscountywv.gov/healthdepartment",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU054",
+      "name": "Christy Fox, DDS",
+      "slug": "christy-fox-dds-hinton",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Dentists"
+      ],
+      "tags": [
+        "dentist"
+      ],
+      "address": "",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Dental practice in Hinton. Street address and phone omitted because NPI and Healthgrades listings disagree.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Dentist",
+      "source": "Healthgrades",
+      "source_url": "https://www.healthgrades.com/dentist/dr-christy-fox-3822w",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU055",
+      "name": "New River Animal Hospital",
+      "slug": "new-river-animal-hospital-nimitz",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital"
+      ],
+      "address": "7295 Beech Run Road",
+      "town": "Nimitz",
+      "zip": "25978",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.633,
+      "lon": -80.9412,
+      "online_only": false,
+      "phone": "(304) 466-0251",
+      "website": "https://nrahpets.com/",
+      "hours_note": "Monday-Friday 8:30 AM-1 PM and 2 PM-5 PM, Saturday-Sunday closed",
+      "description": "Veterinary hospital at 7295 Beech Run Road in Nimitz, serving Summers County since 1988.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://nrahpets.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU056",
+      "name": "Off the Rails Salon",
+      "slug": "off-the-rails-salon-hinton",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Salons & barbers"
+      ],
+      "tags": [
+        "salon",
+        "spa"
+      ],
+      "address": "310 3rd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4313",
+      "website": "",
+      "hours_note": "",
+      "description": "Full-service salon at 310 3rd Avenue in downtown Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HealthAndBeautyBusiness",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/shopping",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU057",
+      "name": "Advance Auto Parts (Hinton)",
+      "slug": "advance-auto-parts-hinton",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Auto parts"
+      ],
+      "tags": [
+        "auto parts"
+      ],
+      "address": "174 Main Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1426",
+      "website": "https://stores.advanceautoparts.com/wv/hinton",
+      "hours_note": "",
+      "description": "Advance Auto Parts store at 174 Main Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoPartsStore",
+      "source": "Advance Auto Parts",
+      "source_url": "https://stores.advanceautoparts.com/wv/hinton",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU058",
+      "name": "Kenny's Garage",
+      "slug": "kennys-garage-hinton",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Repair & service"
+      ],
+      "tags": [
+        "auto repair"
+      ],
+      "address": "290 Main Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 309-5570",
+      "website": "",
+      "hours_note": "",
+      "description": "Auto repair garage at 290 Main Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoRepair",
+      "source": "CARFAX",
+      "source_url": "https://www.carfax.com/Reviews-Kennys-Garage-LLC-Hinton-WV_STCRFRBABC",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU059",
+      "name": "Triangle One Stop",
+      "slug": "triangle-one-stop-hinton",
+      "categories": [
+        "auto",
+        "food"
+      ],
+      "subcategories": [
+        "Gas stations",
+        "Restaurants"
+      ],
+      "tags": [
+        "gas station",
+        "pizza"
+      ],
+      "address": "230 Pleasant Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-0596",
+      "website": "",
+      "hours_note": "",
+      "description": "Gas station and convenience stop at 230 Pleasant Street in Hinton, also serving pizza and offering car service.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GasStation",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU060",
+      "name": "Vandall's",
+      "slug": "vandalls-green-sulphur-springs",
+      "categories": [
+        "auto",
+        "food"
+      ],
+      "subcategories": [
+        "Gas stations",
+        "Restaurants"
+      ],
+      "tags": [
+        "gas station",
+        "pizza",
+        "convenience"
+      ],
+      "address": "12871 N SR 20",
+      "town": "Green Sulphur Springs",
+      "zip": "25966",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.8056,
+      "lon": -80.7562,
+      "online_only": false,
+      "phone": "(304) 466-9730",
+      "website": "",
+      "hours_note": "",
+      "description": "Convenience store and gas station at 12871 N SR 20 in Green Sulphur Springs, also serving pizza, hot dogs, and calzones.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GasStation",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU061",
+      "name": "S Steele Plumbing & Heating",
+      "slug": "s-steele-plumbing-and-heating-hinton",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing",
+        "HVAC"
+      ],
+      "tags": [
+        "plumbing",
+        "heating"
+      ],
+      "address": "",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-3888",
+      "website": "",
+      "hours_note": "",
+      "description": "Plumbing and heating contractor in Hinton. Street address omitted because the public listing gives only the town.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "Yelp",
+      "source_url": "https://www.yelp.com/biz/s-steele-plumbing-and-heating-hinton",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU062",
+      "name": "First Community Bank (Hinton)",
+      "slug": "first-community-bank-hinton",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Banks"
+      ],
+      "tags": [
+        "bank"
+      ],
+      "address": "215 Pleasant Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-5502",
+      "website": "https://www.firstcommunitybank.com/branch-locations/hinton-wv",
+      "hours_note": "Monday-Thursday 8:30 AM-5 PM, Friday 8:30 AM-6 PM, Saturday-Sunday closed",
+      "description": "First Community Bank branch at 215 Pleasant Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "BankOrCreditUnion",
+      "source": "First Community Bank",
+      "source_url": "https://www.firstcommunitybank.com/branch-locations/hinton-wv",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU063",
+      "name": "City National Bank (Hinton)",
+      "slug": "city-national-bank-hinton",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Banks"
+      ],
+      "tags": [
+        "bank"
+      ],
+      "address": "491 Stokes Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4646",
+      "website": "https://www.bankatcity.com/location/hinton-491-stokes-drive/",
+      "hours_note": "Lobby Monday-Friday 8:30 AM-4 PM; drive-through Monday-Thursday 8 AM-4 PM, Friday 8 AM-6 PM, Saturday 8 AM-noon",
+      "description": "City National Bank branch at 491 Stokes Drive in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "BankOrCreditUnion",
+      "source": "City National Bank",
+      "source_url": "https://www.bankatcity.com/location/hinton-491-stokes-drive/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU064",
+      "name": "Ziegler & Ziegler, L.C.",
+      "slug": "ziegler-and-ziegler-hinton",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "attorney",
+        "law firm"
+      ],
+      "address": "110 James Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1224",
+      "website": "https://zieglerandziegler.com/",
+      "hours_note": "Monday-Friday 8:30 AM-4:30 PM",
+      "description": "Law firm at 110 James Street in Hinton, in general practice with emphasis on real estate, probate, and business planning.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Attorney",
+      "source": "Business website",
+      "source_url": "https://zieglerandziegler.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU065",
+      "name": "Regina Eckle - State Farm Insurance Agent",
+      "slug": "state-farm-regina-eckle-hinton",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance",
+        "state farm"
+      ],
+      "address": "211 Pleasant Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-3290",
+      "website": "https://www.statefarm.com/agent/us/wv/hinton",
+      "hours_note": "",
+      "description": "State Farm insurance agency at 211 Pleasant Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "State Farm",
+      "source_url": "https://www.statefarm.com/agent/us/wv/hinton",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU066",
+      "name": "J L Massie Insurance",
+      "slug": "jl-massie-insurance-hinton",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance"
+      ],
+      "address": "217 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1281",
+      "website": "",
+      "hours_note": "",
+      "description": "Insurance agency at 217 Temple Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "ABLocal",
+      "source_url": "https://www.ablocal.com/us/hinton-wv/insurance-agents/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU067",
+      "name": "New River Accounting Inc",
+      "slug": "new-river-accounting-hinton",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "accounting",
+        "bookkeeping"
+      ],
+      "address": "238 Main Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-0606",
+      "website": "",
+      "hours_note": "",
+      "description": "Accounting and bookkeeping office at 238 Main Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "ABLocal",
+      "source_url": "https://www.ablocal.com/us/hinton-wv/accounting-tax-preparation/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU068",
+      "name": "H&R Block (Hinton)",
+      "slug": "hr-block-hinton",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Tax preparation"
+      ],
+      "tags": [
+        "tax preparation"
+      ],
+      "address": "405 2nd Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1511",
+      "website": "",
+      "hours_note": "",
+      "description": "Tax preparation office at 405 2nd Avenue in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "ABLocal",
+      "source_url": "https://www.ablocal.com/us/hinton-wv/accounting-tax-preparation/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU069",
+      "name": "Summers County Schools",
+      "slug": "summers-county-schools",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "schools",
+        "board of education"
+      ],
+      "address": "116 Main Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-6000",
+      "website": "https://www.scswv.us/",
+      "hours_note": "",
+      "description": "Summers County Schools district office at 116 Main Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "School",
+      "source": "Summers County Schools",
+      "source_url": "https://www.scswv.us/page/our-schools",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU070",
+      "name": "Summers County Comprehensive High School",
+      "slug": "summers-county-comprehensive-high-school",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "high school",
+        "middle school"
+      ],
+      "address": "37 Bobcat Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-6040",
+      "website": "https://www.scswv.us/page/our-schools",
+      "hours_note": "",
+      "description": "Public school at 37 Bobcat Drive in Hinton for grades 6-12, with a career and technical center.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "School",
+      "source": "Summers County Schools",
+      "source_url": "https://www.scswv.us/page/our-schools",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU071",
+      "name": "Hinton Area Elementary School",
+      "slug": "hinton-area-elementary-school",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "elementary school"
+      ],
+      "address": "121 Park Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-6024",
+      "website": "https://www.scswv.us/page/our-schools",
+      "hours_note": "",
+      "description": "PreK-5 elementary school at 121 Park Avenue in downtown Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "School",
+      "source": "Summers County Schools",
+      "source_url": "https://www.scswv.us/page/our-schools",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU072",
+      "name": "Jumping Branch Elementary School",
+      "slug": "jumping-branch-elementary-school",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "elementary school"
+      ],
+      "address": "6617 Beech Run Road",
+      "town": "Jumping Branch",
+      "zip": "25969",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6112,
+      "lon": -81.0052,
+      "online_only": false,
+      "phone": "(304) 466-6005",
+      "website": "https://www.scswv.us/page/our-schools",
+      "hours_note": "",
+      "description": "PreK-5 elementary school at 6617 Beech Run Road in Jumping Branch.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "School",
+      "source": "Summers County Schools",
+      "source_url": "https://www.scswv.us/page/our-schools",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU073",
+      "name": "Talcott Elementary School",
+      "slug": "talcott-elementary-school",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "elementary school"
+      ],
+      "address": "133 Talcott School Road",
+      "town": "Talcott",
+      "zip": "24981",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6329,
+      "lon": -80.7357,
+      "online_only": false,
+      "phone": "(304) 466-6007",
+      "website": "https://www.scswv.us/page/our-schools",
+      "hours_note": "",
+      "description": "PreK-5 elementary school at 133 Talcott School Road in Talcott.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "School",
+      "source": "Summers County Schools",
+      "source_url": "https://www.scswv.us/page/our-schools",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU074",
+      "name": "First United Methodist Church of Hinton",
+      "slug": "first-united-methodist-church-hinton",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "methodist"
+      ],
+      "address": "312 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "United Methodist church at 312 Ballengee Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "UMData",
+      "source_url": "https://www.umdata.org/church?church=114185",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU075",
+      "name": "First Baptist Church of Hinton",
+      "slug": "first-baptist-church-hinton",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "baptist"
+      ],
+      "address": "108 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-3121",
+      "website": "",
+      "hours_note": "",
+      "description": "Southern Baptist church at 108 Temple Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "FaithStreet",
+      "source_url": "https://www.faithstreet.com/church/first-baptist-church-hinton-wv",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU076",
+      "name": "Summers County Council on Aging",
+      "slug": "summers-county-council-on-aging",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Senior services",
+        "Nonprofits"
+      ],
+      "tags": [
+        "seniors",
+        "transportation"
+      ],
+      "address": "120 Second Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4019",
+      "website": "https://www.summersseniors.com/",
+      "hours_note": "Monday-Friday 7 AM-3 PM",
+      "description": "Senior services organization at 120 Second Avenue in Hinton, providing transportation, meal delivery, and outreach.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Council on Aging website",
+      "source_url": "https://www.summersseniors.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU077",
+      "name": "Jo Ann's Food Pantry (REACHH)",
+      "slug": "jo-anns-food-pantry-hinton",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Food pantries",
+        "Nonprofits"
+      ],
+      "tags": [
+        "food pantry",
+        "reachh"
+      ],
+      "address": "",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Food pantry opened in August 2025 by REACHH Family Resource Center in downtown Hinton. Street address omitted because the news report does not give a street number.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "WVVA",
+      "source_url": "https://www.wvva.com/2025/08/18/reachh-frcs-new-food-pantry-fills-area-need-while-honoring-retired-humanitarian/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU078",
+      "name": "Ronald Meadows Funeral Parlors & Cremation Care Center",
+      "slug": "ronald-meadows-funeral-parlors-hinton",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "130 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1179",
+      "website": "https://www.ronaldmeadowsfp.com/",
+      "hours_note": "",
+      "description": "Funeral home and cremation care center at 130 Temple Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.ronaldmeadowsfp.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU079",
+      "name": "Pivont Funeral Home",
+      "slug": "pivont-funeral-home-hinton",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home"
+      ],
+      "address": "100 Park Avenue",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-0026",
+      "website": "https://www.pivontfuneralhome.com/",
+      "hours_note": "",
+      "description": "Funeral home at 100 Park Avenue in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.pivontfuneralhome.com/contact",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU080",
+      "name": "Restwood Memorial Gardens",
+      "slug": "restwood-memorial-gardens-hinton",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery"
+      ],
+      "address": "",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 513-3469",
+      "website": "https://memorialplanning.com/location/restwood-memorial-gardens/",
+      "hours_note": "",
+      "description": "Cemetery on Madams Creek Road in Hinton, with ground plots, cremation, and mausoleum spaces. Street number omitted because the cemetery page gives the range 2001-2117 Madams Creek Road.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Memorial Planning",
+      "source_url": "https://memorialplanning.com/location/restwood-memorial-gardens/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU081",
+      "name": "Summers County Farmers' Market",
+      "slug": "summers-county-farmers-market-hinton",
+      "categories": [
+        "farms"
+      ],
+      "subcategories": [
+        "Farmers markets"
+      ],
+      "tags": [
+        "farmers market"
+      ],
+      "address": "505 Stokes Drive",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 255-9321",
+      "website": "",
+      "hours_note": "",
+      "description": "Farmers market listed at 505 Stokes Drive in Hinton. Season and hours were not published by the market listing.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Butter and Sage Market",
+      "source_url": "https://butterandsagemarket.com/farmers-markets/summers-county-farmers-market-hinton/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU082",
+      "name": "Adam's Gotta Stop",
+      "slug": "adams-gotta-stop-hinton",
+      "categories": [
+        "farms",
+        "food",
+        "auto"
+      ],
+      "subcategories": [
+        "Farm stands",
+        "Restaurants",
+        "Gas stations"
+      ],
+      "tags": [
+        "feed",
+        "pizza",
+        "gas"
+      ],
+      "address": "96 Hilldale Park",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-1782",
+      "website": "",
+      "hours_note": "",
+      "description": "Country store at 96 Hilldale Park near Hinton offering pizza, feed, and fuel.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Explore Summers County",
+      "source_url": "https://www.exploresummerscounty.com/dining",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU083",
+      "name": "Summers County Commission",
+      "slug": "summers-county-commission",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "county commission",
+        "courthouse"
+      ],
+      "address": "120 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-7100",
+      "website": "https://www.summerscountywv.gov/countycommission",
+      "hours_note": "Regular session second Wednesday of each month at 9 AM",
+      "description": "Summers County Commission office in the courthouse at 120 Ballengee Street, Suite 203, Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Summers County Commission",
+      "source_url": "https://www.summerscountywv.gov/countycommission",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU084",
+      "name": "Summers County Clerk",
+      "slug": "summers-county-clerk",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "county clerk",
+        "deeds",
+        "elections"
+      ],
+      "address": "120 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-7104",
+      "website": "https://www.summerscountywv.gov/countyclerk",
+      "hours_note": "Monday-Friday 8:30 AM-4:30 PM",
+      "description": "County clerk's office at 120 Ballengee Street, Suite 106, Hinton, handling deeds, vital records, and voter registration.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Summers County Commission",
+      "source_url": "https://www.summerscountywv.gov/countyclerk",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU085",
+      "name": "Summers County Sheriff's Office",
+      "slug": "summers-county-sheriffs-office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "sheriff"
+      ],
+      "address": "123 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-7111",
+      "website": "https://www.summerscountywv.gov/sheriffsoffice",
+      "hours_note": "Monday-Friday 8 AM-4 PM",
+      "description": "Sheriff's office at the Summers County Judicial Annex, 123 Temple Street, Suite 100, Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Summers County Commission",
+      "source_url": "https://www.summerscountywv.gov/sheriffsoffice",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU086",
+      "name": "Summers County Assessor",
+      "slug": "summers-county-assessor",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "assessor"
+      ],
+      "address": "120 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-7101",
+      "website": "https://www.summerscountywv.gov/assessorsoffice",
+      "hours_note": "Monday-Friday 8:30 AM-4:30 PM",
+      "description": "County assessor's office at 120 Ballengee Street, Suite 102, Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Summers County Commission",
+      "source_url": "https://www.summerscountywv.gov/assessorsoffice",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU087",
+      "name": "Hinton City Hall",
+      "slug": "hinton-city-hall",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "city hall"
+      ],
+      "address": "322 Summers Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-3255",
+      "website": "https://www.hintonwva.com/",
+      "hours_note": "",
+      "description": "City hall for the City of Hinton at 322 Summers Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "City of Hinton",
+      "source_url": "https://www.hintonwva.com/government/index.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU088",
+      "name": "Hinton Police Department",
+      "slug": "hinton-police-department",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "police"
+      ],
+      "address": "281 Main Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4657",
+      "website": "https://www.hintonwva.com/government/index.php",
+      "hours_note": "",
+      "description": "City police department at 281 Main Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "City of Hinton",
+      "source_url": "https://www.hintonwva.com/government/index.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU089",
+      "name": "Hinton Post Office",
+      "slug": "hinton-post-office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "128 Ballengee Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-3741",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 128 Ballengee Street in Hinton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "PostOfficeDetails",
+      "source_url": "https://postofficedetails.com/wv/hinton/post-office/hinton",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU090",
+      "name": "Pipestem Post Office",
+      "slug": "pipestem-post-office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "1 Main Street",
+      "town": "Pipestem",
+      "zip": "25979",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.5109,
+      "lon": -80.9135,
+      "online_only": false,
+      "phone": "(304) 466-1280",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 1 Main Street in Pipestem.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "PostOfficeDetails",
+      "source_url": "https://postofficedetails.com/wv/pipestem/post-office/pipestem",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU091",
+      "name": "Talcott Post Office",
+      "slug": "talcott-post-office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "3685 SR 3 and 12",
+      "town": "Talcott",
+      "zip": "24981",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6329,
+      "lon": -80.7357,
+      "online_only": false,
+      "phone": "(304) 466-3640",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 3685 SR 3 and 12 in Talcott.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "PostOfficeDetails",
+      "source_url": "https://postofficedetails.com/wv/talcott/post-office/talcott",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-SU092",
+      "name": "Summers County Public Library",
+      "slug": "summers-county-public-library",
+      "categories": [
+        "arts",
+        "gov"
+      ],
+      "subcategories": [
+        "Libraries"
+      ],
+      "tags": [
+        "library"
+      ],
+      "address": "201 Temple Street",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-4490",
+      "website": "https://summerscountylibrary.org/",
+      "hours_note": "",
+      "description": "Public library at 201 Temple Street in Hinton. Hours omitted because the library homepage lists two weekday schedules without clearly separating library hours from adult education.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Library",
+      "source": "NNLM",
+      "source_url": "https://www.nnlm.gov/membership/directory/6660",
+      "date_verified": "2026-12-26",
+      "status": "real"
     }
   ]
 }

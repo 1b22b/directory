@@ -8,6 +8,7 @@ top category,Food & Drink,,"Tazewell County, Virginia",84
 top category,Food & Drink,,"Bland County, Virginia",6
 top category,Food & Drink,,"Mercer County, West Virginia",121
 top category,Food & Drink,,"Monroe County, West Virginia",16
+top category,Food & Drink,,"Summers County, West Virginia",19
 top category,Shopping & Retail,,"Giles County, Virginia",21
 top category,Shopping & Retail,,"Pulaski County, Virginia",22
 top category,Shopping & Retail,,"Montgomery County, Virginia",58
@@ -17,6 +18,7 @@ top category,Shopping & Retail,,"Tazewell County, Virginia",29
 top category,Shopping & Retail,,"Bland County, Virginia",7
 top category,Shopping & Retail,,"Mercer County, West Virginia",46
 top category,Shopping & Retail,,"Monroe County, West Virginia",15
+top category,Shopping & Retail,,"Summers County, West Virginia",14
 top category,Auto,,"Giles County, Virginia",27
 top category,Auto,,"Pulaski County, Virginia",26
 top category,Auto,,"Montgomery County, Virginia",50
@@ -26,6 +28,7 @@ top category,Auto,,"Tazewell County, Virginia",89
 top category,Auto,,"Bland County, Virginia",9
 top category,Auto,,"Mercer County, West Virginia",117
 top category,Auto,,"Monroe County, West Virginia",13
+top category,Auto,,"Summers County, West Virginia",5
 top category,"Home, Building & Trades",,"Giles County, Virginia",12
 top category,"Home, Building & Trades",,"Pulaski County, Virginia",16
 top category,"Home, Building & Trades",,"Montgomery County, Virginia",31
@@ -35,6 +38,7 @@ top category,"Home, Building & Trades",,"Tazewell County, Virginia",17
 top category,"Home, Building & Trades",,"Bland County, Virginia",4
 top category,"Home, Building & Trades",,"Mercer County, West Virginia",20
 top category,"Home, Building & Trades",,"Monroe County, West Virginia",10
+top category,"Home, Building & Trades",,"Summers County, West Virginia",1
 top category,Professional & Financial Services,,"Giles County, Virginia",17
 top category,Professional & Financial Services,,"Pulaski County, Virginia",36
 top category,Professional & Financial Services,,"Montgomery County, Virginia",93
@@ -44,6 +48,7 @@ top category,Professional & Financial Services,,"Tazewell County, Virginia",21
 top category,Professional & Financial Services,,"Bland County, Virginia",4
 top category,Professional & Financial Services,,"Mercer County, West Virginia",20
 top category,Professional & Financial Services,,"Monroe County, West Virginia",11
+top category,Professional & Financial Services,,"Summers County, West Virginia",7
 top category,Health & Wellness,,"Giles County, Virginia",16
 top category,Health & Wellness,,"Pulaski County, Virginia",29
 top category,Health & Wellness,,"Montgomery County, Virginia",64
@@ -53,6 +58,7 @@ top category,Health & Wellness,,"Tazewell County, Virginia",31
 top category,Health & Wellness,,"Bland County, Virginia",7
 top category,Health & Wellness,,"Mercer County, West Virginia",52
 top category,Health & Wellness,,"Monroe County, West Virginia",19
+top category,Health & Wellness,,"Summers County, West Virginia",6
 top category,Farms & Markets,,"Giles County, Virginia",6
 top category,Farms & Markets,,"Pulaski County, Virginia",1
 top category,Farms & Markets,,"Montgomery County, Virginia",5
@@ -62,6 +68,7 @@ top category,Farms & Markets,,"Tazewell County, Virginia",3
 top category,Farms & Markets,,"Bland County, Virginia",2
 top category,Farms & Markets,,"Mercer County, West Virginia",3
 top category,Farms & Markets,,"Monroe County, West Virginia",1
+top category,Farms & Markets,,"Summers County, West Virginia",2
 top category,Arts & Cultural Resources,,"Giles County, Virginia",4
 top category,Arts & Cultural Resources,,"Pulaski County, Virginia",7
 top category,Arts & Cultural Resources,,"Montgomery County, Virginia",12
@@ -71,6 +78,7 @@ top category,Arts & Cultural Resources,,"Tazewell County, Virginia",5
 top category,Arts & Cultural Resources,,"Bland County, Virginia",4
 top category,Arts & Cultural Resources,,"Mercer County, West Virginia",4
 top category,Arts & Cultural Resources,,"Monroe County, West Virginia",7
+top category,Arts & Cultural Resources,,"Summers County, West Virginia",11
 top category,Recreation,,"Giles County, Virginia",13
 top category,Recreation,,"Pulaski County, Virginia",11
 top category,Recreation,,"Montgomery County, Virginia",17
@@ -80,6 +88,7 @@ top category,Recreation,,"Tazewell County, Virginia",1
 top category,Recreation,,"Bland County, Virginia",4
 top category,Recreation,,"Mercer County, West Virginia",2
 top category,Recreation,,"Monroe County, West Virginia",5
+top category,Recreation,,"Summers County, West Virginia",9
 top category,Lodging & Visitor Services,,"Giles County, Virginia",11
 top category,Lodging & Visitor Services,,"Pulaski County, Virginia",19
 top category,Lodging & Visitor Services,,"Montgomery County, Virginia",32
@@ -89,6 +98,7 @@ top category,Lodging & Visitor Services,,"Tazewell County, Virginia",20
 top category,Lodging & Visitor Services,,"Bland County, Virginia",7
 top category,Lodging & Visitor Services,,"Mercer County, West Virginia",46
 top category,Lodging & Visitor Services,,"Monroe County, West Virginia",11
+top category,Lodging & Visitor Services,,"Summers County, West Virginia",6
 top category,Government Offices & Services,,"Giles County, Virginia",19
 top category,Government Offices & Services,,"Pulaski County, Virginia",11
 top category,Government Offices & Services,,"Montgomery County, Virginia",14
@@ -98,6 +108,7 @@ top category,Government Offices & Services,,"Tazewell County, Virginia",5
 top category,Government Offices & Services,,"Bland County, Virginia",10
 top category,Government Offices & Services,,"Mercer County, West Virginia",4
 top category,Government Offices & Services,,"Monroe County, West Virginia",25
+top category,Government Offices & Services,,"Summers County, West Virginia",11
 top category,Community & Education,,"Giles County, Virginia",14
 top category,Community & Education,,"Pulaski County, Virginia",17
 top category,Community & Education,,"Montgomery County, Virginia",28
@@ -107,6 +118,7 @@ top category,Community & Education,,"Tazewell County, Virginia",26
 top category,Community & Education,,"Bland County, Virginia",7
 top category,Community & Education,,"Mercer County, West Virginia",28
 top category,Community & Education,,"Monroe County, West Virginia",13
+top category,Community & Education,,"Summers County, West Virginia",12
 subcategory,Food & Drink,Restaurants,"Giles County, Virginia",23
 subcategory,Food & Drink,Restaurants,"Pulaski County, Virginia",46
 subcategory,Food & Drink,Restaurants,"Montgomery County, Virginia",46
@@ -116,6 +128,7 @@ subcategory,Food & Drink,Restaurants,"Tazewell County, Virginia",77
 subcategory,Food & Drink,Restaurants,"Bland County, Virginia",5
 subcategory,Food & Drink,Restaurants,"Mercer County, West Virginia",100
 subcategory,Food & Drink,Restaurants,"Monroe County, West Virginia",14
+subcategory,Food & Drink,Restaurants,"Summers County, West Virginia",18
 subcategory,Food & Drink,Cafes & coffee,"Giles County, Virginia",2
 subcategory,Food & Drink,Cafes & coffee,"Pulaski County, Virginia",6
 subcategory,Food & Drink,Cafes & coffee,"Montgomery County, Virginia",4
@@ -125,6 +138,7 @@ subcategory,Food & Drink,Cafes & coffee,"Tazewell County, Virginia",6
 subcategory,Food & Drink,Cafes & coffee,"Bland County, Virginia",0
 subcategory,Food & Drink,Cafes & coffee,"Mercer County, West Virginia",17
 subcategory,Food & Drink,Cafes & coffee,"Monroe County, West Virginia",2
+subcategory,Food & Drink,Cafes & coffee,"Summers County, West Virginia",2
 subcategory,Food & Drink,Bakeries,"Giles County, Virginia",1
 subcategory,Food & Drink,Bakeries,"Pulaski County, Virginia",2
 subcategory,Food & Drink,Bakeries,"Montgomery County, Virginia",5
@@ -134,6 +148,7 @@ subcategory,Food & Drink,Bakeries,"Tazewell County, Virginia",6
 subcategory,Food & Drink,Bakeries,"Bland County, Virginia",0
 subcategory,Food & Drink,Bakeries,"Mercer County, West Virginia",7
 subcategory,Food & Drink,Bakeries,"Monroe County, West Virginia",1
+subcategory,Food & Drink,Bakeries,"Summers County, West Virginia",0
 subcategory,Food & Drink,"Breweries, wineries & cideries","Giles County, Virginia",1
 subcategory,Food & Drink,"Breweries, wineries & cideries","Pulaski County, Virginia",5
 subcategory,Food & Drink,"Breweries, wineries & cideries","Montgomery County, Virginia",8
@@ -143,6 +158,7 @@ subcategory,Food & Drink,"Breweries, wineries & cideries","Tazewell County, Virg
 subcategory,Food & Drink,"Breweries, wineries & cideries","Bland County, Virginia",0
 subcategory,Food & Drink,"Breweries, wineries & cideries","Mercer County, West Virginia",1
 subcategory,Food & Drink,"Breweries, wineries & cideries","Monroe County, West Virginia",1
+subcategory,Food & Drink,"Breweries, wineries & cideries","Summers County, West Virginia",0
 subcategory,Food & Drink,Bars,"Giles County, Virginia",4
 subcategory,Food & Drink,Bars,"Pulaski County, Virginia",2
 subcategory,Food & Drink,Bars,"Montgomery County, Virginia",15
@@ -152,6 +168,7 @@ subcategory,Food & Drink,Bars,"Tazewell County, Virginia",10
 subcategory,Food & Drink,Bars,"Bland County, Virginia",0
 subcategory,Food & Drink,Bars,"Mercer County, West Virginia",19
 subcategory,Food & Drink,Bars,"Monroe County, West Virginia",0
+subcategory,Food & Drink,Bars,"Summers County, West Virginia",3
 subcategory,Food & Drink,Food trucks,"Giles County, Virginia",0
 subcategory,Food & Drink,Food trucks,"Pulaski County, Virginia",0
 subcategory,Food & Drink,Food trucks,"Montgomery County, Virginia",0
@@ -161,6 +178,7 @@ subcategory,Food & Drink,Food trucks,"Tazewell County, Virginia",1
 subcategory,Food & Drink,Food trucks,"Bland County, Virginia",0
 subcategory,Food & Drink,Food trucks,"Mercer County, West Virginia",0
 subcategory,Food & Drink,Food trucks,"Monroe County, West Virginia",0
+subcategory,Food & Drink,Food trucks,"Summers County, West Virginia",0
 subcategory,Food & Drink,(no subcategory),"Giles County, Virginia",3
 subcategory,Food & Drink,(no subcategory),"Pulaski County, Virginia",1
 subcategory,Food & Drink,(no subcategory),"Montgomery County, Virginia",0
@@ -170,6 +188,7 @@ subcategory,Food & Drink,(no subcategory),"Tazewell County, Virginia",0
 subcategory,Food & Drink,(no subcategory),"Bland County, Virginia",1
 subcategory,Food & Drink,(no subcategory),"Mercer County, West Virginia",0
 subcategory,Food & Drink,(no subcategory),"Monroe County, West Virginia",0
+subcategory,Food & Drink,(no subcategory),"Summers County, West Virginia",0
 subcategory,Shopping & Retail,Downtown shops,"Giles County, Virginia",0
 subcategory,Shopping & Retail,Downtown shops,"Pulaski County, Virginia",0
 subcategory,Shopping & Retail,Downtown shops,"Montgomery County, Virginia",0
@@ -179,6 +198,7 @@ subcategory,Shopping & Retail,Downtown shops,"Tazewell County, Virginia",0
 subcategory,Shopping & Retail,Downtown shops,"Bland County, Virginia",0
 subcategory,Shopping & Retail,Downtown shops,"Mercer County, West Virginia",0
 subcategory,Shopping & Retail,Downtown shops,"Monroe County, West Virginia",0
+subcategory,Shopping & Retail,Downtown shops,"Summers County, West Virginia",0
 subcategory,Shopping & Retail,Malls & shopping centers,"Giles County, Virginia",0
 subcategory,Shopping & Retail,Malls & shopping centers,"Pulaski County, Virginia",1
 subcategory,Shopping & Retail,Malls & shopping centers,"Montgomery County, Virginia",2
@@ -188,6 +208,7 @@ subcategory,Shopping & Retail,Malls & shopping centers,"Tazewell County, Virgini
 subcategory,Shopping & Retail,Malls & shopping centers,"Bland County, Virginia",0
 subcategory,Shopping & Retail,Malls & shopping centers,"Mercer County, West Virginia",10
 subcategory,Shopping & Retail,Malls & shopping centers,"Monroe County, West Virginia",0
+subcategory,Shopping & Retail,Malls & shopping centers,"Summers County, West Virginia",0
 subcategory,Shopping & Retail,Gifts & crafts,"Giles County, Virginia",2
 subcategory,Shopping & Retail,Gifts & crafts,"Pulaski County, Virginia",1
 subcategory,Shopping & Retail,Gifts & crafts,"Montgomery County, Virginia",3
@@ -197,6 +218,7 @@ subcategory,Shopping & Retail,Gifts & crafts,"Tazewell County, Virginia",5
 subcategory,Shopping & Retail,Gifts & crafts,"Bland County, Virginia",3
 subcategory,Shopping & Retail,Gifts & crafts,"Mercer County, West Virginia",6
 subcategory,Shopping & Retail,Gifts & crafts,"Monroe County, West Virginia",3
+subcategory,Shopping & Retail,Gifts & crafts,"Summers County, West Virginia",5
 subcategory,Shopping & Retail,Antiques & thrift,"Giles County, Virginia",2
 subcategory,Shopping & Retail,Antiques & thrift,"Pulaski County, Virginia",5
 subcategory,Shopping & Retail,Antiques & thrift,"Montgomery County, Virginia",8
@@ -206,6 +228,7 @@ subcategory,Shopping & Retail,Antiques & thrift,"Tazewell County, Virginia",3
 subcategory,Shopping & Retail,Antiques & thrift,"Bland County, Virginia",1
 subcategory,Shopping & Retail,Antiques & thrift,"Mercer County, West Virginia",3
 subcategory,Shopping & Retail,Antiques & thrift,"Monroe County, West Virginia",2
+subcategory,Shopping & Retail,Antiques & thrift,"Summers County, West Virginia",3
 subcategory,Shopping & Retail,Clothing,"Giles County, Virginia",1
 subcategory,Shopping & Retail,Clothing,"Pulaski County, Virginia",1
 subcategory,Shopping & Retail,Clothing,"Montgomery County, Virginia",6
@@ -215,6 +238,7 @@ subcategory,Shopping & Retail,Clothing,"Tazewell County, Virginia",4
 subcategory,Shopping & Retail,Clothing,"Bland County, Virginia",0
 subcategory,Shopping & Retail,Clothing,"Mercer County, West Virginia",2
 subcategory,Shopping & Retail,Clothing,"Monroe County, West Virginia",1
+subcategory,Shopping & Retail,Clothing,"Summers County, West Virginia",1
 subcategory,Shopping & Retail,Books,"Giles County, Virginia",0
 subcategory,Shopping & Retail,Books,"Pulaski County, Virginia",0
 subcategory,Shopping & Retail,Books,"Montgomery County, Virginia",0
@@ -224,6 +248,7 @@ subcategory,Shopping & Retail,Books,"Tazewell County, Virginia",0
 subcategory,Shopping & Retail,Books,"Bland County, Virginia",0
 subcategory,Shopping & Retail,Books,"Mercer County, West Virginia",0
 subcategory,Shopping & Retail,Books,"Monroe County, West Virginia",0
+subcategory,Shopping & Retail,Books,"Summers County, West Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"Giles County, Virginia",2
 subcategory,Shopping & Retail,Specialty stores,"Pulaski County, Virginia",3
 subcategory,Shopping & Retail,Specialty stores,"Montgomery County, Virginia",12
@@ -233,6 +258,7 @@ subcategory,Shopping & Retail,Specialty stores,"Tazewell County, Virginia",6
 subcategory,Shopping & Retail,Specialty stores,"Bland County, Virginia",1
 subcategory,Shopping & Retail,Specialty stores,"Mercer County, West Virginia",7
 subcategory,Shopping & Retail,Specialty stores,"Monroe County, West Virginia",2
+subcategory,Shopping & Retail,Specialty stores,"Summers County, West Virginia",5
 subcategory,Shopping & Retail,Grocery stores,"Giles County, Virginia",6
 subcategory,Shopping & Retail,Grocery stores,"Pulaski County, Virginia",6
 subcategory,Shopping & Retail,Grocery stores,"Montgomery County, Virginia",15
@@ -242,6 +268,7 @@ subcategory,Shopping & Retail,Grocery stores,"Tazewell County, Virginia",0
 subcategory,Shopping & Retail,Grocery stores,"Bland County, Virginia",4
 subcategory,Shopping & Retail,Grocery stores,"Mercer County, West Virginia",10
 subcategory,Shopping & Retail,Grocery stores,"Monroe County, West Virginia",5
+subcategory,Shopping & Retail,Grocery stores,"Summers County, West Virginia",1
 subcategory,Shopping & Retail,Hardware & home improvement,"Giles County, Virginia",5
 subcategory,Shopping & Retail,Hardware & home improvement,"Pulaski County, Virginia",4
 subcategory,Shopping & Retail,Hardware & home improvement,"Montgomery County, Virginia",8
@@ -251,6 +278,7 @@ subcategory,Shopping & Retail,Hardware & home improvement,"Tazewell County, Virg
 subcategory,Shopping & Retail,Hardware & home improvement,"Bland County, Virginia",0
 subcategory,Shopping & Retail,Hardware & home improvement,"Mercer County, West Virginia",0
 subcategory,Shopping & Retail,Hardware & home improvement,"Monroe County, West Virginia",2
+subcategory,Shopping & Retail,Hardware & home improvement,"Summers County, West Virginia",1
 subcategory,Shopping & Retail,Pawn shops,"Giles County, Virginia",1
 subcategory,Shopping & Retail,Pawn shops,"Pulaski County, Virginia",2
 subcategory,Shopping & Retail,Pawn shops,"Montgomery County, Virginia",5
@@ -260,6 +288,7 @@ subcategory,Shopping & Retail,Pawn shops,"Tazewell County, Virginia",4
 subcategory,Shopping & Retail,Pawn shops,"Bland County, Virginia",0
 subcategory,Shopping & Retail,Pawn shops,"Mercer County, West Virginia",7
 subcategory,Shopping & Retail,Pawn shops,"Monroe County, West Virginia",0
+subcategory,Shopping & Retail,Pawn shops,"Summers County, West Virginia",0
 subcategory,Shopping & Retail,Precious metals & coins,"Giles County, Virginia",2
 subcategory,Shopping & Retail,Precious metals & coins,"Pulaski County, Virginia",2
 subcategory,Shopping & Retail,Precious metals & coins,"Montgomery County, Virginia",7
@@ -269,6 +298,7 @@ subcategory,Shopping & Retail,Precious metals & coins,"Tazewell County, Virginia
 subcategory,Shopping & Retail,Precious metals & coins,"Bland County, Virginia",0
 subcategory,Shopping & Retail,Precious metals & coins,"Mercer County, West Virginia",5
 subcategory,Shopping & Retail,Precious metals & coins,"Monroe County, West Virginia",0
+subcategory,Shopping & Retail,Precious metals & coins,"Summers County, West Virginia",0
 subcategory,Shopping & Retail,(no subcategory),"Giles County, Virginia",1
 subcategory,Shopping & Retail,(no subcategory),"Pulaski County, Virginia",0
 subcategory,Shopping & Retail,(no subcategory),"Montgomery County, Virginia",0
@@ -278,6 +308,7 @@ subcategory,Shopping & Retail,(no subcategory),"Tazewell County, Virginia",0
 subcategory,Shopping & Retail,(no subcategory),"Bland County, Virginia",0
 subcategory,Shopping & Retail,(no subcategory),"Mercer County, West Virginia",1
 subcategory,Shopping & Retail,(no subcategory),"Monroe County, West Virginia",2
+subcategory,Shopping & Retail,(no subcategory),"Summers County, West Virginia",0
 subcategory,Auto,Repair & service,"Giles County, Virginia",6
 subcategory,Auto,Repair & service,"Pulaski County, Virginia",0
 subcategory,Auto,Repair & service,"Montgomery County, Virginia",10
@@ -287,6 +318,7 @@ subcategory,Auto,Repair & service,"Tazewell County, Virginia",27
 subcategory,Auto,Repair & service,"Bland County, Virginia",3
 subcategory,Auto,Repair & service,"Mercer County, West Virginia",34
 subcategory,Auto,Repair & service,"Monroe County, West Virginia",5
+subcategory,Auto,Repair & service,"Summers County, West Virginia",1
 subcategory,Auto,Dealers,"Giles County, Virginia",1
 subcategory,Auto,Dealers,"Pulaski County, Virginia",1
 subcategory,Auto,Dealers,"Montgomery County, Virginia",4
@@ -296,6 +328,7 @@ subcategory,Auto,Dealers,"Tazewell County, Virginia",13
 subcategory,Auto,Dealers,"Bland County, Virginia",2
 subcategory,Auto,Dealers,"Mercer County, West Virginia",23
 subcategory,Auto,Dealers,"Monroe County, West Virginia",0
+subcategory,Auto,Dealers,"Summers County, West Virginia",0
 subcategory,Auto,Auto parts,"Giles County, Virginia",1
 subcategory,Auto,Auto parts,"Pulaski County, Virginia",0
 subcategory,Auto,Auto parts,"Montgomery County, Virginia",4
@@ -305,6 +338,7 @@ subcategory,Auto,Auto parts,"Tazewell County, Virginia",7
 subcategory,Auto,Auto parts,"Bland County, Virginia",1
 subcategory,Auto,Auto parts,"Mercer County, West Virginia",9
 subcategory,Auto,Auto parts,"Monroe County, West Virginia",1
+subcategory,Auto,Auto parts,"Summers County, West Virginia",1
 subcategory,Auto,Tires,"Giles County, Virginia",2
 subcategory,Auto,Tires,"Pulaski County, Virginia",0
 subcategory,Auto,Tires,"Montgomery County, Virginia",3
@@ -314,6 +348,7 @@ subcategory,Auto,Tires,"Tazewell County, Virginia",7
 subcategory,Auto,Tires,"Bland County, Virginia",1
 subcategory,Auto,Tires,"Mercer County, West Virginia",10
 subcategory,Auto,Tires,"Monroe County, West Virginia",1
+subcategory,Auto,Tires,"Summers County, West Virginia",0
 subcategory,Auto,Towing,"Giles County, Virginia",2
 subcategory,Auto,Towing,"Pulaski County, Virginia",0
 subcategory,Auto,Towing,"Montgomery County, Virginia",3
@@ -323,6 +358,7 @@ subcategory,Auto,Towing,"Tazewell County, Virginia",4
 subcategory,Auto,Towing,"Bland County, Virginia",0
 subcategory,Auto,Towing,"Mercer County, West Virginia",7
 subcategory,Auto,Towing,"Monroe County, West Virginia",2
+subcategory,Auto,Towing,"Summers County, West Virginia",0
 subcategory,Auto,Car washes,"Giles County, Virginia",2
 subcategory,Auto,Car washes,"Pulaski County, Virginia",0
 subcategory,Auto,Car washes,"Montgomery County, Virginia",0
@@ -332,6 +368,7 @@ subcategory,Auto,Car washes,"Tazewell County, Virginia",7
 subcategory,Auto,Car washes,"Bland County, Virginia",0
 subcategory,Auto,Car washes,"Mercer County, West Virginia",9
 subcategory,Auto,Car washes,"Monroe County, West Virginia",0
+subcategory,Auto,Car washes,"Summers County, West Virginia",0
 subcategory,Auto,Gas stations,"Giles County, Virginia",17
 subcategory,Auto,Gas stations,"Pulaski County, Virginia",25
 subcategory,Auto,Gas stations,"Montgomery County, Virginia",33
@@ -341,6 +378,7 @@ subcategory,Auto,Gas stations,"Tazewell County, Virginia",36
 subcategory,Auto,Gas stations,"Bland County, Virginia",4
 subcategory,Auto,Gas stations,"Mercer County, West Virginia",34
 subcategory,Auto,Gas stations,"Monroe County, West Virginia",6
+subcategory,Auto,Gas stations,"Summers County, West Virginia",3
 subcategory,Auto,Car rentals,"Giles County, Virginia",0
 subcategory,Auto,Car rentals,"Pulaski County, Virginia",0
 subcategory,Auto,Car rentals,"Montgomery County, Virginia",0
@@ -350,6 +388,7 @@ subcategory,Auto,Car rentals,"Tazewell County, Virginia",2
 subcategory,Auto,Car rentals,"Bland County, Virginia",0
 subcategory,Auto,Car rentals,"Mercer County, West Virginia",3
 subcategory,Auto,Car rentals,"Monroe County, West Virginia",0
+subcategory,Auto,Car rentals,"Summers County, West Virginia",0
 subcategory,Auto,(no subcategory),"Giles County, Virginia",1
 subcategory,Auto,(no subcategory),"Pulaski County, Virginia",0
 subcategory,Auto,(no subcategory),"Montgomery County, Virginia",0
@@ -359,6 +398,7 @@ subcategory,Auto,(no subcategory),"Tazewell County, Virginia",0
 subcategory,Auto,(no subcategory),"Bland County, Virginia",0
 subcategory,Auto,(no subcategory),"Mercer County, West Virginia",0
 subcategory,Auto,(no subcategory),"Monroe County, West Virginia",0
+subcategory,Auto,(no subcategory),"Summers County, West Virginia",0
 subcategory,"Home, Building & Trades",Plumbing,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Plumbing,"Pulaski County, Virginia",4
 subcategory,"Home, Building & Trades",Plumbing,"Montgomery County, Virginia",6
@@ -368,6 +408,7 @@ subcategory,"Home, Building & Trades",Plumbing,"Tazewell County, Virginia",4
 subcategory,"Home, Building & Trades",Plumbing,"Bland County, Virginia",2
 subcategory,"Home, Building & Trades",Plumbing,"Mercer County, West Virginia",3
 subcategory,"Home, Building & Trades",Plumbing,"Monroe County, West Virginia",3
+subcategory,"Home, Building & Trades",Plumbing,"Summers County, West Virginia",1
 subcategory,"Home, Building & Trades",Handyman,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",Handyman,"Pulaski County, Virginia",0
 subcategory,"Home, Building & Trades",Handyman,"Montgomery County, Virginia",2
@@ -377,6 +418,7 @@ subcategory,"Home, Building & Trades",Handyman,"Tazewell County, Virginia",1
 subcategory,"Home, Building & Trades",Handyman,"Bland County, Virginia",0
 subcategory,"Home, Building & Trades",Handyman,"Mercer County, West Virginia",0
 subcategory,"Home, Building & Trades",Handyman,"Monroe County, West Virginia",2
+subcategory,"Home, Building & Trades",Handyman,"Summers County, West Virginia",0
 subcategory,"Home, Building & Trades",Roofing,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Roofing,"Pulaski County, Virginia",2
 subcategory,"Home, Building & Trades",Roofing,"Montgomery County, Virginia",3
@@ -386,6 +428,7 @@ subcategory,"Home, Building & Trades",Roofing,"Tazewell County, Virginia",5
 subcategory,"Home, Building & Trades",Roofing,"Bland County, Virginia",0
 subcategory,"Home, Building & Trades",Roofing,"Mercer County, West Virginia",3
 subcategory,"Home, Building & Trades",Roofing,"Monroe County, West Virginia",1
+subcategory,"Home, Building & Trades",Roofing,"Summers County, West Virginia",0
 subcategory,"Home, Building & Trades",Electrical,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",Electrical,"Pulaski County, Virginia",3
 subcategory,"Home, Building & Trades",Electrical,"Montgomery County, Virginia",7
@@ -395,6 +438,7 @@ subcategory,"Home, Building & Trades",Electrical,"Tazewell County, Virginia",2
 subcategory,"Home, Building & Trades",Electrical,"Bland County, Virginia",0
 subcategory,"Home, Building & Trades",Electrical,"Mercer County, West Virginia",4
 subcategory,"Home, Building & Trades",Electrical,"Monroe County, West Virginia",2
+subcategory,"Home, Building & Trades",Electrical,"Summers County, West Virginia",0
 subcategory,"Home, Building & Trades",HVAC,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",HVAC,"Pulaski County, Virginia",3
 subcategory,"Home, Building & Trades",HVAC,"Montgomery County, Virginia",5
@@ -404,6 +448,7 @@ subcategory,"Home, Building & Trades",HVAC,"Tazewell County, Virginia",6
 subcategory,"Home, Building & Trades",HVAC,"Bland County, Virginia",2
 subcategory,"Home, Building & Trades",HVAC,"Mercer County, West Virginia",5
 subcategory,"Home, Building & Trades",HVAC,"Monroe County, West Virginia",3
+subcategory,"Home, Building & Trades",HVAC,"Summers County, West Virginia",1
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Pulaski County, Virginia",3
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Montgomery County, Virginia",3
@@ -413,6 +458,7 @@ subcategory,"Home, Building & Trades",Carpentry & remodeling,"Tazewell County, V
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Bland County, Virginia",2
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Mercer County, West Virginia",5
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Monroe County, West Virginia",1
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Summers County, West Virginia",0
 subcategory,"Home, Building & Trades",Landscaping,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Landscaping,"Pulaski County, Virginia",1
 subcategory,"Home, Building & Trades",Landscaping,"Montgomery County, Virginia",2
@@ -422,6 +468,7 @@ subcategory,"Home, Building & Trades",Landscaping,"Tazewell County, Virginia",1
 subcategory,"Home, Building & Trades",Landscaping,"Bland County, Virginia",0
 subcategory,"Home, Building & Trades",Landscaping,"Mercer County, West Virginia",0
 subcategory,"Home, Building & Trades",Landscaping,"Monroe County, West Virginia",0
+subcategory,"Home, Building & Trades",Landscaping,"Summers County, West Virginia",0
 subcategory,"Home, Building & Trades",Tree service,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Tree service,"Pulaski County, Virginia",2
 subcategory,"Home, Building & Trades",Tree service,"Montgomery County, Virginia",3
@@ -431,6 +478,7 @@ subcategory,"Home, Building & Trades",Tree service,"Tazewell County, Virginia",1
 subcategory,"Home, Building & Trades",Tree service,"Bland County, Virginia",0
 subcategory,"Home, Building & Trades",Tree service,"Mercer County, West Virginia",1
 subcategory,"Home, Building & Trades",Tree service,"Monroe County, West Virginia",0
+subcategory,"Home, Building & Trades",Tree service,"Summers County, West Virginia",0
 subcategory,"Home, Building & Trades",Pest control,"Giles County, Virginia",0
 subcategory,"Home, Building & Trades",Pest control,"Pulaski County, Virginia",1
 subcategory,"Home, Building & Trades",Pest control,"Montgomery County, Virginia",0
@@ -440,6 +488,7 @@ subcategory,"Home, Building & Trades",Pest control,"Tazewell County, Virginia",1
 subcategory,"Home, Building & Trades",Pest control,"Bland County, Virginia",0
 subcategory,"Home, Building & Trades",Pest control,"Mercer County, West Virginia",2
 subcategory,"Home, Building & Trades",Pest control,"Monroe County, West Virginia",0
+subcategory,"Home, Building & Trades",Pest control,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Legal,"Giles County, Virginia",4
 subcategory,Professional & Financial Services,Legal,"Pulaski County, Virginia",4
 subcategory,Professional & Financial Services,Legal,"Montgomery County, Virginia",12
@@ -449,6 +498,7 @@ subcategory,Professional & Financial Services,Legal,"Tazewell County, Virginia",
 subcategory,Professional & Financial Services,Legal,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Legal,"Mercer County, West Virginia",5
 subcategory,Professional & Financial Services,Legal,"Monroe County, West Virginia",3
+subcategory,Professional & Financial Services,Legal,"Summers County, West Virginia",1
 subcategory,Professional & Financial Services,Accounting & tax,"Giles County, Virginia",1
 subcategory,Professional & Financial Services,Accounting & tax,"Pulaski County, Virginia",2
 subcategory,Professional & Financial Services,Accounting & tax,"Montgomery County, Virginia",8
@@ -458,6 +508,7 @@ subcategory,Professional & Financial Services,Accounting & tax,"Tazewell County,
 subcategory,Professional & Financial Services,Accounting & tax,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Accounting & tax,"Mercer County, West Virginia",5
 subcategory,Professional & Financial Services,Accounting & tax,"Monroe County, West Virginia",1
+subcategory,Professional & Financial Services,Accounting & tax,"Summers County, West Virginia",1
 subcategory,Professional & Financial Services,Tax preparation,"Giles County, Virginia",2
 subcategory,Professional & Financial Services,Tax preparation,"Pulaski County, Virginia",3
 subcategory,Professional & Financial Services,Tax preparation,"Montgomery County, Virginia",5
@@ -467,6 +518,7 @@ subcategory,Professional & Financial Services,Tax preparation,"Tazewell County, 
 subcategory,Professional & Financial Services,Tax preparation,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Tax preparation,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Tax preparation,"Monroe County, West Virginia",2
+subcategory,Professional & Financial Services,Tax preparation,"Summers County, West Virginia",1
 subcategory,Professional & Financial Services,Insurance,"Giles County, Virginia",0
 subcategory,Professional & Financial Services,Insurance,"Pulaski County, Virginia",0
 subcategory,Professional & Financial Services,Insurance,"Montgomery County, Virginia",0
@@ -476,6 +528,7 @@ subcategory,Professional & Financial Services,Insurance,"Tazewell County, Virgin
 subcategory,Professional & Financial Services,Insurance,"Bland County, Virginia",2
 subcategory,Professional & Financial Services,Insurance,"Mercer County, West Virginia",3
 subcategory,Professional & Financial Services,Insurance,"Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,Insurance,"Summers County, West Virginia",2
 subcategory,Professional & Financial Services,Real estate,"Giles County, Virginia",0
 subcategory,Professional & Financial Services,Real estate,"Pulaski County, Virginia",0
 subcategory,Professional & Financial Services,Real estate,"Montgomery County, Virginia",0
@@ -485,6 +538,7 @@ subcategory,Professional & Financial Services,Real estate,"Tazewell County, Virg
 subcategory,Professional & Financial Services,Real estate,"Bland County, Virginia",1
 subcategory,Professional & Financial Services,Real estate,"Mercer County, West Virginia",2
 subcategory,Professional & Financial Services,Real estate,"Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,Real estate,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Banks,"Giles County, Virginia",5
 subcategory,Professional & Financial Services,Banks,"Pulaski County, Virginia",9
 subcategory,Professional & Financial Services,Banks,"Montgomery County, Virginia",28
@@ -494,6 +548,7 @@ subcategory,Professional & Financial Services,Banks,"Tazewell County, Virginia",
 subcategory,Professional & Financial Services,Banks,"Bland County, Virginia",1
 subcategory,Professional & Financial Services,Banks,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Banks,"Monroe County, West Virginia",2
+subcategory,Professional & Financial Services,Banks,"Summers County, West Virginia",2
 subcategory,Professional & Financial Services,Credit unions,"Giles County, Virginia",2
 subcategory,Professional & Financial Services,Credit unions,"Pulaski County, Virginia",1
 subcategory,Professional & Financial Services,Credit unions,"Montgomery County, Virginia",5
@@ -503,6 +558,7 @@ subcategory,Professional & Financial Services,Credit unions,"Tazewell County, Vi
 subcategory,Professional & Financial Services,Credit unions,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Credit unions,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Credit unions,"Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,Credit unions,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,IT & web,"Giles County, Virginia",0
 subcategory,Professional & Financial Services,IT & web,"Pulaski County, Virginia",1
 subcategory,Professional & Financial Services,IT & web,"Montgomery County, Virginia",2
@@ -512,6 +568,7 @@ subcategory,Professional & Financial Services,IT & web,"Tazewell County, Virgini
 subcategory,Professional & Financial Services,IT & web,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,IT & web,"Mercer County, West Virginia",2
 subcategory,Professional & Financial Services,IT & web,"Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,IT & web,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Newspapers & media,"Giles County, Virginia",1
 subcategory,Professional & Financial Services,Newspapers & media,"Pulaski County, Virginia",2
 subcategory,Professional & Financial Services,Newspapers & media,"Montgomery County, Virginia",1
@@ -521,6 +578,7 @@ subcategory,Professional & Financial Services,Newspapers & media,"Tazewell Count
 subcategory,Professional & Financial Services,Newspapers & media,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Newspapers & media,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Newspapers & media,"Monroe County, West Virginia",1
+subcategory,Professional & Financial Services,Newspapers & media,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Printing,"Giles County, Virginia",0
 subcategory,Professional & Financial Services,Printing,"Pulaski County, Virginia",5
 subcategory,Professional & Financial Services,Printing,"Montgomery County, Virginia",9
@@ -530,6 +588,7 @@ subcategory,Professional & Financial Services,Printing,"Tazewell County, Virgini
 subcategory,Professional & Financial Services,Printing,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Printing,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Printing,"Monroe County, West Virginia",1
+subcategory,Professional & Financial Services,Printing,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Marketing & advertising,"Giles County, Virginia",1
 subcategory,Professional & Financial Services,Marketing & advertising,"Pulaski County, Virginia",3
 subcategory,Professional & Financial Services,Marketing & advertising,"Montgomery County, Virginia",5
@@ -539,6 +598,7 @@ subcategory,Professional & Financial Services,Marketing & advertising,"Tazewell 
 subcategory,Professional & Financial Services,Marketing & advertising,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Marketing & advertising,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Marketing & advertising,"Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,Marketing & advertising,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Graphic & logo design,"Giles County, Virginia",1
 subcategory,Professional & Financial Services,Graphic & logo design,"Pulaski County, Virginia",1
 subcategory,Professional & Financial Services,Graphic & logo design,"Montgomery County, Virginia",8
@@ -548,6 +608,7 @@ subcategory,Professional & Financial Services,Graphic & logo design,"Tazewell Co
 subcategory,Professional & Financial Services,Graphic & logo design,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Graphic & logo design,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Graphic & logo design,"Monroe County, West Virginia",1
+subcategory,Professional & Financial Services,Graphic & logo design,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Web design,"Giles County, Virginia",1
 subcategory,Professional & Financial Services,Web design,"Pulaski County, Virginia",2
 subcategory,Professional & Financial Services,Web design,"Montgomery County, Virginia",8
@@ -557,6 +618,7 @@ subcategory,Professional & Financial Services,Web design,"Tazewell County, Virgi
 subcategory,Professional & Financial Services,Web design,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Web design,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Web design,"Monroe County, West Virginia",1
+subcategory,Professional & Financial Services,Web design,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Signs & promotional products,"Giles County, Virginia",1
 subcategory,Professional & Financial Services,Signs & promotional products,"Pulaski County, Virginia",4
 subcategory,Professional & Financial Services,Signs & promotional products,"Montgomery County, Virginia",8
@@ -566,6 +628,7 @@ subcategory,Professional & Financial Services,Signs & promotional products,"Taze
 subcategory,Professional & Financial Services,Signs & promotional products,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Signs & promotional products,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Signs & promotional products,"Monroe County, West Virginia",1
+subcategory,Professional & Financial Services,Signs & promotional products,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Business services & consulting,"Giles County, Virginia",0
 subcategory,Professional & Financial Services,Business services & consulting,"Pulaski County, Virginia",2
 subcategory,Professional & Financial Services,Business services & consulting,"Montgomery County, Virginia",4
@@ -575,6 +638,7 @@ subcategory,Professional & Financial Services,Business services & consulting,"Ta
 subcategory,Professional & Financial Services,Business services & consulting,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Business services & consulting,"Mercer County, West Virginia",3
 subcategory,Professional & Financial Services,Business services & consulting,"Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,Business services & consulting,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Staffing,"Giles County, Virginia",0
 subcategory,Professional & Financial Services,Staffing,"Pulaski County, Virginia",3
 subcategory,Professional & Financial Services,Staffing,"Montgomery County, Virginia",3
@@ -584,6 +648,7 @@ subcategory,Professional & Financial Services,Staffing,"Tazewell County, Virgini
 subcategory,Professional & Financial Services,Staffing,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Staffing,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Staffing,"Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,Staffing,"Summers County, West Virginia",0
 subcategory,Professional & Financial Services,"Copy, print & shipping","Giles County, Virginia",0
 subcategory,Professional & Financial Services,"Copy, print & shipping","Pulaski County, Virginia",1
 subcategory,Professional & Financial Services,"Copy, print & shipping","Montgomery County, Virginia",3
@@ -593,6 +658,7 @@ subcategory,Professional & Financial Services,"Copy, print & shipping","Tazewell
 subcategory,Professional & Financial Services,"Copy, print & shipping","Bland County, Virginia",0
 subcategory,Professional & Financial Services,"Copy, print & shipping","Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,"Copy, print & shipping","Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,"Copy, print & shipping","Summers County, West Virginia",0
 subcategory,Professional & Financial Services,Coworking spaces,"Giles County, Virginia",0
 subcategory,Professional & Financial Services,Coworking spaces,"Pulaski County, Virginia",1
 subcategory,Professional & Financial Services,Coworking spaces,"Montgomery County, Virginia",3
@@ -602,6 +668,7 @@ subcategory,Professional & Financial Services,Coworking spaces,"Tazewell County,
 subcategory,Professional & Financial Services,Coworking spaces,"Bland County, Virginia",0
 subcategory,Professional & Financial Services,Coworking spaces,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Coworking spaces,"Monroe County, West Virginia",0
+subcategory,Professional & Financial Services,Coworking spaces,"Summers County, West Virginia",0
 subcategory,Health & Wellness,Clinics & doctors,"Giles County, Virginia",6
 subcategory,Health & Wellness,Clinics & doctors,"Pulaski County, Virginia",7
 subcategory,Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",11
@@ -611,6 +678,7 @@ subcategory,Health & Wellness,Clinics & doctors,"Tazewell County, Virginia",3
 subcategory,Health & Wellness,Clinics & doctors,"Bland County, Virginia",4
 subcategory,Health & Wellness,Clinics & doctors,"Mercer County, West Virginia",5
 subcategory,Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",7
+subcategory,Health & Wellness,Clinics & doctors,"Summers County, West Virginia",3
 subcategory,Health & Wellness,Dentists,"Giles County, Virginia",4
 subcategory,Health & Wellness,Dentists,"Pulaski County, Virginia",10
 subcategory,Health & Wellness,Dentists,"Montgomery County, Virginia",20
@@ -620,6 +688,7 @@ subcategory,Health & Wellness,Dentists,"Tazewell County, Virginia",10
 subcategory,Health & Wellness,Dentists,"Bland County, Virginia",2
 subcategory,Health & Wellness,Dentists,"Mercer County, West Virginia",19
 subcategory,Health & Wellness,Dentists,"Monroe County, West Virginia",3
+subcategory,Health & Wellness,Dentists,"Summers County, West Virginia",1
 subcategory,Health & Wellness,Pharmacies,"Giles County, Virginia",5
 subcategory,Health & Wellness,Pharmacies,"Pulaski County, Virginia",9
 subcategory,Health & Wellness,Pharmacies,"Montgomery County, Virginia",17
@@ -629,6 +698,7 @@ subcategory,Health & Wellness,Pharmacies,"Tazewell County, Virginia",17
 subcategory,Health & Wellness,Pharmacies,"Bland County, Virginia",1
 subcategory,Health & Wellness,Pharmacies,"Mercer County, West Virginia",16
 subcategory,Health & Wellness,Pharmacies,"Monroe County, West Virginia",2
+subcategory,Health & Wellness,Pharmacies,"Summers County, West Virginia",1
 subcategory,Health & Wellness,Mental health,"Giles County, Virginia",0
 subcategory,Health & Wellness,Mental health,"Pulaski County, Virginia",0
 subcategory,Health & Wellness,Mental health,"Montgomery County, Virginia",0
@@ -638,6 +708,7 @@ subcategory,Health & Wellness,Mental health,"Tazewell County, Virginia",0
 subcategory,Health & Wellness,Mental health,"Bland County, Virginia",0
 subcategory,Health & Wellness,Mental health,"Mercer County, West Virginia",0
 subcategory,Health & Wellness,Mental health,"Monroe County, West Virginia",1
+subcategory,Health & Wellness,Mental health,"Summers County, West Virginia",0
 subcategory,Health & Wellness,Fitness,"Giles County, Virginia",0
 subcategory,Health & Wellness,Fitness,"Pulaski County, Virginia",0
 subcategory,Health & Wellness,Fitness,"Montgomery County, Virginia",0
@@ -647,6 +718,7 @@ subcategory,Health & Wellness,Fitness,"Tazewell County, Virginia",0
 subcategory,Health & Wellness,Fitness,"Bland County, Virginia",0
 subcategory,Health & Wellness,Fitness,"Mercer County, West Virginia",0
 subcategory,Health & Wellness,Fitness,"Monroe County, West Virginia",0
+subcategory,Health & Wellness,Fitness,"Summers County, West Virginia",0
 subcategory,Health & Wellness,Salons & barbers,"Giles County, Virginia",2
 subcategory,Health & Wellness,Salons & barbers,"Pulaski County, Virginia",3
 subcategory,Health & Wellness,Salons & barbers,"Montgomery County, Virginia",7
@@ -656,6 +728,7 @@ subcategory,Health & Wellness,Salons & barbers,"Tazewell County, Virginia",0
 subcategory,Health & Wellness,Salons & barbers,"Bland County, Virginia",0
 subcategory,Health & Wellness,Salons & barbers,"Mercer County, West Virginia",0
 subcategory,Health & Wellness,Salons & barbers,"Monroe County, West Virginia",5
+subcategory,Health & Wellness,Salons & barbers,"Summers County, West Virginia",1
 subcategory,Health & Wellness,Tattoo & piercing,"Giles County, Virginia",0
 subcategory,Health & Wellness,Tattoo & piercing,"Pulaski County, Virginia",1
 subcategory,Health & Wellness,Tattoo & piercing,"Montgomery County, Virginia",10
@@ -665,6 +738,7 @@ subcategory,Health & Wellness,Tattoo & piercing,"Tazewell County, Virginia",1
 subcategory,Health & Wellness,Tattoo & piercing,"Bland County, Virginia",0
 subcategory,Health & Wellness,Tattoo & piercing,"Mercer County, West Virginia",12
 subcategory,Health & Wellness,Tattoo & piercing,"Monroe County, West Virginia",1
+subcategory,Health & Wellness,Tattoo & piercing,"Summers County, West Virginia",0
 subcategory,Farms & Markets,Farmers markets,"Giles County, Virginia",2
 subcategory,Farms & Markets,Farmers markets,"Pulaski County, Virginia",1
 subcategory,Farms & Markets,Farmers markets,"Montgomery County, Virginia",2
@@ -674,6 +748,7 @@ subcategory,Farms & Markets,Farmers markets,"Tazewell County, Virginia",0
 subcategory,Farms & Markets,Farmers markets,"Bland County, Virginia",1
 subcategory,Farms & Markets,Farmers markets,"Mercer County, West Virginia",0
 subcategory,Farms & Markets,Farmers markets,"Monroe County, West Virginia",0
+subcategory,Farms & Markets,Farmers markets,"Summers County, West Virginia",1
 subcategory,Farms & Markets,Farm stands,"Giles County, Virginia",1
 subcategory,Farms & Markets,Farm stands,"Pulaski County, Virginia",0
 subcategory,Farms & Markets,Farm stands,"Montgomery County, Virginia",0
@@ -683,6 +758,7 @@ subcategory,Farms & Markets,Farm stands,"Tazewell County, Virginia",0
 subcategory,Farms & Markets,Farm stands,"Bland County, Virginia",1
 subcategory,Farms & Markets,Farm stands,"Mercer County, West Virginia",0
 subcategory,Farms & Markets,Farm stands,"Monroe County, West Virginia",0
+subcategory,Farms & Markets,Farm stands,"Summers County, West Virginia",1
 subcategory,Farms & Markets,CSAs,"Giles County, Virginia",0
 subcategory,Farms & Markets,CSAs,"Pulaski County, Virginia",0
 subcategory,Farms & Markets,CSAs,"Montgomery County, Virginia",0
@@ -692,6 +768,7 @@ subcategory,Farms & Markets,CSAs,"Tazewell County, Virginia",0
 subcategory,Farms & Markets,CSAs,"Bland County, Virginia",0
 subcategory,Farms & Markets,CSAs,"Mercer County, West Virginia",0
 subcategory,Farms & Markets,CSAs,"Monroe County, West Virginia",0
+subcategory,Farms & Markets,CSAs,"Summers County, West Virginia",0
 subcategory,Farms & Markets,Orchards,"Giles County, Virginia",0
 subcategory,Farms & Markets,Orchards,"Pulaski County, Virginia",0
 subcategory,Farms & Markets,Orchards,"Montgomery County, Virginia",0
@@ -701,6 +778,7 @@ subcategory,Farms & Markets,Orchards,"Tazewell County, Virginia",0
 subcategory,Farms & Markets,Orchards,"Bland County, Virginia",0
 subcategory,Farms & Markets,Orchards,"Mercer County, West Virginia",0
 subcategory,Farms & Markets,Orchards,"Monroe County, West Virginia",0
+subcategory,Farms & Markets,Orchards,"Summers County, West Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Giles County, Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Pulaski County, Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Montgomery County, Virginia",0
@@ -710,6 +788,7 @@ subcategory,Farms & Markets,Meat & dairy,"Tazewell County, Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Bland County, Virginia",1
 subcategory,Farms & Markets,Meat & dairy,"Mercer County, West Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Monroe County, West Virginia",0
+subcategory,Farms & Markets,Meat & dairy,"Summers County, West Virginia",0
 subcategory,Farms & Markets,Nurseries,"Giles County, Virginia",1
 subcategory,Farms & Markets,Nurseries,"Pulaski County, Virginia",0
 subcategory,Farms & Markets,Nurseries,"Montgomery County, Virginia",1
@@ -719,6 +798,7 @@ subcategory,Farms & Markets,Nurseries,"Tazewell County, Virginia",1
 subcategory,Farms & Markets,Nurseries,"Bland County, Virginia",0
 subcategory,Farms & Markets,Nurseries,"Mercer County, West Virginia",1
 subcategory,Farms & Markets,Nurseries,"Monroe County, West Virginia",0
+subcategory,Farms & Markets,Nurseries,"Summers County, West Virginia",0
 subcategory,Farms & Markets,(no subcategory),"Giles County, Virginia",3
 subcategory,Farms & Markets,(no subcategory),"Pulaski County, Virginia",0
 subcategory,Farms & Markets,(no subcategory),"Montgomery County, Virginia",2
@@ -728,6 +808,7 @@ subcategory,Farms & Markets,(no subcategory),"Tazewell County, Virginia",2
 subcategory,Farms & Markets,(no subcategory),"Bland County, Virginia",0
 subcategory,Farms & Markets,(no subcategory),"Mercer County, West Virginia",2
 subcategory,Farms & Markets,(no subcategory),"Monroe County, West Virginia",1
+subcategory,Farms & Markets,(no subcategory),"Summers County, West Virginia",0
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Pulaski County, Virginia",1
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Montgomery County, Virginia",0
@@ -737,6 +818,7 @@ subcategory,Arts & Cultural Resources,Visual artists & galleries,"Tazewell Count
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Bland County, Virginia",0
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Mercer County, West Virginia",0
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Monroe County, West Virginia",0
+subcategory,Arts & Cultural Resources,Visual artists & galleries,"Summers County, West Virginia",2
 subcategory,Arts & Cultural Resources,Craft makers,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Pulaski County, Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Montgomery County, Virginia",1
@@ -746,6 +828,7 @@ subcategory,Arts & Cultural Resources,Craft makers,"Tazewell County, Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Bland County, Virginia",1
 subcategory,Arts & Cultural Resources,Craft makers,"Mercer County, West Virginia",0
 subcategory,Arts & Cultural Resources,Craft makers,"Monroe County, West Virginia",0
+subcategory,Arts & Cultural Resources,Craft makers,"Summers County, West Virginia",0
 subcategory,Arts & Cultural Resources,Musicians & bands,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Musicians & bands,"Pulaski County, Virginia",0
 subcategory,Arts & Cultural Resources,Musicians & bands,"Montgomery County, Virginia",0
@@ -755,6 +838,7 @@ subcategory,Arts & Cultural Resources,Musicians & bands,"Tazewell County, Virgin
 subcategory,Arts & Cultural Resources,Musicians & bands,"Bland County, Virginia",0
 subcategory,Arts & Cultural Resources,Musicians & bands,"Mercer County, West Virginia",0
 subcategory,Arts & Cultural Resources,Musicians & bands,"Monroe County, West Virginia",0
+subcategory,Arts & Cultural Resources,Musicians & bands,"Summers County, West Virginia",0
 subcategory,Arts & Cultural Resources,Theaters & venues,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Theaters & venues,"Pulaski County, Virginia",1
 subcategory,Arts & Cultural Resources,Theaters & venues,"Montgomery County, Virginia",2
@@ -764,6 +848,7 @@ subcategory,Arts & Cultural Resources,Theaters & venues,"Tazewell County, Virgin
 subcategory,Arts & Cultural Resources,Theaters & venues,"Bland County, Virginia",0
 subcategory,Arts & Cultural Resources,Theaters & venues,"Mercer County, West Virginia",0
 subcategory,Arts & Cultural Resources,Theaters & venues,"Monroe County, West Virginia",2
+subcategory,Arts & Cultural Resources,Theaters & venues,"Summers County, West Virginia",1
 subcategory,Arts & Cultural Resources,Museums,"Giles County, Virginia",1
 subcategory,Arts & Cultural Resources,Museums,"Pulaski County, Virginia",3
 subcategory,Arts & Cultural Resources,Museums,"Montgomery County, Virginia",6
@@ -773,6 +858,7 @@ subcategory,Arts & Cultural Resources,Museums,"Tazewell County, Virginia",0
 subcategory,Arts & Cultural Resources,Museums,"Bland County, Virginia",2
 subcategory,Arts & Cultural Resources,Museums,"Mercer County, West Virginia",0
 subcategory,Arts & Cultural Resources,Museums,"Monroe County, West Virginia",2
+subcategory,Arts & Cultural Resources,Museums,"Summers County, West Virginia",7
 subcategory,Arts & Cultural Resources,Libraries,"Giles County, Virginia",3
 subcategory,Arts & Cultural Resources,Libraries,"Pulaski County, Virginia",2
 subcategory,Arts & Cultural Resources,Libraries,"Montgomery County, Virginia",3
@@ -782,6 +868,7 @@ subcategory,Arts & Cultural Resources,Libraries,"Tazewell County, Virginia",5
 subcategory,Arts & Cultural Resources,Libraries,"Bland County, Virginia",1
 subcategory,Arts & Cultural Resources,Libraries,"Mercer County, West Virginia",4
 subcategory,Arts & Cultural Resources,Libraries,"Monroe County, West Virginia",2
+subcategory,Arts & Cultural Resources,Libraries,"Summers County, West Virginia",1
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Pulaski County, Virginia",1
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Montgomery County, Virginia",1
@@ -791,6 +878,7 @@ subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Tazewell Cou
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Bland County, Virginia",0
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Mercer County, West Virginia",0
 subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Monroe County, West Virginia",1
+subcategory,Arts & Cultural Resources,Cultural centers & festivals,"Summers County, West Virginia",0
 subcategory,Recreation,Parks,"Giles County, Virginia",10
 subcategory,Recreation,Parks,"Pulaski County, Virginia",8
 subcategory,Recreation,Parks,"Montgomery County, Virginia",11
@@ -800,6 +888,7 @@ subcategory,Recreation,Parks,"Tazewell County, Virginia",0
 subcategory,Recreation,Parks,"Bland County, Virginia",2
 subcategory,Recreation,Parks,"Mercer County, West Virginia",0
 subcategory,Recreation,Parks,"Monroe County, West Virginia",2
+subcategory,Recreation,Parks,"Summers County, West Virginia",4
 subcategory,Recreation,Trails,"Giles County, Virginia",3
 subcategory,Recreation,Trails,"Pulaski County, Virginia",3
 subcategory,Recreation,Trails,"Montgomery County, Virginia",3
@@ -809,6 +898,7 @@ subcategory,Recreation,Trails,"Tazewell County, Virginia",0
 subcategory,Recreation,Trails,"Bland County, Virginia",0
 subcategory,Recreation,Trails,"Mercer County, West Virginia",0
 subcategory,Recreation,Trails,"Monroe County, West Virginia",2
+subcategory,Recreation,Trails,"Summers County, West Virginia",0
 subcategory,Recreation,River & lake access,"Giles County, Virginia",4
 subcategory,Recreation,River & lake access,"Pulaski County, Virginia",2
 subcategory,Recreation,River & lake access,"Montgomery County, Virginia",0
@@ -818,6 +908,7 @@ subcategory,Recreation,River & lake access,"Tazewell County, Virginia",0
 subcategory,Recreation,River & lake access,"Bland County, Virginia",0
 subcategory,Recreation,River & lake access,"Mercer County, West Virginia",0
 subcategory,Recreation,River & lake access,"Monroe County, West Virginia",1
+subcategory,Recreation,River & lake access,"Summers County, West Virginia",3
 subcategory,Recreation,Campgrounds,"Giles County, Virginia",2
 subcategory,Recreation,Campgrounds,"Pulaski County, Virginia",2
 subcategory,Recreation,Campgrounds,"Montgomery County, Virginia",0
@@ -827,6 +918,7 @@ subcategory,Recreation,Campgrounds,"Tazewell County, Virginia",0
 subcategory,Recreation,Campgrounds,"Bland County, Virginia",1
 subcategory,Recreation,Campgrounds,"Mercer County, West Virginia",0
 subcategory,Recreation,Campgrounds,"Monroe County, West Virginia",1
+subcategory,Recreation,Campgrounds,"Summers County, West Virginia",1
 subcategory,Recreation,Sports & recreation centers,"Giles County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"Pulaski County, Virginia",0
 subcategory,Recreation,Sports & recreation centers,"Montgomery County, Virginia",5
@@ -836,6 +928,7 @@ subcategory,Recreation,Sports & recreation centers,"Tazewell County, Virginia",1
 subcategory,Recreation,Sports & recreation centers,"Bland County, Virginia",1
 subcategory,Recreation,Sports & recreation centers,"Mercer County, West Virginia",2
 subcategory,Recreation,Sports & recreation centers,"Monroe County, West Virginia",1
+subcategory,Recreation,Sports & recreation centers,"Summers County, West Virginia",3
 subcategory,Recreation,Outfitters & rentals,"Giles County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Pulaski County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Montgomery County, Virginia",0
@@ -845,6 +938,7 @@ subcategory,Recreation,Outfitters & rentals,"Tazewell County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Bland County, Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Mercer County, West Virginia",0
 subcategory,Recreation,Outfitters & rentals,"Monroe County, West Virginia",2
+subcategory,Recreation,Outfitters & rentals,"Summers County, West Virginia",3
 subcategory,Lodging & Visitor Services,Hotels & motels,"Giles County, Virginia",5
 subcategory,Lodging & Visitor Services,Hotels & motels,"Pulaski County, Virginia",11
 subcategory,Lodging & Visitor Services,Hotels & motels,"Montgomery County, Virginia",30
@@ -854,6 +948,7 @@ subcategory,Lodging & Visitor Services,Hotels & motels,"Tazewell County, Virgini
 subcategory,Lodging & Visitor Services,Hotels & motels,"Bland County, Virginia",1
 subcategory,Lodging & Visitor Services,Hotels & motels,"Mercer County, West Virginia",14
 subcategory,Lodging & Visitor Services,Hotels & motels,"Monroe County, West Virginia",0
+subcategory,Lodging & Visitor Services,Hotels & motels,"Summers County, West Virginia",3
 subcategory,Lodging & Visitor Services,Cabins & rentals,"Giles County, Virginia",2
 subcategory,Lodging & Visitor Services,Cabins & rentals,"Pulaski County, Virginia",6
 subcategory,Lodging & Visitor Services,Cabins & rentals,"Montgomery County, Virginia",0
@@ -863,6 +958,7 @@ subcategory,Lodging & Visitor Services,Cabins & rentals,"Tazewell County, Virgin
 subcategory,Lodging & Visitor Services,Cabins & rentals,"Bland County, Virginia",5
 subcategory,Lodging & Visitor Services,Cabins & rentals,"Mercer County, West Virginia",27
 subcategory,Lodging & Visitor Services,Cabins & rentals,"Monroe County, West Virginia",6
+subcategory,Lodging & Visitor Services,Cabins & rentals,"Summers County, West Virginia",3
 subcategory,Lodging & Visitor Services,Bed & breakfasts,"Giles County, Virginia",3
 subcategory,Lodging & Visitor Services,Bed & breakfasts,"Pulaski County, Virginia",1
 subcategory,Lodging & Visitor Services,Bed & breakfasts,"Montgomery County, Virginia",3
@@ -872,6 +968,7 @@ subcategory,Lodging & Visitor Services,Bed & breakfasts,"Tazewell County, Virgin
 subcategory,Lodging & Visitor Services,Bed & breakfasts,"Bland County, Virginia",0
 subcategory,Lodging & Visitor Services,Bed & breakfasts,"Mercer County, West Virginia",1
 subcategory,Lodging & Visitor Services,Bed & breakfasts,"Monroe County, West Virginia",3
+subcategory,Lodging & Visitor Services,Bed & breakfasts,"Summers County, West Virginia",1
 subcategory,Lodging & Visitor Services,Campgrounds (lodging),"Giles County, Virginia",2
 subcategory,Lodging & Visitor Services,Campgrounds (lodging),"Pulaski County, Virginia",2
 subcategory,Lodging & Visitor Services,Campgrounds (lodging),"Montgomery County, Virginia",0
@@ -881,6 +978,7 @@ subcategory,Lodging & Visitor Services,Campgrounds (lodging),"Tazewell County, V
 subcategory,Lodging & Visitor Services,Campgrounds (lodging),"Bland County, Virginia",1
 subcategory,Lodging & Visitor Services,Campgrounds (lodging),"Mercer County, West Virginia",7
 subcategory,Lodging & Visitor Services,Campgrounds (lodging),"Monroe County, West Virginia",2
+subcategory,Lodging & Visitor Services,Campgrounds (lodging),"Summers County, West Virginia",2
 subcategory,Lodging & Visitor Services,Visitor centers,"Giles County, Virginia",0
 subcategory,Lodging & Visitor Services,Visitor centers,"Pulaski County, Virginia",0
 subcategory,Lodging & Visitor Services,Visitor centers,"Montgomery County, Virginia",0
@@ -890,6 +988,7 @@ subcategory,Lodging & Visitor Services,Visitor centers,"Tazewell County, Virgini
 subcategory,Lodging & Visitor Services,Visitor centers,"Bland County, Virginia",1
 subcategory,Lodging & Visitor Services,Visitor centers,"Mercer County, West Virginia",0
 subcategory,Lodging & Visitor Services,Visitor centers,"Monroe County, West Virginia",0
+subcategory,Lodging & Visitor Services,Visitor centers,"Summers County, West Virginia",1
 subcategory,Government Offices & Services,"Town, county & city offices","Giles County, Virginia",5
 subcategory,Government Offices & Services,"Town, county & city offices","Pulaski County, Virginia",3
 subcategory,Government Offices & Services,"Town, county & city offices","Montgomery County, Virginia",3
@@ -899,6 +998,7 @@ subcategory,Government Offices & Services,"Town, county & city offices","Tazewel
 subcategory,Government Offices & Services,"Town, county & city offices","Bland County, Virginia",1
 subcategory,Government Offices & Services,"Town, county & city offices","Mercer County, West Virginia",0
 subcategory,Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",5
+subcategory,Government Offices & Services,"Town, county & city offices","Summers County, West Virginia",3
 subcategory,Government Offices & Services,Courts & clerks,"Giles County, Virginia",2
 subcategory,Government Offices & Services,Courts & clerks,"Pulaski County, Virginia",1
 subcategory,Government Offices & Services,Courts & clerks,"Montgomery County, Virginia",1
@@ -908,6 +1008,7 @@ subcategory,Government Offices & Services,Courts & clerks,"Tazewell County, Virg
 subcategory,Government Offices & Services,Courts & clerks,"Bland County, Virginia",1
 subcategory,Government Offices & Services,Courts & clerks,"Mercer County, West Virginia",0
 subcategory,Government Offices & Services,Courts & clerks,"Monroe County, West Virginia",3
+subcategory,Government Offices & Services,Courts & clerks,"Summers County, West Virginia",1
 subcategory,Government Offices & Services,DMV,"Giles County, Virginia",1
 subcategory,Government Offices & Services,DMV,"Pulaski County, Virginia",1
 subcategory,Government Offices & Services,DMV,"Montgomery County, Virginia",1
@@ -917,6 +1018,7 @@ subcategory,Government Offices & Services,DMV,"Tazewell County, Virginia",0
 subcategory,Government Offices & Services,DMV,"Bland County, Virginia",0
 subcategory,Government Offices & Services,DMV,"Mercer County, West Virginia",0
 subcategory,Government Offices & Services,DMV,"Monroe County, West Virginia",0
+subcategory,Government Offices & Services,DMV,"Summers County, West Virginia",0
 subcategory,Government Offices & Services,Social services,"Giles County, Virginia",1
 subcategory,Government Offices & Services,Social services,"Pulaski County, Virginia",1
 subcategory,Government Offices & Services,Social services,"Montgomery County, Virginia",1
@@ -926,6 +1028,7 @@ subcategory,Government Offices & Services,Social services,"Tazewell County, Virg
 subcategory,Government Offices & Services,Social services,"Bland County, Virginia",1
 subcategory,Government Offices & Services,Social services,"Mercer County, West Virginia",0
 subcategory,Government Offices & Services,Social services,"Monroe County, West Virginia",1
+subcategory,Government Offices & Services,Social services,"Summers County, West Virginia",0
 subcategory,Government Offices & Services,Health departments,"Giles County, Virginia",1
 subcategory,Government Offices & Services,Health departments,"Pulaski County, Virginia",1
 subcategory,Government Offices & Services,Health departments,"Montgomery County, Virginia",1
@@ -935,6 +1038,7 @@ subcategory,Government Offices & Services,Health departments,"Tazewell County, V
 subcategory,Government Offices & Services,Health departments,"Bland County, Virginia",1
 subcategory,Government Offices & Services,Health departments,"Mercer County, West Virginia",0
 subcategory,Government Offices & Services,Health departments,"Monroe County, West Virginia",1
+subcategory,Government Offices & Services,Health departments,"Summers County, West Virginia",1
 subcategory,Government Offices & Services,Law enforcement,"Giles County, Virginia",3
 subcategory,Government Offices & Services,Law enforcement,"Pulaski County, Virginia",2
 subcategory,Government Offices & Services,Law enforcement,"Montgomery County, Virginia",3
@@ -944,6 +1048,7 @@ subcategory,Government Offices & Services,Law enforcement,"Tazewell County, Virg
 subcategory,Government Offices & Services,Law enforcement,"Bland County, Virginia",1
 subcategory,Government Offices & Services,Law enforcement,"Mercer County, West Virginia",0
 subcategory,Government Offices & Services,Law enforcement,"Monroe County, West Virginia",2
+subcategory,Government Offices & Services,Law enforcement,"Summers County, West Virginia",2
 subcategory,Government Offices & Services,Post offices,"Giles County, Virginia",3
 subcategory,Government Offices & Services,Post offices,"Pulaski County, Virginia",0
 subcategory,Government Offices & Services,Post offices,"Montgomery County, Virginia",1
@@ -953,6 +1058,7 @@ subcategory,Government Offices & Services,Post offices,"Tazewell County, Virgini
 subcategory,Government Offices & Services,Post offices,"Bland County, Virginia",4
 subcategory,Government Offices & Services,Post offices,"Mercer County, West Virginia",0
 subcategory,Government Offices & Services,Post offices,"Monroe County, West Virginia",10
+subcategory,Government Offices & Services,Post offices,"Summers County, West Virginia",3
 subcategory,Government Offices & Services,Libraries,"Giles County, Virginia",3
 subcategory,Government Offices & Services,Libraries,"Pulaski County, Virginia",2
 subcategory,Government Offices & Services,Libraries,"Montgomery County, Virginia",3
@@ -962,6 +1068,7 @@ subcategory,Government Offices & Services,Libraries,"Tazewell County, Virginia",
 subcategory,Government Offices & Services,Libraries,"Bland County, Virginia",1
 subcategory,Government Offices & Services,Libraries,"Mercer County, West Virginia",4
 subcategory,Government Offices & Services,Libraries,"Monroe County, West Virginia",2
+subcategory,Government Offices & Services,Libraries,"Summers County, West Virginia",1
 subcategory,Government Offices & Services,Emergency services,"Giles County, Virginia",0
 subcategory,Government Offices & Services,Emergency services,"Pulaski County, Virginia",0
 subcategory,Government Offices & Services,Emergency services,"Montgomery County, Virginia",0
@@ -971,6 +1078,7 @@ subcategory,Government Offices & Services,Emergency services,"Tazewell County, V
 subcategory,Government Offices & Services,Emergency services,"Bland County, Virginia",0
 subcategory,Government Offices & Services,Emergency services,"Mercer County, West Virginia",0
 subcategory,Government Offices & Services,Emergency services,"Monroe County, West Virginia",1
+subcategory,Government Offices & Services,Emergency services,"Summers County, West Virginia",0
 subcategory,Community & Education,Nonprofits,"Giles County, Virginia",0
 subcategory,Community & Education,Nonprofits,"Pulaski County, Virginia",0
 subcategory,Community & Education,Nonprofits,"Montgomery County, Virginia",0
@@ -980,6 +1088,7 @@ subcategory,Community & Education,Nonprofits,"Tazewell County, Virginia",5
 subcategory,Community & Education,Nonprofits,"Bland County, Virginia",2
 subcategory,Community & Education,Nonprofits,"Mercer County, West Virginia",6
 subcategory,Community & Education,Nonprofits,"Monroe County, West Virginia",0
+subcategory,Community & Education,Nonprofits,"Summers County, West Virginia",2
 subcategory,Community & Education,Food pantries,"Giles County, Virginia",0
 subcategory,Community & Education,Food pantries,"Pulaski County, Virginia",0
 subcategory,Community & Education,Food pantries,"Montgomery County, Virginia",0
@@ -989,6 +1098,7 @@ subcategory,Community & Education,Food pantries,"Tazewell County, Virginia",1
 subcategory,Community & Education,Food pantries,"Bland County, Virginia",1
 subcategory,Community & Education,Food pantries,"Mercer County, West Virginia",1
 subcategory,Community & Education,Food pantries,"Monroe County, West Virginia",0
+subcategory,Community & Education,Food pantries,"Summers County, West Virginia",1
 subcategory,Community & Education,Senior services,"Giles County, Virginia",0
 subcategory,Community & Education,Senior services,"Pulaski County, Virginia",0
 subcategory,Community & Education,Senior services,"Montgomery County, Virginia",0
@@ -998,6 +1108,7 @@ subcategory,Community & Education,Senior services,"Tazewell County, Virginia",1
 subcategory,Community & Education,Senior services,"Bland County, Virginia",0
 subcategory,Community & Education,Senior services,"Mercer County, West Virginia",0
 subcategory,Community & Education,Senior services,"Monroe County, West Virginia",0
+subcategory,Community & Education,Senior services,"Summers County, West Virginia",1
 subcategory,Community & Education,Churches & faith groups,"Giles County, Virginia",9
 subcategory,Community & Education,Churches & faith groups,"Pulaski County, Virginia",8
 subcategory,Community & Education,Churches & faith groups,"Montgomery County, Virginia",18
@@ -1007,6 +1118,7 @@ subcategory,Community & Education,Churches & faith groups,"Tazewell County, Virg
 subcategory,Community & Education,Churches & faith groups,"Bland County, Virginia",2
 subcategory,Community & Education,Churches & faith groups,"Mercer County, West Virginia",5
 subcategory,Community & Education,Churches & faith groups,"Monroe County, West Virginia",8
+subcategory,Community & Education,Churches & faith groups,"Summers County, West Virginia",2
 subcategory,Community & Education,Schools & colleges,"Giles County, Virginia",1
 subcategory,Community & Education,Schools & colleges,"Pulaski County, Virginia",1
 subcategory,Community & Education,Schools & colleges,"Montgomery County, Virginia",3
@@ -1016,6 +1128,7 @@ subcategory,Community & Education,Schools & colleges,"Tazewell County, Virginia"
 subcategory,Community & Education,Schools & colleges,"Bland County, Virginia",2
 subcategory,Community & Education,Schools & colleges,"Mercer County, West Virginia",5
 subcategory,Community & Education,Schools & colleges,"Monroe County, West Virginia",0
+subcategory,Community & Education,Schools & colleges,"Summers County, West Virginia",5
 subcategory,Community & Education,Youth & family,"Giles County, Virginia",0
 subcategory,Community & Education,Youth & family,"Pulaski County, Virginia",0
 subcategory,Community & Education,Youth & family,"Montgomery County, Virginia",0
@@ -1025,6 +1138,7 @@ subcategory,Community & Education,Youth & family,"Tazewell County, Virginia",0
 subcategory,Community & Education,Youth & family,"Bland County, Virginia",0
 subcategory,Community & Education,Youth & family,"Mercer County, West Virginia",0
 subcategory,Community & Education,Youth & family,"Monroe County, West Virginia",0
+subcategory,Community & Education,Youth & family,"Summers County, West Virginia",0
 subcategory,Community & Education,(no subcategory),"Giles County, Virginia",4
 subcategory,Community & Education,(no subcategory),"Pulaski County, Virginia",8
 subcategory,Community & Education,(no subcategory),"Montgomery County, Virginia",7
@@ -1034,3 +1148,4 @@ subcategory,Community & Education,(no subcategory),"Tazewell County, Virginia",1
 subcategory,Community & Education,(no subcategory),"Bland County, Virginia",1
 subcategory,Community & Education,(no subcategory),"Mercer County, West Virginia",11
 subcategory,Community & Education,(no subcategory),"Monroe County, West Virginia",5
+subcategory,Community & Education,(no subcategory),"Summers County, West Virginia",3

@@ -16,7 +16,7 @@ The repository holds only public data: real listings with public fields. Hidden 
     python3 tools/build_pages.py
 
 Standard library only; works on Python 3.6 and newer. It reads `data/sample-data.json` and writes `index.html`, one page per county
-(`giles/`, `pulaski/`, `montgomery/`, `floyd/`, `radford/` (City of Radford), `tazewell/`, `bland/`, `mercer-wv/`, `monroe-wv/`), every `listing/<slug>.html`,
+(`giles/`, `pulaski/`, `montgomery/`, `floyd/`, `radford/` (City of Radford), `tazewell/`, `bland/`, `mercer-wv/`, `monroe-wv/`, `summers-wv/`), every `listing/<slug>.html`,
 `sitemap.xml`, and `robots.txt`. Each county page pre-renders that county's listings and its category tiles into the HTML so search engines
 can read them; `js/app.js` adds the live ZIP/keyword search on top. SEO titles and meta descriptions per county are in the `LOCALITIES` list
 at the top of the script. Re-run it after every data edit.
@@ -41,7 +41,7 @@ Data-gathering rule: searches skip photos and only fill the spreadsheet; Brian a
 
 Every build (`python3 tools/build_pages.py`) rewrites two files from the public data that show where the directory has data and where it has holes:
 
-- `reports/coverage.csv`: one row per subcategory and locality, for all 9 localities (Giles, Pulaski, Montgomery, Floyd, City of Radford, Tazewell, Bland, Mercer WV, Monroe WV).
+- `reports/coverage.csv`: one row per subcategory and locality, for all 10 localities (Giles, Pulaski, Montgomery, Floyd, City of Radford, Tazewell, Bland, Mercer WV, Monroe WV, Summers WV).
   Columns: `top_category`, `subcategory`, `locality`, `real`, `latest_date_verified` (the newest `date_verified` among the real listings in that row; blank if none).
   Open it in a spreadsheet and filter or sort to find gaps. A listing in two subcategories is counted in both rows, so column totals can be higher than the number of listings.
 - `reports/coverage.md`: a readable summary in two parts.

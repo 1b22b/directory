@@ -44,7 +44,7 @@ ok(S.search(data,zips,{zip:'99999',radius:0}).error==='unknown-zip','unknown ZIP
 const nz=S.search(data,zips,{radius:0}).results.map(x=>x.listing.name); ok(JSON.stringify(nz)===JSON.stringify(nz.slice().sort()),'no ZIP: sorted by name');
 // 8. West Virginia (Mercer, Monroe) and the state field
 ok(data.listings.every(l=>l.state==='VA'||l.state==='WV'),'every listing has a state (VA or WV)');
-ok(data.listings.every(l=>(l.county==='Mercer'||l.county==='Monroe')===(l.state==='WV')),'Mercer and Monroe listings are WV, all others VA');
+ok(data.listings.every(l=>(l.county==='Mercer'||l.county==='Monroe'||l.county==='Summers')===(l.state==='WV')),'Mercer, Monroe, and Summers listings are WV, all others VA');
 ['24701','24740','24712','24983','24963','24951'].forEach(z=>ok(zips[z]&&zips[z].state==='WV','ZIP '+z+' ('+zips[z].town+') has a centroid and state WV'));
 ok(S.search(data,zips,{zip:'24701',radius:0}).results[0].listing.town==='Bluefield','24701 (Bluefield, WV) ranks a Bluefield listing first');
 ok(S.search(data,zips,{zip:'24983',radius:0}).results[0].listing.town==='Union','24983 (Union, WV) ranks a Union listing first');
@@ -63,8 +63,14 @@ ok(zips['24315'].town==='Bland'&&zips['24314'].town==='Bastian'&&zips['24366'].t
 ok(data.listings.some(l=>l.county==='Bland'&&l.state==='VA'),'Bland County has listings');
 ok(S.search(data,zips,{zip:'24315',radius:0}).results[0].listing.county==='Bland','24315 (Bland, VA) ranks a Bland County listing first');
 ok(S.search(data,zips,{zip:'24314',radius:0}).results[0].listing.county==='Bland','24314 (Bastian, VA) ranks a Bland County listing first');
+// 8d. Summers County, WV: ZIP table entries are West Virginia, and Summers ZIPs rank Summers County listings first
+['25951','25979','24981','25969','24935','25978','25985','24962'].forEach(z=>ok(zips[z]&&zips[z].state==='WV'&&zips[z].town,'ZIP '+z+' ('+(zips[z]&&zips[z].town)+') has a centroid, a town name, and state WV'));
+ok(zips['25951'].town==='Hinton'&&zips['25979'].town==='Pipestem'&&zips['24981'].town==='Talcott'&&zips['25969'].town==='Jumping Branch'&&zips['24935'].town==='Forest Hill'&&zips['25978'].town==='Nimitz'&&zips['25985'].town==='Sandstone'&&zips['24962'].town==='Pence Springs','Summers County ZIP towns are Hinton, Pipestem, Talcott, Jumping Branch, Forest Hill, Nimitz, Sandstone, and Pence Springs');
+ok(data.listings.some(l=>l.county==='Summers'&&l.state==='WV'),'Summers County has listings');
+ok(S.search(data,zips,{zip:'25951',radius:0}).results[0].listing.county==='Summers','25951 (Hinton, WV) ranks a Summers County listing first');
+ok(S.search(data,zips,{zip:'25979',radius:0}).results[0].listing.county==='Summers','25979 (Pipestem, WV) ranks a Summers County listing first');
 // 9. built pages: every county page lists only its own county's listings; sitemap covers all pages
-const loc={giles:['Giles','VA'],pulaski:['Pulaski','VA'],montgomery:['Montgomery','VA'],floyd:['Floyd','VA'],radford:['Radford','VA'],tazewell:['Tazewell','VA'],bland:['Bland','VA'],'mercer-wv':['Mercer','WV'],'monroe-wv':['Monroe','WV']};
+const loc={giles:['Giles','VA'],pulaski:['Pulaski','VA'],montgomery:['Montgomery','VA'],floyd:['Floyd','VA'],radford:['Radford','VA'],tazewell:['Tazewell','VA'],bland:['Bland','VA'],'mercer-wv':['Mercer','WV'],'monroe-wv':['Monroe','WV'],'summers-wv':['Summers','WV']};
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 Object.keys(loc).forEach(k=>{
   const page=fs.readFileSync(path.join(root,k,'index.html'),'utf8');
@@ -76,7 +82,7 @@ Object.keys(loc).forEach(k=>{
 data.listings.forEach(l=>{ if(!sitemap.includes('/listing/'+l.slug+'.html')) throw new Error('missing from sitemap: '+l.slug); }); ok(true,'all '+data.listings.length+' listing pages are in sitemap.xml');
 // 10. real data: Giles and Montgomery auto listings
 const real=data.listings.filter(l=>l.status==='real');
-ok(real.length>=26&&real.every(l=>(['Giles','Montgomery','Pulaski','Radford','Floyd','Tazewell','Bland'].includes(l.county)&&l.state==='VA')||(['Monroe','Mercer'].includes(l.county)&&l.state==='WV')),real.length+' real listings, all in Giles, Montgomery, Pulaski, Radford, Floyd, Tazewell, or Bland, VA, or Monroe or Mercer, WV');
+ok(real.length>=26&&real.every(l=>(['Giles','Montgomery','Pulaski','Radford','Floyd','Tazewell','Bland'].includes(l.county)&&l.state==='VA')||(['Monroe','Mercer','Summers'].includes(l.county)&&l.state==='WV')),real.length+' real listings, all in Giles, Montgomery, Pulaski, Radford, Floyd, Tazewell, or Bland, VA, or Monroe, Mercer, or Summers, WV');
 ok(new Set(data.listings.map(l=>l.id)).size===data.listings.length&&new Set(data.listings.map(l=>l.slug)).size===data.listings.length,'listing ids and slugs are unique');
 ok(real.every(l=>l.source_url&&/^https?:\/\//.test(l.source_url)&&l.date_verified&&l.source),'every real listing has a source, source URL, and verified date');
 ok(!data.listings.some(l=>l.status==='sample'&&(l.categories.includes('auto')||l.categories[0]==='food')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto listings remain in Giles or Montgomery');

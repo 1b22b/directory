@@ -5,7 +5,7 @@
 
 Writes (all paths relative to the repo root):
   index.html                       landing page (all listings pre-rendered)
-  giles/index.html, pulaski/, montgomery/, floyd/, radford/, tazewell/, bland/, mercer-wv/, monroe-wv/
+  giles/index.html, pulaski/, montgomery/, floyd/, radford/, tazewell/, bland/, mercer-wv/, monroe-wv/, summers-wv/
                                    one page per county, with that county's 12 category tiles and
                                    its listings pre-rendered as plain HTML (search engines see them);
                                    js/app.js then layers the live ZIP/keyword search on top
@@ -67,12 +67,16 @@ LOCALITIES = [
      "towns": "Union, Peterstown, Lindside, and the surrounding county",
      "title": "Monroe County, WV Directory: Local Businesses, Artists & Services | NRV Directory",
      "meta": "Find local businesses, artists, farms, and public services in Monroe County, West Virginia, including Union, Peterstown, and Lindside. Enter a ZIP code to see what is closest."},
+    {"slug": "summers-wv", "county": "Summers", "state": "WV", "name": "Summers County, WV", "full": "Summers County, West Virginia",
+     "towns": "Hinton, Pipestem, Talcott, Jumping Branch, and the surrounding county",
+     "title": "Summers County, WV Directory: Local Businesses, Artists & Services | NRV Directory",
+     "meta": "Find local businesses, artists, parks, and public services in Summers County, West Virginia, including Hinton, Pipestem, Talcott, and Jumping Branch. Enter a ZIP code to see what is closest."},
 ]
 HOME_TITLE = "NRV Directory | Businesses, artists, and resources in the New River Valley"
 HOME_META = ("Find local businesses, artists, parks, and public services in Giles, Pulaski, Montgomery, Floyd, Tazewell, and Bland counties "
-             "and the city of Radford, Virginia, plus Mercer and Monroe counties, West Virginia. Enter a ZIP code to see the closest.")
+             "and the city of Radford, Virginia, plus Mercer, Monroe, and Summers counties, West Virginia. Enter a ZIP code to see the closest.")
 HOME_TAG = ("Businesses, artists, and resources in Giles, Pulaski, Montgomery, Floyd, Tazewell, and Bland counties and the city of Radford, Virginia, "
-            "and in Mercer and Monroe counties, West Virginia.")
+            "and in Mercer, Monroe, and Summers counties, West Virginia.")
 
 LOGO_SVG = '''<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 130" role="img" aria-label="NRV Directory">
 <title>NRV Directory</title>
