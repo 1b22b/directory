@@ -7,43 +7,43 @@ top category,Food & Drink,,"City of Radford, Virginia",32
 top category,Food & Drink,,"Tazewell County, Virginia",84
 top category,Food & Drink,,"Mercer County, West Virginia",121
 top category,Food & Drink,,"Monroe County, West Virginia",16
-top category,Shopping & Retail,,"Giles County, Virginia",18
-top category,Shopping & Retail,,"Pulaski County, Virginia",19
-top category,Shopping & Retail,,"Montgomery County, Virginia",46
-top category,Shopping & Retail,,"Floyd County, Virginia",22
-top category,Shopping & Retail,,"City of Radford, Virginia",8
+top category,Shopping & Retail,,"Giles County, Virginia",21
+top category,Shopping & Retail,,"Pulaski County, Virginia",22
+top category,Shopping & Retail,,"Montgomery County, Virginia",58
+top category,Shopping & Retail,,"Floyd County, Virginia",23
+top category,Shopping & Retail,,"City of Radford, Virginia",13
 top category,Shopping & Retail,,"Tazewell County, Virginia",23
 top category,Shopping & Retail,,"Mercer County, West Virginia",39
 top category,Shopping & Retail,,"Monroe County, West Virginia",14
 top category,Auto,,"Giles County, Virginia",27
-top category,Auto,,"Pulaski County, Virginia",25
+top category,Auto,,"Pulaski County, Virginia",26
 top category,Auto,,"Montgomery County, Virginia",50
-top category,Auto,,"Floyd County, Virginia",14
+top category,Auto,,"Floyd County, Virginia",15
 top category,Auto,,"City of Radford, Virginia",6
 top category,Auto,,"Tazewell County, Virginia",87
 top category,Auto,,"Mercer County, West Virginia",113
 top category,Auto,,"Monroe County, West Virginia",13
-top category,"Home, Building & Trades",,"Giles County, Virginia",11
+top category,"Home, Building & Trades",,"Giles County, Virginia",12
 top category,"Home, Building & Trades",,"Pulaski County, Virginia",16
-top category,"Home, Building & Trades",,"Montgomery County, Virginia",28
-top category,"Home, Building & Trades",,"Floyd County, Virginia",11
+top category,"Home, Building & Trades",,"Montgomery County, Virginia",31
+top category,"Home, Building & Trades",,"Floyd County, Virginia",12
 top category,"Home, Building & Trades",,"City of Radford, Virginia",9
 top category,"Home, Building & Trades",,"Tazewell County, Virginia",16
 top category,"Home, Building & Trades",,"Mercer County, West Virginia",17
 top category,"Home, Building & Trades",,"Monroe County, West Virginia",10
 top category,Professional & Financial Services,,"Giles County, Virginia",17
-top category,Professional & Financial Services,,"Pulaski County, Virginia",35
-top category,Professional & Financial Services,,"Montgomery County, Virginia",91
-top category,Professional & Financial Services,,"Floyd County, Virginia",16
-top category,Professional & Financial Services,,"City of Radford, Virginia",23
+top category,Professional & Financial Services,,"Pulaski County, Virginia",36
+top category,Professional & Financial Services,,"Montgomery County, Virginia",93
+top category,Professional & Financial Services,,"Floyd County, Virginia",18
+top category,Professional & Financial Services,,"City of Radford, Virginia",24
 top category,Professional & Financial Services,,"Tazewell County, Virginia",20
 top category,Professional & Financial Services,,"Mercer County, West Virginia",18
 top category,Professional & Financial Services,,"Monroe County, West Virginia",11
-top category,Health & Wellness,,"Giles County, Virginia",14
-top category,Health & Wellness,,"Pulaski County, Virginia",25
-top category,Health & Wellness,,"Montgomery County, Virginia",58
-top category,Health & Wellness,,"Floyd County, Virginia",13
-top category,Health & Wellness,,"City of Radford, Virginia",15
+top category,Health & Wellness,,"Giles County, Virginia",16
+top category,Health & Wellness,,"Pulaski County, Virginia",29
+top category,Health & Wellness,,"Montgomery County, Virginia",64
+top category,Health & Wellness,,"Floyd County, Virginia",14
+top category,Health & Wellness,,"City of Radford, Virginia",16
 top category,Health & Wellness,,"Tazewell County, Virginia",28
 top category,Health & Wellness,,"Mercer County, West Virginia",47
 top category,Health & Wellness,,"Monroe County, West Virginia",17
@@ -87,11 +87,11 @@ top category,Government Offices & Services,,"City of Radford, Virginia",8
 top category,Government Offices & Services,,"Tazewell County, Virginia",5
 top category,Government Offices & Services,,"Mercer County, West Virginia",4
 top category,Government Offices & Services,,"Monroe County, West Virginia",25
-top category,Community & Education,,"Giles County, Virginia",10
-top category,Community & Education,,"Pulaski County, Virginia",9
-top category,Community & Education,,"Montgomery County, Virginia",21
-top category,Community & Education,,"Floyd County, Virginia",18
-top category,Community & Education,,"City of Radford, Virginia",7
+top category,Community & Education,,"Giles County, Virginia",14
+top category,Community & Education,,"Pulaski County, Virginia",17
+top category,Community & Education,,"Montgomery County, Virginia",28
+top category,Community & Education,,"Floyd County, Virginia",21
+top category,Community & Education,,"City of Radford, Virginia",9
 top category,Community & Education,,"Tazewell County, Virginia",16
 top category,Community & Education,,"Mercer County, West Virginia",17
 top category,Community & Education,,"Monroe County, West Virginia",8
@@ -175,11 +175,11 @@ subcategory,Shopping & Retail,Gifts & crafts,"City of Radford, Virginia",1
 subcategory,Shopping & Retail,Gifts & crafts,"Tazewell County, Virginia",5
 subcategory,Shopping & Retail,Gifts & crafts,"Mercer County, West Virginia",6
 subcategory,Shopping & Retail,Gifts & crafts,"Monroe County, West Virginia",3
-subcategory,Shopping & Retail,Antiques & thrift,"Giles County, Virginia",1
+subcategory,Shopping & Retail,Antiques & thrift,"Giles County, Virginia",2
 subcategory,Shopping & Retail,Antiques & thrift,"Pulaski County, Virginia",5
 subcategory,Shopping & Retail,Antiques & thrift,"Montgomery County, Virginia",8
 subcategory,Shopping & Retail,Antiques & thrift,"Floyd County, Virginia",2
-subcategory,Shopping & Retail,Antiques & thrift,"City of Radford, Virginia",1
+subcategory,Shopping & Retail,Antiques & thrift,"City of Radford, Virginia",2
 subcategory,Shopping & Retail,Antiques & thrift,"Tazewell County, Virginia",3
 subcategory,Shopping & Retail,Antiques & thrift,"Mercer County, West Virginia",3
 subcategory,Shopping & Retail,Antiques & thrift,"Monroe County, West Virginia",2
@@ -199,11 +199,11 @@ subcategory,Shopping & Retail,Books,"City of Radford, Virginia",0
 subcategory,Shopping & Retail,Books,"Tazewell County, Virginia",0
 subcategory,Shopping & Retail,Books,"Mercer County, West Virginia",0
 subcategory,Shopping & Retail,Books,"Monroe County, West Virginia",0
-subcategory,Shopping & Retail,Specialty stores,"Giles County, Virginia",0
-subcategory,Shopping & Retail,Specialty stores,"Pulaski County, Virginia",0
-subcategory,Shopping & Retail,Specialty stores,"Montgomery County, Virginia",0
-subcategory,Shopping & Retail,Specialty stores,"Floyd County, Virginia",0
-subcategory,Shopping & Retail,Specialty stores,"City of Radford, Virginia",0
+subcategory,Shopping & Retail,Specialty stores,"Giles County, Virginia",2
+subcategory,Shopping & Retail,Specialty stores,"Pulaski County, Virginia",3
+subcategory,Shopping & Retail,Specialty stores,"Montgomery County, Virginia",12
+subcategory,Shopping & Retail,Specialty stores,"Floyd County, Virginia",1
+subcategory,Shopping & Retail,Specialty stores,"City of Radford, Virginia",4
 subcategory,Shopping & Retail,Specialty stores,"Tazewell County, Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"Mercer County, West Virginia",0
 subcategory,Shopping & Retail,Specialty stores,"Monroe County, West Virginia",1
@@ -256,9 +256,9 @@ subcategory,Auto,Repair & service,"Tazewell County, Virginia",27
 subcategory,Auto,Repair & service,"Mercer County, West Virginia",34
 subcategory,Auto,Repair & service,"Monroe County, West Virginia",5
 subcategory,Auto,Dealers,"Giles County, Virginia",1
-subcategory,Auto,Dealers,"Pulaski County, Virginia",0
+subcategory,Auto,Dealers,"Pulaski County, Virginia",1
 subcategory,Auto,Dealers,"Montgomery County, Virginia",4
-subcategory,Auto,Dealers,"Floyd County, Virginia",2
+subcategory,Auto,Dealers,"Floyd County, Virginia",3
 subcategory,Auto,Dealers,"City of Radford, Virginia",0
 subcategory,Auto,Dealers,"Tazewell County, Virginia",11
 subcategory,Auto,Dealers,"Mercer County, West Virginia",19
@@ -359,10 +359,10 @@ subcategory,"Home, Building & Trades",HVAC,"City of Radford, Virginia",2
 subcategory,"Home, Building & Trades",HVAC,"Tazewell County, Virginia",6
 subcategory,"Home, Building & Trades",HVAC,"Mercer County, West Virginia",5
 subcategory,"Home, Building & Trades",HVAC,"Monroe County, West Virginia",3
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"Giles County, Virginia",0
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Pulaski County, Virginia",3
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"Montgomery County, Virginia",0
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"Floyd County, Virginia",0
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Montgomery County, Virginia",3
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Floyd County, Virginia",1
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"City of Radford, Virginia",1
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Tazewell County, Virginia",2
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Mercer County, West Virginia",2
@@ -448,10 +448,10 @@ subcategory,Professional & Financial Services,Credit unions,"Tazewell County, Vi
 subcategory,Professional & Financial Services,Credit unions,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Credit unions,"Monroe County, West Virginia",0
 subcategory,Professional & Financial Services,IT & web,"Giles County, Virginia",0
-subcategory,Professional & Financial Services,IT & web,"Pulaski County, Virginia",0
-subcategory,Professional & Financial Services,IT & web,"Montgomery County, Virginia",0
-subcategory,Professional & Financial Services,IT & web,"Floyd County, Virginia",0
-subcategory,Professional & Financial Services,IT & web,"City of Radford, Virginia",0
+subcategory,Professional & Financial Services,IT & web,"Pulaski County, Virginia",1
+subcategory,Professional & Financial Services,IT & web,"Montgomery County, Virginia",2
+subcategory,Professional & Financial Services,IT & web,"Floyd County, Virginia",2
+subcategory,Professional & Financial Services,IT & web,"City of Radford, Virginia",1
 subcategory,Professional & Financial Services,IT & web,"Tazewell County, Virginia",0
 subcategory,Professional & Financial Services,IT & web,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,IT & web,"Monroe County, West Virginia",0
@@ -535,11 +535,11 @@ subcategory,Professional & Financial Services,Coworking spaces,"City of Radford,
 subcategory,Professional & Financial Services,Coworking spaces,"Tazewell County, Virginia",0
 subcategory,Professional & Financial Services,Coworking spaces,"Mercer County, West Virginia",0
 subcategory,Professional & Financial Services,Coworking spaces,"Monroe County, West Virginia",0
-subcategory,Health & Wellness,Clinics & doctors,"Giles County, Virginia",4
-subcategory,Health & Wellness,Clinics & doctors,"Pulaski County, Virginia",3
-subcategory,Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",5
-subcategory,Health & Wellness,Clinics & doctors,"Floyd County, Virginia",4
-subcategory,Health & Wellness,Clinics & doctors,"City of Radford, Virginia",3
+subcategory,Health & Wellness,Clinics & doctors,"Giles County, Virginia",6
+subcategory,Health & Wellness,Clinics & doctors,"Pulaski County, Virginia",7
+subcategory,Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",11
+subcategory,Health & Wellness,Clinics & doctors,"Floyd County, Virginia",5
+subcategory,Health & Wellness,Clinics & doctors,"City of Radford, Virginia",4
 subcategory,Health & Wellness,Clinics & doctors,"Tazewell County, Virginia",0
 subcategory,Health & Wellness,Clinics & doctors,"Mercer County, West Virginia",0
 subcategory,Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",5
@@ -911,3 +911,11 @@ subcategory,Community & Education,Youth & family,"City of Radford, Virginia",0
 subcategory,Community & Education,Youth & family,"Tazewell County, Virginia",0
 subcategory,Community & Education,Youth & family,"Mercer County, West Virginia",0
 subcategory,Community & Education,Youth & family,"Monroe County, West Virginia",0
+subcategory,Community & Education,(no subcategory),"Giles County, Virginia",4
+subcategory,Community & Education,(no subcategory),"Pulaski County, Virginia",8
+subcategory,Community & Education,(no subcategory),"Montgomery County, Virginia",7
+subcategory,Community & Education,(no subcategory),"Floyd County, Virginia",3
+subcategory,Community & Education,(no subcategory),"City of Radford, Virginia",2
+subcategory,Community & Education,(no subcategory),"Tazewell County, Virginia",0
+subcategory,Community & Education,(no subcategory),"Mercer County, West Virginia",0
+subcategory,Community & Education,(no subcategory),"Monroe County, West Virginia",0

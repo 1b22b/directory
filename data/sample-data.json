@@ -66942,6 +66942,2597 @@
       "status": "real",
       "lat": 37.2351,
       "lon": -81.3749
+    },
+    {
+      "id": "REAL-NI0001",
+      "slug": "companion-animal-clinic-blacksburg",
+      "name": "Companion Animal Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "dogs",
+        "cats",
+        "exotic pets",
+        "boarding"
+      ],
+      "address": "201 S Hill Dr",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 552-6800",
+      "website": "https://companion-vets.com/",
+      "hours_note": "",
+      "description": "AAHA-accredited veterinary hospital at 201 South Hill Drive in Blacksburg, caring for dogs, cats, and exotic pets. Services include wellness visits, surgery, urgent care, diagnostics, and boarding.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://companion-vets.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0002",
+      "slug": "main-street-veterinary-clinic-blacksburg",
+      "name": "Main Street Veterinary Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic",
+        "dogs",
+        "cats"
+      ],
+      "address": "1514 N Main St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 951-1002",
+      "website": "https://www.mainstreetvets.co/",
+      "hours_note": "",
+      "description": "Women-owned veterinary clinic at 1514 North Main Street in Blacksburg offering personalized care for cats and dogs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://www.mainstreetvets.co/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0003",
+      "slug": "blacksburg-animal-clinic",
+      "name": "Blacksburg Animal Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic",
+        "diagnostics",
+        "surgery"
+      ],
+      "address": "3960 S Main St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 552-3911",
+      "website": "https://www.blacksburganimalclinic.com/",
+      "hours_note": "Monday-Friday 8 AM to 6 PM",
+      "description": "Veterinary clinic at 3960 South Main Street in Blacksburg offering diagnostic, internal medicine, and surgical care for pets.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://www.blacksburganimalclinic.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0004",
+      "slug": "town-and-country-veterinary-clinic-christiansburg",
+      "name": "Town and Country Veterinary Clinic and Emergency Hospital",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "emergency vet",
+        "24 hour"
+      ],
+      "address": "200 Central Ave NE",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-5042",
+      "website": "https://tcvccares.com/",
+      "hours_note": "Emergency hospital open 24/7",
+      "description": "Veterinary clinic and emergency animal hospital at 200 Central Avenue NE in Christiansburg, founded in 1992. The emergency hospital is open 24/7.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://tcvccares.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0005",
+      "slug": "all-for-paws-animal-clinic-christiansburg",
+      "name": "All For Paws Animal Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal clinic",
+        "boarding"
+      ],
+      "address": "175 Shoppers Way NW",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-0300",
+      "website": "https://www.allforpawsanimalclinic.com/",
+      "hours_note": "Monday-Friday 7:30 AM to 6 PM; Saturday 8 AM to 1 PM; Sunday 5 PM to 6 PM (boarding pick-up only)",
+      "description": "Animal hospital at 175 Shoppers Way NW in Christiansburg, in the Best Buy plaza next to PetSmart, offering veterinary care and boarding.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website contact page",
+      "source_url": "https://www.allforpawsanimalclinic.com/contact-all-for-paws-animal-clinic/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0006",
+      "slug": "appalachian-veterinary-services-christiansburg",
+      "name": "Appalachian Veterinary Services",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "large animal",
+        "equine",
+        "cattle",
+        "dogs",
+        "cats"
+      ],
+      "address": "1511 Flanagan Dr",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-1100",
+      "website": "https://appalachianvetservices.com/",
+      "hours_note": "",
+      "description": "Veterinary practice at 1511 Flanagan Drive in Christiansburg caring for horses, beef and dairy cattle, small ruminants, dogs, and cats, with rehabilitation services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website contact page",
+      "source_url": "https://appalachianvetservices.com/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0007",
+      "slug": "dublin-animal-hospital",
+      "name": "Dublin Animal Hospital",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "dogs",
+        "cats",
+        "exotic pets",
+        "boarding"
+      ],
+      "address": "5720 Bagging Plant Rd",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1676,
+      "lon": -80.7176,
+      "online_only": false,
+      "phone": "(540) 674-4706",
+      "website": "https://dublinvets.com/",
+      "hours_note": "Monday and Wednesday 7 AM to 6 PM; Tuesday and Thursday 7 AM to 5 PM; Friday 7 AM to 4 PM; Saturday 7:30 AM to 1 PM; Sunday closed",
+      "description": "AAHA-accredited animal hospital at 5720 Bagging Plant Road in Dublin, serving Dublin, Pulaski, and surrounding areas since 1948. Care for dogs, cats, and exotic pets, plus boarding and doggy daycare.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website contact page",
+      "source_url": "https://dublinvets.com/contact-us/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0008",
+      "slug": "community-animal-hospital-dublin",
+      "name": "Community Animal Hospital",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "small animal"
+      ],
+      "address": "190 Broad St",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1676,
+      "lon": -80.7176,
+      "online_only": false,
+      "phone": "(540) 674-1010",
+      "website": "https://www.communityahdublin.com/",
+      "hours_note": "",
+      "description": "Locally owned small animal hospital at 190 Broad Street in Dublin, founded in 1996.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://www.communityahdublin.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0009",
+      "slug": "tipton-ridge-veterinary-medical-center-pulaski",
+      "name": "Tipton Ridge Veterinary Medical Center",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic",
+        "boarding"
+      ],
+      "address": "1858 Bob White Blvd",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 980-0186",
+      "website": "https://tiptonridge.com/",
+      "hours_note": "Monday and Friday 8 AM to 7 PM; Tuesday-Thursday 8 AM to 5 PM",
+      "description": "Veterinary medical center at 1858 Bob White Boulevard in Pulaski, affiliated with Dublin Animal Hospital.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://tiptonridge.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0010",
+      "slug": "radford-animal-hospital-fairlawn",
+      "name": "Radford Animal Hospital",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "dogs",
+        "cats",
+        "exotic pets"
+      ],
+      "address": "7367 Lee Hwy",
+      "town": "Fairlawn",
+      "zip": "24141",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 639-3891",
+      "website": "https://radfordanimalhospital.com/",
+      "hours_note": "Monday 7:30 AM to 6 PM; Tuesday 7:30 AM to 7 PM; Wednesday-Friday 7:30 AM to 6 PM; Saturday-Sunday closed",
+      "description": "Family-owned animal hospital at 7367 Lee Highway in Fairlawn, serving pets and owners in the Fairlawn, Radford, Dublin, Christiansburg, and Pulaski areas. Care for cats, dogs, and exotic pets.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://radfordanimalhospital.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0011",
+      "slug": "animal-care-center-pearisburg",
+      "name": "Animal Care Center of Pearisburg",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "boarding"
+      ],
+      "address": "278 Crickett Ln",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 921-3707",
+      "website": "https://accpetvet.com/",
+      "hours_note": "",
+      "description": "Animal hospital at 278 Crickett Lane in Pearisburg, part of the Animal Care Centers serving Pearisburg and Princeton, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://accpetvet.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0012",
+      "slug": "bold-springs-veterinary-service-pearisburg",
+      "name": "Bold Springs Veterinary Service",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic"
+      ],
+      "address": "1100 Henson Ave",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 921-1991",
+      "website": "",
+      "hours_note": "",
+      "description": "Veterinary service at 1100 Henson Avenue in Pearisburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Yellow Pages; Pawlicy; Birdeye",
+      "source_url": "https://www.pawlicy.com/vets-near-me/va/pearisburg/offices/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0013",
+      "slug": "blue-ridge-veterinary-hospital-floyd",
+      "name": "Blue Ridge Veterinary Hospital",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital"
+      ],
+      "address": "436 Floyd Hwy N",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-3800",
+      "website": "",
+      "hours_note": "",
+      "description": "Veterinary hospital at 436 Floyd Highway North in Floyd.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "BestProsInTown; Loc8NearMe",
+      "source_url": "https://www.bestprosintown.com/va/floyd/blue-ridge-veterinary-hospital-/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0014",
+      "slug": "riverside-veterinary-clinic-radford",
+      "name": "Riverside Veterinary Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic",
+        "dogs",
+        "cats",
+        "dental care"
+      ],
+      "address": "210 E Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 633-3900",
+      "website": "https://www.riversidevc.com",
+      "hours_note": "Monday 7:30 AM to 10 PM; Tuesday-Thursday 7:30 AM to 6 PM; Friday 7:30 AM to 10 PM; Saturday 7:30 AM to 1:30 PM; Sunday 4:30 PM to 5 PM",
+      "description": "Full-service veterinary clinic at 210 East Main Street in Radford offering wellness care, vaccinations, dental care, surgery, and urgent care for dogs, cats, and small animals.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website contact page",
+      "source_url": "https://www.riversidevc.com/contact-us/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0015",
+      "slug": "pc-land-electronic-repair-blacksburg",
+      "name": "PC Land Electronic Repair (Blacksburg)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "electronics repair",
+        "laptop repair",
+        "PC repair"
+      ],
+      "address": "1333 S Main St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 739-3204",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 6:30 PM; Saturday 10 AM to 6:30 PM; Sunday closed",
+      "description": "Computer and electronics repair shop at 1333 South Main Street in Blacksburg, with a second location in Fairlawn.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Made in the NRV; Chamber of Commerce directory",
+      "source_url": "https://madeinthenrv.com/listing/pc-land-electronic-repair/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0016",
+      "slug": "aura-tech-christiansburg",
+      "name": "Aura Tech",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "laptop repair",
+        "PC repair",
+        "console repair",
+        "electronics repair"
+      ],
+      "address": "782 New River Rd Ste 750",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 494-4011",
+      "website": "https://auratechit.com/",
+      "hours_note": "Tuesday-Saturday 9 AM to 6 PM; Sunday-Monday closed",
+      "description": "Computer, laptop, and game console repair shop inside Uptown Christiansburg mall at 782 New River Road, Christiansburg. Walk-ins welcome.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Business website",
+      "source_url": "https://auratechit.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0017",
+      "slug": "pc-land-electronic-repair-fairlawn",
+      "name": "PC Land Electronic Repair (Fairlawn)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "electronics repair",
+        "laptop repair",
+        "PC repair"
+      ],
+      "address": "7466 Lee Hwy",
+      "town": "Fairlawn",
+      "zip": "24141",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 739-3204",
+      "website": "",
+      "hours_note": "Monday-Friday 10 AM to 6:30 PM; Saturday-Sunday closed",
+      "description": "Fairlawn location of PC Land Electronic Repair, at 7466 Lee Highway, offering computer and electronics repair.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Made in the NRV",
+      "source_url": "https://madeinthenrv.com/listing/pc-land-electronic-repair/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0018",
+      "slug": "floyd-computing",
+      "name": "Floyd Computing",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "computer upgrades",
+        "Mac",
+        "PC"
+      ],
+      "address": "",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Computer repair, upgrade, and web development business in Floyd serving Mac and Windows computers, with on-site and remote support.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "MapQuest",
+      "source_url": "https://www.mapquest.com/us/virginia/floyd-computing-415407984",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0019",
+      "slug": "franklin-pike-computing-floyd",
+      "name": "Franklin Pike Computing",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "network design",
+        "custom computers",
+        "remote support"
+      ],
+      "address": "",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 312-0871",
+      "website": "",
+      "hours_note": "",
+      "description": "Floyd computer repair business offering troubleshooting, network design and security, custom-built computers, and remote support.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Yahoo Local",
+      "source_url": "https://local.yahoo.com/info-204285936-franklin-pike-computing-floyd/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0020",
+      "slug": "at-your-service-computer-repair-radford",
+      "name": "At Your Service Computer Repair",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "on-site computer repair",
+        "PC repair"
+      ],
+      "address": "",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 988-3545",
+      "website": "",
+      "hours_note": "",
+      "description": "Radford computer repair service offering affordable, convenient repair options, including service where the customer needs it.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Yahoo Local",
+      "source_url": "https://local.yahoo.com/info-230998432-at-your-service-computer-repair-radford/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0021",
+      "slug": "southwest-excavating-christiansburg",
+      "name": "Southwest Excavating, Inc.",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "grading",
+        "site preparation",
+        "site work",
+        "demolition"
+      ],
+      "address": "200 Scattergood Dr",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 320-6948",
+      "website": "https://www.southwestexcavating.net/",
+      "hours_note": "",
+      "description": "Family-owned excavating contractor at 200 Scattergood Drive in Christiansburg, operating since 1982. Commercial site work including grading, excavation and site preparation, sanitary sewer, storm systems, and demolition.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website",
+      "source_url": "https://www.southwestexcavating.net/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0022",
+      "slug": "j-c-martin-inc-christiansburg",
+      "name": "J. C. Martin, Inc.",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "excavating contractor",
+        "residential excavation"
+      ],
+      "address": "",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-2479",
+      "website": "https://jcmartininc.com/",
+      "hours_note": "",
+      "description": "Excavation contractor based in Christiansburg providing residential and commercial excavation services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website",
+      "source_url": "https://jcmartininc.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0023",
+      "slug": "dig-big-llc-blacksburg",
+      "name": "Dig Big LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "grading",
+        "site preparation",
+        "drainage",
+        "retaining walls"
+      ],
+      "address": "",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 418-6539",
+      "website": "https://digbigva.com/",
+      "hours_note": "",
+      "description": "Licensed and insured excavation company based in Blacksburg offering grading, site preparation, drainage and erosion control, retaining walls, concrete, and masonry.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website contact page",
+      "source_url": "https://digbigva.com/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0024",
+      "slug": "williams-excavating-pembroke",
+      "name": "Williams Excavating",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "excavating contractor",
+        "earthmoving"
+      ],
+      "address": "6101 Virginia Ave",
+      "town": "Pembroke",
+      "zip": "24136",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.3161,
+      "lon": -80.6128,
+      "online_only": false,
+      "phone": "(540) 626-7921",
+      "website": "",
+      "hours_note": "",
+      "description": "Excavation company at 6101 Virginia Avenue in Pembroke offering earth-moving services for residential and commercial clients.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Yellow Pages; MapQuest",
+      "source_url": "https://www.mapquest.com/us/virginia/williams-excavating-411285190",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0025",
+      "slug": "dirtivore-earthmoving-floyd",
+      "name": "Dirtivore Earthmoving",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "grading",
+        "site preparation",
+        "drainage",
+        "mini excavator"
+      ],
+      "address": "",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 268-0180",
+      "website": "https://www.dirtivore.com/",
+      "hours_note": "",
+      "description": "Floyd County excavation and earthmoving service offering grading, drainage and swales, building site preparation, driveways, and parking lots, along with carpentry for small outbuildings.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website",
+      "source_url": "https://www.dirtivore.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0026",
+      "slug": "fun-n-games-hobby-shoppe-blacksburg",
+      "name": "Fun - N - Games Hobby Shoppe",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "game store",
+        "hobby shop",
+        "trading cards",
+        "Magic: The Gathering"
+      ],
+      "address": "801 University City Blvd Ste 1",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 552-2204",
+      "website": "",
+      "hours_note": "",
+      "description": "Hobby shop at 801 University City Boulevard in Blacksburg selling trading card games and hobby games.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe; KeepUp card shop directory",
+      "source_url": "https://www.loc8nearme.com/virginia/blacksburg/fun-n-games-hobby-shoppe/5081022/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0027",
+      "slug": "gamestop-blacksburg",
+      "name": "GameStop (Blacksburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "video games",
+        "game store",
+        "consoles"
+      ],
+      "address": "1206 S Main St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Video game store at 1206 South Main Street in Blacksburg selling new and pre-owned games, consoles, and collectibles.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "StoresHours directory",
+      "source_url": "https://www.storeshours.com/gamestop/virginia/blacksburg/smainst",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0028",
+      "slug": "new-river-comics-and-games-christiansburg",
+      "name": "New River Comics & Games",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "game store",
+        "trading cards",
+        "comics",
+        "Magic: The Gathering"
+      ],
+      "address": "19 W Main St",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 449-2982",
+      "website": "",
+      "hours_note": "Monday closed; Tuesday-Saturday 12 PM to 8 PM",
+      "description": "Trading card and comics shop at 19 West Main Street in Christiansburg carrying Magic: The Gathering, Lorcana, One Piece, Digimon, and more.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "KeepUp card shop directory",
+      "source_url": "https://www.keepupcards.com/shop/new-river-comics-games-christiansburg-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0029",
+      "slug": "adventure-hobbies-and-toys-christiansburg",
+      "name": "Adventure Hobbies & Toys",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "hobby shop",
+        "game store",
+        "trading cards",
+        "toys",
+        "radio control"
+      ],
+      "address": "782 New River Rd NW Ste 736",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-2871",
+      "website": "",
+      "hours_note": "",
+      "description": "Hobby and toy store in Uptown Christiansburg at 782 New River Road NW, carrying hobbies, toys, and trading cards.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe; KeepUp card shop directory",
+      "source_url": "https://www.loc8nearme.com/virginia/christiansburg/adventure-hobbies-and-toys/2889763/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0030",
+      "slug": "gamestop-christiansburg",
+      "name": "GameStop (Christiansburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "video games",
+        "game store",
+        "consoles"
+      ],
+      "address": "636 New River Rd",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Video game store at 636 New River Road in Christiansburg selling new and pre-owned games, consoles, and collectibles.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "StoresHours directory",
+      "source_url": "https://www.storeshours.com/gamestop/virginia/christiansburg/newriverrd",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0031",
+      "slug": "floyds-card-shop",
+      "name": "Floyd's Card Shop",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "trading cards",
+        "game store",
+        "Pokemon",
+        "Flesh and Blood"
+      ],
+      "address": "302 S Locust St",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 257-6959",
+      "website": "",
+      "hours_note": "Saturday 11 AM to 5 PM; Sunday 12 PM to 5 PM; Monday-Friday closed",
+      "description": "Trading card shop at 302 South Locust Street in Floyd, open weekends, carrying Pokemon and Flesh and Blood cards.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "KeepUp card shop directory",
+      "source_url": "https://www.keepupcards.com/shop/floyds-card-shop-floyd-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0032",
+      "slug": "super-game-station-radford",
+      "name": "Super Game Station",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "video games",
+        "game store",
+        "trading cards",
+        "Pokemon",
+        "board games"
+      ],
+      "address": "1109 E Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 577-6641",
+      "website": "https://supergamestation.com/",
+      "hours_note": "",
+      "description": "Game store at 1109 East Main Street in Radford selling video games, Pokemon and other trading cards, and board games.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website; LGS Finder",
+      "source_url": "https://supergamestation.com/pages/faq",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0033",
+      "slug": "game-quest-radford",
+      "name": "Game Quest",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "game store",
+        "comics",
+        "gaming"
+      ],
+      "address": "1085 E Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 639-6547",
+      "website": "",
+      "hours_note": "Tuesday-Saturday 1 PM to 10 PM",
+      "description": "Gaming and comics store at 1085 East Main Street in Radford.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Visit Southwest Virginia",
+      "source_url": "https://visitswva.org/attractions/game-quest/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0034",
+      "slug": "maybrook-east-antiques-pembroke",
+      "name": "Maybrook East Antiques",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Antiques & thrift"
+      ],
+      "tags": [
+        "antiques",
+        "vintage",
+        "collectibles"
+      ],
+      "address": "7489 Virginia Ave",
+      "town": "Pembroke",
+      "zip": "24136",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.3161,
+      "lon": -80.6128,
+      "online_only": false,
+      "phone": "(540) 626-3004",
+      "website": "",
+      "hours_note": "",
+      "description": "Antique shop at 7489 Virginia Avenue in Pembroke offering vintage collectibles and antiques.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "MapQuest; WhereOrg",
+      "source_url": "https://www.mapquest.com/us/virginia/maybrook-east-antiques-410406203",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0035",
+      "slug": "rileys-uniques-radford",
+      "name": "Riley's Uniques",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Antiques & thrift"
+      ],
+      "tags": [
+        "antiques",
+        "furniture",
+        "collectibles",
+        "resale"
+      ],
+      "address": "1224 E Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 410-0271",
+      "website": "",
+      "hours_note": "",
+      "description": "Resale shop at 1224 East Main Street in Radford specializing in furniture, antiques, and collectibles.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "MapQuest; Yellow Pages",
+      "source_url": "https://www.mapquest.com/us/virginia/rileys-uniques-423101731",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0036",
+      "slug": "pro-sport-suzuki-polaris-fairlawn",
+      "name": "Pro Sport Suzuki Polaris",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "ATV dealer",
+        "UTV",
+        "side-by-side",
+        "powersports",
+        "Polaris",
+        "Suzuki",
+        "off-road"
+      ],
+      "address": "7202 Lee Hwy",
+      "town": "Fairlawn",
+      "zip": "24141",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 633-0004",
+      "website": "https://www.prosportsp.com/",
+      "hours_note": "Monday closed; Tuesday-Friday 9 AM to 5:30 PM; Saturday 9 AM to 2:30 PM; Sunday closed",
+      "description": "Polaris and Suzuki powersports dealer at 7202 Lee Highway in Fairlawn selling ATVs, UTVs, side-by-sides, and motorcycles, with parts, accessories, and service.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "Business website contact page",
+      "source_url": "https://www.prosportsp.com/contact-us",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0037",
+      "slug": "buffalo-mountain-motorsports-willis",
+      "name": "Buffalo Mountain Motorsports",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "ATV",
+        "side-by-side",
+        "powersports",
+        "used cars",
+        "off-road"
+      ],
+      "address": "5587 Floyd Hwy S",
+      "town": "Willis",
+      "zip": "24380",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.8597,
+      "lon": -80.5088,
+      "online_only": false,
+      "phone": "(540) 789-7800",
+      "website": "https://www.bmmusedcars.com/",
+      "hours_note": "",
+      "description": "Locally owned dealership at 5587 Floyd Highway South in Willis offering pre-owned cars, trucks, and SUVs plus adult and kid powersports vehicles such as ATVs and side-by-sides.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "Business website; PowerSports.com dealer page",
+      "source_url": "https://www.bmmusedcars.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0038",
+      "slug": "mccoy-funeral-home-blacksburg",
+      "name": "McCoy Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "crematory",
+        "monuments"
+      ],
+      "address": "150 Country Club Dr SW",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 552-3211",
+      "website": "https://www.mccoyfuneralhome.com/",
+      "hours_note": "",
+      "description": "Funeral home at 150 Country Club Drive SW in Blacksburg with an on-site crematory, monuments, and pre-planning services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.mccoyfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0039",
+      "slug": "horne-funeral-and-cremation-service-christiansburg",
+      "name": "Horne Funeral & Cremation Service",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "1300 N Franklin St",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-2612",
+      "website": "https://www.hornefuneralservice.com/",
+      "hours_note": "",
+      "description": "Family funeral and cremation service at 1300 North Franklin Street in Christiansburg, serving Montgomery County for over 150 years.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website; WhereOrg",
+      "source_url": "https://www.hornefuneralservice.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0040",
+      "slug": "seagle-funeral-home-pulaski",
+      "name": "Seagle Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "415 Jefferson Ave N",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 980-1700",
+      "website": "https://www.seaglefuneralhome.com/",
+      "hours_note": "",
+      "description": "Funeral home at 415 Jefferson Avenue North in Pulaski, serving Southwest Virginia since 1880.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.seaglefuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0041",
+      "slug": "bower-funeral-chapels-pulaski",
+      "name": "Bower Funeral Chapels (Pulaski)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "crematory",
+        "cremation"
+      ],
+      "address": "1631 Bob White Blvd",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 980-6160",
+      "website": "https://www.bowerfuneralhome.com/",
+      "hours_note": "",
+      "description": "Funeral chapel at 1631 Bob White Boulevard in Pulaski offering funeral and cremation services, with a full-service onsite crematory added in 2024.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.bowerfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0042",
+      "slug": "bower-funeral-chapels-dublin",
+      "name": "Bower Funeral Chapels (Dublin)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "320 E Main St",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1676,
+      "lon": -80.7176,
+      "online_only": false,
+      "phone": "(540) 980-6160",
+      "website": "https://www.bowerfuneralhome.com/",
+      "hours_note": "",
+      "description": "Dublin location of Bower Funeral Chapels, at 320 East Main Street, offering funeral and cremation services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.bowerfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0043",
+      "slug": "givens-riffe-funeral-service-narrows",
+      "name": "Givens - Riffe Funeral Service",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "600 Main St",
+      "town": "Narrows",
+      "zip": "24124",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.3059,
+      "lon": -80.866,
+      "online_only": false,
+      "phone": "(540) 726-2442",
+      "website": "https://www.riffefuneralservice.com",
+      "hours_note": "",
+      "description": "Funeral service at 600 Main Street in Narrows.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.riffefuneralservice.com",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0044",
+      "slug": "a-vest-and-sons-funeral-home-pearisburg",
+      "name": "A. Vest & Sons Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home"
+      ],
+      "address": "2508 Walkers Creek Valley Rd",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 921-2985",
+      "website": "https://www.avestandsons.com/",
+      "hours_note": "",
+      "description": "Funeral home at 2508 Walkers Creek Valley Road in Pearisburg, serving the community since 1896.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.avestandsons.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0045",
+      "slug": "kendall-funeral-home-pembroke",
+      "name": "Kendall Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home"
+      ],
+      "address": "605 Snidow St",
+      "town": "Pembroke",
+      "zip": "24136",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.3161,
+      "lon": -80.6128,
+      "online_only": false,
+      "phone": "(540) 626-7221",
+      "website": "https://www.kendallfuneralhome.com/",
+      "hours_note": "",
+      "description": "Family-owned funeral home at 605 Snidow Street in Pembroke, serving the New River Valley for over 100 years.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website; Ever Loved",
+      "source_url": "https://www.kendallfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0046",
+      "slug": "maberry-funeral-home-floyd",
+      "name": "Maberry Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home"
+      ],
+      "address": "367 S Locust St",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-2121",
+      "website": "https://maberryfuneralhome.com/",
+      "hours_note": "Monday-Friday 9 AM to 5 PM; Saturday by appointment; Sunday closed",
+      "description": "Funeral home at 367 South Locust Street in Floyd.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://maberryfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0047",
+      "slug": "gardner-funeral-home-floyd",
+      "name": "Gardner Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home"
+      ],
+      "address": "202 E Oxford St",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-2007",
+      "website": "https://gardnerfuneralhomefloyd.com/",
+      "hours_note": "",
+      "description": "Funeral home at 202 East Oxford Street in Floyd.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://gardnerfuneralhomefloyd.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0048",
+      "slug": "mullins-funeral-home-and-crematory-radford",
+      "name": "Mullins Funeral Home & Crematory",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "crematory",
+        "cremation"
+      ],
+      "address": "120 W Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 639-2456",
+      "website": "https://www.mullinsfuneralhome.com/",
+      "hours_note": "",
+      "description": "Funeral home and crematory at 120 West Main Street in Radford.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website; Ever Loved",
+      "source_url": "https://www.mullinsfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0049",
+      "slug": "memorial-gardens-of-the-new-river-valley-blacksburg",
+      "name": "Memorial Gardens of the New River Valley",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens"
+      ],
+      "address": "2551 N Main St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 230-7576",
+      "website": "https://www.memorialgardensnrv.com/",
+      "hours_note": "Open daily 7 AM to 7 PM",
+      "description": "Cemetery and memorial gardens at 2551 North Main Street in Blacksburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Business website",
+      "source_url": "https://www.memorialgardensnrv.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0050",
+      "slug": "westview-cemetery-blacksburg",
+      "name": "Westview Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "historic cemetery",
+        "green burial",
+        "town cemetery"
+      ],
+      "address": "",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 443-1200",
+      "website": "https://www.blacksburg.gov/departments/departments-l-z/town-of-blacksburg-cemeteries",
+      "hours_note": "",
+      "description": "Historic 14.5-acre town cemetery on Roanoke Street in Blacksburg, established in 1832 and still an active burial ground, with a green burial section. Lot sales and burials are handled by the Town of Blacksburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Town of Blacksburg website",
+      "source_url": "https://www.blacksburg.gov/departments/departments-l-z/town-of-blacksburg-cemeteries",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0051",
+      "slug": "southview-memorial-gardens-blacksburg",
+      "name": "Southview Memorial Gardens",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens",
+        "town cemetery"
+      ],
+      "address": "",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 443-1200",
+      "website": "https://www.blacksburg.gov/departments/departments-l-z/town-of-blacksburg-cemeteries",
+      "hours_note": "",
+      "description": "Town-owned 1.2-acre cemetery on Lee Street in Blacksburg, across East Roanoke Street from Westview Cemetery.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Town of Blacksburg website",
+      "source_url": "https://www.blacksburg.gov/departments/departments-l-z/town-of-blacksburg-cemeteries",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0052",
+      "slug": "sunset-cemetery-christiansburg",
+      "name": "Sunset Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "historic cemetery",
+        "columbarium",
+        "town cemetery"
+      ],
+      "address": "401 S Franklin St",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-3408",
+      "website": "https://christiansburg.org/index.asp?NID=166",
+      "hours_note": "Dawn to dusk",
+      "description": "Town-owned cemetery at 401 South Franklin Street in Christiansburg, incorporated in 1879, with a columbarium section added in 2016.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Town of Christiansburg website; Visit Southwest Virginia",
+      "source_url": "https://christiansburg.org/index.asp?NID=166",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0053",
+      "slug": "roselawn-memorial-gardens-christiansburg",
+      "name": "Roselawn Memorial Gardens",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens",
+        "mausoleum"
+      ],
+      "address": "2880 N Franklin St",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-8756",
+      "website": "",
+      "hours_note": "",
+      "description": "Memorial gardens at 2880 North Franklin Street in Christiansburg, established in 1960, offering ground burials, lawn crypts, mausoleum niches, and a veterans garden.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "CemeteryRegistry; cemetery.com",
+      "source_url": "https://cemeteryregistry.us/find-a-cemetery/virginia-cemeteries/4645-roselawn-memorial-gardens",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0054",
+      "slug": "oakwood-cemetery-pulaski",
+      "name": "Oakwood Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "historic cemetery",
+        "town cemetery"
+      ],
+      "address": "",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 994-8617",
+      "website": "https://www.pulaskitown.org/departments/cemeteries_/index.php",
+      "hours_note": "",
+      "description": "Historic town cemetery in Pulaski operated by the Town of Pulaski, about 356 acres. Burial spaces are sold through the town Engineering Department.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Town of Pulaski website",
+      "source_url": "https://www.pulaskitown.org/departments/cemeteries_/index.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0055",
+      "slug": "pinehurst-cemetery-pulaski",
+      "name": "Pinehurst Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "historic cemetery",
+        "town cemetery"
+      ],
+      "address": "",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 994-8617",
+      "website": "https://www.pulaskitown.org/departments/cemeteries_/index.php",
+      "hours_note": "",
+      "description": "Historic town cemetery in Pulaski operated by the Town of Pulaski, about 3.3 acres. Burial spaces are sold through the town Engineering Department.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Town of Pulaski website",
+      "source_url": "https://www.pulaskitown.org/departments/cemeteries_/index.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0056",
+      "slug": "highland-memory-gardens-dublin",
+      "name": "Highland Memory Gardens",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens",
+        "mausoleum"
+      ],
+      "address": "5555 Lee Hwy",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1676,
+      "lon": -80.7176,
+      "online_only": false,
+      "phone": "(540) 674-5231",
+      "website": "https://www.dignitymemorial.com/funeral-homes/virginia/dublin/highland-memory-gardens/9512",
+      "hours_note": "",
+      "description": "Cemetery and chapel mausoleums at 5555 Lee Highway in Dublin, serving Pulaski County since 1956.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Dignity Memorial website",
+      "source_url": "https://www.dignitymemorial.com/funeral-homes/virginia/dublin/highland-memory-gardens/9512",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0057",
+      "slug": "sunrise-burial-park-fairlawn",
+      "name": "Sunrise Burial Park",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "burial park",
+        "mausoleum"
+      ],
+      "address": "7228 Round House St",
+      "town": "Fairlawn",
+      "zip": "24141",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 674-5231",
+      "website": "https://www.dignitymemorial.com/funeral-homes/virginia/fairlawn/sunrise-burial-park/9958",
+      "hours_note": "",
+      "description": "Hilltop cemetery at 7228 Round House Street in Fairlawn, serving the Radford area since 1941.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Dignity Memorial website",
+      "source_url": "https://www.dignitymemorial.com/funeral-homes/virginia/fairlawn/sunrise-burial-park/9958",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0058",
+      "slug": "southwest-virginia-veterans-cemetery-dublin",
+      "name": "Southwest Virginia Veterans Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "veterans cemetery",
+        "state cemetery"
+      ],
+      "address": "5550 Bagging Plant Rd",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1676,
+      "lon": -80.7176,
+      "online_only": false,
+      "phone": "(540) 674-6893",
+      "website": "",
+      "hours_note": "Office Monday-Friday 8 AM to 5 PM; grounds open daily during daylight hours",
+      "description": "State veterans cemetery at 5550 Bagging Plant Road in Dublin, operated by the Virginia Department of Veterans Services, for veterans, spouses, and eligible dependents.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "VirginiaNavigator; Ever Loved",
+      "source_url": "https://virginianavigator.org/program/52216/veterans-cemetery",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0059",
+      "slug": "birchlawn-burial-park-pearisburg",
+      "name": "Birchlawn Burial Park",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "burial park",
+        "mausoleum"
+      ],
+      "address": "177 Birchlawn Cir",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 921-1600",
+      "website": "",
+      "hours_note": "",
+      "description": "Burial park at 177 Birchlawn Circle in Pearisburg, established in 1930, offering in-ground burial, entombment, and cremation memorials.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "2findlocal; cemetery.com",
+      "source_url": "https://www.2findlocal.com/b/13144366/birchlawn-burial-park-pearisburg-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0060",
+      "slug": "jacksonville-cemetery-floyd",
+      "name": "Jacksonville Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "historic cemetery"
+      ],
+      "address": "120 Parkway Ln S",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Historic cemetery at 120 Parkway Lane South in Floyd, also known as Jacksonville Burial Ground, covering about 18 acres.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Find a Grave; Floyd Times",
+      "source_url": "https://www.findagrave.com/cemetery/50759/jacksonville-cemetery",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0061",
+      "slug": "central-cemetery-radford",
+      "name": "Central Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "historic cemetery"
+      ],
+      "address": "",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Historic cemetery at 6th Avenue and Lawrence Street in Radford, also known as East Radford Cemetery.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Find a Grave",
+      "source_url": "https://www.findagrave.com/cemetery/49756/central-cemetery",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0062",
+      "slug": "blacksburg-pipe-and-tobacco",
+      "name": "Blacksburg Pipe & Tobacco",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "cigars",
+        "pipe tobacco"
+      ],
+      "address": "408 N Main St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 951-8457",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and cigar shop at 408 North Main Street in Blacksburg selling cigars, pipe tobacco, and smoking accessories.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yahoo Local",
+      "source_url": "https://local.yahoo.com/info-12885446-blacksburg-pipe-tobacco-blacksburg/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0063",
+      "slug": "herban-legend-smoke-shop-blacksburg",
+      "name": "Herban Legend Smoke Shop (Blacksburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "smoke shop",
+        "tobacco"
+      ],
+      "address": "420 N Main St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 315-9881",
+      "website": "",
+      "hours_note": "",
+      "description": "Smoke shop at 420 North Main Street in Blacksburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory",
+      "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/blacksburg-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0064",
+      "slug": "smokeys-tobacco-outlet-blacksburg",
+      "name": "Smokey's Tobacco Outlet",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco outlet",
+        "tobacco"
+      ],
+      "address": "3956 S Main St #3",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 961-1090",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco outlet at 3956 South Main Street in Blacksburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory",
+      "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/blacksburg-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0065",
+      "slug": "tobacco-hut-and-vape-blacksburg",
+      "name": "Tobacco Hut & Vape (Blacksburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop"
+      ],
+      "address": "800 University City Blvd",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 418-4991",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 800 University City Boulevard in Blacksburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory",
+      "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/blacksburg-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0066",
+      "slug": "paradise-tobacco-and-vape-christiansburg",
+      "name": "Paradise Tobacco & Vape",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop"
+      ],
+      "address": "200 Marshall Dr NW",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 251-3575",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 200 Marshall Drive NW in Christiansburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory",
+      "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/christiansburg-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0067",
+      "slug": "smoke-depot-christiansburg",
+      "name": "Smoke Depot",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "smoke shop",
+        "tobacco"
+      ],
+      "address": "1595 Roanoke St",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 251-3107",
+      "website": "",
+      "hours_note": "",
+      "description": "Smoke shop at 1595 Roanoke Street in Christiansburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory",
+      "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/christiansburg-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0068",
+      "slug": "valley-vapes-christiansburg",
+      "name": "Valley Vapes",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "vape shop"
+      ],
+      "address": "782 New River Rd Ste 862",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 518-0689",
+      "website": "",
+      "hours_note": "",
+      "description": "Vape shop in Uptown Christiansburg at 782 New River Road.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory",
+      "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/christiansburg-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0069",
+      "slug": "cardinal-tobacco-pulaski",
+      "name": "Cardinal Tobacco",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "smoke shop"
+      ],
+      "address": "1030 E Main St",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 509-5222",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco shop at 1030 East Main Street in Pulaski.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Find Smoke Shop directory",
+      "source_url": "https://findsmokeshop.com/place/cardinal-tobacco",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0070",
+      "slug": "pulaski-tobacco-and-vape",
+      "name": "Pulaski Tobacco & Vape",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop"
+      ],
+      "address": "",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 509-5681",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop on East Main Street in Pulaski.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yelp; Puffing Bird directory",
+      "source_url": "https://vapeshops.puffingbird.com/virginia/pulaski/pulaski-tobacco-vape",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0071",
+      "slug": "tobacco-hut-and-vape-fairlawn",
+      "name": "Tobacco Hut & Vape (Fairlawn)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop"
+      ],
+      "address": "7320 Peppers Ferry Blvd",
+      "town": "Fairlawn",
+      "zip": "24141",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 838-2118",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 7320 Peppers Ferry Boulevard in Fairlawn.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory",
+      "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/radford-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0072",
+      "slug": "simo-tobacco-and-vape-pearisburg",
+      "name": "Simo Tobacco & Vape",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop"
+      ],
+      "address": "314 N Main St",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 922-8053",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 314 North Main Street in Pearisburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory; Puffing Bird directory",
+      "source_url": "https://vapeshops.puffingbird.com/virginia/pearisburg/simo-tobacco-vape",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0073",
+      "slug": "pearisburg-tobacco-and-vape",
+      "name": "Pearisburg Tobacco & Vape",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop"
+      ],
+      "address": "142 Kinter Way",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 787-4047",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 142 Kinter Way in Pearisburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory; Puffing Bird directory",
+      "source_url": "https://vapeshops.puffingbird.com/virginia/pearisburg/pearisburg-tobacco-vape",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0074",
+      "slug": "herban-legend-smoke-shop-radford",
+      "name": "Herban Legend Smoke Shop (Radford)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "smoke shop",
+        "tobacco"
+      ],
+      "address": "1039 E Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 639-1918",
+      "website": "",
+      "hours_note": "",
+      "description": "Smoke shop at 1039 East Main Street in Radford selling tobacco, pipes, and accessories.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "MapQuest; tobacco shop directory",
+      "source_url": "https://www.mapquest.com/us/virginia/herban-legend-smoke-shop-465447060",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0075",
+      "slug": "hchq-radford",
+      "name": "HCHQ",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "smoke shop",
+        "tobacco",
+        "vape shop"
+      ],
+      "address": "1160 E Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 239-8582",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and smoke shop at 1160 East Main Street in Radford.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Tobacco shop directory",
+      "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/radford-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
     }
   ]
 }
