@@ -69533,6 +69533,2184 @@
       "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/radford-va",
       "date_verified": "2026-12-26",
       "status": "real"
+    },
+    {
+      "id": "REAL-NI0076",
+      "slug": "animal-care-center-princeton",
+      "name": "Animal Care Center (Princeton)",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "wellness exams",
+        "surgery",
+        "dental care"
+      ],
+      "address": "1000 Veterinary Pl",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.3735,
+      "lon": -81.0048,
+      "online_only": false,
+      "phone": "(304) 425-7387",
+      "website": "https://accpetvet.com/",
+      "hours_note": "Monday, Wednesday, Friday 8:30 AM to 5 PM; Tuesday, Thursday 8:30 AM to 6 PM; Saturday-Sunday closed",
+      "description": "Veterinary hospital at 1000 Veterinary Place (US 460 and Willowbrook Road) in Princeton, serving the area since 1990 with wellness exams, surgery, dental cleanings, dermatology, and same-day sick visits. A sister hospital is in Pearisburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://accpetvet.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0077",
+      "slug": "happy-tails-veterinary-clinic-princeton",
+      "name": "Happy Tails Veterinary Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic",
+        "surgery",
+        "dentistry",
+        "vaccinations"
+      ],
+      "address": "305 Oakvale Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 396-6622",
+      "website": "https://happytailsvetclinicwv.com/",
+      "hours_note": "Monday-Friday 7:45 AM to 5 PM; Saturday-Sunday closed",
+      "description": "Family-friendly veterinary clinic at 305 Oakvale Road in Princeton offering medical, dental, surgical, and preventive care, including vaccinations and flea and tick prevention, with same-day appointments available.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://happytailsvetclinicwv.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0078",
+      "slug": "all-creatures-veterinary-clinic-princeton",
+      "name": "All Creatures Veterinary Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic",
+        "surgery"
+      ],
+      "address": "1916 W Main St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-9944",
+      "website": "https://allcreaturesclinic.com/",
+      "hours_note": "Monday-Friday 8 AM to 8 PM; Saturday-Sunday closed",
+      "description": "Veterinary clinic at 1916 West Main Street in Princeton, serving the community for over 25 years, with surgical monitoring and an online pharmacy.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website",
+      "source_url": "https://allcreaturesclinic.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0079",
+      "slug": "veterinary-associates-bluefield-wv",
+      "name": "Veterinary Associates (Bluefield, WV)",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "exotic pets"
+      ],
+      "address": "4019 E Cumberland Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 327-8554",
+      "website": "https://www.carevet.com/locations/wv/veterinary-associates",
+      "hours_note": "Monday-Friday 8 AM to 5:30 PM; Saturday 9 AM to 12 PM",
+      "description": "Veterinary hospital at 4019 East Cumberland Road in Bluefield, West Virginia, caring for pets including exotic animals.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "CareVet location page",
+      "source_url": "https://www.carevet.com/locations/wv/veterinary-associates",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0080",
+      "slug": "green-valley-animal-hospital-bluefield-wv",
+      "name": "Green Valley Animal Hospital",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "dogs",
+        "cats",
+        "surgery"
+      ],
+      "address": "654 Blue Prince Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 325-8081",
+      "website": "https://greenvalleyanimal.com/",
+      "hours_note": "",
+      "description": "Veterinary hospital at 654 Blue Prince Road in Bluefield, West Virginia, caring for dogs and cats, with surgery, vaccinations, and Saturday hours.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website; BestProsInTown",
+      "source_url": "https://greenvalleyanimal.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0081",
+      "slug": "seneca-trail-animal-hospital-union",
+      "name": "Seneca Trail Animal Hospital (Union)",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital",
+        "small animals",
+        "large animals",
+        "farm animals"
+      ],
+      "address": "325 Pond St",
+      "town": "Union",
+      "zip": "24983",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.5961,
+      "lon": -80.5065,
+      "online_only": false,
+      "phone": "(304) 772-4545",
+      "website": "https://senecatrailanimalhospital.com/veterinarian-lewisburg-wv/",
+      "hours_note": "",
+      "description": "Union location of Seneca Trail Animal Hospital, at 325 Pond Street, providing veterinary care for small and large animals, including farm animals.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website; MapQuest",
+      "source_url": "https://senecatrailanimalhospital.com/veterinarian-lewisburg-wv/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0082",
+      "slug": "tri-county-veterinary-services-peterstown",
+      "name": "Tri-County Veterinary Services",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic",
+        "small animals",
+        "large animals"
+      ],
+      "address": "",
+      "town": "Peterstown",
+      "zip": "24963",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4364,
+      "lon": -80.7585,
+      "online_only": false,
+      "phone": "(304) 753-5365",
+      "website": "",
+      "hours_note": "",
+      "description": "Veterinary practice in Peterstown caring for both small and large animals.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Great Pet Care; BestProsInTown; ASPCA vet directory",
+      "source_url": "https://vets.greatpetcare.com/peterstown/tri-county-vet-services/6361",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0083",
+      "slug": "crab-orchard-veterinary-services-tazewell",
+      "name": "Crab Orchard Veterinary Services",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "veterinary clinic",
+        "boarding",
+        "dental care",
+        "surgery"
+      ],
+      "address": "1402 Pisgah Rd",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0755,
+      "lon": -81.5031,
+      "online_only": false,
+      "phone": "(276) 988-8080",
+      "website": "https://craborchardvet.com/",
+      "hours_note": "",
+      "description": "Veterinary clinic at 1402 Pisgah Road in Tazewell offering boarding, dental care, X-rays, spay and neuter surgery, and vaccinations.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Business website; Pawlicy vet directory",
+      "source_url": "https://craborchardvet.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0084",
+      "slug": "town-and-country-veterinary-hospital-north-tazewell",
+      "name": "Town & Country Veterinary Hospital",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital"
+      ],
+      "address": "27860 Gov George C Peery Hwy",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1768,
+      "lon": -81.4754,
+      "online_only": false,
+      "phone": "(276) 988-2915",
+      "website": "",
+      "hours_note": "Monday-Wednesday 8 AM to 3 PM; Thursday closed; Friday 8 AM to 3 PM; Saturday 9 AM to 11 AM; Sunday closed",
+      "description": "Veterinary hospital at 27860 Governor George C. Peery Highway in North Tazewell.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "Loc8NearMe; Pet Insurance Review",
+      "source_url": "https://www.loc8nearme.com/virginia/north-tazewell/town-and-country-veterinary-hospital/4813931/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0085",
+      "slug": "valley-animal-hospital-cedar-bluff",
+      "name": "Valley Animal Hospital (Cedar Bluff)",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "veterinarian",
+        "animal hospital"
+      ],
+      "address": "1058 Cedar Valley Dr",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0161,
+      "lon": -81.7914,
+      "online_only": false,
+      "phone": "(276) 963-9413",
+      "website": "",
+      "hours_note": "Monday-Thursday 9 AM to 4:30 PM; Friday-Sunday closed",
+      "description": "Veterinary hospital at 1058 Cedar Valley Drive in Cedar Bluff.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "VeterinaryCare",
+      "source": "BestProsInTown; Pet Insurance Review",
+      "source_url": "https://www.bestprosintown.com/va/cedar-bluff/animal-hospitals/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0086",
+      "slug": "computer-doctor-wv-bluefield",
+      "name": "Computer Doctor WV",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "laptop repair",
+        "phone repair",
+        "custom computers",
+        "IT services"
+      ],
+      "address": "1601 Bland St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 922-4123",
+      "website": "https://www.cdwv.net/",
+      "hours_note": "Monday-Friday 12 PM to 7 PM; Saturday-Sunday closed",
+      "description": "Computer and technology repair shop at 1601 Bland Street in Bluefield, West Virginia, serving southern West Virginia and Southwest Virginia with computer and phone repair, server maintenance, and custom-built computers.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Business website; WVVA (May 2024)",
+      "source_url": "https://www.cdwv.net/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0087",
+      "slug": "future-tech-computer-services-princeton",
+      "name": "Future Tech Computer Services",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "Mac repair",
+        "PC repair"
+      ],
+      "address": "105 S Walker St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-2709",
+      "website": "",
+      "hours_note": "",
+      "description": "Computer repair service at 105 South Walker Street in Princeton, working on Mac and PC computers.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Yahoo Local; Yelp",
+      "source_url": "https://local.yahoo.com/info-12951231-future-tech-princeton/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0088",
+      "slug": "comprehensive-computing-richlands",
+      "name": "Comprehensive Computing",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "IT & web"
+      ],
+      "tags": [
+        "computer repair",
+        "laptop repair",
+        "networking",
+        "data recovery",
+        "web design"
+      ],
+      "address": "",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1118,
+      "lon": -81.8024,
+      "online_only": false,
+      "phone": "(276) 964-2500",
+      "website": "",
+      "hours_note": "",
+      "description": "Richlands computer service offering desktop, laptop, and server repair, wired and wireless networking, data restoration, and web and graphic design.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Fyple; Yellow Pages; CityLocal Pro",
+      "source_url": "https://www.fyple.com/company/comprehensive-computing-80ujp1d/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0089",
+      "slug": "jones-hauling-excavating-princeton",
+      "name": "Jones Hauling & Excavating",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "grading",
+        "hauling",
+        "site work"
+      ],
+      "address": "3971 Cheesy Creek Rd",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.3735,
+      "lon": -81.0048,
+      "online_only": false,
+      "phone": "(304) 898-5400",
+      "website": "",
+      "hours_note": "",
+      "description": "Princeton hauling and excavating company providing grading, excavating, and hauling services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Yellow Pages; BuildZoom",
+      "source_url": "https://www.yellowpages.com/princeton-wv/excavation-contractors",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0090",
+      "slug": "lawson-excavating-rock",
+      "name": "Lawson Excavating LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "site preparation"
+      ],
+      "address": "",
+      "town": "Rock",
+      "zip": "24747",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4115,
+      "lon": -81.2165,
+      "online_only": false,
+      "phone": "(304) 425-8395",
+      "website": "",
+      "hours_note": "",
+      "description": "Excavating contractor in Rock, Mercer County, listed for excavation work and registered for site preparation.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Yellow Pages; West Virginia business registration records",
+      "source_url": "https://www.yellowpages.com/princeton-wv/excavation-contractors",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0091",
+      "slug": "lamberts-excavating-paving-bluefield-wv",
+      "name": "Lamberts Excavating & Paving",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "paving",
+        "demolition",
+        "general contractor"
+      ],
+      "address": "2450 Princeton Ave",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Excavating, paving, and contracting company at 2450 Princeton Avenue in Bluefield, West Virginia, serving Mercer, Bland, and Giles counties.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "MapQuest; BuildZoom; Yelp",
+      "source_url": "https://www.mapquest.com/us/west-virginia/lamberts-excavating-paving-265207413",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0092",
+      "slug": "helton-grading-cedar-bluff",
+      "name": "Helton Grading, Inc.",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "grading",
+        "paving",
+        "site work"
+      ],
+      "address": "550 Beckley Rd",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0161,
+      "lon": -81.7914,
+      "online_only": false,
+      "phone": "(276) 971-1517",
+      "website": "",
+      "hours_note": "",
+      "description": "Excavating, grading, and paving contractor at 550 Beckley Road in Cedar Bluff, serving Tazewell County, in business since 1981.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Better Business Bureau; BuildZoom; Virginia business records",
+      "source_url": "https://www.bbb.org/us/va/tazewell/category/excavating-contractors",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0093",
+      "slug": "daydream-games-princeton",
+      "name": "Daydream Games",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "game store",
+        "trading cards",
+        "board games",
+        "Magic: The Gathering",
+        "hobby shop"
+      ],
+      "address": "925 Mercer St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "",
+      "website": "https://daydream-games.com/",
+      "hours_note": "",
+      "description": "Game and trading card shop at 925 Mercer Street in Princeton carrying board games, puzzles, and trading card games including Magic: The Gathering, Lorcana, and Dragon Ball Super.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website; Wizards store locator",
+      "source_url": "https://daydream-games.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0094",
+      "slug": "level-up-gaming-princeton",
+      "name": "Level Up Gaming (Princeton)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "game store",
+        "video games",
+        "board games",
+        "trading cards",
+        "game lounge"
+      ],
+      "address": "1205 Stafford Dr",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(681) 282-5321",
+      "website": "https://lvl-up-gaming.square.site/",
+      "hours_note": "Monday closed; Tuesday-Sunday 11 AM to 9 PM",
+      "description": "Game lounge and store at 1205 Stafford Drive in Princeton, opened in 2025, with video games, board games, and trading cards, plus free family board game nights on Tuesdays.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website; WVVA (May 2025)",
+      "source_url": "https://lvl-up-gaming.square.site/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0095",
+      "slug": "gamestop-princeton",
+      "name": "GameStop (Princeton)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "video games",
+        "game store",
+        "consoles",
+        "trading cards"
+      ],
+      "address": "225 Greasy Ridge Rd",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.3735,
+      "lon": -81.0048,
+      "online_only": false,
+      "phone": "(304) 487-6367",
+      "website": "https://www.gamestop.com/store/us/wv/princeton/6347/east-river-plaza-gamestop",
+      "hours_note": "",
+      "description": "Video game store at 225 Greasy Ridge Road in East River Plaza, Princeton, selling new and pre-owned games, consoles, and trading cards.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "GameStop store page",
+      "source_url": "https://www.gamestop.com/store/us/wv/princeton/6347/east-river-plaza-gamestop",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0096",
+      "slug": "bowman-brothers-cards-collectibles-bluefield-va",
+      "name": "Bowman Brothers Cards & Collectibles",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "trading cards",
+        "sports cards",
+        "comic books",
+        "collectibles"
+      ],
+      "address": "2054 Leatherwood Ln",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Card and collectibles shop at 2054 Leatherwood Lane in Bluefield, Virginia, buying, selling, and trading modern and vintage sports cards, comic books, and toys.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yahoo Local; Yelp",
+      "source_url": "https://local.yahoo.com/info-227678754-bowman-brothers-cards-collectibles-bluefield/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0097",
+      "slug": "gamestop-bluefield-va",
+      "name": "GameStop (Bluefield, VA)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "video games",
+        "game store",
+        "consoles"
+      ],
+      "address": "4009 College Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "(276) 322-1469",
+      "website": "https://www.gamestop.com/store/us/va/bluefield/6554/ridgeview-plaza-gamestop",
+      "hours_note": "",
+      "description": "Video game store at 4009 College Avenue in Ridgeview Plaza, Bluefield, Virginia, selling new and pre-owned games and consoles.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "GameStop store listing; StoresHours directory",
+      "source_url": "https://www.storeshours.com/gamestop/virginia/bluefield/collegeave",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0098",
+      "slug": "swampfox-motorsports-princeton",
+      "name": "Swampfox Motorsports (Princeton)",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "ATV dealer",
+        "UTV",
+        "side-by-side",
+        "powersports",
+        "Polaris",
+        "Yamaha",
+        "Can-Am",
+        "off-road"
+      ],
+      "address": "2649 Maple Acres Rd",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.3735,
+      "lon": -81.0048,
+      "online_only": false,
+      "phone": "(304) 325-8258",
+      "website": "https://www.swampfoxprinceton.com/",
+      "hours_note": "",
+      "description": "Powersports dealer at 2649 Maple Acres Road in Princeton carrying Polaris, Yamaha, and Can-Am ATVs and UTVs, plus Sea-Doo watercraft.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "Business website locations page",
+      "source_url": "https://www.swampfoxprinceton.com/locations",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0099",
+      "slug": "hillbilly-cycle-sales-princeton",
+      "name": "Hillbilly Cycle Sales",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "ATV dealer",
+        "UTV",
+        "side-by-side",
+        "powersports",
+        "Honda",
+        "Kawasaki",
+        "motorcycles",
+        "off-road"
+      ],
+      "address": "317 Mercer St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-4321",
+      "website": "https://www.hillbillycycle.com/",
+      "hours_note": "Monday closed; Tuesday-Friday 9 AM to 6 PM; Saturday 9 AM to 4 PM; Sunday closed",
+      "description": "Powersports dealer on Mercer Street in Princeton, established in 1972, selling and servicing Honda and Kawasaki motorcycles, ATVs, and side-by-sides, with parts and accessories.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "Business website hours and location page",
+      "source_url": "https://www.hillbillycycle.com/map-hours-directions-atvs-utvs-motorcycles-dealership--hours",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0100",
+      "slug": "millers-atv-superstore-bluefield-wv",
+      "name": "Miller's ATV Superstore",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "ATV dealer",
+        "ATV parts",
+        "off-road",
+        "powersports"
+      ],
+      "address": "3601 Coal Heritage Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 589-5270",
+      "website": "",
+      "hours_note": "",
+      "description": "ATV dealer at 3601 Coal Heritage Road in Bluefield, West Virginia, selling ATVs, ATV parts and accessories, and tires, with repair service and truck and off-road accessories.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "SuperPages; Yelp",
+      "source_url": "https://www.superpages.com/bluefield-wv/bpp/millers-atv-superstore-480009921",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0101",
+      "slug": "planet-powersports-bluefield-wv",
+      "name": "Planet Powersports (Bluefield, WV)",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "ATV dealer",
+        "UTV",
+        "powersports",
+        "KYMCO",
+        "Husqvarna",
+        "off-road"
+      ],
+      "address": "1862 Coal Heritage Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 800-4551",
+      "website": "",
+      "hours_note": "",
+      "description": "Family-owned powersports dealer at 1862 Coal Heritage Road in Bluefield, West Virginia, stocking KYMCO, Husqvarna, Bennche, and SSR machines, tractors, and power equipment, with sales, parts, and service.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "Chamber of Commerce directory; Yelp",
+      "source_url": "https://www.chamberofcommerce.com/united-states/west-virginia/bluefield/motorcycle-dealer/2023084490",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0102",
+      "slug": "outdoor-country-cedar-bluff",
+      "name": "Outdoor Country LLC (Cedar Bluff)",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "ATV dealer",
+        "UTV",
+        "side-by-side",
+        "powersports",
+        "off-road"
+      ],
+      "address": "4407 Steelsburg Hwy",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0161,
+      "lon": -81.7914,
+      "online_only": false,
+      "phone": "(276) 963-0021",
+      "website": "https://www.outdoorcountryllc.com/",
+      "hours_note": "",
+      "description": "Powersports dealer at 4407 Steelsburg Highway in Cedar Bluff selling ATVs and side-by-sides, with a second location in Richlands.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "Business website directions page",
+      "source_url": "https://www.outdoorcountryllc.com/Directions",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0103",
+      "slug": "outdoor-country-powersports-richlands",
+      "name": "Outdoor Country Powersports (Richlands)",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "ATV dealer",
+        "UTV",
+        "side-by-side",
+        "powersports",
+        "Kawasaki",
+        "Polaris",
+        "off-road"
+      ],
+      "address": "2612 S Front St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1118,
+      "lon": -81.8024,
+      "online_only": false,
+      "phone": "(276) 345-4343",
+      "website": "https://www.outdoorcountryllc.com/",
+      "hours_note": "",
+      "description": "Richlands location of Outdoor Country, at 2612 South Front Street, selling Kawasaki and Polaris ATVs, side-by-sides, and youth machines.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "Business website directions page; Outdoor Country LLC Facebook (Aug 2025)",
+      "source_url": "https://www.outdoorcountryllc.com/Directions",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0104",
+      "slug": "bailey-kirk-funeral-home-princeton",
+      "name": "Bailey-Kirk Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home"
+      ],
+      "address": "1612 Honaker Ave",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-8176",
+      "website": "https://www.bailey-kirk.com/",
+      "hours_note": "",
+      "description": "Funeral home at 1612 Honaker Avenue in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.bailey-kirk.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0105",
+      "slug": "memorial-funeral-directory-princeton",
+      "name": "Memorial Funeral Directory & Cremation Center",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation",
+        "monuments",
+        "pre-planning"
+      ],
+      "address": "654 Athens Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-8131",
+      "website": "https://www.memorialfd.com/",
+      "hours_note": "",
+      "description": "Locally owned funeral home and cremation center at 654 Athens Road in Princeton, founded in 1930, offering markers and monuments and pre-planning.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website locations page",
+      "source_url": "https://www.memorialfd.com/locations",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0106",
+      "slug": "seaver-funeral-home-princeton",
+      "name": "Seaver Funeral Home & Cremation Service",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation",
+        "pre-planning"
+      ],
+      "address": "1507 N Walker St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-2282",
+      "website": "https://seaverfuneralservice.com/",
+      "hours_note": "",
+      "description": "Funeral home and cremation service at 1507 North Walker Street in Princeton, serving local families since 1844.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://seaverfuneralservice.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0107",
+      "slug": "fredeking-funeral-service-princeton",
+      "name": "Fredeking Funeral Service",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "2565 Goodwyns Chapel Rd",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.3735,
+      "lon": -81.0048,
+      "online_only": false,
+      "phone": "(304) 898-2211",
+      "website": "https://www.fredekingfs.com/",
+      "hours_note": "",
+      "description": "Funeral home and cremation service at 2565 Goodwyns Chapel Road in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.fredekingfs.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0108",
+      "slug": "roselawn-funeral-home-and-cemetery-princeton",
+      "name": "Roselawn Funeral Home and Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cemetery",
+        "memorial gardens",
+        "mausoleum"
+      ],
+      "address": "450 Courthouse Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "",
+      "website": "https://memorialplanning.com/location/roselawn-funeral-home-and-cemetery/",
+      "hours_note": "",
+      "description": "Funeral home and cemetery at 450 Courthouse Road in Princeton. Roselawn Memorial Gardens opened in 1956 and has 13 gardens and six mausoleum buildings.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Dignity Memorial planning page; Cemetery Days",
+      "source_url": "https://memorialplanning.com/location/roselawn-funeral-home-and-cemetery/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0109",
+      "slug": "mercer-funeral-home-bluefield-wv",
+      "name": "Mercer Funeral Home & Crematory",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "crematory",
+        "cremation"
+      ],
+      "address": "1231 W Cumberland Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 327-6155",
+      "website": "https://www.mercerfuneralhome.com/",
+      "hours_note": "",
+      "description": "Funeral home and crematory at 1231 West Cumberland Road in Bluefield, West Virginia, serving families since 1921.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.mercerfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0110",
+      "slug": "cravens-shires-funeral-home-bluewell",
+      "name": "Cravens-Shires Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "pre-planning"
+      ],
+      "address": "3431 Coal Heritage Rd",
+      "town": "Bluewell",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 589-3860",
+      "website": "https://www.cravens-shires.com/",
+      "hours_note": "",
+      "description": "Family-owned funeral home at 3431 Coal Heritage Road in Bluewell, about four miles outside Bluefield on US 52, assisting with at-need and pre-need funerals.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website location page",
+      "source_url": "https://www.cravens-shires.com/about-us/location-bluefield",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0111",
+      "slug": "ap-mcconnell-funeral-home-bluefield-wv",
+      "name": "A.P. McConnell Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "260 Cherry St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 327-5259",
+      "website": "",
+      "hours_note": "",
+      "description": "Funeral home at 260 Cherry Street in Bluefield, West Virginia, offering traditional and cremation services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "MapQuest; Ever Loved; Bluefield Daily Telegraph obituaries",
+      "source_url": "https://everloved.com/funeral-homes/WV/bluefield/mcconnell-funeral-home-bluefield-wv-24701/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0112",
+      "slug": "broyles-shrewsbury-funeral-home-peterstown",
+      "name": "Broyles-Shrewsbury Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "111 Market St",
+      "town": "Peterstown",
+      "zip": "24963",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4364,
+      "lon": -80.7585,
+      "online_only": false,
+      "phone": "(304) 753-4325",
+      "website": "https://www.broyles-shrewsbury.com/",
+      "hours_note": "",
+      "description": "Funeral home at 111 Market Street in Peterstown providing funeral and cremation services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.broyles-shrewsbury.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0113",
+      "slug": "groves-mann-funeral-home-union",
+      "name": "Groves-Mann Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "715 Sweet Springs Valley Rd",
+      "town": "Union",
+      "zip": "24983",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.5961,
+      "lon": -80.5065,
+      "online_only": false,
+      "phone": "(304) 772-5335",
+      "website": "http://www.grovesfuneralhome.com/",
+      "hours_note": "",
+      "description": "Family-owned funeral home at 715 Sweet Springs Valley Road in Union, serving Monroe County since 1995 with traditional, graveside, memorial, and cremation services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "http://www.grovesfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0114",
+      "slug": "wickline-funeral-home-lindside",
+      "name": "Wickline Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home"
+      ],
+      "address": "8704 Seneca Trail S",
+      "town": "Lindside",
+      "zip": "24951",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4952,
+      "lon": -80.6241,
+      "online_only": false,
+      "phone": "(304) 753-5910",
+      "website": "https://www.wicklinefuneralhome.com/",
+      "hours_note": "",
+      "description": "Funeral home at 8704 Seneca Trail South in Lindside.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.wicklinefuneralhome.com/cemeteries.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0115",
+      "slug": "peery-st-clair-funeral-home-tazewell",
+      "name": "Peery & St. Clair Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation",
+        "pre-planning"
+      ],
+      "address": "232 Ben Bolt Ave",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0755,
+      "lon": -81.5031,
+      "online_only": false,
+      "phone": "(276) 988-4190",
+      "website": "https://www.peerystclairfuneralhome.com/",
+      "hours_note": "",
+      "description": "Locally owned funeral home at 232 Ben Bolt Avenue in Tazewell, founded in 1898, offering full-service funerals, cremation, and preneed arrangements.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.peerystclairfuneralhome.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0116",
+      "slug": "hurst-scott-funeral-home-tazewell",
+      "name": "Hurst-Scott Funeral Home (Tazewell)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "870 W Main St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0755,
+      "lon": -81.5031,
+      "online_only": false,
+      "phone": "(276) 964-4041",
+      "website": "https://www.hurstscottfuneralhomes.com/",
+      "hours_note": "",
+      "description": "Tazewell office of Hurst-Scott Funeral Home, at 870 West Main Street, part of Richlands Funeral Company.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website locations page",
+      "source_url": "https://www.hurstscottfuneralhomes.com/who-we-are/locations-",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0117",
+      "slug": "hurst-scott-funeral-home-richlands",
+      "name": "Hurst-Scott Funeral Home (Richlands)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "1401 Second St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1118,
+      "lon": -81.8024,
+      "online_only": false,
+      "phone": "(276) 964-4041",
+      "website": "https://www.hurstscottfuneralhomes.com/",
+      "hours_note": "",
+      "description": "Richlands headquarters of Hurst-Scott Funeral Home and Richlands Funeral Company, at 1401 Second Street, serving families since 1930.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website locations page",
+      "source_url": "https://www.hurstscottfuneralhomes.com/who-we-are/locations-",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0118",
+      "slug": "singleton-funeral-and-cremation-service-cedar-bluff",
+      "name": "Singleton Funeral and Cremation Service",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "1116 Cedar Valley Dr",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0161,
+      "lon": -81.7914,
+      "online_only": false,
+      "phone": "(276) 964-4011",
+      "website": "https://singletonfuneralservice.com/",
+      "hours_note": "",
+      "description": "Family-owned funeral and cremation service at 1116 Cedar Valley Drive in Cedar Bluff.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website contact page",
+      "source_url": "https://singletonfuneralservice.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0119",
+      "slug": "dudley-memorial-mortuary-bluefield-va",
+      "name": "Dudley Memorial Mortuary",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation",
+        "pre-planning"
+      ],
+      "address": "729 Virginia Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "(276) 326-1141",
+      "website": "https://www.dudleymemorial.com/",
+      "hours_note": "",
+      "description": "Funeral home at 729 Virginia Avenue in Bluefield, Virginia, offering funeral, cremation, and pre-planning services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "https://www.dudleymemorial.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0120",
+      "slug": "rodriguez-funeral-home-bluefield-va",
+      "name": "Rodriguez Funeral Home (Bluefield, VA)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "210 College Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "(276) 326-1105",
+      "website": "http://rodriguezfuneral.com/",
+      "hours_note": "",
+      "description": "Independent, family-oriented funeral home at 210 College Avenue in Bluefield, Virginia, next to First Methodist Church, with a second facility in Pocahontas.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website",
+      "source_url": "http://rodriguezfuneral.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0121",
+      "slug": "rodriguez-funeral-home-pocahontas",
+      "name": "Rodriguez Funeral Home (Pocahontas)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "cremation"
+      ],
+      "address": "",
+      "town": "Pocahontas",
+      "zip": "24635",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.3079,
+      "lon": -81.3488,
+      "online_only": false,
+      "phone": "(276) 945-2154",
+      "website": "http://rodriguezfuneral.com/",
+      "hours_note": "",
+      "description": "Pocahontas location of Rodriguez Funeral Home, on Main Street (VA 102), serving Pocahontas and surrounding communities.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Business website; Legacy.com obituaries (Nov 2026)",
+      "source_url": "http://rodriguezfuneral.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0122",
+      "slug": "resthaven-memorial-gardens-princeton",
+      "name": "Resthaven Memorial Gardens (Princeton)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens",
+        "mausoleum"
+      ],
+      "address": "1917 W Main St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-2643",
+      "website": "https://www.memorialplanning.com/location/resthaven-memorial-gardens/",
+      "hours_note": "Monday-Friday 9 AM to 4 PM; Saturday 9 AM to 1 PM",
+      "description": "Cemetery and memorial gardens at 1917 West Main Street in Princeton, a block from the Mercer County Courthouse, serving families since the 1800s with traditional burial and mausoleum spaces.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Dignity Memorial planning page; The County Office",
+      "source_url": "https://www.memorialplanning.com/location/resthaven-memorial-gardens/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0123",
+      "slug": "restlawn-memorial-gardens-bluefield-wv",
+      "name": "Restlawn Memorial Gardens (Bluefield, WV)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens",
+        "mausoleum"
+      ],
+      "address": "6605 New Hope Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 589-3371",
+      "website": "",
+      "hours_note": "Monday-Friday 8:30 AM to 4:30 PM; Saturday 9 AM to 2 PM",
+      "description": "Memorial gardens cemetery at 6605 New Hope Road in Bluefield, West Virginia, established in the 1950s, with in-ground burial, mausoleum entombment, and cremation memorial options.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "The County Office; Yahoo Local",
+      "source_url": "https://www.thecountyoffice.com/bluefield-wv-cemetery-696632/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0124",
+      "slug": "woodlawn-memorial-park-bluefield-wv",
+      "name": "Woodlawn Memorial Park (Bluefield, WV)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial park"
+      ],
+      "address": "3410 Coal Heritage Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 589-3451",
+      "website": "",
+      "hours_note": "",
+      "description": "Memorial park cemetery at 3410 Coal Heritage Road in Bluefield, West Virginia, with more than 30 acres of developed property.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Find a Grave; Ever Loved",
+      "source_url": "https://www.findagrave.com/cemetery/80344",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0125",
+      "slug": "pine-grove-memorial-gardens-lindside",
+      "name": "Pine Grove Memorial Gardens",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens",
+        "perpetual care"
+      ],
+      "address": "Pine Grove Rd",
+      "town": "Lindside",
+      "zip": "24951",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4952,
+      "lon": -80.6241,
+      "online_only": false,
+      "phone": "(304) 753-4679",
+      "website": "",
+      "hours_note": "",
+      "description": "Perpetual care cemetery on Pine Grove Road in Lindside, established in 1997, offering at-need and pre-need burial plans, vaults, and markers.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Wickline Funeral Home cemetery list; LandWatch listing",
+      "source_url": "https://www.wicklinefuneralhome.com/cemeteries.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0126",
+      "slug": "sunrise-memorial-gardens-lindside",
+      "name": "Sunrise Memorial Gardens (Lindside)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens"
+      ],
+      "address": "Bradley Cemetery Rd",
+      "town": "Lindside",
+      "zip": "24951",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4952,
+      "lon": -80.6241,
+      "online_only": false,
+      "phone": "(304) 753-5910",
+      "website": "",
+      "hours_note": "",
+      "description": "Memorial gardens cemetery on Bradley Cemetery Road in Lindside, Monroe County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Wickline Funeral Home cemetery list",
+      "source_url": "https://www.wicklinefuneralhome.com/cemeteries.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0127",
+      "slug": "grandview-memory-gardens-bluefield-va",
+      "name": "Grandview Memory Gardens",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens",
+        "mausoleum"
+      ],
+      "address": "38659 Governor G C Peery Hwy",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "(276) 322-5470",
+      "website": "https://www.dignitymemorial.com/funeral-homes/virginia/bluefield/grandview-memory-gardens/9509",
+      "hours_note": "",
+      "description": "Memory gardens cemetery at 38659 Governor G. C. Peery Highway in Bluefield, Virginia, built in 1957 on 47 acres, with a chapel mausoleum.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Dignity Memorial",
+      "source_url": "https://www.dignitymemorial.com/funeral-homes/virginia/bluefield/grandview-memory-gardens/9509",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0128",
+      "slug": "greenhills-memory-gardens-cedar-bluff",
+      "name": "Greenhills Memory Gardens",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial gardens",
+        "mausoleum"
+      ],
+      "address": "11800 Governor G C Peery Hwy",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0161,
+      "lon": -81.7914,
+      "online_only": false,
+      "phone": "(276) 964-2535",
+      "website": "https://www.dignitymemorial.com/funeral-homes/virginia/cedar-bluff/greenhills-memory-gardens-inc/9511",
+      "hours_note": "",
+      "description": "Memory gardens cemetery at 11800 Governor G. C. Peery Highway in Cedar Bluff, founded in 1958, with 30 acres, seven gardens, and four mausoleums.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Dignity Memorial",
+      "source_url": "https://www.dignitymemorial.com/funeral-homes/virginia/cedar-bluff/greenhills-memory-gardens-inc/9511",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0129",
+      "slug": "clinch-valley-memorial-cemetery-richlands",
+      "name": "Clinch Valley Memorial Cemetery",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "memorial cemetery",
+        "mausoleum"
+      ],
+      "address": "3201 Front St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1118,
+      "lon": -81.8024,
+      "online_only": false,
+      "phone": "(276) 964-4410",
+      "website": "",
+      "hours_note": "",
+      "description": "Memorial cemetery at 3201 Front Street in Richlands, a 47-acre park serving families since 1938, with mausoleum spaces.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Dignity Memorial planning page; Ever Loved",
+      "source_url": "https://everloved.com/cemeteries/VA/richlands/clinch-valley-memorial-cemetery-richlands-va-24641/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0130",
+      "slug": "smoker-friendly-princeton",
+      "name": "Smoker Friendly (Princeton)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "smoke shop",
+        "vape shop"
+      ],
+      "address": "1281 Stafford Dr",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-5559",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and smoke shop at 1281 Stafford Drive in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe; Yahoo Local",
+      "source_url": "https://www.loc8nearme.com/west-virginia/princeton/smoker-friendly/3799032/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0131",
+      "slug": "mr-smoke-tobacco-and-vape-princeton",
+      "name": "Mr. Smoke Tobacco and Vape",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "smoke shop",
+        "vape shop"
+      ],
+      "address": "1202 Stafford Dr",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 913-4227",
+      "website": "",
+      "hours_note": "",
+      "description": "Smoke shop at 1202 Stafford Drive in Princeton selling tobacco and vape products.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "MapQuest; Yahoo Local",
+      "source_url": "https://www.mapquest.com/us/west-virginia/mr-smoke-tobacco-and-vape-456675531",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0132",
+      "slug": "tobacco-vapor-outlet-princeton",
+      "name": "Tobacco & Vapor Outlet (Princeton)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "smoke shop",
+        "vape shop"
+      ],
+      "address": "1214 Stafford Dr",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 431-3405",
+      "website": "",
+      "hours_note": "",
+      "description": "Smoke shop at 1214 Stafford Drive in Princeton selling tobacco and vapor products.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Smoke shop directory",
+      "source_url": "https://sativauniversity.com/smoke-shop/west-virginia/princeton/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0133",
+      "slug": "southside-tobacco-vape-bluefield-wv",
+      "name": "Southside Tobacco & Vape",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop",
+        "cigars",
+        "pipe tobacco"
+      ],
+      "address": "1316 Bland St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 1316 Bland Street in Bluefield, West Virginia, selling cigars, pipe tobacco, vapes, and smoking accessories.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Shisha.com listing; FRE Pouch retailer listing",
+      "source_url": "https://www.shisha.com/listing/west-virginia/bluefield/southside-tobacco-vape/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0134",
+      "slug": "tobacco-town-peterstown",
+      "name": "Tobacco Town",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop"
+      ],
+      "address": "51 Market St",
+      "town": "Peterstown",
+      "zip": "24963",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4364,
+      "lon": -80.7585,
+      "online_only": false,
+      "phone": "(304) 753-2089",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 51 Market Street in Peterstown.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yahoo Local; MapQuest",
+      "source_url": "https://local.yahoo.com/info-230564750-tobacco-town-ll-peterstown/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0135",
+      "slug": "smokeys-tobacco-outlet-bluefield-va",
+      "name": "Smokey's Tobacco Outlet (Bluefield, VA)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco outlet",
+        "tobacco"
+      ],
+      "address": "1916 Leatherwood Ln",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "(276) 322-7041",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco outlet at 1916 Leatherwood Lane in Bluefield, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe tobacco shop directory",
+      "source_url": "https://www.loc8nearme.com/virginia/bluefield/tobacco-shops/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0136",
+      "slug": "bluefield-tobacco-and-vape",
+      "name": "Bluefield Tobacco & Vape",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop",
+        "cigars"
+      ],
+      "address": "529 Commerce Dr",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "(276) 322-7756",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco, vape, and cigar shop at 529 Commerce Drive in Bluefield, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe; smoke shop directory",
+      "source_url": "https://www.loc8nearme.com/virginia/bluefield/bluefield-tobacco-and-vape-cigars/7162609/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0137",
+      "slug": "tobacco-hut-vape-bluefield-va",
+      "name": "Tobacco Hut & Vape (Bluefield, VA)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop"
+      ],
+      "address": "2113 College Ave Ste 3",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "(276) 322-7314",
+      "website": "",
+      "hours_note": "",
+      "description": "Tobacco and vape shop at 2113 College Avenue, Suite 3, in Bluefield, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yahoo Local",
+      "source_url": "https://local.yahoo.com/info-231526180-tobacco-hut-vape-bluefield/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0138",
+      "slug": "the-vape-and-smoke-shop-north-tazewell",
+      "name": "The Vape and Smoke Shop",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "vape shop",
+        "smoke shop",
+        "tobacco"
+      ],
+      "address": "130 Bluemont Ln",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1768,
+      "lon": -81.4754,
+      "online_only": false,
+      "phone": "(276) 385-7002",
+      "website": "",
+      "hours_note": "",
+      "description": "Vape and smoke shop at 130 Bluemont Lane in North Tazewell.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Find Vape Shop directory; Smokeopedia",
+      "source_url": "https://findvapeshop.com/virginia/tazewell/the-vape-and-smoke-shop",
+      "date_verified": "2026-12-26",
+      "status": "real"
     }
   ]
 }
