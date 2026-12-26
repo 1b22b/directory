@@ -24,13 +24,13 @@ top category,Auto,,"Tazewell County, Virginia",87
 top category,Auto,,"Mercer County, West Virginia",113
 top category,Auto,,"Monroe County, West Virginia",13
 top category,"Home, Building & Trades",,"Giles County, Virginia",11
-top category,"Home, Building & Trades",,"Pulaski County, Virginia",6
+top category,"Home, Building & Trades",,"Pulaski County, Virginia",16
 top category,"Home, Building & Trades",,"Montgomery County, Virginia",28
 top category,"Home, Building & Trades",,"Floyd County, Virginia",11
-top category,"Home, Building & Trades",,"City of Radford, Virginia",3
-top category,"Home, Building & Trades",,"Tazewell County, Virginia",0
-top category,"Home, Building & Trades",,"Mercer County, West Virginia",0
-top category,"Home, Building & Trades",,"Monroe County, West Virginia",5
+top category,"Home, Building & Trades",,"City of Radford, Virginia",9
+top category,"Home, Building & Trades",,"Tazewell County, Virginia",16
+top category,"Home, Building & Trades",,"Mercer County, West Virginia",17
+top category,"Home, Building & Trades",,"Monroe County, West Virginia",10
 top category,Professional & Financial Services,,"Giles County, Virginia",17
 top category,Professional & Financial Services,,"Pulaski County, Virginia",35
 top category,Professional & Financial Services,,"Montgomery County, Virginia",91
@@ -320,76 +320,76 @@ subcategory,Auto,(no subcategory),"Tazewell County, Virginia",0
 subcategory,Auto,(no subcategory),"Mercer County, West Virginia",0
 subcategory,Auto,(no subcategory),"Monroe County, West Virginia",0
 subcategory,"Home, Building & Trades",Plumbing,"Giles County, Virginia",2
-subcategory,"Home, Building & Trades",Plumbing,"Pulaski County, Virginia",0
+subcategory,"Home, Building & Trades",Plumbing,"Pulaski County, Virginia",4
 subcategory,"Home, Building & Trades",Plumbing,"Montgomery County, Virginia",6
 subcategory,"Home, Building & Trades",Plumbing,"Floyd County, Virginia",2
 subcategory,"Home, Building & Trades",Plumbing,"City of Radford, Virginia",0
-subcategory,"Home, Building & Trades",Plumbing,"Tazewell County, Virginia",0
-subcategory,"Home, Building & Trades",Plumbing,"Mercer County, West Virginia",0
-subcategory,"Home, Building & Trades",Plumbing,"Monroe County, West Virginia",2
+subcategory,"Home, Building & Trades",Plumbing,"Tazewell County, Virginia",4
+subcategory,"Home, Building & Trades",Plumbing,"Mercer County, West Virginia",3
+subcategory,"Home, Building & Trades",Plumbing,"Monroe County, West Virginia",3
 subcategory,"Home, Building & Trades",Handyman,"Giles County, Virginia",1
 subcategory,"Home, Building & Trades",Handyman,"Pulaski County, Virginia",0
 subcategory,"Home, Building & Trades",Handyman,"Montgomery County, Virginia",2
 subcategory,"Home, Building & Trades",Handyman,"Floyd County, Virginia",1
-subcategory,"Home, Building & Trades",Handyman,"City of Radford, Virginia",0
-subcategory,"Home, Building & Trades",Handyman,"Tazewell County, Virginia",0
+subcategory,"Home, Building & Trades",Handyman,"City of Radford, Virginia",1
+subcategory,"Home, Building & Trades",Handyman,"Tazewell County, Virginia",1
 subcategory,"Home, Building & Trades",Handyman,"Mercer County, West Virginia",0
-subcategory,"Home, Building & Trades",Handyman,"Monroe County, West Virginia",1
+subcategory,"Home, Building & Trades",Handyman,"Monroe County, West Virginia",2
 subcategory,"Home, Building & Trades",Roofing,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Roofing,"Pulaski County, Virginia",2
 subcategory,"Home, Building & Trades",Roofing,"Montgomery County, Virginia",3
 subcategory,"Home, Building & Trades",Roofing,"Floyd County, Virginia",1
-subcategory,"Home, Building & Trades",Roofing,"City of Radford, Virginia",2
-subcategory,"Home, Building & Trades",Roofing,"Tazewell County, Virginia",0
-subcategory,"Home, Building & Trades",Roofing,"Mercer County, West Virginia",0
-subcategory,"Home, Building & Trades",Roofing,"Monroe County, West Virginia",0
+subcategory,"Home, Building & Trades",Roofing,"City of Radford, Virginia",4
+subcategory,"Home, Building & Trades",Roofing,"Tazewell County, Virginia",5
+subcategory,"Home, Building & Trades",Roofing,"Mercer County, West Virginia",3
+subcategory,"Home, Building & Trades",Roofing,"Monroe County, West Virginia",1
 subcategory,"Home, Building & Trades",Electrical,"Giles County, Virginia",1
-subcategory,"Home, Building & Trades",Electrical,"Pulaski County, Virginia",2
+subcategory,"Home, Building & Trades",Electrical,"Pulaski County, Virginia",3
 subcategory,"Home, Building & Trades",Electrical,"Montgomery County, Virginia",7
 subcategory,"Home, Building & Trades",Electrical,"Floyd County, Virginia",1
 subcategory,"Home, Building & Trades",Electrical,"City of Radford, Virginia",0
-subcategory,"Home, Building & Trades",Electrical,"Tazewell County, Virginia",0
-subcategory,"Home, Building & Trades",Electrical,"Mercer County, West Virginia",0
+subcategory,"Home, Building & Trades",Electrical,"Tazewell County, Virginia",2
+subcategory,"Home, Building & Trades",Electrical,"Mercer County, West Virginia",4
 subcategory,"Home, Building & Trades",Electrical,"Monroe County, West Virginia",2
 subcategory,"Home, Building & Trades",HVAC,"Giles County, Virginia",1
-subcategory,"Home, Building & Trades",HVAC,"Pulaski County, Virginia",2
+subcategory,"Home, Building & Trades",HVAC,"Pulaski County, Virginia",3
 subcategory,"Home, Building & Trades",HVAC,"Montgomery County, Virginia",5
 subcategory,"Home, Building & Trades",HVAC,"Floyd County, Virginia",3
-subcategory,"Home, Building & Trades",HVAC,"City of Radford, Virginia",1
-subcategory,"Home, Building & Trades",HVAC,"Tazewell County, Virginia",0
-subcategory,"Home, Building & Trades",HVAC,"Mercer County, West Virginia",0
-subcategory,"Home, Building & Trades",HVAC,"Monroe County, West Virginia",2
+subcategory,"Home, Building & Trades",HVAC,"City of Radford, Virginia",2
+subcategory,"Home, Building & Trades",HVAC,"Tazewell County, Virginia",6
+subcategory,"Home, Building & Trades",HVAC,"Mercer County, West Virginia",5
+subcategory,"Home, Building & Trades",HVAC,"Monroe County, West Virginia",3
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Giles County, Virginia",0
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"Pulaski County, Virginia",0
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Pulaski County, Virginia",3
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Montgomery County, Virginia",0
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Floyd County, Virginia",0
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"City of Radford, Virginia",0
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"Tazewell County, Virginia",0
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"Mercer County, West Virginia",0
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"Monroe County, West Virginia",0
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"City of Radford, Virginia",1
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Tazewell County, Virginia",2
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Mercer County, West Virginia",2
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Monroe County, West Virginia",1
 subcategory,"Home, Building & Trades",Landscaping,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Landscaping,"Pulaski County, Virginia",1
 subcategory,"Home, Building & Trades",Landscaping,"Montgomery County, Virginia",2
 subcategory,"Home, Building & Trades",Landscaping,"Floyd County, Virginia",3
 subcategory,"Home, Building & Trades",Landscaping,"City of Radford, Virginia",0
-subcategory,"Home, Building & Trades",Landscaping,"Tazewell County, Virginia",0
+subcategory,"Home, Building & Trades",Landscaping,"Tazewell County, Virginia",1
 subcategory,"Home, Building & Trades",Landscaping,"Mercer County, West Virginia",0
 subcategory,"Home, Building & Trades",Landscaping,"Monroe County, West Virginia",0
 subcategory,"Home, Building & Trades",Tree service,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Tree service,"Pulaski County, Virginia",2
 subcategory,"Home, Building & Trades",Tree service,"Montgomery County, Virginia",3
 subcategory,"Home, Building & Trades",Tree service,"Floyd County, Virginia",1
-subcategory,"Home, Building & Trades",Tree service,"City of Radford, Virginia",0
-subcategory,"Home, Building & Trades",Tree service,"Tazewell County, Virginia",0
-subcategory,"Home, Building & Trades",Tree service,"Mercer County, West Virginia",0
+subcategory,"Home, Building & Trades",Tree service,"City of Radford, Virginia",1
+subcategory,"Home, Building & Trades",Tree service,"Tazewell County, Virginia",1
+subcategory,"Home, Building & Trades",Tree service,"Mercer County, West Virginia",1
 subcategory,"Home, Building & Trades",Tree service,"Monroe County, West Virginia",0
 subcategory,"Home, Building & Trades",Pest control,"Giles County, Virginia",0
-subcategory,"Home, Building & Trades",Pest control,"Pulaski County, Virginia",0
+subcategory,"Home, Building & Trades",Pest control,"Pulaski County, Virginia",1
 subcategory,"Home, Building & Trades",Pest control,"Montgomery County, Virginia",0
 subcategory,"Home, Building & Trades",Pest control,"Floyd County, Virginia",0
-subcategory,"Home, Building & Trades",Pest control,"City of Radford, Virginia",0
-subcategory,"Home, Building & Trades",Pest control,"Tazewell County, Virginia",0
-subcategory,"Home, Building & Trades",Pest control,"Mercer County, West Virginia",0
+subcategory,"Home, Building & Trades",Pest control,"City of Radford, Virginia",1
+subcategory,"Home, Building & Trades",Pest control,"Tazewell County, Virginia",1
+subcategory,"Home, Building & Trades",Pest control,"Mercer County, West Virginia",2
 subcategory,"Home, Building & Trades",Pest control,"Monroe County, West Virginia",0
 subcategory,Professional & Financial Services,Legal,"Giles County, Virginia",4
 subcategory,Professional & Financial Services,Legal,"Pulaski County, Virginia",4

@@ -62492,6 +62492,1929 @@
       "source_url": "https://travelmonroe.com/shopping/",
       "date_verified": "2026-12-25",
       "status": "real"
+    },
+    {
+      "id": "REAL-MC5011",
+      "slug": "s-steele-plumbing-and-heating",
+      "name": "S Steele Plumbing & Heating",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing",
+        "HVAC"
+      ],
+      "tags": [
+        "plumber",
+        "heating",
+        "water heater",
+        "emergency service"
+      ],
+      "address": "105 N 3rd St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-2888",
+      "website": "",
+      "hours_note": "",
+      "description": "Princeton plumbing and heating company handling water heater installation, pipe repair, frozen pipes, and emergency plumbing calls.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "BestProsInTown listing; Birdeye plumbing directory for Princeton, WV",
+      "source_url": "https://www.bestprosintown.com/wv/princeton/s-steele-plumbing-and-heating-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5012",
+      "slug": "d-and-d-heating-and-cooling-inc",
+      "name": "D & D Heating & Cooling Inc",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "air conditioning",
+        "heating",
+        "installation"
+      ],
+      "address": "248 Athens Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-1885",
+      "website": "",
+      "hours_note": "",
+      "description": "Princeton heating and cooling company, in business since 2002, for air conditioner repair, maintenance, and new A/C and gas heater installation.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "BestProsInTown listing (review dated November 2026); Birdeye contractor directory for Princeton, WV",
+      "source_url": "https://www.bestprosintown.com/wv/princeton/d-and-d-heating-and-cooling-inc-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5013",
+      "slug": "halsey-heating-and-cooling",
+      "name": "Halsey Heating And Cooling",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC",
+        "Plumbing"
+      ],
+      "tags": [
+        "hvac",
+        "heating",
+        "cooling",
+        "plumbing"
+      ],
+      "address": "414 N 4th St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 921-7707",
+      "website": "",
+      "hours_note": "",
+      "description": "Princeton HVAC contractor for heating and cooling repair, with customer reports of water-pipe replacement and bathroom plumbing work.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "BestProsInTown listing; Yelp listing updated April 2026",
+      "source_url": "https://www.bestprosintown.com/wv/princeton/halsey-heating-and-cooling-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5014",
+      "slug": "wallace-wiring-llc",
+      "name": "Wallace Wiring LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Electrical"
+      ],
+      "tags": [
+        "electrician",
+        "panel upgrades",
+        "lighting",
+        "electrical repair"
+      ],
+      "address": "127 Olive St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 961-3156",
+      "website": "https://www.wallacewiringllc.com/",
+      "hours_note": "",
+      "description": "Family-owned Princeton electrician for residential repairs, panel upgrades, inspections, and commercial lighting and electrical build-outs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Electrician",
+      "source": "Business website contact details",
+      "source_url": "https://www.wallacewiringllc.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5015",
+      "slug": "mister-sparky-of-southern-west-virginia",
+      "name": "Mister Sparky of Southern West Virginia",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Electrical"
+      ],
+      "tags": [
+        "electrician",
+        "emergency service",
+        "electrical repair"
+      ],
+      "address": "330 New Hope Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 721-2283",
+      "website": "https://www.mistersparky.com/princeton/",
+      "hours_note": "Open 24 hours, 7 days a week",
+      "description": "Princeton electrical contractor offering residential electrical repair, installation, and maintenance, with 24/7 service.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Electrician",
+      "source": "Business website for the Princeton location; directory listing for 330 New Hope Road, Princeton",
+      "source_url": "https://www.mistersparky.com/princeton/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5016",
+      "slug": "frye-roofing-inc",
+      "name": "Frye Roofing Inc",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing"
+      ],
+      "tags": [
+        "roofing",
+        "commercial roofing",
+        "shingles",
+        "gutters"
+      ],
+      "address": "2000 Princeton Ave",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-5314",
+      "website": "https://www.fryeroofing.com/",
+      "hours_note": "",
+      "description": "Bluefield, West Virginia roofing company established in 1900, handling residential and commercial roofs, shingles, standing seam, and gutter cleaning.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RoofingContractor",
+      "source": "Business website contact page; Angi reviews including May 2026",
+      "source_url": "https://www.fryeroofing.com/contact-us/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5017",
+      "slug": "roofing-by-romano",
+      "name": "Roofing By Romano",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing",
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "roofing",
+        "roof replacement",
+        "remodeling",
+        "additions"
+      ],
+      "address": "122 North St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-5460",
+      "website": "https://roofingandconstructionbyromano.com/index.html",
+      "hours_note": "",
+      "description": "Bluefield, West Virginia roofing company in business since 1976, for leak repair, roof replacement, and home additions or remodeling.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RoofingContractor",
+      "source": "Business website contact page",
+      "source_url": "https://roofingandconstructionbyromano.com/contact.html",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5018",
+      "slug": "hyltons-electric-connection",
+      "name": "Hylton's Electric Connection",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Electrical"
+      ],
+      "tags": [
+        "electrician",
+        "service entrance",
+        "electrical repair"
+      ],
+      "address": "574 Chapelview Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-3101",
+      "website": "",
+      "hours_note": "Monday-Friday 7:30 a.m.-4 p.m.",
+      "description": "Bluefield, West Virginia electrical contractor for service upgrades, panel and meter work, and residential electrical repairs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Electrician",
+      "source": "BestProsInTown listing; Birdeye profile with Google reviews from 2026",
+      "source_url": "https://reviews.birdeye.com/hyltons-electric-connection-166960041796878",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5019",
+      "slug": "lee-electric-llc",
+      "name": "Lee Electric LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Electrical"
+      ],
+      "tags": [
+        "electrician",
+        "electrical repair"
+      ],
+      "address": "920 Augusta St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 887-2413",
+      "website": "",
+      "hours_note": "",
+      "description": "Bluefield, West Virginia electrical contractor handling residential electrical repairs and correcting faulty work by other electricians.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Electrician",
+      "source": "BestProsInTown listing; Birdeye contractor directory for Bluefield, WV",
+      "source_url": "https://www.bestprosintown.com/wv/bluefield/lee-electric-llc-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5020",
+      "slug": "dodson-pest-control-bluefield-wv",
+      "name": "Dodson Pest Control",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Pest control"
+      ],
+      "tags": [
+        "pest control",
+        "exterminator",
+        "rodents"
+      ],
+      "address": "2315 Grassy Branch Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-9105",
+      "website": "",
+      "hours_note": "",
+      "description": "Bluefield, West Virginia pest control office for household pest and rodent treatment, serving homes and businesses in the Bluefield area.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "BestProsInTown listing (review dated October 2026); Birdeye pest control directory for Bluefield, WV",
+      "source_url": "https://www.bestprosintown.com/wv/bluefield/dodson-pest-control-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5021",
+      "slug": "wyrick-tree-service",
+      "name": "Wyrick Tree Service",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Tree service"
+      ],
+      "tags": [
+        "tree removal",
+        "stump grinding",
+        "tree trimming"
+      ],
+      "address": "",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 920-0340",
+      "website": "https://www.wyricktreeservicewv.com/",
+      "hours_note": "Monday-Saturday 8 a.m.-5 p.m.; Sunday closed",
+      "description": "Family-owned tree service based in Princeton, serving Princeton and Beckley, for tree removal, trimming, stump grinding, and hazardous limbs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website contact page",
+      "source_url": "https://www.wyricktreeservicewv.com/contact-us/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.3735,
+      "lon": -81.0048
+    },
+    {
+      "id": "REAL-MC5022",
+      "slug": "incline-metal-roofing-and-sales-llc",
+      "name": "Incline Metal Roofing & Sales LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing"
+      ],
+      "tags": [
+        "metal roofing",
+        "seamless gutters",
+        "standing seam"
+      ],
+      "address": "128 Heart Ln",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 716-6008",
+      "website": "https://www.inclinemetalroofing.com/",
+      "hours_note": "",
+      "description": "Locally owned Princeton company that installs metal roofing, standing seam roofs, and seamless gutters in a range of colors.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RoofingContractor",
+      "source": "Business website contact section",
+      "source_url": "https://www.inclinemetalroofing.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.3735,
+      "lon": -81.0048
+    },
+    {
+      "id": "REAL-MC5023",
+      "slug": "j-and-m-heating-and-air-conditioning",
+      "name": "J&M Heating & Air Conditioning",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "heating",
+        "air conditioning",
+        "repair"
+      ],
+      "address": "367 Daytona Dr",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-5445",
+      "website": "https://www.jandmheatingcooling.com/",
+      "hours_note": "Monday-Friday 7:30 a.m.-4 p.m.; Saturday-Sunday by appointment",
+      "description": "Princeton HVAC company serving homes since 1988, for emergency repairs, tune-ups, and heating and cooling system installation.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "Business website contact page (WV license 007082)",
+      "source_url": "https://www.jandmheatingcooling.com/contact-us/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.3735,
+      "lon": -81.0048
+    },
+    {
+      "id": "REAL-MC5024",
+      "slug": "d-and-k-septic-service",
+      "name": "D & K Septic Service",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing"
+      ],
+      "tags": [
+        "septic",
+        "septic pumping",
+        "septic maintenance"
+      ],
+      "address": "1258 Co Hwy 20/3",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 384-3013",
+      "website": "https://www.dandkseptic.com/",
+      "hours_note": "",
+      "description": "Princeton-area septic service for routine septic tank pumping, maintenance, and emergency pumping for homes.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website contact details",
+      "source_url": "https://www.dandkseptic.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5025",
+      "slug": "asphalt-driveways-llc",
+      "name": "Asphalt Driveways LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "paving",
+        "asphalt",
+        "driveways",
+        "sealcoating"
+      ],
+      "address": "3132 Grassy Branch Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-6211",
+      "website": "https://asphaltdrivewayswv.com/",
+      "hours_note": "",
+      "description": "Bluefield, West Virginia asphalt paving company for residential driveways, parking lots, excavation, sealing, patching, and striping.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website; Birdeye contractor directory for Bluefield, WV",
+      "source_url": "https://asphaltdrivewayswv.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5026",
+      "slug": "standard-exterminating",
+      "name": "Standard Exterminating",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Pest control"
+      ],
+      "tags": [
+        "pest control",
+        "exterminator",
+        "termites",
+        "insulation"
+      ],
+      "address": "100 Straley Ave",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-7720",
+      "website": "https://standardwv.com/",
+      "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+      "description": "Princeton office of Standard Exterminating, founded in Princeton, for pest control, termite treatment, insulation, and moisture control.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website contact page listing the Princeton office; Birdeye pest control directory",
+      "source_url": "https://standardwv.com/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5027",
+      "slug": "sigmon-refrigerating",
+      "name": "Sigmon Refrigerating",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "refrigeration",
+        "heating",
+        "cooling"
+      ],
+      "address": "329 2nd St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Princeton heating, cooling, and refrigeration contractor with an active West Virginia HVAC and electrical license as of September 2026.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "Birdeye contractor directory for Princeton, WV; Yelp listing updated October 2026; WV license record via BuildZoom",
+      "source_url": "https://reviews.birdeye.com/d/contractors/princeton-wv/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-TZ3010",
+      "slug": "dunford-roofing-inc",
+      "name": "Dunford Roofing, Inc.",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing"
+      ],
+      "tags": [
+        "roofing",
+        "commercial roofing",
+        "metal roofing",
+        "gutters"
+      ],
+      "address": "2873A Gratton Rd",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-2309",
+      "website": "https://www.dunfordroofing.com/",
+      "hours_note": "",
+      "description": "Tazewell roofing contractor for residential and commercial roofs, including shingle, metal, slate, and single-ply systems, plus repairs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RoofingContractor",
+      "source": "Business website",
+      "source_url": "https://www.dunfordroofing.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3011",
+      "slug": "js-construction-roofing",
+      "name": "JS Construction Roofing",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing"
+      ],
+      "tags": [
+        "roofing",
+        "siding",
+        "windows",
+        "roof replacement"
+      ],
+      "address": "283 Kulchar Ln",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 971-1364",
+      "website": "https://jsconstructionroofing.com/",
+      "hours_note": "Monday-Friday 8 a.m.-6 p.m.",
+      "description": "Tazewell roofing contractor in business since 2008, handling roof replacement, siding, and window installation for homes and businesses.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RoofingContractor",
+      "source": "Business website; BestProsInTown listing (review dated August 2026)",
+      "source_url": "https://www.bestprosintown.com/va/tazewell/js-construction-roofing-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3012",
+      "slug": "gillespie-contracting-llc",
+      "name": "Gillespie Contracting, LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing",
+        "Plumbing"
+      ],
+      "tags": [
+        "roofing",
+        "plumbing",
+        "metal roofing",
+        "storm damage"
+      ],
+      "address": "453 Walnut St",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-7041",
+      "website": "https://gillespiecontracting.com/",
+      "hours_note": "Monday-Friday 8 a.m.-4:30 p.m.",
+      "description": "North Tazewell contractor for shingle, metal, and commercial membrane roofing, plus plumbing, with 24-hour storm response.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RoofingContractor",
+      "source": "Business website contact page (VA Class A 2705177965; VA Master Plumbing 2710080916)",
+      "source_url": "https://gillespiecontracting.com/contact.php",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1768,
+      "lon": -81.4754
+    },
+    {
+      "id": "REAL-TZ3013",
+      "slug": "schuler-heating-air-plumbing-and-electrical",
+      "name": "Schuler Heating, Air, Plumbing & Electrical",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC",
+        "Plumbing",
+        "Electrical"
+      ],
+      "tags": [
+        "hvac",
+        "plumbing",
+        "electrical",
+        "heat pumps"
+      ],
+      "address": "1155 Ascue Rd",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 880-8044",
+      "website": "https://schulerac.com/",
+      "hours_note": "Monday-Friday 9 a.m.-5 p.m.",
+      "description": "Cedar Bluff contractor for heating, air conditioning, plumbing, and electrical service, including heat pumps, furnaces, and ductless systems.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "Business website; MapQuest listing for 1155 Ascue Rd, Cedar Bluff, VA",
+      "source_url": "https://schulerac.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0161,
+      "lon": -81.7914
+    },
+    {
+      "id": "REAL-TZ3014",
+      "slug": "larry-dyes-heating-and-cooling",
+      "name": "Larry Dye's Heating & Cooling",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "trane",
+        "heat pumps",
+        "heating"
+      ],
+      "address": "3449 Steelsburg Hwy",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-6316",
+      "website": "https://www.larrydyeheatingandcooling.com/",
+      "hours_note": "",
+      "description": "Cedar Bluff HVAC dealer installing and servicing Trane heat pumps and heating and cooling systems for homes in Tazewell County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "Business website",
+      "source_url": "https://www.larrydyeheatingandcooling.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0161,
+      "lon": -81.7914
+    },
+    {
+      "id": "REAL-TZ3015",
+      "slug": "dotson-refrigeration-heating-and-cooling",
+      "name": "Dotson Refrigeration Heating And Cooling",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "refrigeration",
+        "heat pumps",
+        "air conditioning"
+      ],
+      "address": "609 Baker Hollow Rd",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 210-5047",
+      "website": "",
+      "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+      "description": "Richlands heating and cooling company for heat pump and air conditioner repair, installation, and refrigeration service.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "BestProsInTown listing (review dated August 2025)",
+      "source_url": "https://www.bestprosintown.com/va/richlands/dotson-refrigeration-heating-and-cooling-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-TZ3016",
+      "slug": "the-furnace-man-inc",
+      "name": "The Furnace Man Inc",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "furnace",
+        "heating",
+        "propane heater"
+      ],
+      "address": "1933 Virginia Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-1561",
+      "website": "",
+      "hours_note": "Monday-Friday 8 a.m.-4:30 p.m.",
+      "description": "Bluefield, Virginia heating and cooling company for furnace installation, maintenance, and vent-free propane heater installation.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "BestProsInTown listing (review dated October 2026)",
+      "source_url": "https://www.bestprosintown.com/va/bluefield/the-furnace-man-inc-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3017",
+      "slug": "advantage-contracting-and-repair",
+      "name": "Advantage Contracting & Repair",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing",
+        "Handyman"
+      ],
+      "tags": [
+        "plumbing",
+        "septic",
+        "repair",
+        "leak repair"
+      ],
+      "address": "1325 Hockman Pike",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 322-1394",
+      "website": "",
+      "hours_note": "",
+      "description": "Bluefield, Virginia repair contractor for plumbing leaks, septic problems, and general home repairs, including weekend calls.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "BestProsInTown listing (reviews dated October 2025)",
+      "source_url": "https://www.bestprosintown.com/va/bluefield/advantage-contracting-and-repair-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3018",
+      "slug": "rife-remodeling-and-flooring",
+      "name": "Rife Remodeling and Flooring",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing",
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "roofing",
+        "gutters",
+        "remodeling",
+        "flooring"
+      ],
+      "address": "1161 2nd St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 210-0144",
+      "website": "https://riferemodelingandflooring.com/",
+      "hours_note": "Monday-Friday 9 a.m.-5 p.m.; Saturday by appointment",
+      "description": "Richlands contractor founded in 2006 for roofing, gutters, remodeling, and flooring on residential and commercial properties.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website contact page",
+      "source_url": "https://riferemodelingandflooring.com/Contact-Us",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-TZ3019",
+      "slug": "franks-home-improvements",
+      "name": "Frank's Home Improvements",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing",
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "roofing",
+        "gutters",
+        "additions",
+        "home improvement"
+      ],
+      "address": "874 Crab Orchard Rd",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Tazewell home improvement contractor for roofing, gutters, additions, and exterior repair work on local homes.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Birdeye contractor and roofing directories for Tazewell, VA",
+      "source_url": "https://reviews.birdeye.com/d/contractors/tazewell-va/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3020",
+      "slug": "b-and-s-mechanical-llc",
+      "name": "B & S Mechanical, LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "heat pumps",
+        "refrigeration",
+        "heating"
+      ],
+      "address": "",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+      "description": "Richlands heating, air conditioning, and refrigeration company for residential and commercial installation, repair, and maintenance.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "Birdeye profile with Google reviews from about five months before December 2026; MapQuest listing",
+      "source_url": "https://reviews.birdeye.com/b-s-mechanical-llc-heating-and-air-conditioning-167006547930676",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-TZ3021",
+      "slug": "wolfgangs-plumbing",
+      "name": "Wolfgang's Plumbing",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing"
+      ],
+      "tags": [
+        "plumber",
+        "plumbing repair"
+      ],
+      "address": "1925 Tazewell Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Bluefield, Virginia plumbing contractor with an active Virginia plumbing license as of November 2026.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "BuildZoom license record updated November 30, 2026; Birdeye contractor directory for Bluefield, VA; Yelp updated March 2026",
+      "source_url": "https://www.buildzoom.com/contractor/wolfgangs-plumbing",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3022",
+      "slug": "thomas-lee-hvac",
+      "name": "Thomas Lee HVAC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "heating",
+        "cooling",
+        "refrigeration"
+      ],
+      "address": "",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(304) 960-0359",
+      "website": "https://thomasleehvac.com/",
+      "hours_note": "Monday-Friday 9 a.m.-5 p.m.",
+      "description": "Bluefield, Virginia HVAC service for heating, cooling, refrigeration, and ventilation repair and installation, including emergency calls.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "Yahoo Local listing; Nextdoor business page; Yelp listing updated October 2026",
+      "source_url": "https://local.yahoo.com/info-236326495-thomas-lee-hvac-bluefield/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3023",
+      "slug": "ideal-electric",
+      "name": "Ideal Electric",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Electrical"
+      ],
+      "tags": [
+        "electrician",
+        "electrical repair",
+        "emergency service"
+      ],
+      "address": "185 Tazewell Ave",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 202-0885",
+      "website": "",
+      "hours_note": "",
+      "description": "Tazewell electrical contractor for residential electrical repairs and emergency service calls at homes and rental properties.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Electrician",
+      "source": "BestProsInTown listing (review dated March 2024); Birdeye contractor directory for Tazewell, VA",
+      "source_url": "https://www.bestprosintown.com/va/tazewell/ideal-electric-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3024",
+      "slug": "saunders-lawn-care-llc",
+      "name": "Saunders Lawn Care LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Landscaping",
+        "Tree service"
+      ],
+      "tags": [
+        "lawn care",
+        "landscaping",
+        "tree removal",
+        "gutter cleaning"
+      ],
+      "address": "485 Lyons Ave",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(704) 245-3274",
+      "website": "",
+      "hours_note": "",
+      "description": "Tazewell lawn care company for lawn maintenance, spring cleanup, gutter cleaning, tree removal, decking, and winter snow service.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "BestProsInTown listing with 45 reviews",
+      "source_url": "https://www.bestprosintown.com/va/tazewell/saunders-lawn-care-llc-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3025",
+      "slug": "pest-control-plus-inc",
+      "name": "Pest Control Plus Inc",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Pest control"
+      ],
+      "tags": [
+        "pest control",
+        "exterminator"
+      ],
+      "address": "32786 Governor G. C. Peery Hwy",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-5899",
+      "website": "",
+      "hours_note": "",
+      "description": "North Tazewell pest control company serving homes in Tazewell County and the Bluefield, Virginia area.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Yahoo Local listing; Birdeye pest control directories for Tazewell and Bluefield, VA",
+      "source_url": "https://local.yahoo.com/info-225102756-pest-control-plus-inc-north-tazewell/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1768,
+      "lon": -81.4754
+    },
+    {
+      "id": "REAL-RF037",
+      "slug": "r-l-howell-roofing",
+      "name": "R L Howell Roofing",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing"
+      ],
+      "tags": [
+        "roofing",
+        "roof repair",
+        "storm damage",
+        "chimney flashing"
+      ],
+      "address": "603 Sixth Ave",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 731-0237",
+      "website": "",
+      "hours_note": "Monday-Saturday 7 a.m.-5 p.m.",
+      "description": "Radford roofing company with more than 35 years of experience repairing leaks, storm and wind damage, chimney flashing, skylights, and vents.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RoofingContractor",
+      "source": "BestProsInTown listing",
+      "source_url": "https://www.bestprosintown.com/va/radford/r-l-howell-roofing-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1072,
+      "lon": -80.5619
+    },
+    {
+      "id": "REAL-RF038",
+      "slug": "new-river-pest-control-llc",
+      "name": "New River Pest Control, LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Pest control"
+      ],
+      "tags": [
+        "pest control",
+        "ants",
+        "exterminator"
+      ],
+      "address": "",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 818-9375",
+      "website": "https://www.newriverpest.com/",
+      "hours_note": "",
+      "description": "Locally owned Radford pest control company operating since 2013, serving homes across the New River Valley.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website",
+      "source_url": "https://www.newriverpest.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1072,
+      "lon": -80.5619
+    },
+    {
+      "id": "REAL-RF039",
+      "slug": "the-tree-beaver",
+      "name": "The Tree Beaver",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Tree service"
+      ],
+      "tags": [
+        "tree service",
+        "tree removal",
+        "tree trimming"
+      ],
+      "address": "",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 633-8282",
+      "website": "",
+      "hours_note": "Monday-Friday 8 a.m.-6 p.m.",
+      "description": "Radford tree service for tree removal and trimming, with customers noting responsive work and equipment for larger jobs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Yahoo Local listing; Yelp listing updated November 2026",
+      "source_url": "https://local.yahoo.com/info-141049775-the-tree-beaver-radford/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1072,
+      "lon": -80.5619
+    },
+    {
+      "id": "REAL-RF040",
+      "slug": "pioneer-heating-and-air-conditioning",
+      "name": "Pioneer Heating & Air Conditioning",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "heating",
+        "air conditioning"
+      ],
+      "address": "",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 731-1781",
+      "website": "",
+      "hours_note": "",
+      "description": "Radford heating and air conditioning contractor with an active Virginia HVAC license as of November 2026.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "BuildZoom license record updated November 30, 2026",
+      "source_url": "https://www.buildzoom.com/contractor/pioneer-heating-and-air-conditioning-llc",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1072,
+      "lon": -80.5619
+    },
+    {
+      "id": "REAL-RF041",
+      "slug": "williams-brothers-roof-repair",
+      "name": "Williams Brothers Roof Repair",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing"
+      ],
+      "tags": [
+        "roofing",
+        "roof repair"
+      ],
+      "address": "950 E Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "Monday-Friday 9 a.m.-6 p.m.",
+      "description": "Radford roof repair contractor with about 147 customer reviews and weekday hours for roof repair estimates and work.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RoofingContractor",
+      "source": "Birdeye profile",
+      "source_url": "https://reviews.birdeye.com/williams-brothers-roof-repair-172498800328732",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1072,
+      "lon": -80.5619
+    },
+    {
+      "id": "REAL-RF042",
+      "slug": "arrington-home-repair-llc",
+      "name": "Arrington Home Repair LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling",
+        "Handyman"
+      ],
+      "tags": [
+        "home repair",
+        "remodeling",
+        "home improvement"
+      ],
+      "address": "1208 2nd St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Radford home repair and remodeling contractor with an active Virginia home improvement license as of November 2026.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "BuildZoom license record updated November 30, 2026",
+      "source_url": "https://www.buildzoom.com/contractor/arrington-home-repair-llc",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1072,
+      "lon": -80.5619
+    },
+    {
+      "id": "REAL-PK053",
+      "slug": "s-and-s-heating-and-air",
+      "name": "S & S Heating & Air",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "heating",
+        "air conditioning",
+        "repair"
+      ],
+      "address": "4748 Black Hollow Heights Ln",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 320-8229",
+      "website": "",
+      "hours_note": "",
+      "description": "Dublin, Virginia heating and air conditioning service, a father-and-daughter team, for HVAC repair, installation, and maintenance.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "BestProsInTown listing; ABLocal plumbing and heating directory for Dublin, VA",
+      "source_url": "https://www.bestprosintown.com/va/dublin/s-and-s-heating-air-/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1676,
+      "lon": -80.7176
+    },
+    {
+      "id": "REAL-PK054",
+      "slug": "virginia-fence-builders-inc",
+      "name": "Virginia Fence Builders, Inc.",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "fencing",
+        "gates",
+        "pole barns",
+        "fence repair"
+      ],
+      "address": "5916 Cleburne Blvd",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 674-6181",
+      "website": "https://vafencebuilders.com/",
+      "hours_note": "",
+      "description": "Dublin fence contractor for residential, livestock, and commercial fencing, automatic gates, fence repair, and pole barn or shed building.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website",
+      "source_url": "https://vafencebuilders.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1676,
+      "lon": -80.7176
+    },
+    {
+      "id": "REAL-PK055",
+      "slug": "jwb-contractors-llc",
+      "name": "JWB Contractors LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "site preparation",
+        "septic",
+        "grading"
+      ],
+      "address": "",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 674-2991",
+      "website": "http://www.jwbcontractors.com/",
+      "hours_note": "",
+      "description": "Dublin excavation contractor for site preparation, clearing, grading, foundation excavation, and sanitary and storm sewer work.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website; Birdeye contractor directory for Dublin, VA",
+      "source_url": "http://www.jwbcontractors.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1676,
+      "lon": -80.7176
+    },
+    {
+      "id": "REAL-PK056",
+      "slug": "cullip-services",
+      "name": "Cullip Services",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing"
+      ],
+      "tags": [
+        "plumbing",
+        "excavating",
+        "asphalt sealing",
+        "drain cleaning"
+      ],
+      "address": "",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 230-3642",
+      "website": "https://www.cullipservices.com/",
+      "hours_note": "",
+      "description": "Family-owned Dublin plumbing and excavating business for water heaters, drain cleaning, sewer camera inspection, asphalt sealing, and site work.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "Business website",
+      "source_url": "https://www.cullipservices.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1676,
+      "lon": -80.7176
+    },
+    {
+      "id": "REAL-PK057",
+      "slug": "dodson-pest-control-pulaski",
+      "name": "Dodson Pest Control",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Pest control"
+      ],
+      "tags": [
+        "pest control",
+        "exterminator"
+      ],
+      "address": "665 E Main St",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 980-4613",
+      "website": "",
+      "hours_note": "",
+      "description": "Pulaski pest control office on East Main Street serving homes and businesses in Pulaski County and nearby New River Valley communities.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Pest control reviews listing; Birdeye pest control directory for Pulaski, VA",
+      "source_url": "https://www.pestcontrolreviews.com/Dodson-Pest-Control/Pulaski.html",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.065,
+      "lon": -80.8183
+    },
+    {
+      "id": "REAL-PK058",
+      "slug": "coake-electric-inc",
+      "name": "Coake Electric Inc",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Electrical"
+      ],
+      "tags": [
+        "electrician",
+        "electrical repair",
+        "breaker replacement"
+      ],
+      "address": "",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 440-0188",
+      "website": "",
+      "hours_note": "",
+      "description": "Pulaski electrical contractor for residential electrical repairs, including main breaker and service replacement.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Electrician",
+      "source": "BestProsInTown electricians listing for Pulaski, VA",
+      "source_url": "https://www.bestprosintown.com/va/pulaski/electricians/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.065,
+      "lon": -80.8183
+    },
+    {
+      "id": "REAL-PK059",
+      "slug": "jeff-peaks-plumbing",
+      "name": "Jeff Peak's Plumbing",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing"
+      ],
+      "tags": [
+        "plumber",
+        "plumbing repair"
+      ],
+      "address": "4568 Miller Ln",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 440-0102",
+      "website": "",
+      "hours_note": "",
+      "description": "Pulaski plumbing contractor serving Pulaski County and the New River Valley for residential and commercial plumbing work.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "ABLocal plumbing directory for Dublin, VA; Yelp listing updated September 2026",
+      "source_url": "https://www.ablocal.com/us/dublin-va/plumbing/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.065,
+      "lon": -80.8183
+    },
+    {
+      "id": "REAL-PK060",
+      "slug": "thomas-johnson-plumbing",
+      "name": "Thomas Johnson Plumbing",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing"
+      ],
+      "tags": [
+        "plumber",
+        "plumbing repair"
+      ],
+      "address": "1910 Snider Ln",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 980-1561",
+      "website": "",
+      "hours_note": "",
+      "description": "Pulaski plumbing contractor handling residential plumbing repairs and installations for homes in Pulaski County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "ABLocal plumbing directory for Dublin, VA; Birdeye contractor directory; Yelp listing updated October 2026",
+      "source_url": "https://www.ablocal.com/us/dublin-va/plumbing/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.065,
+      "lon": -80.8183
+    },
+    {
+      "id": "REAL-PK061",
+      "slug": "powers-fence-co-inc",
+      "name": "Powers Fence Co Inc",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "fencing",
+        "fence installation"
+      ],
+      "address": "",
+      "town": "Fairlawn",
+      "zip": "24141",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 639-0469",
+      "website": "",
+      "hours_note": "",
+      "description": "Fairlawn fence company installing and repairing fences for homes and properties in the Pulaski County area.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Birdeye contractor directory for Fairlawn, VA; business directory listing with phone",
+      "source_url": "https://reviews.birdeye.com/d/contractors/fairlawn-va/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1072,
+      "lon": -80.5619
+    },
+    {
+      "id": "REAL-PK062",
+      "slug": "doss-septic-tank-service-llc",
+      "name": "Doss' Septic Tank Service LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing"
+      ],
+      "tags": [
+        "septic",
+        "septic pumping",
+        "septic installation"
+      ],
+      "address": "616 Burgis Ave",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(540) 320-4827",
+      "website": "",
+      "hours_note": "Monday-Friday 7 a.m.-4 p.m.",
+      "description": "Pulaski septic service for septic tank pumping, installation, and repairs for homes and businesses in Pulaski and nearby counties.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Septic & Well Pro listing; ABLocal directory for Dublin, VA",
+      "source_url": "https://septicandwell.com/listings/doss-septic-tank-service-llc-5",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.065,
+      "lon": -80.8183
+    },
+    {
+      "id": "REAL-MW5018",
+      "slug": "fullens-excavating-llc",
+      "name": "Fullen's Excavating LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "septic installation",
+        "driveways",
+        "site work"
+      ],
+      "address": "132 Knobs Rd",
+      "town": "Union",
+      "zip": "24983",
+      "county": "Monroe",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 772-5381",
+      "website": "https://www.fullensexcavating.com/",
+      "hours_note": "Monday-Friday 8 a.m.-4 p.m.",
+      "description": "Union excavating company established in 1998, a Class II septic installer for driveways, septic systems, and site preparation.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Business website contact and about pages",
+      "source_url": "https://www.fullensexcavating.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.5961,
+      "lon": -80.5065
+    },
+    {
+      "id": "REAL-MW5019",
+      "slug": "assured-handy-service-llc",
+      "name": "Assured Handy Service, LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Handyman"
+      ],
+      "tags": [
+        "handyman",
+        "drywall",
+        "fixture replacement",
+        "home repair"
+      ],
+      "address": "",
+      "town": "Union",
+      "zip": "24983",
+      "county": "Monroe",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(470) 419-0021",
+      "website": "",
+      "hours_note": "",
+      "description": "Union handyman service for small household repairs, fixture replacement, drywall patching, painting, and furniture assembly.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "HomeAdvisor profile with reviews dated September 2026",
+      "source_url": "https://www.homeadvisor.com/rated.assuredhandyservicellc.159696578.html",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.5961,
+      "lon": -80.5065
+    },
+    {
+      "id": "REAL-MW5020",
+      "slug": "air-supply-llc",
+      "name": "Air Supply LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "heating",
+        "air conditioning"
+      ],
+      "address": "",
+      "town": "Lindside",
+      "zip": "24951",
+      "county": "Monroe",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 646-1031",
+      "website": "",
+      "hours_note": "Monday-Friday 7 a.m.-7 p.m.",
+      "description": "Lindside HVAC company, veteran owned, for heating and air conditioning repair and installation, with an active West Virginia HVAC license.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "Angi profile; MerchantCircle listing; BuildZoom license record active September 2026",
+      "source_url": "https://www.angi.com/companylist/us/wv/lindside/air-supply-llc-reviews-10573451.htm",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4952,
+      "lon": -80.6241
+    },
+    {
+      "id": "REAL-MW5021",
+      "slug": "yoders-seamless-gutter",
+      "name": "Yoders Seamless Gutter",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Roofing"
+      ],
+      "tags": [
+        "gutters",
+        "seamless gutters",
+        "gutter repair"
+      ],
+      "address": "",
+      "town": "Gap Mills",
+      "zip": "24941",
+      "county": "Monroe",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 772-3506",
+      "website": "",
+      "hours_note": "",
+      "description": "Gap Mills gutter contractor for seamless metal gutter installation, repair, and cleaning on homes and businesses.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Angi profile; BuildZoom license record active September 2026",
+      "source_url": "https://www.buildzoom.com/contractor/yoders-seamless-gutter",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.5863,
+      "lon": -80.351
+    },
+    {
+      "id": "REAL-MW5022",
+      "slug": "godbys-plumbing-llc",
+      "name": "Godbys Plumbing LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing"
+      ],
+      "tags": [
+        "plumber",
+        "master plumber",
+        "plumbing repair"
+      ],
+      "address": "",
+      "town": "Union",
+      "zip": "24983",
+      "county": "Monroe",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 772-5306",
+      "website": "",
+      "hours_note": "",
+      "description": "Union plumbing company operated by a certified master plumber, handling residential plumbing repairs for homes in Monroe County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "MapQuest listing; BuildZoom Union plumbers listing; Yelp listing updated October 2026",
+      "source_url": "https://www.mapquest.com/us/west-virginia/godbys-plumbing-415950802",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.5961,
+      "lon": -80.5065
     }
   ]
 }
