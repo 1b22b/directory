@@ -64415,6 +64415,1379 @@
       "status": "real",
       "lat": 37.5961,
       "lon": -80.5065
+    },
+    {
+      "id": "REAL-MC5028",
+      "slug": "katz-kantor-stonestreet-and-buckner-pllc",
+      "name": "Katz, Kantor, Stonestreet & Buckner, PLLC",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "personal injury",
+        "medical malpractice",
+        "insurance disputes"
+      ],
+      "address": "206 S Walker St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 898-8499",
+      "website": "https://katzkantor.com/",
+      "hours_note": "",
+      "description": "Personal injury law firm on South Walker Street in Princeton, practicing in West Virginia and Virginia since 1931, with other offices in Charleston and Beckley.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "Business website",
+      "source_url": "https://katzkantor.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5029",
+      "slug": "smith-lilly-and-ball-pllc",
+      "name": "Smith, Lilly & Ball, PLLC",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "real estate law",
+        "estate law",
+        "probate"
+      ],
+      "address": "1421 Princeton Ave",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-2196",
+      "website": "",
+      "hours_note": "",
+      "description": "General practice law firm on Princeton Avenue in Princeton handling matters such as real estate, estates and probate.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "CitySquares legal directory for Princeton, WV; ReachAttorneys and Martindale firm profiles",
+      "source_url": "https://citysquares.com/cat/wv/princeton/legal",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5030",
+      "slug": "sanders-and-austin",
+      "name": "Sanders & Austin",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "personal injury",
+        "litigation"
+      ],
+      "address": "320 Courthouse Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-8125",
+      "website": "",
+      "hours_note": "",
+      "description": "Princeton law firm on Courthouse Road with a long local history, known for personal injury and litigation work.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "CitySquares legal directory for Princeton, WV; ReachAttorneys and U.S. News firm profiles",
+      "source_url": "https://citysquares.com/cat/wv/princeton/legal",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5031",
+      "slug": "brewster-morhous-pllc-bluefield-wv",
+      "name": "Brewster Morhous, PLLC (Bluefield, WV)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "full service",
+        "estate planning",
+        "real estate law"
+      ],
+      "address": "418 Bland St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-9177",
+      "website": "https://brewstermorhous.com/",
+      "hours_note": "",
+      "description": "Full-service law firm at 418 Bland Street in Bluefield, West Virginia, founded in 1960 and serving clients in southern West Virginia and Southwest Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "Business website",
+      "source_url": "https://brewstermorhous.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5032",
+      "slug": "richardson-and-davis-pllc-bluefield-wv",
+      "name": "Richardson & Davis, PLLC (Bluefield, WV)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "civil practice",
+        "probate",
+        "trial practice"
+      ],
+      "address": "307 Federal St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-7158",
+      "website": "",
+      "hours_note": "",
+      "description": "Law firm on Federal Street in Bluefield, West Virginia, handling general civil practice, trial work and probate.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "Lawyers.com and Martindale firm profiles; ReachAttorneys listing",
+      "source_url": "https://www.lawyers.com/bluefield/west-virginia/richardson-and-davis-pllc-1781162-f/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5033",
+      "slug": "hollifield-and-associates",
+      "name": "Hollifield & Associates",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "CPA",
+        "tax preparation",
+        "bookkeeping",
+        "payroll",
+        "auditing"
+      ],
+      "address": "106 Park Ave",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-4001",
+      "website": "https://www.hollifieldcpa.net/",
+      "hours_note": "",
+      "description": "CPA firm on Park Avenue in Princeton offering tax preparation, accounting, bookkeeping, auditing, payroll and consulting for clients in Mercer and nearby counties.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "Business website",
+      "source_url": "https://www.hollifieldcpa.net/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5034",
+      "slug": "autrey-and-toler-ac",
+      "name": "Autrey & Toler, AC",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "accounting",
+        "tax planning",
+        "advisory",
+        "fractional CFO"
+      ],
+      "address": "1301 Mercer St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-5553",
+      "website": "https://www.autreytoler.com/",
+      "hours_note": "",
+      "description": "Accounting firm on Mercer Street in Princeton providing tax planning and compliance, advisory services and fractional CFO support, with other offices in Mullens and Oceana.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "Business website",
+      "source_url": "https://www.autreytoler.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5035",
+      "slug": "lively-and-associates-cpas",
+      "name": "Lively & Associates, CPAs",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "CPA",
+        "accounting",
+        "tax"
+      ],
+      "address": "510 Stafford Dr",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-8771",
+      "website": "http://www.livelycpa.com/",
+      "hours_note": "",
+      "description": "Certified public accounting firm on Stafford Drive in Princeton offering accounting and financial services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "Business website",
+      "source_url": "http://www.livelycpa.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5036",
+      "slug": "fisher-and-hodges-cpas",
+      "name": "Fisher & Hodges CPAs",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "CPA",
+        "tax preparation",
+        "bookkeeping",
+        "small business accounting"
+      ],
+      "address": "908 Mercer St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-2470",
+      "website": "",
+      "hours_note": "",
+      "description": "CPA firm on Mercer Street in Princeton offering individual, small business and corporate tax preparation, accounting and bookkeeping.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "Yellow Pages accountants listing for Princeton, WV; Allbiz and Yelp business listings",
+      "source_url": "https://www.yellowpages.com/princeton-wv/accountants-certified-public",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5037",
+      "slug": "brown-edwards-cpa-bluefield-office",
+      "name": "Brown Edwards, CPA (Bluefield office)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "CPA",
+        "tax",
+        "financial planning",
+        "business advisory"
+      ],
+      "address": "1815 Jefferson St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-8157",
+      "website": "https://becpas.com/contact/bluefield/",
+      "hours_note": "",
+      "description": "Bluefield, West Virginia office of the regional accounting firm Brown Edwards, offering personal income tax and financial planning plus business tax, advisory and accounting services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "Business website (Bluefield office page)",
+      "source_url": "https://becpas.com/contact/bluefield/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5038",
+      "slug": "mercer-insurance-associates",
+      "name": "Mercer Insurance Associates",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance agency",
+        "Erie Insurance",
+        "auto insurance",
+        "home insurance",
+        "business insurance"
+      ],
+      "address": "502 Thorn St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-8000",
+      "website": "https://www.mercerinsuranceonline.com/",
+      "hours_note": "Mon-Fri 9-4:30",
+      "description": "Independent insurance agency on Thorn Street in Princeton, a hometown Erie Insurance agent since 1995, offering auto, home, business, life and health insurance.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "Business website; Progressive agent page; Erie Insurance agency listing",
+      "source_url": "https://www.mercerinsuranceonline.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5039",
+      "slug": "mark-wood-state-farm-insurance-agent",
+      "name": "Mark Wood - State Farm Insurance Agent",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "State Farm",
+        "insurance agent",
+        "auto insurance",
+        "home insurance",
+        "life insurance"
+      ],
+      "address": "1431 Honaker Ave",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-3130",
+      "website": "https://markwoodagency.com/",
+      "hours_note": "Mon-Fri 9-5, closed for lunch 12-1",
+      "description": "State Farm insurance agency on Honaker Avenue in Princeton offering auto, home, business, life and health insurance and annuities.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "State Farm agent website",
+      "source_url": "https://markwoodagency.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5040",
+      "slug": "walker-insurance-associates-bluefield-wv",
+      "name": "Walker Insurance Associates (Bluefield, WV)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance agency",
+        "Erie Insurance",
+        "independent agency",
+        "auto insurance",
+        "home insurance"
+      ],
+      "address": "3705 E Cumberland Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-3743",
+      "website": "https://www.walker-ins.net/",
+      "hours_note": "",
+      "description": "Independent insurance agency on East Cumberland Road in Bluefield, West Virginia, established in 1995, offering auto, home, business and life insurance, with other offices including North Tazewell.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "Business website; Erie Insurance agency listing",
+      "source_url": "https://www.walker-ins.net/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5041",
+      "slug": "coldwell-banker-hendrick-real-estate",
+      "name": "Coldwell Banker Hendrick Real Estate",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Real estate"
+      ],
+      "tags": [
+        "real estate agency",
+        "Coldwell Banker",
+        "homes",
+        "commercial property"
+      ],
+      "address": "409 Oakvale Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-5050",
+      "website": "https://hendricksells.com/",
+      "hours_note": "",
+      "description": "Real estate brokerage at 409 Oakvale Road in Princeton, formerly Coldwell Banker Yost and under new ownership since December 2025, serving Mercer County and nearby counties in West Virginia and Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RealEstateAgent",
+      "source": "Business website; WVVA (Dec 18, 2025) on the firm's new owner",
+      "source_url": "https://www.wvva.com/2025/12/18/local-real-estate-firm-has-new-owner/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5042",
+      "slug": "solutions-real-estate",
+      "name": "Solutions Real Estate",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Real estate"
+      ],
+      "tags": [
+        "real estate brokerage",
+        "homes",
+        "land"
+      ],
+      "address": "1416 Honaker Ave",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Real estate brokerage on Honaker Avenue in Princeton serving buyers and sellers of homes and land in the Mercer and Tazewell County area.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RealEstateAgent",
+      "source": "FastExpert company profile; LandSearch brokerage listing; Solutions Real Estate agent pages",
+      "source_url": "https://www.fastexpert.com/real-estate-companies/princeton-wv/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5043",
+      "slug": "fink-engineering-and-land-surveying-princeton-wv",
+      "name": "Fink Engineering & Land Surveying (Princeton, WV)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Business services & consulting"
+      ],
+      "tags": [
+        "land surveying",
+        "civil engineering",
+        "boundary surveys",
+        "site plans"
+      ],
+      "address": "414 Thorn St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-1605",
+      "website": "http://www.finkeng.com/",
+      "hours_note": "",
+      "description": "Family-owned land surveying and civil engineering firm on Thorn Street in Princeton, founded in 1970 and licensed in West Virginia and Virginia, with a second office in Christiansburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "ProfessionalService",
+      "source": "Business website",
+      "source_url": "http://www.finkeng.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5044",
+      "slug": "appalachian-engineering-and-surveying-bluefield-wv",
+      "name": "Appalachian Engineering & Surveying (Bluefield, WV)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Business services & consulting"
+      ],
+      "tags": [
+        "land surveying",
+        "engineering"
+      ],
+      "address": "212 College Ave",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-3481",
+      "website": "",
+      "hours_note": "",
+      "description": "Land surveying and engineering firm at 212 College Avenue in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "ProfessionalService",
+      "source": "Allbiz business listing; MapQuest listing; West Virginia Secretary of State business record (via OpenCorpData)",
+      "source_url": "https://www.mapquest.com/us/west-virginia/appalachian-engineering-surveying-3013733",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5045",
+      "slug": "edward-jones-jim-folmar-financial-advisor",
+      "name": "Edward Jones - Jim Folmar, Financial Advisor",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Business services & consulting"
+      ],
+      "tags": [
+        "financial advisor",
+        "Edward Jones",
+        "retirement planning",
+        "investments"
+      ],
+      "address": "195 Elmer St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-3462",
+      "website": "https://www.edwardjones.com/us-en/financial-advisor/jim-folmar",
+      "hours_note": "By appointment",
+      "description": "Edward Jones financial advisor office on Elmer Street in Princeton offering investment, retirement income and estate planning services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "ProfessionalService",
+      "source": "Edward Jones advisor page",
+      "source_url": "https://www.edwardjones.com/us-en/financial-advisor/jim-folmar",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-TZ3026",
+      "slug": "altizer-mcgraw-and-french-pllc",
+      "name": "Altizer, McGraw and French PLLC",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "real estate law",
+        "mineral law",
+        "personal injury",
+        "family law",
+        "elder law"
+      ],
+      "address": "164 Main St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-7979",
+      "website": "https://www.theamflawfirm.com/",
+      "hours_note": "",
+      "description": "Tazewell law firm at 164 Main Street whose predecessors date to 1904, handling real estate, mineral law, personal injury, family law and elder law.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "Business website contact page; Tazewell County Bar Association list on Virginia's Judicial System site",
+      "source_url": "https://www.theamflawfirm.com/contact-us/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3027",
+      "slug": "the-kelley-law-firm-bluefield-va",
+      "name": "The Kelley Law Firm (Bluefield, VA)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "personal injury",
+        "criminal defense",
+        "traffic"
+      ],
+      "address": "520 Virginia Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-2110",
+      "website": "https://davidkelleylaw.com/",
+      "hours_note": "",
+      "description": "Full-service law firm at 520 Virginia Avenue in Bluefield, Virginia, serving Tazewell, Bland and Giles counties in Virginia and Mercer and McDowell counties in West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "Business website; Tazewell County Bar Association list on Virginia's Judicial System site",
+      "source_url": "https://davidkelleylaw.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3028",
+      "slug": "the-charles-a-stacy-law-office-and-personal-injury-center-pllc-bluefield-va",
+      "name": "The Charles A. Stacy Law Office & Personal Injury Center, PLLC (Bluefield, VA)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "personal injury",
+        "workers compensation",
+        "criminal defense"
+      ],
+      "address": "2085 Virginia Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 322-3640",
+      "website": "https://www.stacylaw.net/",
+      "hours_note": "",
+      "description": "Law office on Virginia Avenue in Bluefield, Virginia, handling personal injury, workers' compensation and criminal defense.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "Business website; Tazewell County Bar Association list on Virginia's Judicial System site",
+      "source_url": "https://www.stacylaw.net/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3029",
+      "slug": "reliance-law-group-formerly-the-ratliff-law-firm",
+      "name": "Reliance Law Group (formerly The Ratliff Law Firm)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "personal injury",
+        "family law",
+        "real estate law",
+        "business law"
+      ],
+      "address": "1053 Cedar Valley Dr",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 522-1220",
+      "website": "https://www.reliancelawgroup.net/",
+      "hours_note": "",
+      "description": "Cedar Bluff law firm, formerly The Ratliff Law Firm, handling business and banking matters, personal injury, family law, disability and real estate, with a second office in Bristol.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "Business website; ReachAttorneys listing",
+      "source_url": "https://www.reliancelawgroup.net/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0161,
+      "lon": -81.7914
+    },
+    {
+      "id": "REAL-TZ3030",
+      "slug": "the-de-courcy-law-firm",
+      "name": "The de Courcy Law Firm",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Legal"
+      ],
+      "tags": [
+        "law firm",
+        "divorce",
+        "family law",
+        "general practice"
+      ],
+      "address": "172 Main St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-5523",
+      "website": "",
+      "hours_note": "",
+      "description": "Law firm at 172 Main Street in Tazewell, established in 1981, handling divorce, family law and general practice.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LegalService",
+      "source": "ReachAttorneys listing; Allbiz business listing; Tazewell County Bar Association list on Virginia's Judicial System site",
+      "source_url": "https://www.reachattorneys.com/lawyers/virginia/tazewell/the-de-courcy-law-firm/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3031",
+      "slug": "samuel-h-johnson-cpa-pllc",
+      "name": "Samuel H. Johnson, CPA, PLLC",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "CPA",
+        "tax",
+        "financial planning",
+        "wealth management",
+        "bookkeeping"
+      ],
+      "address": "154 Campbell Ln",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-1749",
+      "website": "https://www.samuelhjohnsoncpa.com/",
+      "hours_note": "",
+      "description": "CPA firm on Campbell Lane in Tazewell offering tax preparation and planning, accounting, payroll, financial and retirement planning, and IRS tax resolution.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "Business website contact page",
+      "source_url": "https://www.samuelhjohnsoncpa.com/contact.php",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3032",
+      "slug": "cook-associates-cpa-services-llc",
+      "name": "Cook Associates CPA Services, LLC",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "CPA",
+        "tax planning",
+        "audits",
+        "small business accounting"
+      ],
+      "address": "205 Lee St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 963-1003",
+      "website": "https://www.cookassociatescpa.com/",
+      "hours_note": "Mon-Fri 8:30-5",
+      "description": "CPA firm on Lee Street in Richlands providing tax planning and preparation, compilations, reviews and audits for individuals and small and medium businesses.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "Business website",
+      "source_url": "https://www.cookassociatescpa.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-TZ3033",
+      "slug": "michael-bandy-and-associates",
+      "name": "Michael Bandy & Associates",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Accounting & tax"
+      ],
+      "tags": [
+        "CPA",
+        "tax",
+        "bookkeeping",
+        "payroll",
+        "consulting"
+      ],
+      "address": "113 Tazewell Ave",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 963-1089",
+      "website": "https://bandycpa.com/",
+      "hours_note": "",
+      "description": "Certified public accounting firm on Tazewell Avenue in Richlands offering tax, accounting, bookkeeping, payroll and consulting services for individuals and small businesses.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AccountingService",
+      "source": "Business website",
+      "source_url": "https://bandycpa.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-TZ3034",
+      "slug": "huffman-insurance-agency",
+      "name": "Huffman Insurance Agency",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance agency",
+        "independent agency",
+        "auto insurance",
+        "home insurance",
+        "business insurance"
+      ],
+      "address": "2302 2nd St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-4016",
+      "website": "https://www.huffmanins.com/",
+      "hours_note": "Mon-Fri 8:30-5",
+      "description": "Locally owned independent insurance agency on Second Street in Richlands, incorporated in 1975, offering auto, home, business and life insurance.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "Business website; Erie Insurance agency listing; Progressive agent page",
+      "source_url": "https://www.huffmanins.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-TZ3035",
+      "slug": "walker-insurance-associates-north-tazewell",
+      "name": "Walker Insurance Associates (North Tazewell)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance agency",
+        "independent agency",
+        "auto insurance",
+        "home insurance"
+      ],
+      "address": "2838-A Riverside Dr",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-8322",
+      "website": "https://www.walker-ins.net/",
+      "hours_note": "",
+      "description": "North Tazewell office of Walker Insurance Associates, an independent insurance agency, on Riverside Drive.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "Business website (office list)",
+      "source_url": "https://www.walker-ins.net/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1768,
+      "lon": -81.4754
+    },
+    {
+      "id": "REAL-TZ3036",
+      "slug": "bluefield-insurance-agency-inc-bluefield-va",
+      "name": "Bluefield Insurance Agency, Inc. (Bluefield, VA)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance agency",
+        "independent agency",
+        "auto insurance"
+      ],
+      "address": "112 Spruce St",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-1555",
+      "website": "",
+      "hours_note": "Mon-Fri 10:30-5",
+      "description": "Independent insurance agency on Spruce Street in Bluefield, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "Progressive agent page; Virginia SCC business record (via OpenGovUS)",
+      "source_url": "https://www.progressiveagent.com/local-agent/virginia/bluefield/bluefield-insurance-agenc/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3037",
+      "slug": "chad-murray-state-farm-insurance-agent-tazewell",
+      "name": "Chad Murray - State Farm Insurance Agent (Tazewell)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "State Farm",
+        "insurance agent",
+        "auto insurance",
+        "home insurance",
+        "life insurance"
+      ],
+      "address": "161 Martingale Dr",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-7931",
+      "website": "https://www.statefarm.com/agent/us/va/tazewell/chad-murray-sd14g6zmcal",
+      "hours_note": "Mon-Fri 9-5",
+      "description": "State Farm insurance agency in Ben Bolt Office Park on Martingale Drive in Tazewell offering auto, home, life and financial products.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "State Farm agent page",
+      "source_url": "https://www.statefarm.com/agent/us/va/tazewell/chad-murray-sd14g6zmcal",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3038",
+      "slug": "bobbie-hale-state-farm-insurance-agent-richlands",
+      "name": "Bobbie Hale - State Farm Insurance Agent (Richlands)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "State Farm",
+        "insurance agent",
+        "auto insurance",
+        "home insurance",
+        "life insurance"
+      ],
+      "address": "313 Railroad Ave",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 963-1139",
+      "website": "https://www.statefarm.com/agent/us/va/richlands/bobbie-hale-tt8dy1ys000",
+      "hours_note": "Mon-Fri 9-5",
+      "description": "State Farm insurance agency on Railroad Avenue in Richlands, a second-generation agency, offering auto, home, life and financial products.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "State Farm agent page",
+      "source_url": "https://www.statefarm.com/agent/us/va/richlands/bobbie-hale-tt8dy1ys000",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-TZ3039",
+      "slug": "the-blankenship-agency-llc-nationwide",
+      "name": "The Blankenship Agency LLC (Nationwide)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "Nationwide",
+        "insurance agency",
+        "auto insurance",
+        "farm insurance",
+        "home insurance"
+      ],
+      "address": "",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-4861",
+      "website": "https://agency.nationwide.com/va/tazewell/24651/the-blankenship-agency-llc",
+      "hours_note": "",
+      "description": "Nationwide insurance agency in Tazewell offering auto, home, farm, commercial and powersports insurance.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "Nationwide agency page; Virginia SCC business record (via OpenCorpData)",
+      "source_url": "https://agency.nationwide.com/va/tazewell/24651/the-blankenship-agency-llc",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3040",
+      "slug": "century-21-prime-properties-inc",
+      "name": "CENTURY 21 Prime Properties, Inc.",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Real estate"
+      ],
+      "tags": [
+        "real estate brokerage",
+        "CENTURY 21",
+        "homes"
+      ],
+      "address": "1452 Fincastle Tpke",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-3870",
+      "website": "",
+      "hours_note": "",
+      "description": "CENTURY 21 real estate brokerage on Fincastle Turnpike in Tazewell.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RealEstateAgent",
+      "source": "CENTURY 21 office page; Virginia SCC business record (via OpenGovUS); Yelp listing",
+      "source_url": "https://www.century21.com/office/detail/va/tazewell/offices/century-21-prime-properties-inc/oid-P00400000FDdqUE45q1jhxagl6pqNcm3M4kd8mrd",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3041",
+      "slug": "premier-realty-bluefield-va",
+      "name": "Premier Realty (Bluefield, VA)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Real estate"
+      ],
+      "tags": [
+        "real estate agency",
+        "homes",
+        "land",
+        "commercial property"
+      ],
+      "address": "111 S College Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-6920",
+      "website": "https://www.premierrealtyhomeconnection.com/",
+      "hours_note": "",
+      "description": "Real estate agency at 111 South College Avenue in Bluefield, Virginia, handling homes, land and commercial property in the Bluefields, Princeton, Tazewell and surrounding areas.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RealEstateAgent",
+      "source": "Business website",
+      "source_url": "https://www.premierrealtyhomeconnection.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3042",
+      "slug": "heritage-properties-inc-bluefield-va",
+      "name": "Heritage Properties, Inc. (Bluefield, VA)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Real estate"
+      ],
+      "tags": [
+        "real estate agency",
+        "homes",
+        "farms",
+        "land"
+      ],
+      "address": "2005 Leatherwood Ln",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-2644",
+      "website": "https://www.heritage-properties.com/",
+      "hours_note": "",
+      "description": "Real estate office on Leatherwood Lane in Bluefield, Virginia, handling houses, land, farms and commercial property in Tazewell and Mercer counties.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RealEstateAgent",
+      "source": "Business website",
+      "source_url": "https://www.heritage-properties.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3043",
+      "slug": "edward-jones-christopher-benson-financial-advisor-bluefield-va",
+      "name": "Edward Jones - Christopher Benson, Financial Advisor (Bluefield, VA)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Business services & consulting"
+      ],
+      "tags": [
+        "financial advisor",
+        "Edward Jones",
+        "retirement planning",
+        "investments"
+      ],
+      "address": "9 Westwood Medical Park",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 322-3864",
+      "website": "https://www.edwardjones.com/us-en/financial-advisor/christopher-benson",
+      "hours_note": "Mon-Fri 8:30-4:30",
+      "description": "Edward Jones financial advisor office at Westwood Medical Park in Bluefield, Virginia, offering portfolio reviews, retirement and college savings strategies.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "ProfessionalService",
+      "source": "Edward Jones advisor page",
+      "source_url": "https://www.edwardjones.com/us-en/financial-advisor/christopher-benson",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3044",
+      "slug": "thompson-and-litton-tazewell-office",
+      "name": "Thompson & Litton (Tazewell office)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Business services & consulting"
+      ],
+      "tags": [
+        "engineering",
+        "surveying",
+        "architecture",
+        "civil engineering"
+      ],
+      "address": "329 W Main St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-7921",
+      "website": "https://www.t-l.com/",
+      "hours_note": "",
+      "description": "Tazewell office of Thompson & Litton, an engineering, surveying and architecture firm, at 329 West Main Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "ProfessionalService",
+      "source": "Business website contact page",
+      "source_url": "https://www.t-l.com/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3045",
+      "slug": "cecil-engineering-co-p-c",
+      "name": "Cecil Engineering Co., P.C.",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Business services & consulting"
+      ],
+      "tags": [
+        "land surveying",
+        "civil engineering",
+        "mineral land management"
+      ],
+      "address": "",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-2538",
+      "website": "https://www.cecilengineeringcompany.com/",
+      "hours_note": "",
+      "description": "Tazewell engineering and surveying firm established in 1981, providing land boundary and design surveying, civil engineering and mineral land management.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "ProfessionalService",
+      "source": "Business website",
+      "source_url": "https://www.cecilengineeringcompany.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
     }
   ]
 }
