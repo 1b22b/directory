@@ -78477,6 +78477,211 @@
       "source_url": "https://www.yelp.com/biz/clinch-mountain-amish-furniture-tazewell",
       "date_verified": "2026-12-26",
       "status": "real"
+    },
+    {
+      "id": "REAL-NI0180",
+      "slug": "home-furnishing-warehouse-hinton",
+      "name": "Home Furnishing Warehouse",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "home furnishings",
+        "furniture"
+      ],
+      "address": "123 Ballengee St",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-6220",
+      "website": "",
+      "hours_note": "Monday-Friday 12 PM to 5 PM; Saturday-Sunday closed",
+      "description": "Furniture and home furnishings store at 123 Ballengee Street in Hinton, listed by Yellow Pages as a furniture store.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yellow Pages; Yahoo Local",
+      "source_url": "https://www.yellowpages.com/hinton-wv/mip/home-furnishing-warehouse-6295173",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0181",
+      "slug": "whitten-construction-jumping-branch",
+      "name": "Whitten Construction LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "excavating contractor",
+        "site preparation",
+        "construction"
+      ],
+      "address": "524 Marvin Deeds Rd",
+      "town": "Jumping Branch",
+      "zip": "25969",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6112,
+      "lon": -81.0052,
+      "online_only": false,
+      "phone": "(304) 466-2500",
+      "website": "",
+      "hours_note": "Monday-Friday 8 AM to 5 PM; Saturday-Sunday closed",
+      "description": "Excavating contractor at 524 Marvin Deeds Road in Jumping Branch. The West Virginia Secretary of State lists the charter county as Summers and the business purpose as site preparation and other specialty trade contracting.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "West Virginia Secretary of State; AllBiz; CarrierSource",
+      "source_url": "https://apps.sos.wv.gov/business/corporations/organization.aspx?org=219941",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0182",
+      "slug": "hinton-excavating-llc-hinton",
+      "name": "Hinton Excavating LLC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavation",
+        "site preparation"
+      ],
+      "address": "811 Teddy Wills Rd",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Excavating company registered in June 2026 at 811 Teddy Wills Road in Hinton. The West Virginia business registration lists the charter county as Summers and the purpose as site preparation and other specialty trade contracting.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "West Virginia business registration via OpenCorpData",
+      "source_url": "https://opencorpdata.com/us-wv/623603",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0183",
+      "slug": "bland-cemetery-temple-hill-bland",
+      "name": "Bland Cemetery (Temple Hill)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "historic cemetery",
+        "town cemetery"
+      ],
+      "address": "83 Main St",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Historic cemetery at 83 Main Street in Bland, also known as Temple Hill Cemetery and Morning Star Cemetery. Bland County GIS parcels at the site include one owned as Town Cemetery.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Find a Grave; Bland County Historical Society VAGenWeb cemetery list",
+      "source_url": "https://www.findagrave.com/cemetery/2098379/bland-cemetery",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0184",
+      "slug": "rose-hill-cemetery-bastian",
+      "name": "Rose Hill Cemetery (Bastian)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "cemetery",
+        "historic cemetery"
+      ],
+      "address": "North Scenic Highway (Rt. 52)",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Cemetery on North Scenic Highway (Route 52) in Bastian, Bland County. Find a Grave lists more than 500 memorials, and Bland County GIS parcels at the site are owned as Rose Hill Cemetery.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Cemetery",
+      "source": "Find a Grave; Bland County Historical Society VAGenWeb cemetery list",
+      "source_url": "https://www.findagrave.com/cemetery/51935/rose-hill-cemetery",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0185",
+      "slug": "main-street-vape-and-tobacco-bland",
+      "name": "Main Street Vape & Tobacco (Bland)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "tobacco shop",
+        "vape shop",
+        "smoke shop"
+      ],
+      "address": "452 Main St",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "Monday-Saturday 10 AM to 7 PM; Sunday closed",
+      "description": "Tobacco and vape shop at 452 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Shisha.com",
+      "source_url": "https://www.shisha.com/listing/virginia/bland/main-street-vape-tobacco-bland-co/",
+      "date_verified": "2026-12-26",
+      "status": "real"
     }
   ]
 }

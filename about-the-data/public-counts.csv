@@ -15,10 +15,10 @@ top category,Shopping & Retail,,"Montgomery County, Virginia",66
 top category,Shopping & Retail,,"Floyd County, Virginia",25
 top category,Shopping & Retail,,"City of Radford, Virginia",16
 top category,Shopping & Retail,,"Tazewell County, Virginia",34
-top category,Shopping & Retail,,"Bland County, Virginia",7
+top category,Shopping & Retail,,"Bland County, Virginia",8
 top category,Shopping & Retail,,"Mercer County, West Virginia",58
 top category,Shopping & Retail,,"Monroe County, West Virginia",15
-top category,Shopping & Retail,,"Summers County, West Virginia",14
+top category,Shopping & Retail,,"Summers County, West Virginia",15
 top category,Auto,,"Giles County, Virginia",27
 top category,Auto,,"Pulaski County, Virginia",26
 top category,Auto,,"Montgomery County, Virginia",50
@@ -38,7 +38,7 @@ top category,"Home, Building & Trades",,"Tazewell County, Virginia",17
 top category,"Home, Building & Trades",,"Bland County, Virginia",4
 top category,"Home, Building & Trades",,"Mercer County, West Virginia",20
 top category,"Home, Building & Trades",,"Monroe County, West Virginia",10
-top category,"Home, Building & Trades",,"Summers County, West Virginia",1
+top category,"Home, Building & Trades",,"Summers County, West Virginia",3
 top category,Professional & Financial Services,,"Giles County, Virginia",17
 top category,Professional & Financial Services,,"Pulaski County, Virginia",36
 top category,Professional & Financial Services,,"Montgomery County, Virginia",93
@@ -115,7 +115,7 @@ top category,Community & Education,,"Montgomery County, Virginia",28
 top category,Community & Education,,"Floyd County, Virginia",21
 top category,Community & Education,,"City of Radford, Virginia",9
 top category,Community & Education,,"Tazewell County, Virginia",26
-top category,Community & Education,,"Bland County, Virginia",7
+top category,Community & Education,,"Bland County, Virginia",9
 top category,Community & Education,,"Mercer County, West Virginia",28
 top category,Community & Education,,"Monroe County, West Virginia",13
 top category,Community & Education,,"Summers County, West Virginia",12
@@ -255,10 +255,10 @@ subcategory,Shopping & Retail,Specialty stores,"Montgomery County, Virginia",20
 subcategory,Shopping & Retail,Specialty stores,"Floyd County, Virginia",3
 subcategory,Shopping & Retail,Specialty stores,"City of Radford, Virginia",7
 subcategory,Shopping & Retail,Specialty stores,"Tazewell County, Virginia",11
-subcategory,Shopping & Retail,Specialty stores,"Bland County, Virginia",1
+subcategory,Shopping & Retail,Specialty stores,"Bland County, Virginia",2
 subcategory,Shopping & Retail,Specialty stores,"Mercer County, West Virginia",19
 subcategory,Shopping & Retail,Specialty stores,"Monroe County, West Virginia",2
-subcategory,Shopping & Retail,Specialty stores,"Summers County, West Virginia",5
+subcategory,Shopping & Retail,Specialty stores,"Summers County, West Virginia",6
 subcategory,Shopping & Retail,Grocery stores,"Giles County, Virginia",6
 subcategory,Shopping & Retail,Grocery stores,"Pulaski County, Virginia",6
 subcategory,Shopping & Retail,Grocery stores,"Montgomery County, Virginia",15
@@ -458,7 +458,7 @@ subcategory,"Home, Building & Trades",Carpentry & remodeling,"Tazewell County, V
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Bland County, Virginia",2
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Mercer County, West Virginia",5
 subcategory,"Home, Building & Trades",Carpentry & remodeling,"Monroe County, West Virginia",1
-subcategory,"Home, Building & Trades",Carpentry & remodeling,"Summers County, West Virginia",0
+subcategory,"Home, Building & Trades",Carpentry & remodeling,"Summers County, West Virginia",2
 subcategory,"Home, Building & Trades",Landscaping,"Giles County, Virginia",2
 subcategory,"Home, Building & Trades",Landscaping,"Pulaski County, Virginia",1
 subcategory,"Home, Building & Trades",Landscaping,"Montgomery County, Virginia",2
@@ -1155,7 +1155,7 @@ subcategory,Community & Education,(no subcategory),"Montgomery County, Virginia"
 subcategory,Community & Education,(no subcategory),"Floyd County, Virginia",3
 subcategory,Community & Education,(no subcategory),"City of Radford, Virginia",2
 subcategory,Community & Education,(no subcategory),"Tazewell County, Virginia",10
-subcategory,Community & Education,(no subcategory),"Bland County, Virginia",1
+subcategory,Community & Education,(no subcategory),"Bland County, Virginia",3
 subcategory,Community & Education,(no subcategory),"Mercer County, West Virginia",11
 subcategory,Community & Education,(no subcategory),"Monroe County, West Virginia",5
 subcategory,Community & Education,(no subcategory),"Summers County, West Virginia",3
