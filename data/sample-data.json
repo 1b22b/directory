@@ -65788,6 +65788,1160 @@
       "status": "real",
       "lat": 37.0755,
       "lon": -81.5031
+    },
+    {
+      "id": "REAL-MC5046",
+      "slug": "concord-university",
+      "name": "Concord University",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "university",
+        "public university",
+        "Athens"
+      ],
+      "address": "Vermillion St",
+      "town": "Athens",
+      "zip": "24712",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 384-5422",
+      "website": "https://www.concord.edu/",
+      "hours_note": "",
+      "description": "Public university on Vermillion Street in Athens, West Virginia, serving Mercer County and the surrounding region.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "CollegeOrUniversity",
+      "source": "Concord University official site",
+      "source_url": "https://www.concord.edu/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4796,
+      "lon": -81.0347
+    },
+    {
+      "id": "REAL-MC5047",
+      "slug": "bluefield-state-university",
+      "name": "Bluefield State University",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "university",
+        "public university",
+        "Bluefield WV"
+      ],
+      "address": "219 Rock St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-4000",
+      "website": "https://bluefieldstate.edu/",
+      "hours_note": "",
+      "description": "Public university at 219 Rock Street in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "CollegeOrUniversity",
+      "source": "Bluefield State University campus information page",
+      "source_url": "https://bluefieldstate.edu/campuses/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5048",
+      "slug": "mercer-county-schools",
+      "name": "Mercer County Schools",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "school board",
+        "public schools",
+        "board of education"
+      ],
+      "address": "1403 Honaker Ave",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-1551",
+      "website": "https://boe.merc.k12.wv.us/",
+      "hours_note": "",
+      "description": "County school district office on Honaker Avenue in Princeton, overseeing Mercer County public schools.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "EducationalOrganization",
+      "source": "West Virginia Department of Education school directory, Mercer County",
+      "source_url": "https://wvde.state.wv.us/ed_directory?county_id=51",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5049",
+      "slug": "new-river-ctc-mercer-county-campus",
+      "name": "New River Community and Technical College - Mercer County Campus",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "community college",
+        "technical college",
+        "Princeton"
+      ],
+      "address": "304 New Hope Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-5858",
+      "website": "https://www.newriver.edu/mercer-county-campus/",
+      "hours_note": "Monday-Thursday 8 a.m.-5 p.m.; Friday 8 a.m.-4 p.m.",
+      "description": "Community and technical college campus on New Hope Road in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "CollegeOrUniversity",
+      "source": "New River Community and Technical College Mercer County Campus page",
+      "source_url": "https://www.newriver.edu/mercer-county-campus/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5050",
+      "slug": "mercer-county-technical-education-center",
+      "name": "Mercer County Technical Education Center",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "technical education",
+        "career and technical",
+        "high school"
+      ],
+      "address": "1397 Stafford Dr",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-9551",
+      "website": "",
+      "hours_note": "",
+      "description": "Public career and technical education center on Stafford Drive in Princeton, serving Mercer County high school students.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "EducationalOrganization",
+      "source": "New River Community and Technical College Mercer County Campus page; National Center for Education Statistics school directory (2025-2026)",
+      "source_url": "https://www.newriver.edu/mercer-county-campus/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5051",
+      "slug": "princeton-mercer-county-chamber-of-commerce",
+      "name": "Princeton-Mercer County Chamber of Commerce",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "chamber of commerce",
+        "business association",
+        "civic"
+      ],
+      "address": "1522 N Walker St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-1502",
+      "website": "https://www.frontiernet.net/~pmccc/",
+      "hours_note": "Monday-Friday 8:30 a.m.-4:30 p.m.",
+      "description": "Chamber of commerce on North Walker Street in Princeton serving businesses in Princeton and Mercer County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Organization",
+      "source": "Chamber website on frontiernet.net; Yahoo Local and The County Office listings",
+      "source_url": "https://www.frontiernet.net/~pmccc/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5052",
+      "slug": "greater-bluefield-chamber-of-commerce",
+      "name": "Greater Bluefield Chamber of Commerce",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "chamber of commerce",
+        "business association",
+        "civic",
+        "Bluefield WV"
+      ],
+      "address": "619 Bland St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-7184",
+      "website": "",
+      "hours_note": "",
+      "description": "Chamber of commerce on Bland Street in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Organization",
+      "source": "The County Office and Yahoo Local listings for the Bluefield Chamber of Commerce, 619 Bland Street, Bluefield, WV 24701",
+      "source_url": "https://www.thecountyoffice.com/bluefield-wv-chamber-of-commerce-510666/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5053",
+      "slug": "mercer-county-historical-society",
+      "name": "Mercer County Historical Society",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "historical society",
+        "local history",
+        "genealogy",
+        "Princeton"
+      ],
+      "address": "908 Harrison St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-9017",
+      "website": "https://mercercountyhistoricalsociety.net/",
+      "hours_note": "",
+      "description": "Historical society at 908 Harrison Street in Princeton, also listed as the Princeton Historical Society, supporting local history and genealogy research.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Mercer County Historical Society website; Visit Mercer County listing for the Princeton Historical Society at the same address and phone",
+      "source_url": "https://mercercountyhistoricalsociety.net/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5054",
+      "slug": "mercer-county-animal-shelter",
+      "name": "Mercer County Animal Shelter",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "animal shelter",
+        "adoption",
+        "pets"
+      ],
+      "address": "961 Shelter Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-2838",
+      "website": "https://mercercounty.wvanimalshelter.org/",
+      "hours_note": "Tuesday-Saturday 12-6 p.m.; closed Sunday, Monday and holidays",
+      "description": "County animal shelter on Shelter Road in Princeton, offering dogs and cats for adoption.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Mercer County Animal Shelter listing site; AnimalShelter.net shelter profile",
+      "source_url": "https://mercercounty.wvanimalshelter.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5055",
+      "slug": "community-action-of-south-eastern-west-virginia",
+      "name": "Community Action of South Eastern West Virginia (CASEWV)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "community action",
+        "Head Start",
+        "senior services",
+        "nonprofit"
+      ],
+      "address": "355 Bluefield Ave",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-3506",
+      "website": "https://www.casewv.org/",
+      "hours_note": "",
+      "description": "Community action agency on Bluefield Avenue in Bluefield, West Virginia, running programs that include Head Start and senior services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "CASEWV official site",
+      "source_url": "https://www.casewv.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5056",
+      "slug": "bluefield-union-mission",
+      "name": "Bluefield Union Mission",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Food pantries"
+      ],
+      "tags": [
+        "mission",
+        "food pantry",
+        "emergency assistance",
+        "nonprofit"
+      ],
+      "address": "2203 Bluefield Ave",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-8167",
+      "website": "https://bluefieldunionmission.org/",
+      "hours_note": "Monday-Tuesday 10 a.m.-4 p.m.; Wednesday-Saturday 9 a.m.-4 p.m.; Sunday 1-4 p.m.",
+      "description": "Christ-centered mission on Bluefield Avenue in Bluefield, West Virginia, serving people facing hardship since 1931.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Bluefield Union Mission official site, contact page",
+      "source_url": "https://bluefieldunionmission.org/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5057",
+      "slug": "wvu-extension-mercer-county",
+      "name": "WVU Extension - Mercer County",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "extension",
+        "4-H",
+        "community education"
+      ],
+      "address": "1500 W Main St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-3079",
+      "website": "https://extension.wvu.edu/mercer/",
+      "hours_note": "",
+      "description": "West Virginia University Extension office on West Main Street in Princeton, offering community education programs including 4-H.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "EducationalOrganization",
+      "source": "West Virginia University calendar place page for the Mercer County Extension Office",
+      "source_url": "https://cal.wvu.edu/mercer-extension-office",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5058",
+      "slug": "first-baptist-church-princeton-wv",
+      "name": "First Baptist Church (Princeton, WV)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "Baptist"
+      ],
+      "address": "1116 Mercer St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-8174",
+      "website": "https://www.fbcprincetonwv.com/",
+      "hours_note": "",
+      "description": "Baptist church on Mercer Street in Princeton, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Church website",
+      "source_url": "https://www.fbcprincetonwv.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5059",
+      "slug": "sacred-heart-catholic-church-princeton",
+      "name": "Sacred Heart Catholic Church (Princeton)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "Catholic"
+      ],
+      "address": "507 Harrison St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-3664",
+      "website": "https://sacredheartprinceton.org/",
+      "hours_note": "Office Monday-Thursday 9 a.m.-2 p.m.; closed Friday",
+      "description": "Catholic church on Harrison Street in Princeton, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Church website",
+      "source_url": "https://sacredheartprinceton.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5060",
+      "slug": "first-united-methodist-church-princeton",
+      "name": "First United Methodist Church (Princeton, WV)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "United Methodist"
+      ],
+      "address": "100 Center St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-2283",
+      "website": "https://princetonfumc.org/",
+      "hours_note": "Office Monday-Thursday 9 a.m.-3 p.m.; closed Friday",
+      "description": "United Methodist church on Center Street in downtown Princeton, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Church website",
+      "source_url": "https://princetonfumc.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-MC5061",
+      "slug": "first-presbyterian-church-bluefield-wv",
+      "name": "First Presbyterian Church (Bluefield, WV)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "Presbyterian",
+        "Bluefield WV"
+      ],
+      "address": "208 Tazewell St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-9727",
+      "website": "",
+      "hours_note": "",
+      "description": "Presbyterian church on Tazewell Street in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Presbyterian Church (U.S.A.) congregation page",
+      "source_url": "https://pcusa.org/congregation/first-church-bluefield-wv",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-MC5062",
+      "slug": "christ-episcopal-church-bluefield-wv",
+      "name": "Christ Episcopal Church (Bluefield, WV)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "Episcopal",
+        "Bluefield WV"
+      ],
+      "address": "200 Duhring St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-6861",
+      "website": "https://www.cecblf.org/",
+      "hours_note": "Office Tuesday-Thursday 9 a.m.-3 p.m.; Friday by appointment",
+      "description": "Episcopal church on Duhring Street in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Church website contact page; Episcopal Asset Map listing",
+      "source_url": "https://www.cecblf.org/contact.html",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-TZ3046",
+      "slug": "bluefield-university",
+      "name": "Bluefield University",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "university",
+        "private university",
+        "Christian university",
+        "Bluefield VA"
+      ],
+      "address": "3000 College Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(800) 872-0175",
+      "website": "https://www.bluefield.edu/",
+      "hours_note": "",
+      "description": "Private Christian university on College Avenue in Bluefield, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "CollegeOrUniversity",
+      "source": "Bluefield University official site",
+      "source_url": "https://www.bluefield.edu/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3047",
+      "slug": "southwest-virginia-community-college",
+      "name": "Southwest Virginia Community College",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "community college",
+        "Cedar Bluff"
+      ],
+      "address": "724 Dr Charles R King Rd",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-2555",
+      "website": "https://www.sw.edu/",
+      "hours_note": "Monday-Friday 7:45 a.m.-4:30 p.m.",
+      "description": "Community college on Dr. Charles R. King Road in Cedar Bluff, serving Tazewell County and southwest Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "CollegeOrUniversity",
+      "source": "Southwest Virginia Community College official site",
+      "source_url": "https://www.sw.edu/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0161,
+      "lon": -81.7914
+    },
+    {
+      "id": "REAL-TZ3048",
+      "slug": "tazewell-county-public-schools",
+      "name": "Tazewell County Public Schools",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "school board",
+        "public schools"
+      ],
+      "address": "506 Jeffersonville St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-5511",
+      "website": "https://www.tcpsva.org/",
+      "hours_note": "",
+      "description": "County school division office on Jeffersonville Street in Tazewell, overseeing Tazewell County public schools.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "EducationalOrganization",
+      "source": "Public School Review district profile for Tazewell County Public Schools",
+      "source_url": "https://www.publicschoolreview.com/virginia/tazewell-county-school-district/5103810-school-district",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3049",
+      "slug": "tazewell-county-career-and-technical-center",
+      "name": "Tazewell County Career & Technical Center",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "career and technical",
+        "technical education"
+      ],
+      "address": "260 Advantage Rd",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-2529",
+      "website": "",
+      "hours_note": "",
+      "description": "Public career and technical center on Advantage Road in Tazewell, part of Tazewell County Public Schools.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "EducationalOrganization",
+      "source": "National Center for Education Statistics school directory (2025-2026)",
+      "source_url": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&ID=510381001666",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3050",
+      "slug": "tazewell-county-chamber-of-commerce",
+      "name": "Tazewell County Chamber of Commerce",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "chamber of commerce",
+        "business association",
+        "civic"
+      ],
+      "address": "165 Chamber Dr",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-5091",
+      "website": "https://www.tazewellchamber.com/",
+      "hours_note": "",
+      "description": "Chamber of commerce on Chamber Drive in Tazewell, serving businesses across Tazewell County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Organization",
+      "source": "Chamber official site",
+      "source_url": "https://www.tazewellchamber.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3051",
+      "slug": "tazewell-county-historical-society",
+      "name": "Tazewell County Historical Society",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "historical society",
+        "local history",
+        "genealogy",
+        "Greever House"
+      ],
+      "address": "101 Fincastle Tpke",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 979-4192",
+      "website": "https://www.tazewellhistory.org/",
+      "hours_note": "",
+      "description": "Historical society founded in 1987, with its research office at the historic Greever House, 101 Fincastle Turnpike in Tazewell.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Tazewell County Historical Society official site",
+      "source_url": "https://www.tazewellhistory.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3052",
+      "slug": "tazewell-county-animal-shelter",
+      "name": "Tazewell County Animal Shelter",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "animal shelter",
+        "adoption",
+        "pets",
+        "Bluefield VA"
+      ],
+      "address": "736 Camp Joy Rd",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-5795",
+      "website": "https://tazewell.dogrescues.org/",
+      "hours_note": "Monday-Friday 12-5 p.m.; closed Saturday, Sunday and holidays",
+      "description": "County animal shelter on Camp Joy Road in Bluefield, Virginia, offering dogs and cats for adoption.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Tazewell County Animal Shelter listing maintained by the Dog Rescues Network",
+      "source_url": "https://tazewell.dogrescues.org/findus.php",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3053",
+      "slug": "clinch-valley-community-action",
+      "name": "Clinch Valley Community Action",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "community action",
+        "Head Start",
+        "senior services",
+        "nonprofit"
+      ],
+      "address": "1379 Tazewell Ave",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-5583",
+      "website": "https://clinchvalleycaa.org/",
+      "hours_note": "",
+      "description": "Community action agency in the Donald E. Neal Building on Tazewell Avenue in North Tazewell, with programs including Head Start, family crisis services and senior programs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Clinch Valley Community Action official site",
+      "source_url": "https://clinchvalleycaa.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1768,
+      "lon": -81.4754
+    },
+    {
+      "id": "REAL-TZ3054",
+      "slug": "labor-of-love-mission",
+      "name": "Labor of Love Mission",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Food pantries"
+      ],
+      "tags": [
+        "food pantry",
+        "mission",
+        "nonprofit"
+      ],
+      "address": "1379 Tazewell Ave",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 970-5323",
+      "website": "http://www.laboroflovemission.org/",
+      "hours_note": "",
+      "description": "Food pantry and mission behind the Clinch Valley Community Action building on Tazewell Avenue in North Tazewell, providing food and household items free of charge.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Labor of Love Mission official site",
+      "source_url": "http://www.laboroflovemission.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1768,
+      "lon": -81.4754
+    },
+    {
+      "id": "REAL-TZ3055",
+      "slug": "appalachian-agency-for-senior-citizens",
+      "name": "Appalachian Agency for Senior Citizens",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Senior services"
+      ],
+      "tags": [
+        "senior services",
+        "area agency on aging",
+        "nutrition"
+      ],
+      "address": "216 College Ridge Rd",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-4915",
+      "website": "https://aasc.org/",
+      "hours_note": "",
+      "description": "Area agency on aging on College Ridge Road in Cedar Bluff, providing senior services such as nutrition, in-home care and transit.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Appalachian Agency for Senior Citizens official contact page",
+      "source_url": "https://aasc.org/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0161,
+      "lon": -81.7914
+    },
+    {
+      "id": "REAL-TZ3056",
+      "slug": "virginia-cooperative-extension-tazewell-county",
+      "name": "Virginia Cooperative Extension - Tazewell County",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "extension",
+        "4-H",
+        "community education"
+      ],
+      "address": "2860 Riverside Dr",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-0405",
+      "website": "https://tazewell.ext.vt.edu/",
+      "hours_note": "Monday-Friday 8 a.m.-5 p.m.; closed for lunch noon-1 p.m.",
+      "description": "Virginia Cooperative Extension office on Riverside Drive in North Tazewell, offering agriculture, family and 4-H programs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "EducationalOrganization",
+      "source": "Virginia Cooperative Extension Tazewell County contact page",
+      "source_url": "https://tazewell.ext.vt.edu/contact.html",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1768,
+      "lon": -81.4754
+    },
+    {
+      "id": "REAL-TZ3057",
+      "slug": "main-street-united-methodist-church-tazewell",
+      "name": "Main Street United Methodist Church (Tazewell)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "United Methodist"
+      ],
+      "address": "118 Main St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-2519",
+      "website": "",
+      "hours_note": "",
+      "description": "United Methodist church on Main Street in Tazewell, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Holston Conference church directory",
+      "source_url": "https://www.holston.org/church/2692960",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-TZ3058",
+      "slug": "richlands-first-methodist-church",
+      "name": "Richlands First Methodist Church",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "Global Methodist"
+      ],
+      "address": "402 Suffolk Ave",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-4311",
+      "website": "https://richlandsfmc.org/",
+      "hours_note": "Sunday school 9:45 a.m.; worship 11 a.m.",
+      "description": "Global Methodist church on Suffolk Avenue in Richlands, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Church website",
+      "source_url": "https://richlandsfmc.org/who-we-are",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-TZ3059",
+      "slug": "parkview-baptist-church-bluefield-va",
+      "name": "Parkview Baptist Church (Bluefield, VA)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "Southern Baptist",
+        "Bluefield VA"
+      ],
+      "address": "101 Hockman Pike",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-1886",
+      "website": "https://parkviewbaptistva.com/",
+      "hours_note": "Office weekdays 9 a.m.-1 p.m.",
+      "description": "Southern Baptist church on Hockman Pike in Bluefield, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Church website",
+      "source_url": "https://parkviewbaptistva.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-TZ3060",
+      "slug": "cedar-bluff-community-church",
+      "name": "Cedar Bluff Community Church",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "community church"
+      ],
+      "address": "517 Honey Rock Rd",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 963-9797",
+      "website": "http://www.cbccministries.org/",
+      "hours_note": "",
+      "description": "Community church on Honey Rock Road in Cedar Bluff, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Church website",
+      "source_url": "http://www.cbccministries.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0161,
+      "lon": -81.7914
+    },
+    {
+      "id": "REAL-TZ3061",
+      "slug": "first-united-methodist-church-bluefield-va",
+      "name": "First United Methodist Church (Bluefield, VA)",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "United Methodist",
+        "Bluefield VA"
+      ],
+      "address": "200 S College Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-1466",
+      "website": "https://www.bluefieldfumc.org/",
+      "hours_note": "",
+      "description": "United Methodist church on South College Avenue in Bluefield, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Church website; Holston Conference church directory",
+      "source_url": "https://www.bluefieldfumc.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
     }
   ]
 }
