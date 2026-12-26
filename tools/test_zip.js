@@ -139,4 +139,28 @@ ok(topRows.reduce((a,r)=>a+Number(r.split(',').pop()),0)>=realN&&dp.includes('<t
 ok(!dp.includes('noindex')&&sitemap.includes('/about-the-data/</loc>'),'data page is indexable and is in sitemap.xml');
 ok(['index.html','giles/index.html','listing/'+allListings.find(l=>l.status==='real').slug+'.html'].every(f=>fs.readFileSync(path.join(root,f),'utf8').includes('href="../about-the-data/"')||fs.readFileSync(path.join(root,f),'utf8').includes('href="about-the-data/"')),'footer link to the data page is on the home, county and listing pages');
 ok(!fs.readFileSync(path.join(root,'index.html'),'utf8').includes('class="tag"')&&!fs.readFileSync(path.join(root,'giles/index.html'),'utf8').includes('class="tag"'),'header tagline/intro text is removed from the home and county pages');
+
+// 15. permanently closed businesses page: public, indexable, in the sitemap, linked beside "About the data", and free of private fields
+const closedPath=path.join(root,'closed/index.html');
+ok(fs.existsSync(closedPath),'closed/index.html exists');
+const cp=fs.existsSync(closedPath)?fs.readFileSync(closedPath,'utf8'):'';
+const closedData=JSON.parse(fs.readFileSync(path.join(root,'data/closed-businesses.json'),'utf8'));
+const closedList=closedData.businesses||[];
+const CLOSED_OK=['name','former_names','town','county','state','address','category','summary','current_listing_slug','current_listing_name'];
+ok(closedList.length>0&&closedList.every(b=>Object.keys(b).every(k=>CLOSED_OK.includes(k))),'data/closed-businesses.json has '+closedList.length+' entries with public fields only');
+ok(!/"(note|web_presence|web_presence_note)"\s*:/.test(JSON.stringify(closedData))&&!/unverified/i.test(JSON.stringify(closedData)+cp),'closed businesses data and page have no note, web_presence, web_presence_note, or unverified text');
+ok(cp.includes('<title>Permanently Closed Businesses — New River Directory</title>')&&cp.includes('<link rel="canonical" href="https://nrvdirectory.com/closed/">'),'closed page has the public title and canonical https://nrvdirectory.com/closed/');
+ok(!cp.includes('noindex')&&sitemap.includes('<loc>https://nrvdirectory.com/closed/</loc>'),'closed page is indexable and is in sitemap.xml');
+const expectLocs=1+Object.keys(loc).length+data.listings.length+2;
+ok(locs.length===expectLocs,'sitemap.xml has '+locs.length+' URLs (home, '+Object.keys(loc).length+' counties, '+data.listings.length+' listings, about the data, closed businesses)');
+const activeSlugs=new Set(data.listings.map(l=>l.slug));
+const activeNames=new Set(data.listings.map(l=>String(l.name).toLowerCase()));
+ok(closedList.every(b=>!activeNames.has(String(b.name).toLowerCase())),'no permanently closed entry is also an active listing name');
+ok(closedList.every(b=>!b.current_listing_slug||(activeSlugs.has(b.current_listing_slug)&&cp.includes('../listing/'+b.current_listing_slug+'.html'))),'each current occupant named on the closed page is an active listing and is linked');
+ok(closedList.every(b=>cp.includes(b.name.replace(/&/g,'&amp;').replace(/'/g,'&#x27;'))||cp.includes(b.name)),'closed page names all '+closedList.length+' closed businesses');
+const footerPages=['index.html','about-the-data/index.html','closed/index.html'].concat(Object.keys(loc).map(k=>k+'/index.html')).concat(data.listings.map(l=>'listing/'+l.slug+'.html'));
+const missingFooter=footerPages.filter(f=>{ const t=fs.readFileSync(path.join(root,f),'utf8'); return !t.includes('>About the data</a>')||!t.includes('>Permanently Closed Businesses</a>'); });
+ok(missingFooter.length===0,'footer links to About the data and Permanently Closed Businesses are on all '+footerPages.length+' generated pages'+(missingFooter.length?': '+missingFooter.slice(0,5):''));
+ok(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('href="closed/">Permanently Closed Businesses</a>')&&fs.readFileSync(path.join(root,'giles/index.html'),'utf8').includes('href="../closed/">Permanently Closed Businesses</a>')&&fs.readFileSync(path.join(root,'listing/'+data.listings[0].slug+'.html'),'utf8').includes('href="../closed/">Permanently Closed Businesses</a>')&&cp.includes('href="../closed/" aria-current="page">Permanently Closed Businesses</a>'),'closed-page footer links use the right relative path from the root, county, listing, and closed pages');
+ok(!JSON.stringify(data).includes('closed-businesses')&&!fs.readFileSync(path.join(root,'data/sample-data.js'),'utf8').includes('closed-businesses'),'active listing data does not load the closed businesses file');
 console.log('\nAll '+n+' checks passed.');

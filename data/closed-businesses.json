@@ -1,0 +1,192 @@
+{
+  "_comment": "Public historical list of businesses confirmed permanently closed. Kept separate from data/sample-data.json so active search, filters, and counts include only open businesses.",
+  "businesses": [
+    {
+      "name": "Hometown Auto Mart",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "address": "2733 Virginia Ave",
+      "category": "Auto"
+    },
+    {
+      "name": "Larry's Repair",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "address": "303 Poplar St.",
+      "category": "Auto"
+    },
+    {
+      "name": "Narrows Auto Repair",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "address": "725 Main St.",
+      "category": "Auto"
+    },
+    {
+      "name": "Stables Garage",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "address": "319 Poplar St.",
+      "category": "Auto"
+    },
+    {
+      "name": "The Iron Skillet",
+      "former_names": [
+        "Anna's Restaurant"
+      ],
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "address": "100 Monroe St",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "Blue Moon Cafe",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "Tidal Wave Seafood",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "address": "124 MacArthur Ln",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "Four Seasons Handyman",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "category": "Home, Building & Trades"
+    },
+    {
+      "name": "New River Valley Pawn LLC",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "address": "2721 Virginia Ave",
+      "category": "Shopping & Retail"
+    },
+    {
+      "name": "Light's Exxon (R. W. Lights)",
+      "town": "Narrows",
+      "county": "Giles",
+      "state": "VA",
+      "address": "2841 Virginia Ave",
+      "category": "Auto",
+      "summary": "Former Exxon station at this address.",
+      "current_listing_slug": "butler-boys-narrows",
+      "current_listing_name": "Butler Boys"
+    },
+    {
+      "name": "Deer Country Restaurant",
+      "town": "Pembroke",
+      "county": "Giles",
+      "state": "VA",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "Lost in Taste",
+      "town": "Pembroke",
+      "county": "Giles",
+      "state": "VA",
+      "category": "Food & Drink",
+      "summary": "Kino's Restaurant is now at the same location."
+    },
+    {
+      "name": "New River Grill",
+      "town": "Pembroke",
+      "county": "Giles",
+      "state": "VA",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "El Ranchero Mexican Restaurant",
+      "town": "Pearisburg",
+      "county": "Giles",
+      "state": "VA",
+      "address": "165 Kinter Way",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "J & J Grocery",
+      "town": "Pearisburg",
+      "county": "Giles",
+      "state": "VA",
+      "address": "2909 Pulaski Giles Turnpike",
+      "category": "Shopping & Retail"
+    },
+    {
+      "name": "Yasou Pawn & Country",
+      "town": "Pearisburg",
+      "county": "Giles",
+      "state": "VA",
+      "address": "110 S Main St",
+      "category": "Shopping & Retail"
+    },
+    {
+      "name": "Mikie's 7th",
+      "town": "Newport",
+      "county": "Giles",
+      "state": "VA",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "The Greeks' Restaurant & Grill",
+      "town": "Blacksburg",
+      "county": "Montgomery",
+      "state": "VA",
+      "address": "610 N Main St",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "Lucie Monroe's Mediterranean Cafe",
+      "town": "Blacksburg",
+      "county": "Montgomery",
+      "state": "VA",
+      "address": "1301 S Main St",
+      "category": "Food & Drink",
+      "summary": "A different business, Playa Bowls, is now at this location."
+    },
+    {
+      "name": "Aly's Family Italian Restaurant",
+      "town": "Christiansburg",
+      "county": "Montgomery",
+      "state": "VA",
+      "address": "3204 Riner Rd",
+      "category": "Food & Drink",
+      "summary": "Pizano restaurant is now at this location."
+    },
+    {
+      "name": "Great Road on Main",
+      "town": "Christiansburg",
+      "county": "Montgomery",
+      "state": "VA",
+      "address": "100 W Main St",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "Sam's Hot Dog Stand",
+      "town": "Christiansburg",
+      "county": "Montgomery",
+      "state": "VA",
+      "address": "1715 N Franklin St",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "Nobby's Kitchen",
+      "town": "Fairlawn",
+      "county": "Pulaski",
+      "state": "VA",
+      "address": "1700 1st St",
+      "category": "Food & Drink"
+    }
+  ]
+}

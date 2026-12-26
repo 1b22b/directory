@@ -10,6 +10,7 @@ Writes (all paths relative to the repo root):
                                    its listings pre-rendered as plain HTML (search engines see them);
                                    js/app.js then layers the live ZIP/keyword search on top
   listing/<slug>.html              one page per listing (design B)
+  closed/index.html                Permanently Closed Businesses, from data/closed-businesses.json
   sitemap.xml, robots.txt
 
 Standard library only; written for Python 3.6 and newer. Re-run it after editing the data file.
@@ -278,13 +279,14 @@ def landing_page(listings, loc=None):
 <ul class="doc-list" id="results">%(items)s</ul>
 <p class="pitches">Note: ZIP distances use Census ZIP-area center points, so they are approximate. Listing positions come from the address where known, otherwise the town ZIP center.</p>
 </main>
-<footer class="footband">%(locales)s<p>New River Directory. Photos from Wikimedia Commons are credited in <a href="%(base)sphoto-credits.csv">photo-credits.csv</a>.</p><p class="data-link"><a href="%(base)sabout-the-data/">About the data</a></p></footer>
+<footer class="footband">%(locales)s<p>New River Directory. Photos from Wikimedia Commons are credited in <a href="%(base)sphoto-credits.csv">photo-credits.csv</a>.</p><p class="data-link">%(footerlinks)s</p></footer>
 %(scope)s<script src="%(base)sdata/sample-data.js"></script><script src="%(base)sdata/zips.js"></script>
 <script src="%(base)sjs/search.js"></script><script src="%(base)sjs/app.js"></script>
 </body></html>
 ''' % dict(title=esc(title), meta=esc(meta), robots=robots_meta(), canon=canon, base=base, ld=ld_tags, head=head_block, wavy=WAVY,
            locales=locales_nav(base, loc["slug"] if loc else None), crumbs=crumbs, tiles=tiles_html(listings, sample), bar=bar, radius=radius_opts,
-           status=status, items="".join(doc_li(l, base, sample) for l in listings), scope=scope)
+           status=status, items="".join(doc_li(l, base, sample) for l in listings), scope=scope,
+           footerlinks=footer_links(base))
 
 
 # ---------------------------------------------------------------- listing pages (design B)
@@ -507,7 +509,7 @@ def listing_page(l):
            former=former_businesses_html(l), history=photo_history_html(l),
            map=listing_map_html(l), mapscript='<script src="../js/nrv-map.js" defer></script>',
            foot=('Prototype with invented sample data. The listing image is the "NRV Business" placeholder until a real photo is added.' if not is_real(l)
-                 else 'The listing image is the "NRV Business" placeholder until a photo is added.') + ' <a href="../about-the-data/">About the data</a>')
+                 else 'The listing image is the "NRV Business" placeholder until a photo is added.') + ' ' + footer_links("../"))
 
 
 # ---------------------------------------------------------------- public data page
@@ -627,11 +629,127 @@ def write_data_page(data):
 <ul class="jump">%(nav)s</ul>
 %(subs)s
 </main>
-<footer class="footband">%(locales)s<p>New River Directory. Photos from Wikimedia Commons are credited in <a href="../photo-credits.csv">photo-credits.csv</a>.</p><p class="data-link"><a href="../%(page)s/" aria-current="page">About the data</a></p></footer>
+<footer class="footband">%(locales)s<p>New River Directory. Photos from Wikimedia Commons are credited in <a href="../photo-credits.csv">photo-credits.csv</a>.</p><p class="data-link">%(footerlinks)s</p></footer>
 </body></html>
 ''' % dict(title=esc(title), meta=esc(meta), robots=robots_meta(), domain=DOMAIN, page=DATA_PAGE, mini=mini, intro=intro, csv=DATA_CSV,
-           grid=grid, nav="".join(subs_nav), subs="\n".join(subs_html), locales=locales_nav("../"))
+           grid=grid, nav="".join(subs_nav), subs="\n".join(subs_html), locales=locales_nav("../"),
+           footerlinks=footer_links("../", "about"))
     write("%s/index.html" % DATA_PAGE, page)
+
+
+# ---------------------------------------------------------------- footer links and closed businesses page
+CLOSED_PAGE = "closed"
+CLOSED_DATA = os.path.join("data", "closed-businesses.json")
+CLOSED_FIELDS = ("name", "former_names", "town", "county", "state", "address", "category", "summary",
+                 "current_listing_slug", "current_listing_name")
+
+
+def footer_links(base, current=None):
+    """'About the data' and 'Permanently Closed Businesses' links for the footer. base is "" at the root, "../" one level down."""
+    about = '<a href="%s%s/"%s>About the data</a>' % (base, DATA_PAGE, ' aria-current="page"' if current == "about" else "")
+    closed = '<a href="%s%s/"%s>Permanently Closed Businesses</a>' % (base, CLOSED_PAGE, ' aria-current="page"' if current == "closed" else "")
+    return about + " &middot; " + closed
+
+
+def county_full(county, state):
+    for loc in LOCALITIES:
+        if loc["county"] == county and loc["state"] == state:
+            return loc["full"]
+    return county_label({"county": county, "state": state})
+
+
+def write_closed_page(data):
+    """Writes closed/index.html from data/closed-businesses.json: businesses confirmed permanently closed,
+    kept as a historical reference and never mixed into the active listings or search."""
+    path = os.path.join(ROOT, CLOSED_DATA)
+    entries = []
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            entries = json.load(f).get("businesses", [])
+    active = dict((l["slug"], l) for l in data["listings"])
+    clean = []
+    for e in entries:
+        extra = [k for k in e if k not in CLOSED_FIELDS]
+        if extra:
+            raise SystemExit("%s: %s has fields that are not public: %s" % (CLOSED_DATA, e.get("name"), ", ".join(sorted(extra))))
+        slug = e.get("current_listing_slug")
+        if slug and slug not in active:
+            raise SystemExit("%s: %s links to %s, which is not an active listing" % (CLOSED_DATA, e.get("name"), slug))
+        clean.append(e)
+
+    def sort_key(e):
+        return (county_full(e.get("county", ""), e.get("state", "VA")).lower(), (e.get("town") or "").lower(), e["name"].lower())
+
+    groups = []   # [(county label, [(town, [entries])])]
+    for e in sorted(clean, key=sort_key):
+        clabel = county_full(e.get("county", ""), e.get("state", "VA"))
+        if not groups or groups[-1][0] != clabel:
+            groups.append((clabel, []))
+        towns = groups[-1][1]
+        town = e.get("town") or ""
+        if not towns or towns[-1][0] != town:
+            towns.append((town, []))
+        towns[-1][1].append(e)
+
+    sections = []
+    for clabel, towns in groups:
+        parts = ['<section class="closed-county"><h2 class="sec">%s</h2>' % esc(clabel)]
+        for town, items in towns:
+            if town:
+                parts.append("<h3>%s</h3>" % esc(town))
+            lis = []
+            for e in items:
+                bits = ['<span class="closed-name">%s</span>' % esc(e["name"])]
+                former = [x for x in (e.get("former_names") or []) if x]
+                if former:
+                    bits.append('<span class="closed-former">formerly %s</span>' % esc(", ".join(former)))
+                where = ", ".join(x for x in [e.get("address") or "", e.get("town") or ""] if x)
+                if where:
+                    bits.append('<span class="closed-where">%s</span>' % esc(where))
+                if e.get("category"):
+                    bits.append('<span class="closed-cat">%s</span>' % esc(e["category"]))
+                if e.get("summary"):
+                    bits.append('<span class="closed-summary">%s</span>' % esc(e["summary"]))
+                slug = e.get("current_listing_slug")
+                if slug:
+                    bits.append('<span class="closed-now">Now occupied by <a href="../listing/%s.html">%s</a></span>'
+                                % (esc(slug), esc(e.get("current_listing_name") or active[slug]["name"])))
+                lis.append('<li>%s</li>' % '<span class="closed-sep"> &middot; </span>'.join(bits))
+            parts.append('<ul class="closed-list">%s</ul>' % "".join(lis))
+        parts.append("</section>")
+        sections.append("\n".join(parts))
+
+    n = len(clean)
+    title = "Permanently Closed Businesses \u2014 New River Directory"
+    meta = ("Businesses in the New River Valley and nearby counties that are permanently closed, kept as a historical "
+            "reference separate from the active listings in the New River Directory.")
+    intro = ("<p>These %d businesses are permanently closed. They are kept here as a historical reference, "
+             "separate from the active listings, so they do not appear in the directory's search results.</p>"
+             "<p>Where another business now occupies the same location, that is noted with the entry.</p>") % n
+    mini = ('<a class="mini-logo" href="../index.html" aria-label="NRV Directory home"><svg viewBox="0 0 128 128" width="34" height="34" aria-hidden="true"> <g transform="translate(2.000 2.000) scale(1.03333)"> <defs><clipPath id="mini"><circle cx="60" cy="60" r="53.5"/></clipPath><linearGradient id="minisky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6eff4"/><stop offset="1" stop-color="#f7faf8"/></linearGradient><linearGradient id="miniriv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b8fb0"/><stop offset="1" stop-color="#2f627f"/></linearGradient></defs> <circle cx="60" cy="60" r="58" fill="#f7faf8" stroke="#3d5a3a" stroke-width="4"/> <circle cx="60" cy="60" r="54.6" fill="none" stroke="#2f627f" stroke-width="1.1"/> <g clip-path="url(#mini)"> <rect x="0" y="0" width="120" height="120" fill="url(#minisky)"/> <path d="M2 66 C12 60 18 50 27 52 C34 53 38 44 45 46 C52 48 56 58 64 55 C72 52 78 40 86 43 C94 46 100 56 118 52 L118 120 L2 120 Z" fill="#8fae93"/> <path d="M2 76 C10 70 16 60 24 62 C31 64 36 55 43 58 C49 60.5 52 67 57 70 C60 71.8 63 71.8 66 70 C71 67 76 53 85 55 C93 58 101 68 118 64 L118 120 L2 120 Z" fill="#5f7f5a"/> <path d="M2 88 C9 82 14 72 22 74 C29 76 34 68 40 71 C45 73.5 50 70 57.5 70.5 C57.5 75.5 61.0 79.0 59.5 83.5 C58.0 88.0 48.0 89.0 44.0 94.0 C40.0 99.0 42.5 104.5 45.5 110.0 C47.0 113.0 46.5 117.0 45.0 122.0 L2 122 Z" fill="#3d5a3a"/> <path d="M65.5 70.5 C72 68 77 66 86 69 C94 70 99 78 106 76 C111 74.5 114 76 118 75 L118 122 L62.5 122 C64.0 118.0 65.5 114.5 64.5 111.0 C63.0 105.5 52.0 104.0 53.5 97.5 C55.0 91.0 67.0 90.0 68.5 84.5 C70.0 79.0 66.0 76.0 65.5 70.5 Z" fill="#3d5a3a"/> <path d="M57.5 70.5 C57.5 75.5 61.0 79.0 59.5 83.5 C58.0 88.0 48.0 89.0 44.0 94.0 C40.0 99.0 42.5 104.5 45.5 110.0 C47.0 113.0 46.5 117.0 45.0 122.0 L62.5 122 C64.0 118.0 65.5 114.5 64.5 111.0 C63.0 105.5 52.0 104.0 53.5 97.5 C55.0 91.0 67.0 90.0 68.5 84.5 C70.0 79.0 66.0 76.0 65.5 70.5 Z" fill="url(#miniriv)"/> <path d="M62 75 C64 78.5 65.5 80.5 64.5 84 C63.5 87.5 55 89.5 52 93.5" fill="none" stroke="#cfe3ef" stroke-width="1.3" stroke-linecap="round" opacity=".9"/> <path d="M49 100 C48.5 104 54 106 56.5 109.5" fill="none" stroke="#cfe3ef" stroke-width="1.6" stroke-linecap="round" opacity=".85"/> </g></g> </svg><span>NRV Directory</span></a>')
+    page = '''<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%(title)s</title>
+<meta name="description" content="%(meta)s">
+%(robots)s<link rel="canonical" href="%(domain)s/%(page)s/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css"><link rel="stylesheet" href="../css/listing.css"><link rel="stylesheet" href="../css/landing.css"><link rel="stylesheet" href="../css/data.css">
+</head>
+<body class="datapage"><header class="topbar">%(mini)s<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <span>Permanently Closed Businesses</span></nav></header>
+<main class="wrap data closed">
+<h1>Permanently Closed Businesses</h1>
+<div class="intro">%(intro)s</div>
+%(sections)s
+</main>
+<footer class="footband">%(locales)s<p>New River Directory. Photos from Wikimedia Commons are credited in <a href="../photo-credits.csv">photo-credits.csv</a>.</p><p class="data-link">%(footerlinks)s</p></footer>
+</body></html>
+''' % dict(title=esc(title), meta=esc(meta), robots=robots_meta(), domain=DOMAIN, page=CLOSED_PAGE, mini=mini,
+           intro=intro, sections="\n".join(sections), locales=locales_nav("../"), footerlinks=footer_links("../", "closed"))
+    write("%s/index.html" % CLOSED_PAGE, page)
+    return n
 
 
 # ---------------------------------------------------------------- main
@@ -765,6 +883,8 @@ def main():
     update_map_live(listings)
     write_data_page(data)
     urls.append("%s/%s/" % (DOMAIN, DATA_PAGE))
+    n_closed = write_closed_page(data)
+    urls.append("%s/%s/" % (DOMAIN, CLOSED_PAGE))
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join("  <url><loc>%s</loc></url>\n" % u for u in urls) + "</urlset>\n")
     write("robots.txt", "# NRV Directory. Search engines may crawl the site.\n"
@@ -781,8 +901,8 @@ def main():
         if fn.endswith(".html") and fn not in keep:
             os.remove(os.path.join(ldir, fn))
             print("removed stale listing/%s" % fn)
-    print("Built index.html, %d county pages, %d listing pages, sitemap.xml (%d URLs)."
-          % (len(LOCALITIES), len(listings), len(urls)))
+    print("Built index.html, %d county pages, %d listing pages, closed/index.html (%d closed businesses), sitemap.xml (%d URLs)."
+          % (len(LOCALITIES), len(listings), n_closed, len(urls)))
 
 
 if __name__ == "__main__":

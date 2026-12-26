@@ -19,3 +19,11 @@
 .footband .data-link { margin:10px 0 0; font-size:13px; }
 .foot a[href$="about-the-data/"] { margin-left:6px; }
 @media (max-width:560px) { .dtable { font-size:13px; } .dtable th, .dtable td { padding:5px 6px; } .data h1 { font-size:30px; } }
+
+/* Permanently Closed Businesses page (closed/) */
+.closed-county { margin-top:8px; }
+.closed-list { list-style:none; margin:4px 0 14px; padding:0; }
+.closed-list li { padding:7px 0; border-bottom:1px solid var(--rule); }
+.closed-list .closed-name { font-weight:bold; }
+.closed-list .closed-sep { color:var(--muted); }
+.closed-list .closed-former, .closed-list .closed-cat { color:var(--muted); }
