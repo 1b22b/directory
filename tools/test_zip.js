@@ -57,8 +57,14 @@ ok(zips['24715']&&zips['24715'].town==='Bramwell'&&zips['24724']&&zips['24724'].
 const tzTowns=data.listings.filter(l=>l.county==='Tazewell').map(l=>l.town);
 ok(tzTowns.length>0&&S.search(data,zips,{zip:'24651',radius:0}).results[0].listing.county==='Tazewell','24651 (Tazewell, VA) ranks a Tazewell County listing first');
 ok(S.search(data,zips,{zip:'24701',radius:0}).results[0].listing.county==='Mercer','24701 (Bluefield, WV) still ranks a Mercer County listing first');
+// 8c. Bland County, VA: ZIP table entries are Virginia, and Bland ZIPs rank Bland County listings first
+['24315','24314','24366','24318'].forEach(z=>ok(zips[z]&&zips[z].state==='VA'&&zips[z].town,'ZIP '+z+' ('+(zips[z]&&zips[z].town)+') has a centroid, a town name, and state VA'));
+ok(zips['24315'].town==='Bland'&&zips['24314'].town==='Bastian'&&zips['24366'].town==='Rocky Gap'&&zips['24318'].town==='Ceres','Bland County ZIP towns are Bland, Bastian, Rocky Gap, and Ceres');
+ok(data.listings.some(l=>l.county==='Bland'&&l.state==='VA'),'Bland County has listings');
+ok(S.search(data,zips,{zip:'24315',radius:0}).results[0].listing.county==='Bland','24315 (Bland, VA) ranks a Bland County listing first');
+ok(S.search(data,zips,{zip:'24314',radius:0}).results[0].listing.county==='Bland','24314 (Bastian, VA) ranks a Bland County listing first');
 // 9. built pages: every county page lists only its own county's listings; sitemap covers all pages
-const loc={giles:['Giles','VA'],pulaski:['Pulaski','VA'],montgomery:['Montgomery','VA'],floyd:['Floyd','VA'],radford:['Radford','VA'],tazewell:['Tazewell','VA'],'mercer-wv':['Mercer','WV'],'monroe-wv':['Monroe','WV']};
+const loc={giles:['Giles','VA'],pulaski:['Pulaski','VA'],montgomery:['Montgomery','VA'],floyd:['Floyd','VA'],radford:['Radford','VA'],tazewell:['Tazewell','VA'],bland:['Bland','VA'],'mercer-wv':['Mercer','WV'],'monroe-wv':['Monroe','WV']};
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 Object.keys(loc).forEach(k=>{
   const page=fs.readFileSync(path.join(root,k,'index.html'),'utf8');
@@ -70,7 +76,7 @@ Object.keys(loc).forEach(k=>{
 data.listings.forEach(l=>{ if(!sitemap.includes('/listing/'+l.slug+'.html')) throw new Error('missing from sitemap: '+l.slug); }); ok(true,'all '+data.listings.length+' listing pages are in sitemap.xml');
 // 10. real data: Giles and Montgomery auto listings
 const real=data.listings.filter(l=>l.status==='real');
-ok(real.length>=26&&real.every(l=>(['Giles','Montgomery','Pulaski','Radford','Floyd','Tazewell'].includes(l.county)&&l.state==='VA')||(['Monroe','Mercer'].includes(l.county)&&l.state==='WV')),real.length+' real listings, all in Giles, Montgomery, Pulaski, Radford, Floyd, or Tazewell, VA, or Monroe or Mercer, WV');
+ok(real.length>=26&&real.every(l=>(['Giles','Montgomery','Pulaski','Radford','Floyd','Tazewell','Bland'].includes(l.county)&&l.state==='VA')||(['Monroe','Mercer'].includes(l.county)&&l.state==='WV')),real.length+' real listings, all in Giles, Montgomery, Pulaski, Radford, Floyd, Tazewell, or Bland, VA, or Monroe or Mercer, WV');
 ok(new Set(data.listings.map(l=>l.id)).size===data.listings.length&&new Set(data.listings.map(l=>l.slug)).size===data.listings.length,'listing ids and slugs are unique');
 ok(real.every(l=>l.source_url&&/^https?:\/\//.test(l.source_url)&&l.date_verified&&l.source),'every real listing has a source, source URL, and verified date');
 ok(!data.listings.some(l=>l.status==='sample'&&(l.categories.includes('auto')||l.categories[0]==='food')&&(l.county==='Giles'||l.county==='Montgomery')),'no sample auto listings remain in Giles or Montgomery');

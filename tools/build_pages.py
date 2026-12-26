@@ -5,7 +5,7 @@
 
 Writes (all paths relative to the repo root):
   index.html                       landing page (all listings pre-rendered)
-  giles/index.html, pulaski/, montgomery/, floyd/, radford/, tazewell/, mercer-wv/, monroe-wv/
+  giles/index.html, pulaski/, montgomery/, floyd/, radford/, tazewell/, bland/, mercer-wv/, monroe-wv/
                                    one page per county, with that county's 12 category tiles and
                                    its listings pre-rendered as plain HTML (search engines see them);
                                    js/app.js then layers the live ZIP/keyword search on top
@@ -55,6 +55,10 @@ LOCALITIES = [
      "towns": "Tazewell, North Tazewell, Bluefield, Richlands, Cedar Bluff, and the surrounding county",
      "title": "Tazewell County, VA Directory: Local Businesses, Artists & Services | NRV Directory",
      "meta": "Find local businesses, artists, parks, and public services in Tazewell County, Virginia, including Tazewell, North Tazewell, Bluefield, and Richlands. Enter a ZIP code to see what is closest."},
+    {"slug": "bland", "county": "Bland", "state": "VA", "name": "Bland County", "full": "Bland County, Virginia",
+     "towns": "Bland, Bastian, Rocky Gap, Ceres, and the surrounding county",
+     "title": "Bland County, VA Directory: Local Businesses, Artists & Services | NRV Directory",
+     "meta": "Find local businesses, artists, parks, and public services in Bland County, Virginia, including Bland, Bastian, Rocky Gap, and Ceres. Enter a ZIP code to see what is closest."},
     {"slug": "mercer-wv", "county": "Mercer", "state": "WV", "name": "Mercer County, WV", "full": "Mercer County, West Virginia",
      "towns": "Bluefield, Princeton, Athens, and the surrounding county",
      "title": "Mercer County, WV Directory: Local Businesses, Artists & Services | NRV Directory",
@@ -65,9 +69,9 @@ LOCALITIES = [
      "meta": "Find local businesses, artists, farms, and public services in Monroe County, West Virginia, including Union, Peterstown, and Lindside. Enter a ZIP code to see what is closest."},
 ]
 HOME_TITLE = "NRV Directory | Businesses, artists, and resources in the New River Valley"
-HOME_META = ("Find local businesses, artists, parks, and public services in Giles, Pulaski, Montgomery, Floyd, and Tazewell counties "
+HOME_META = ("Find local businesses, artists, parks, and public services in Giles, Pulaski, Montgomery, Floyd, Tazewell, and Bland counties "
              "and the city of Radford, Virginia, plus Mercer and Monroe counties, West Virginia. Enter a ZIP code to see the closest.")
-HOME_TAG = ("Businesses, artists, and resources in Giles, Pulaski, Montgomery, Floyd, and Tazewell counties and the city of Radford, Virginia, "
+HOME_TAG = ("Businesses, artists, and resources in Giles, Pulaski, Montgomery, Floyd, Tazewell, and Bland counties and the city of Radford, Virginia, "
             "and in Mercer and Monroe counties, West Virginia.")
 
 LOGO_SVG = '''<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 130" role="img" aria-label="NRV Directory">

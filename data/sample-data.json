@@ -71711,6 +71711,2148 @@
       "source_url": "https://findvapeshop.com/virginia/tazewell/the-vape-and-smoke-shop",
       "date_verified": "2026-12-26",
       "status": "real"
+    },
+    {
+      "id": "REAL-BL001",
+      "slug": "pit-stop-italian-restaurant-bastian",
+      "name": "Pit Stop Italian Restaurant",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "pizza",
+        "italian",
+        "calzones"
+      ],
+      "address": "46 Indian Village Trail",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 322-8144",
+      "website": "https://pitstopitalianrestaurant.com/",
+      "hours_note": "",
+      "description": "Pizza and Italian restaurant at 46 Indian Village Trail in Bastian, near Interstate 77 exit 58.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Business website",
+      "source_url": "https://pitstopitalianrestaurant.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL002",
+      "slug": "brushy-mountain-outpost-bland",
+      "name": "Brushy Mountain Outpost",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "diner",
+        "appalachian trail",
+        "burgers",
+        "breakfast"
+      ],
+      "address": "2299 North Scenic Highway",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 266-0537",
+      "website": "",
+      "hours_note": "Monday-Friday 7 AM-3 PM, Saturday and Sunday closed",
+      "description": "Small diner at 2299 North Scenic Highway in Bland, beside the Appalachian Trail, serving breakfast, burgers, and ice cream.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Restaurantji; Bland County business directory",
+      "source_url": "https://www.restaurantji.com/va/bland/brushy-mountain-outpost-/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL003",
+      "slug": "subway-bland",
+      "name": "Subway (Bland)",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "sandwiches",
+        "fast food"
+      ],
+      "address": "8285 S Scenic Hwy",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4848",
+      "website": "https://restaurants.subway.com/united-states/va/bland/8285-s-scenic-hwy",
+      "hours_note": "Daily 9 AM-9:30 PM",
+      "description": "Subway sandwich shop at 8285 South Scenic Highway in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FastFoodRestaurant",
+      "source": "Business website",
+      "source_url": "https://restaurants.subway.com/united-states/va/bland/8285-s-scenic-hwy",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL004",
+      "slug": "woodys-grill-rocky-gap",
+      "name": "Woody's Grill",
+      "categories": [
+        "food",
+        "auto"
+      ],
+      "subcategories": [
+        "Restaurants",
+        "Gas stations"
+      ],
+      "tags": [
+        "grill",
+        "gas station",
+        "convenience store"
+      ],
+      "address": "12749 N Scenic Hwy",
+      "town": "Rocky Gap",
+      "zip": "24366",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.264,
+      "lon": -81.1041,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "Monday, Tuesday, Thursday and Friday 6 AM-9 PM, Wednesday 6 AM-2 PM, Saturday and Sunday 7 AM-9 PM",
+      "description": "Grill and gas station at 12749 North Scenic Highway in Rocky Gap.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Restaurant",
+      "source": "Yahoo Local; Bland County business directory",
+      "source_url": "https://local.yahoo.com/info-238536194-woody-s-grill-rocky-gap/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL005",
+      "slug": "arbys-bastian-loves",
+      "name": "Arby's (Bastian)",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Restaurants"
+      ],
+      "tags": [
+        "fast food",
+        "sandwiches",
+        "love's"
+      ],
+      "address": "6168 N Scenic Hwy",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-1478",
+      "website": "https://www.loves.com/locations/va/bastian/loves-travel-stop-bastian-715",
+      "hours_note": "10 AM-12 AM",
+      "description": "Arby's restaurant inside Love's Travel Stop at 6168 North Scenic Highway in Bastian, Interstate 77 exit 58.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FastFoodRestaurant",
+      "source": "Love's Travel Stop location page",
+      "source_url": "https://www.loves.com/locations/va/bastian/loves-travel-stop-bastian-715",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL006",
+      "slug": "grants-iga-supermarket-bland",
+      "name": "Grant's IGA Supermarket (Bland)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Grocery stores"
+      ],
+      "tags": [
+        "grocery",
+        "iga",
+        "supermarket"
+      ],
+      "address": "",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-0314",
+      "website": "",
+      "hours_note": "Monday-Saturday 9 AM-8 PM, Sunday 10 AM-7 PM",
+      "description": "Grocery store on Main Street in Bland. Street address omitted because sources disagree between 615 and 668 Main Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GroceryStore",
+      "source": "Loc8NearMe; Bland County business directory",
+      "source_url": "https://www.loc8nearme.com/virginia/bland/grants-supermarket/2385136/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL007",
+      "slug": "dollar-general-bland",
+      "name": "Dollar General (Bland)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Grocery stores",
+        "Specialty stores"
+      ],
+      "tags": [
+        "dollar store",
+        "general merchandise"
+      ],
+      "address": "8454 S Scenic Hwy",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-6164",
+      "website": "https://www.dollargeneral.com/store-directory/va/bland/6844",
+      "hours_note": "",
+      "description": "Dollar General store #6844 at 8454 South Scenic Highway in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Dollar General store directory; Bland County business directory",
+      "source_url": "https://www.dollargeneral.com/store-directory/va/bland/6844",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL008",
+      "slug": "old-post-mercantile-bland",
+      "name": "Old Post Mercantile",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Antiques & thrift",
+        "Gifts & crafts"
+      ],
+      "tags": [
+        "antiques",
+        "estate goods",
+        "furniture",
+        "flea market"
+      ],
+      "address": "287 Main Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3922",
+      "website": "https://www.oldpostmercantile.com/",
+      "hours_note": "",
+      "description": "Shop at 287 Main Street in Bland selling estate goods, antiques, furniture, home decor, and household items.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website",
+      "source_url": "https://www.oldpostmercantile.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL009",
+      "slug": "trents-grocery-bland",
+      "name": "Trent's Grocery",
+      "categories": [
+        "shopping",
+        "food"
+      ],
+      "subcategories": [
+        "Grocery stores"
+      ],
+      "tags": [
+        "grocery",
+        "country store",
+        "sporting goods"
+      ],
+      "address": "",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 928-1349",
+      "website": "",
+      "hours_note": "",
+      "description": "Grocery and country store on Wilderness Road in Bland. Street address omitted because sources list 900, 908, and 912 Wilderness Road.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GroceryStore",
+      "source": "Bland County business directory",
+      "source_url": "https://www.blandcountyva.gov/business/business_directory.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL010",
+      "slug": "wolf-creek-indian-village-gift-shop",
+      "name": "Wolf Creek Indian Village Gift Shop",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Gifts & crafts"
+      ],
+      "tags": [
+        "gift shop",
+        "crafts",
+        "museum shop"
+      ],
+      "address": "6394 North Scenic Highway",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-3438",
+      "website": "https://indianvillage.org/shop/",
+      "hours_note": "",
+      "description": "Gift shop at Wolf Creek Indian Village, 6394 North Scenic Highway in Bastian, selling local crafts, jewelry, and Virginia souvenirs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Wolf Creek Indian Village website",
+      "source_url": "https://indianvillage.org/shop/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL011",
+      "slug": "big-walker-motel-bland",
+      "name": "Big Walker Motel",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Hotels & motels"
+      ],
+      "tags": [
+        "motel",
+        "lodging"
+      ],
+      "address": "70 Skyview Ln",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3331",
+      "website": "",
+      "hours_note": "",
+      "description": "Motel at 70 Skyview Lane in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Motel",
+      "source": "MapQuest; Bland County business directory",
+      "source_url": "https://www.mapquest.com/us/virginia/big-walker-motel-356861436",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL012",
+      "slug": "dismal-falls-trading-co",
+      "name": "Dismal Falls Trading Co.",
+      "categories": [
+        "lodging",
+        "recreation"
+      ],
+      "subcategories": [
+        "Cabins & rentals",
+        "Campgrounds (lodging)",
+        "Campgrounds"
+      ],
+      "tags": [
+        "cabins",
+        "camping",
+        "appalachian trail",
+        "equestrian"
+      ],
+      "address": "",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 389-6892",
+      "website": "https://dismalfalls.com/",
+      "hours_note": "",
+      "description": "Cabin rentals, rooms, a bunkhouse, and campsites in rural Bland County, used by hikers, equestrians, and cyclists. Street address omitted because it was not confirmed on the business site.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LodgingBusiness",
+      "source": "Business website",
+      "source_url": "https://dismalfalls.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL013",
+      "slug": "bear-garden-hiker-hostel-ceres",
+      "name": "Bear Garden Hiker Hostel",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Cabins & rentals"
+      ],
+      "tags": [
+        "hostel",
+        "appalachian trail",
+        "hikers"
+      ],
+      "address": "306 W Blue Grass Trail",
+      "town": "Ceres",
+      "zip": "24318",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 36.996,
+      "lon": -81.3871,
+      "online_only": false,
+      "phone": "(248) 249-1951",
+      "website": "",
+      "hours_note": "",
+      "description": "Appalachian Trail hiker hostel at 306 West Blue Grass Trail in Ceres, listed as open year-round.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LodgingBusiness",
+      "source": "The Trek Appalachian Trail hostel listing; Bland County business directory",
+      "source_url": "https://thetrek.co/appalachian-trail/appalachian-trail-hostels-listing/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL014",
+      "slug": "quarter-way-inn-ceres",
+      "name": "Quarter Way Inn",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Cabins & rentals"
+      ],
+      "tags": [
+        "hostel",
+        "appalachian trail",
+        "hikers",
+        "resupply"
+      ],
+      "address": "4083 Old Rich Valley Rd",
+      "town": "Ceres",
+      "zip": "24318",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 36.996,
+      "lon": -81.3871,
+      "online_only": false,
+      "phone": "(276) 522-4603",
+      "website": "https://www.quarterwayinn.com/",
+      "hours_note": "Open April 1-June 30; closed for the season outside those dates",
+      "description": "Appalachian Trail hiker hostel at 4083 Old Rich Valley Road in Ceres, with lodging, breakfast, and a resupply shop. Seasonal: open April 1 through June 30.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LodgingBusiness",
+      "source": "Business website",
+      "source_url": "https://www.quarterwayinn.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL015",
+      "slug": "weary-feet-farm-and-hostel",
+      "name": "Weary Feet Farm & Hostel",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Cabins & rentals"
+      ],
+      "tags": [
+        "hostel",
+        "appalachian trail",
+        "hikers"
+      ],
+      "address": "13152 East Blue Grass Trail",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "",
+      "website": "https://wearyfeethostel.com/",
+      "hours_note": "Seasonal; closed for the 2026 season, reopening March 1, 2027",
+      "description": "Appalachian Trail hostel at 13152 East Blue Grass Trail in Bland, near the Kimberling Creek suspension bridge. Closed for the 2026 season and scheduled to reopen March 1, 2027.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LodgingBusiness",
+      "source": "Business website",
+      "source_url": "https://wearyfeethostel.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL016",
+      "slug": "log-house-bland",
+      "name": "Log House (Bland)",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Cabins & rentals"
+      ],
+      "tags": [
+        "cabin",
+        "vacation rental",
+        "historic"
+      ],
+      "address": "177 Jackson Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3555",
+      "website": "https://visitswva.org/stay/log-house/",
+      "hours_note": "",
+      "description": "Furnished vacation rental in a historic log house at 177 Jackson Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LodgingBusiness",
+      "source": "Visit Southwest Virginia",
+      "source_url": "https://visitswva.org/stay/log-house/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL017",
+      "slug": "virginia-welcome-center-rocky-gap",
+      "name": "Virginia Welcome Center at Rocky Gap",
+      "categories": [
+        "lodging"
+      ],
+      "subcategories": [
+        "Visitor centers"
+      ],
+      "tags": [
+        "welcome center",
+        "rest area",
+        "i-77"
+      ],
+      "address": "Interstate 77 South at mile marker 61",
+      "town": "Rocky Gap",
+      "zip": "24366",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.264,
+      "lon": -81.1041,
+      "online_only": false,
+      "phone": "(276) 928-1873",
+      "website": "https://www.vdot.virginia.gov/about/our-system/highways/rest-areas/",
+      "hours_note": "Welcome center 8:30 AM-5 PM daily; rest area open 24 hours. Closed Thanksgiving, Christmas, and New Year's Day",
+      "description": "Virginia welcome center and safety rest area on Interstate 77 southbound at mile marker 61 in Bland County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "TouristInformationCenter",
+      "source": "Virginia Department of Transportation",
+      "source_url": "https://www.vdot.virginia.gov/about/our-system/highways/rest-areas/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL018",
+      "slug": "wolf-creek-indian-village-and-museum",
+      "name": "Wolf Creek Indian Village & Museum",
+      "categories": [
+        "arts",
+        "recreation"
+      ],
+      "subcategories": [
+        "Museums",
+        "Parks"
+      ],
+      "tags": [
+        "museum",
+        "archaeology",
+        "native american",
+        "village"
+      ],
+      "address": "6394 North Scenic Highway",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-3438",
+      "website": "https://indianvillage.org/",
+      "hours_note": "",
+      "description": "Reconstructed Native village and museum at 6394 North Scenic Highway in Bastian, on the archaeological site found during Interstate 77 construction. Tours are offered year-round, weather permitting.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Museum",
+      "source": "Wolf Creek Indian Village website; WVVA, March 20, 2026",
+      "source_url": "https://indianvillage.org/shop/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL019",
+      "slug": "wolf-creek-golf-club-bastian",
+      "name": "Wolf Creek Golf Club",
+      "categories": [
+        "recreation"
+      ],
+      "subcategories": [
+        "Sports & recreation centers"
+      ],
+      "tags": [
+        "golf",
+        "public course"
+      ],
+      "address": "6828 Grapefield Rd",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-4610",
+      "website": "https://visitswva.org/play/wolf-creek-golf-course/",
+      "hours_note": "",
+      "description": "Public 18-hole golf course at 6828 Grapefield Road in Bastian, next to the Jefferson National Forest, open year-round.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GolfCourse",
+      "source": "Visit Southwest Virginia; Bland County business directory",
+      "source_url": "https://visitswva.org/play/wolf-creek-golf-course/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL020",
+      "slug": "big-walker-lookout",
+      "name": "Big Walker Lookout",
+      "categories": [
+        "recreation",
+        "arts",
+        "shopping"
+      ],
+      "subcategories": [
+        "Parks",
+        "Craft makers",
+        "Gifts & crafts"
+      ],
+      "tags": [
+        "lookout tower",
+        "country store",
+        "crafts",
+        "live music",
+        "scenic byway"
+      ],
+      "address": "8711 Stoney Fork Rd",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.0458,
+      "lon": -81.2284,
+      "online_only": false,
+      "phone": "(276) 663-4016",
+      "website": "https://www.scenicbeauty-va.com/",
+      "hours_note": "",
+      "description": "Lookout tower and country store on US 52 between Wytheville and Bland, with a 100-foot observation tower, ice cream, fudge, local crafts, and weekend music from May through October. The mailing address is Wytheville, but Census coordinates place the lookout in Bland County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "TouristAttraction",
+      "source": "Business website; U.S. Census Bureau geocoder",
+      "source_url": "https://www.scenicbeauty-va.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL021",
+      "slug": "bland-county-historical-society",
+      "name": "Bland County Historical Society",
+      "categories": [
+        "arts",
+        "community"
+      ],
+      "subcategories": [
+        "Museums",
+        "Nonprofits"
+      ],
+      "tags": [
+        "historical society",
+        "genealogy",
+        "museum",
+        "old jail"
+      ],
+      "address": "19 Courthouse Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 613-5350",
+      "website": "https://blandcountyhistsoc.org/",
+      "hours_note": "Saturdays 9 AM-1 PM, April-December; closed for winter after December 12, 2026, reopening April 10, 2027; other days by appointment",
+      "description": "Historical society in the old jail on the courthouse square in Bland, with a research library, genealogy help, and items for sale.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Museum",
+      "source": "Bland County Historical Society website",
+      "source_url": "https://blandcountyhistsoc.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL022",
+      "slug": "bland-county-medical-clinic",
+      "name": "Bland County Medical Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "clinic",
+        "primary care",
+        "walk-in",
+        "fqhc"
+      ],
+      "address": "12301 Grapefield Rd",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-4331",
+      "website": "https://blandclinic.com/",
+      "hours_note": "Monday 8 AM-6 PM, Tuesday-Thursday 8 AM-8 PM, Friday 8 AM-5 PM, Saturday and Sunday closed",
+      "description": "Federally qualified health center at 12301 Grapefield Road in Bastian, offering primary care, behavioral health, and walk-in visits.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "MedicalClinic",
+      "source": "Business website",
+      "source_url": "https://blandclinic.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL023",
+      "slug": "bland-family-dentistry",
+      "name": "Bland Family Dentistry",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Dentists"
+      ],
+      "tags": [
+        "dentist",
+        "dental"
+      ],
+      "address": "537 Main Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3667",
+      "website": "https://www.blandfamilydentistry.com/",
+      "hours_note": "",
+      "description": "Dental practice at 537 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Dentist",
+      "source": "Business website",
+      "source_url": "https://www.blandfamilydentistry.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL024",
+      "slug": "bland-ministry-center-dental-clinic",
+      "name": "Bland Ministry Center Dental Clinic",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Dentists"
+      ],
+      "tags": [
+        "dental",
+        "clinic",
+        "nonprofit"
+      ],
+      "address": "8487 S Scenic Hwy",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4711",
+      "website": "https://www.blandministrycenter.org/dental",
+      "hours_note": "",
+      "description": "Dental clinic of Bland Ministry Center at 8487 South Scenic Highway in Bland, offering dental services for uninsured and underserved patients.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Dentist",
+      "source": "Bland Ministry Center website",
+      "source_url": "https://www.blandministrycenter.org/dental",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL025",
+      "slug": "h2-health-bastian",
+      "name": "H2 Health (Bastian)",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "physical therapy",
+        "occupational therapy",
+        "speech therapy"
+      ],
+      "address": "12235 Grapefield Road",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-3250",
+      "website": "https://www.h2health.com/bland-va/",
+      "hours_note": "",
+      "description": "Physical, occupational, and speech therapy clinic at 12235 Grapefield Road in Bastian.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "MedicalBusiness",
+      "source": "Business website",
+      "source_url": "https://www.h2health.com/bland-va/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL026",
+      "slug": "true-blue-pharmacy-bastian",
+      "name": "True Blue Pharmacy",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Pharmacies"
+      ],
+      "tags": [
+        "pharmacy",
+        "prescriptions",
+        "immunizations"
+      ],
+      "address": "12235 Grapefield Rd Unit 1",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-2424",
+      "website": "",
+      "hours_note": "Monday-Wednesday 9 AM-6 PM, Thursday-Friday 9 AM-5:30 PM, Saturday and Sunday closed",
+      "description": "Pharmacy at 12235 Grapefield Road, Unit 1, in Bastian, offering prescriptions, compounding, and immunizations.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Pharmacy",
+      "source": "Healthgrades; Bland County business directory",
+      "source_url": "https://www.healthgrades.com/pharmacy/true-blue-pharmacy-inc-1-peub3y",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL027",
+      "slug": "bland-county-nursing-and-rehab-center",
+      "name": "Bland County Nursing & Rehab Center",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [
+        "Clinics & doctors"
+      ],
+      "tags": [
+        "nursing home",
+        "rehabilitation",
+        "kissito"
+      ],
+      "address": "12185 Grapefield Road",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "",
+      "website": "https://kissito.org/",
+      "hours_note": "",
+      "description": "Nursing and rehabilitation center at 12185 Grapefield Road in Bastian, operated by Kissito Healthcare.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NursingHome",
+      "source": "Kissito Healthcare website",
+      "source_url": "https://kissito.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL028",
+      "slug": "bland-county-health-department",
+      "name": "Bland County Health Department",
+      "categories": [
+        "health",
+        "gov"
+      ],
+      "subcategories": [
+        "Clinics & doctors",
+        "Health departments"
+      ],
+      "tags": [
+        "health department",
+        "immunizations",
+        "public health"
+      ],
+      "address": "209 Jackson Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3642",
+      "website": "https://www.vdh.virginia.gov/mount-rogers/locations/",
+      "hours_note": "",
+      "description": "Local health department at 209 Jackson Street in Bland, part of the Mount Rogers Health District.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Virginia Department of Health",
+      "source_url": "https://www.vdh.virginia.gov/mount-rogers/locations/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL029",
+      "slug": "looneys-used-cars-and-body-shop",
+      "name": "Looney's Used Cars & Body Shop",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Repair & service",
+        "Dealers"
+      ],
+      "tags": [
+        "body shop",
+        "used cars",
+        "auto repair"
+      ],
+      "address": "274 Main St",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4574",
+      "website": "",
+      "hours_note": "",
+      "description": "Used car dealer and body shop at 274 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoRepair",
+      "source": "Birdeye; Bland County business directory",
+      "source_url": "https://reviews.birdeye.com/d/automotive/bland-va/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL030",
+      "slug": "bland-auto-services",
+      "name": "Bland Auto Services",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Repair & service"
+      ],
+      "tags": [
+        "auto repair"
+      ],
+      "address": "365 Main Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3600",
+      "website": "",
+      "hours_note": "",
+      "description": "Auto repair shop at 365 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoRepair",
+      "source": "Birdeye; Bland County business directory",
+      "source_url": "https://reviews.birdeye.com/d/automotive/bland-va/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL031",
+      "slug": "b-and-r-tire-and-auto-services-center",
+      "name": "B & R Tire & Auto Services Center",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Repair & service",
+        "Tires"
+      ],
+      "tags": [
+        "tires",
+        "auto repair"
+      ],
+      "address": "573 Main St",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Tire and auto service center at 573 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoRepair",
+      "source": "Birdeye",
+      "source_url": "https://reviews.birdeye.com/b-r-tire-auto-services-center-156045516952687",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL032",
+      "slug": "brushy-mountain-motors-bland",
+      "name": "Brushy Mountain Motors",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Dealers"
+      ],
+      "tags": [
+        "used cars",
+        "dealer"
+      ],
+      "address": "391 Main Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-0254",
+      "website": "",
+      "hours_note": "",
+      "description": "Used car dealer at 391 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoDealer",
+      "source": "Birdeye; Bland County business directory",
+      "source_url": "https://reviews.birdeye.com/d/automotive/bland-va/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL033",
+      "slug": "loves-travel-stop-bastian",
+      "name": "Love's Travel Stop (Bastian)",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Gas stations"
+      ],
+      "tags": [
+        "truck stop",
+        "gas station",
+        "diesel",
+        "showers"
+      ],
+      "address": "6168 N Scenic Hwy",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-1478",
+      "website": "https://www.loves.com/locations/va/bastian/loves-travel-stop-bastian-715",
+      "hours_note": "Open 24 hours",
+      "description": "Love's Travel Stop #715 at 6168 North Scenic Highway in Bastian, Interstate 77 exit 58, with fuel, truck parking, and showers.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GasStation",
+      "source": "Business website",
+      "source_url": "https://www.loves.com/locations/va/bastian/loves-travel-stop-bastian-715",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL034",
+      "slug": "circle-k-bland",
+      "name": "Circle K (Bland)",
+      "categories": [
+        "auto",
+        "shopping"
+      ],
+      "subcategories": [
+        "Gas stations",
+        "Grocery stores"
+      ],
+      "tags": [
+        "gas station",
+        "convenience store"
+      ],
+      "address": "8006 S Scenic Hwy",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4426",
+      "website": "https://www.circlek.com/store-locator/US/bland/8006-s-scenic-hwy/2723712",
+      "hours_note": "Open 24 hours",
+      "description": "Circle K gas station and convenience store at 8006 South Scenic Highway in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GasStation",
+      "source": "Circle K station listing; Bland County business directory",
+      "source_url": "https://www.franchise-circlek.com/station/8006-s-scenic-hwy-bland-us",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL035",
+      "slug": "virginia-travel-plaza-bastian",
+      "name": "Virginia Travel Plaza (Bastian)",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Gas stations"
+      ],
+      "tags": [
+        "gas station",
+        "travel plaza",
+        "i-77"
+      ],
+      "address": "254 Arrowhead Dr",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-0221",
+      "website": "",
+      "hours_note": "Open 24 hours",
+      "description": "Travel plaza and gas station at 254 Arrowhead Drive in Bastian.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GasStation",
+      "source": "MapQuest; Bland County business directory",
+      "source_url": "https://www.mapquest.com/us/virginia/virginia-travel-plaza-363138811",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL036",
+      "slug": "w-and-w-napa-bland",
+      "name": "W & W NAPA Auto Parts",
+      "categories": [
+        "auto"
+      ],
+      "subcategories": [
+        "Auto parts"
+      ],
+      "tags": [
+        "auto parts",
+        "napa"
+      ],
+      "address": "275 Jackson Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3321",
+      "website": "https://www.napaonline.com/en/va/bland/store/20803",
+      "hours_note": "",
+      "description": "NAPA auto parts store at 275 Jackson Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "AutoPartsStore",
+      "source": "NAPA store page; Bland County business directory",
+      "source_url": "https://www.napaonline.com/en/va/bland/store/20803",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL037",
+      "slug": "sadlers-heating-and-supply-bland",
+      "name": "Sadler's Heating & Supply",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC",
+        "Plumbing"
+      ],
+      "tags": [
+        "hvac",
+        "heating",
+        "plumbing supplies"
+      ],
+      "address": "455 Main St",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4192",
+      "website": "",
+      "hours_note": "",
+      "description": "Heating, cooling, and plumbing supply business at 455 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "MapQuest; Bland County business directory",
+      "source_url": "https://www.mapquest.com/us/virginia/sadlers-heating-supply-inc-288608811",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL038",
+      "slug": "absolute-comfort-hvac-bland",
+      "name": "Absolute Comfort HVAC",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "HVAC"
+      ],
+      "tags": [
+        "hvac",
+        "heating",
+        "air conditioning"
+      ],
+      "address": "",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3189",
+      "website": "",
+      "hours_note": "",
+      "description": "Heating and air conditioning contractor in Bland. Street address omitted because the listed address appears residential and was not confirmed by a second source.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HVACBusiness",
+      "source": "Bland County business directory; Better Business Bureau profile",
+      "source_url": "https://www.blandcountyva.gov/business/business_directory.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL039",
+      "slug": "action-plumbing-and-general-contracting",
+      "name": "Action Plumbing & General Contracting",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Plumbing",
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "plumbing",
+        "general contractor"
+      ],
+      "address": "",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-7473",
+      "website": "",
+      "hours_note": "",
+      "description": "Plumbing and general contracting business in Bastian.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Plumber",
+      "source": "Bland County business directory",
+      "source_url": "https://www.blandcountyva.gov/business/business_directory.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL040",
+      "slug": "unique-construction-and-excavating",
+      "name": "Unique Construction & Excavating",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "excavating",
+        "construction",
+        "excavator"
+      ],
+      "address": "",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 228-0993",
+      "website": "",
+      "hours_note": "",
+      "description": "Construction and excavating contractor based in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "HomeAndConstructionBusiness",
+      "source": "Bland County business directory",
+      "source_url": "https://www.blandcountyva.gov/business/business_directory.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL041",
+      "slug": "first-sentinel-bank-bland",
+      "name": "First Sentinel Bank (Bland)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Banks"
+      ],
+      "tags": [
+        "bank",
+        "banking"
+      ],
+      "address": "427 Main Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 209-1111",
+      "website": "https://www.firstsentinelbank.com/why-first-sentinel/locations/bland-branch",
+      "hours_note": "Lobby and drive-thru Monday-Thursday 9 AM-5 PM, Friday 9 AM-6 PM",
+      "description": "First Sentinel Bank branch at 427 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "BankOrCreditUnion",
+      "source": "Business website",
+      "source_url": "https://www.firstsentinelbank.com/why-first-sentinel/locations/bland-branch",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL042",
+      "slug": "state-farm-april-lusk-bastian",
+      "name": "April Lusk - State Farm Insurance Agent",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance",
+        "state farm"
+      ],
+      "address": "12235 Grapefield Road Unit 6",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-4501",
+      "website": "https://www.statefarm.com/agent/us/va/bastian/april-lusk-h5nq55ybmak",
+      "hours_note": "Monday-Friday 9 AM-5 PM; after hours by appointment",
+      "description": "State Farm insurance office at 12235 Grapefield Road, Unit 6, in Bastian.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "State Farm agent page",
+      "source_url": "https://www.statefarm.com/agent/us/va/bastian/april-lusk-h5nq55ybmak",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL043",
+      "slug": "mountain-sky-properties-bland",
+      "name": "Berkshire Hathaway HomeServices Mountain Sky Properties (Bland)",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Real estate"
+      ],
+      "tags": [
+        "real estate",
+        "realtor"
+      ],
+      "address": "189 Jackson Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3555",
+      "website": "https://www.swvarealty.com/bland-office-mountain-sky-properties/",
+      "hours_note": "",
+      "description": "Real estate office at 189 Jackson Street in Bland, across from the courthouse.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "RealEstateAgent",
+      "source": "Business website",
+      "source_url": "https://www.swvarealty.com/bland-office-mountain-sky-properties/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL044",
+      "slug": "bland-county-farm-bureau",
+      "name": "Bland County Farm Bureau",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Insurance"
+      ],
+      "tags": [
+        "insurance",
+        "farm bureau"
+      ],
+      "address": "8817 S Scenic Hwy",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4341",
+      "website": "https://www.vafb.com/offices/bland",
+      "hours_note": "",
+      "description": "Virginia Farm Bureau insurance office at 8817 South Scenic Highway in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "InsuranceAgency",
+      "source": "Virginia Farm Bureau; Bland County business directory",
+      "source_url": "https://www.vafb.com/offices/bland",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL045",
+      "slug": "bland-county-administration",
+      "name": "Bland County Administration",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "county government",
+        "administrator",
+        "board of supervisors"
+      ],
+      "address": "612 Main Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4622",
+      "website": "https://www.blandcountyva.gov/",
+      "hours_note": "",
+      "description": "County administration office at 612 Main Street in Bland, serving the Board of Supervisors and county administrator.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Bland County website",
+      "source_url": "https://www.blandcountyva.gov/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL046",
+      "slug": "bland-county-circuit-court-clerk",
+      "name": "Bland County Circuit Court Clerk",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "court",
+        "clerk",
+        "records"
+      ],
+      "address": "612 Main Street, Suite 104",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4562",
+      "website": "https://www.vacourts.gov/courts/circuit/bland/home",
+      "hours_note": "",
+      "description": "Clerk of the Bland County Circuit Court at 612 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Bland County contact page; Bland County business directory",
+      "source_url": "https://www.blandcountyva.gov/how_do_i/contact_us.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL047",
+      "slug": "bland-county-sheriffs-office",
+      "name": "Bland County Sheriff's Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "sheriff",
+        "law enforcement"
+      ],
+      "address": "612 Main Street, Suite 203",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4311",
+      "website": "https://www.blandcountyva.gov/departments/sheriff/",
+      "hours_note": "Business office 8 AM-4:30 PM; non-emergency dispatch 24/7",
+      "description": "Sheriff's office at 612 Main Street, Suite 203, in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Bland County Sheriff's Office page",
+      "source_url": "https://www.blandcountyva.gov/departments/sheriff/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL048",
+      "slug": "bland-county-social-services",
+      "name": "Bland County Department of Social Services",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Social services"
+      ],
+      "tags": [
+        "social services",
+        "benefits"
+      ],
+      "address": "612 Main Street, Suite 208",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4111",
+      "website": "https://www.blandcountyva.gov/departments/social-services/",
+      "hours_note": "",
+      "description": "County social services office at 612 Main Street, Suite 208, in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "211 Virginia; Bland County website",
+      "source_url": "https://search.211virginia.org/search/cf8bf600-a49e-5cb0-963c-6b5721203246",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL049",
+      "slug": "bland-post-office",
+      "name": "Bland Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "207 Jackson St",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3751",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 207 Jackson Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "PostOfficeDetails; Bland County business directory",
+      "source_url": "https://postofficedetails.com/va/county/bland",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL050",
+      "slug": "bastian-post-office",
+      "name": "Bastian Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "178 Walnut Dr",
+      "town": "Bastian",
+      "zip": "24314",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1572,
+      "lon": -81.2104,
+      "online_only": false,
+      "phone": "(276) 688-4631",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 178 Walnut Drive in Bastian.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "PostOfficeDetails; Bland County business directory",
+      "source_url": "https://postofficedetails.com/va/county/bland",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL051",
+      "slug": "rocky-gap-post-office",
+      "name": "Rocky Gap Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "12797 N Scenic Hwy",
+      "town": "Rocky Gap",
+      "zip": "24366",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.264,
+      "lon": -81.1041,
+      "online_only": false,
+      "phone": "(276) 928-1144",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 12797 North Scenic Highway in Rocky Gap.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "PostOfficeDetails; Bland County business directory",
+      "source_url": "https://postofficedetails.com/va/county/bland",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL052",
+      "slug": "ceres-post-office",
+      "name": "Ceres Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "5592 W Blue Grass Trl",
+      "town": "Ceres",
+      "zip": "24318",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 36.996,
+      "lon": -81.3871,
+      "online_only": false,
+      "phone": "(276) 682-4451",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 5592 West Blue Grass Trail in Ceres.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "PostOfficeDetails; Bland County business directory",
+      "source_url": "https://postofficedetails.com/va/county/bland",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL053",
+      "slug": "bland-county-elementary-school",
+      "name": "Bland County Elementary School",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "school",
+        "elementary"
+      ],
+      "address": "31 Rocket Dr",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3621",
+      "website": "https://www.bland.k12.va.us/",
+      "hours_note": "",
+      "description": "Public elementary school at 31 Rocket Drive in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "School",
+      "source": "Bland County Public Schools website",
+      "source_url": "https://www.bland.k12.va.us/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL054",
+      "slug": "bland-county-high-school",
+      "name": "Bland County High School",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Schools & colleges"
+      ],
+      "tags": [
+        "school",
+        "high school"
+      ],
+      "address": "176 Eagles Rd",
+      "town": "Rocky Gap",
+      "zip": "24366",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.264,
+      "lon": -81.1041,
+      "online_only": false,
+      "phone": "(276) 928-1100",
+      "website": "https://www.bland.k12.va.us/",
+      "hours_note": "",
+      "description": "Public high school at 176 Eagles Road in Rocky Gap.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "School",
+      "source": "Bland County Public Schools website",
+      "source_url": "https://www.bland.k12.va.us/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL055",
+      "slug": "bland-baptist-church",
+      "name": "Bland Baptist Church",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "baptist"
+      ],
+      "address": "58 Pleasant View Lane",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3273",
+      "website": "https://blandbaptist.church/",
+      "hours_note": "Sunday School 10 AM; Sunday worship 11 AM and 6 PM; Thursday 7 PM",
+      "description": "Baptist church at 58 Pleasant View Lane in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Business website",
+      "source_url": "https://blandbaptist.church/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL056",
+      "slug": "bland-leyburn-presbyterian-church",
+      "name": "Bland-Leyburn Presbyterian Church",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Churches & faith groups"
+      ],
+      "tags": [
+        "church",
+        "presbyterian"
+      ],
+      "address": "653 Main St",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "",
+      "website": "https://pcusa.org/congregation/bland-leyburn-church-bland-va",
+      "hours_note": "",
+      "description": "Presbyterian church at 653 Main Street in Bland. Phone omitted because the county directory and the PC(USA) listing disagree.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PlaceOfWorship",
+      "source": "Presbyterian Church (U.S.A.) congregation page",
+      "source_url": "https://pcusa.org/congregation/bland-leyburn-church-bland-va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL057",
+      "slug": "bland-ministry-center",
+      "name": "Bland Ministry Center",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "nonprofit",
+        "food pantry",
+        "ministry"
+      ],
+      "address": "65 Seddon Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4701",
+      "website": "https://blandministrycenter.org/",
+      "hours_note": "",
+      "description": "Nonprofit ministry center at 65 Seddon Street in Bland, with a food pantry and holiday food boxes.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Business website",
+      "source_url": "https://blandministrycenter.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL058",
+      "slug": "bland-funeral-home-highland",
+      "name": "Bland Funeral Home",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [],
+      "tags": [
+        "funeral home",
+        "highland funeral service"
+      ],
+      "address": "",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3314",
+      "website": "https://www.highlandfuneralservice.com/",
+      "hours_note": "",
+      "description": "Funeral home in Bland operated by Highland Funeral Service. Street address omitted because the county directory lists 302 Main Street and the funeral service website lists 530 Main Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "FuneralHome",
+      "source": "Highland Funeral Service website; Bland County business directory",
+      "source_url": "https://www.highlandfuneralservice.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL059",
+      "slug": "bland-county-farmers-market",
+      "name": "Bland County Farmers Market",
+      "categories": [
+        "farms"
+      ],
+      "subcategories": [
+        "Farmers markets"
+      ],
+      "tags": [
+        "farmers market",
+        "produce"
+      ],
+      "address": "591 Main Street",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4622",
+      "website": "https://www.blandcountyva.gov/departments/farmers_market.php",
+      "hours_note": "Saturdays 9 AM-12 PM, May 9-October 31, 2026",
+      "description": "County farmers market at 591 Main Street in Bland, with local produce, meats, eggs, and plants.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Bland County website",
+      "source_url": "https://www.blandcountyva.gov/departments/farmers_market.php",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL060",
+      "slug": "french-family-farm-bland",
+      "name": "The French Family Farm",
+      "categories": [
+        "farms"
+      ],
+      "subcategories": [
+        "Meat & dairy",
+        "Farm stands"
+      ],
+      "tags": [
+        "farm",
+        "grass-fed",
+        "chicken",
+        "produce"
+      ],
+      "address": "",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 722-2560",
+      "website": "https://thefrenchfamilyfarm.weebly.com/",
+      "hours_note": "Monday-Friday 9 AM-4 PM by appointment; call ahead",
+      "description": "Family farm in Bland County raising produce, chicken, and beef, open to visitors on business days by arrangement.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Farm website; Bland County business directory",
+      "source_url": "https://thefrenchfamilyfarm.weebly.com/about.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-BL061",
+      "slug": "bland-county-public-library",
+      "name": "Bland County Public Library",
+      "categories": [
+        "arts",
+        "gov"
+      ],
+      "subcategories": [
+        "Libraries"
+      ],
+      "tags": [
+        "library",
+        "wythe-grayson"
+      ],
+      "address": "697 Main St",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-3737",
+      "website": "https://youseemore.com/bcpl/directory.asp",
+      "hours_note": "Monday 10 AM-5 PM, Tuesday-Wednesday 10 AM-8 PM, Thursday-Friday 10 AM-5 PM, Saturday and Sunday closed",
+      "description": "Public library at 697 Main Street in Bland.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Library",
+      "source": "Library website",
+      "source_url": "https://youseemore.com/bcpl/directory.asp",
+      "date_verified": "2026-12-26",
+      "status": "real"
     }
   ]
 }

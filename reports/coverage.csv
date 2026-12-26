@@ -5,6 +5,7 @@ Food & Drink,Restaurants,"Montgomery County, Virginia",46,2026-12-14
 Food & Drink,Restaurants,"Floyd County, Virginia",14,2026-12-14
 Food & Drink,Restaurants,"City of Radford, Virginia",25,2026-12-14
 Food & Drink,Restaurants,"Tazewell County, Virginia",77,2026-12-14
+Food & Drink,Restaurants,"Bland County, Virginia",5,2026-12-26
 Food & Drink,Restaurants,"Mercer County, West Virginia",100,2026-12-14
 Food & Drink,Restaurants,"Monroe County, West Virginia",14,2026-12-14
 Food & Drink,Cafes & coffee,"Giles County, Virginia",2,2026-12-14
@@ -13,6 +14,7 @@ Food & Drink,Cafes & coffee,"Montgomery County, Virginia",4,2026-12-14
 Food & Drink,Cafes & coffee,"Floyd County, Virginia",3,2026-12-14
 Food & Drink,Cafes & coffee,"City of Radford, Virginia",7,2026-12-14
 Food & Drink,Cafes & coffee,"Tazewell County, Virginia",6,2026-12-14
+Food & Drink,Cafes & coffee,"Bland County, Virginia",0,
 Food & Drink,Cafes & coffee,"Mercer County, West Virginia",17,2026-12-14
 Food & Drink,Cafes & coffee,"Monroe County, West Virginia",2,2026-12-14
 Food & Drink,Bakeries,"Giles County, Virginia",1,2026-12-14
@@ -21,6 +23,7 @@ Food & Drink,Bakeries,"Montgomery County, Virginia",5,2026-12-14
 Food & Drink,Bakeries,"Floyd County, Virginia",3,2026-12-14
 Food & Drink,Bakeries,"City of Radford, Virginia",4,2026-12-14
 Food & Drink,Bakeries,"Tazewell County, Virginia",6,2026-12-14
+Food & Drink,Bakeries,"Bland County, Virginia",0,
 Food & Drink,Bakeries,"Mercer County, West Virginia",7,2026-12-14
 Food & Drink,Bakeries,"Monroe County, West Virginia",1,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Giles County, Virginia",1,2026-12-14
@@ -29,6 +32,7 @@ Food & Drink,"Breweries, wineries & cideries","Montgomery County, Virginia",8,20
 Food & Drink,"Breweries, wineries & cideries","Floyd County, Virginia",3,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","City of Radford, Virginia",1,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Tazewell County, Virginia",2,2026-12-14
+Food & Drink,"Breweries, wineries & cideries","Bland County, Virginia",0,
 Food & Drink,"Breweries, wineries & cideries","Mercer County, West Virginia",1,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Monroe County, West Virginia",1,2026-12-14
 Food & Drink,Bars,"Giles County, Virginia",4,2026-12-14
@@ -37,6 +41,7 @@ Food & Drink,Bars,"Montgomery County, Virginia",15,2026-12-14
 Food & Drink,Bars,"Floyd County, Virginia",5,2026-12-14
 Food & Drink,Bars,"City of Radford, Virginia",6,2026-12-14
 Food & Drink,Bars,"Tazewell County, Virginia",10,2026-12-14
+Food & Drink,Bars,"Bland County, Virginia",0,
 Food & Drink,Bars,"Mercer County, West Virginia",19,2026-12-14
 Food & Drink,Bars,"Monroe County, West Virginia",0,
 Food & Drink,Food trucks,"Giles County, Virginia",0,
@@ -45,6 +50,7 @@ Food & Drink,Food trucks,"Montgomery County, Virginia",0,
 Food & Drink,Food trucks,"Floyd County, Virginia",0,
 Food & Drink,Food trucks,"City of Radford, Virginia",0,
 Food & Drink,Food trucks,"Tazewell County, Virginia",1,2026-12-14
+Food & Drink,Food trucks,"Bland County, Virginia",0,
 Food & Drink,Food trucks,"Mercer County, West Virginia",0,
 Food & Drink,Food trucks,"Monroe County, West Virginia",0,
 Food & Drink,(no subcategory),"Giles County, Virginia",3,2026-12-24
@@ -53,6 +59,7 @@ Food & Drink,(no subcategory),"Montgomery County, Virginia",0,
 Food & Drink,(no subcategory),"Floyd County, Virginia",0,
 Food & Drink,(no subcategory),"City of Radford, Virginia",0,
 Food & Drink,(no subcategory),"Tazewell County, Virginia",0,
+Food & Drink,(no subcategory),"Bland County, Virginia",1,2026-12-26
 Food & Drink,(no subcategory),"Mercer County, West Virginia",0,
 Food & Drink,(no subcategory),"Monroe County, West Virginia",0,
 Shopping & Retail,Downtown shops,"Giles County, Virginia",0,
@@ -61,6 +68,7 @@ Shopping & Retail,Downtown shops,"Montgomery County, Virginia",0,
 Shopping & Retail,Downtown shops,"Floyd County, Virginia",0,
 Shopping & Retail,Downtown shops,"City of Radford, Virginia",0,
 Shopping & Retail,Downtown shops,"Tazewell County, Virginia",0,
+Shopping & Retail,Downtown shops,"Bland County, Virginia",0,
 Shopping & Retail,Downtown shops,"Mercer County, West Virginia",0,
 Shopping & Retail,Downtown shops,"Monroe County, West Virginia",0,
 Shopping & Retail,Malls & shopping centers,"Giles County, Virginia",0,
@@ -69,6 +77,7 @@ Shopping & Retail,Malls & shopping centers,"Montgomery County, Virginia",2,2026-
 Shopping & Retail,Malls & shopping centers,"Floyd County, Virginia",1,2026-12-14
 Shopping & Retail,Malls & shopping centers,"City of Radford, Virginia",0,
 Shopping & Retail,Malls & shopping centers,"Tazewell County, Virginia",9,2026-12-14
+Shopping & Retail,Malls & shopping centers,"Bland County, Virginia",0,
 Shopping & Retail,Malls & shopping centers,"Mercer County, West Virginia",10,2026-12-14
 Shopping & Retail,Malls & shopping centers,"Monroe County, West Virginia",0,
 Shopping & Retail,Gifts & crafts,"Giles County, Virginia",2,2026-12-25
@@ -77,6 +86,7 @@ Shopping & Retail,Gifts & crafts,"Montgomery County, Virginia",3,2026-12-25
 Shopping & Retail,Gifts & crafts,"Floyd County, Virginia",4,2026-12-25
 Shopping & Retail,Gifts & crafts,"City of Radford, Virginia",1,2026-12-25
 Shopping & Retail,Gifts & crafts,"Tazewell County, Virginia",5,2026-12-25
+Shopping & Retail,Gifts & crafts,"Bland County, Virginia",3,2026-12-26
 Shopping & Retail,Gifts & crafts,"Mercer County, West Virginia",6,2026-12-25
 Shopping & Retail,Gifts & crafts,"Monroe County, West Virginia",3,2026-12-25
 Shopping & Retail,Antiques & thrift,"Giles County, Virginia",2,2026-12-26
@@ -85,6 +95,7 @@ Shopping & Retail,Antiques & thrift,"Montgomery County, Virginia",8,2026-12-25
 Shopping & Retail,Antiques & thrift,"Floyd County, Virginia",2,2026-12-25
 Shopping & Retail,Antiques & thrift,"City of Radford, Virginia",2,2026-12-26
 Shopping & Retail,Antiques & thrift,"Tazewell County, Virginia",3,2026-12-25
+Shopping & Retail,Antiques & thrift,"Bland County, Virginia",1,2026-12-26
 Shopping & Retail,Antiques & thrift,"Mercer County, West Virginia",3,2026-12-25
 Shopping & Retail,Antiques & thrift,"Monroe County, West Virginia",2,2026-12-25
 Shopping & Retail,Clothing,"Giles County, Virginia",1,2026-12-25
@@ -93,6 +104,7 @@ Shopping & Retail,Clothing,"Montgomery County, Virginia",6,2026-12-25
 Shopping & Retail,Clothing,"Floyd County, Virginia",5,2026-12-25
 Shopping & Retail,Clothing,"City of Radford, Virginia",2,2026-12-25
 Shopping & Retail,Clothing,"Tazewell County, Virginia",4,2026-12-25
+Shopping & Retail,Clothing,"Bland County, Virginia",0,
 Shopping & Retail,Clothing,"Mercer County, West Virginia",2,2026-12-25
 Shopping & Retail,Clothing,"Monroe County, West Virginia",1,2026-12-25
 Shopping & Retail,Books,"Giles County, Virginia",0,
@@ -101,6 +113,7 @@ Shopping & Retail,Books,"Montgomery County, Virginia",0,
 Shopping & Retail,Books,"Floyd County, Virginia",0,
 Shopping & Retail,Books,"City of Radford, Virginia",0,
 Shopping & Retail,Books,"Tazewell County, Virginia",0,
+Shopping & Retail,Books,"Bland County, Virginia",0,
 Shopping & Retail,Books,"Mercer County, West Virginia",0,
 Shopping & Retail,Books,"Monroe County, West Virginia",0,
 Shopping & Retail,Specialty stores,"Giles County, Virginia",2,2026-12-26
@@ -109,6 +122,7 @@ Shopping & Retail,Specialty stores,"Montgomery County, Virginia",12,2026-12-26
 Shopping & Retail,Specialty stores,"Floyd County, Virginia",1,2026-12-26
 Shopping & Retail,Specialty stores,"City of Radford, Virginia",4,2026-12-26
 Shopping & Retail,Specialty stores,"Tazewell County, Virginia",6,2026-12-26
+Shopping & Retail,Specialty stores,"Bland County, Virginia",1,2026-12-26
 Shopping & Retail,Specialty stores,"Mercer County, West Virginia",7,2026-12-26
 Shopping & Retail,Specialty stores,"Monroe County, West Virginia",2,2026-12-26
 Shopping & Retail,Grocery stores,"Giles County, Virginia",6,2026-12-14
@@ -117,6 +131,7 @@ Shopping & Retail,Grocery stores,"Montgomery County, Virginia",15,2026-12-14
 Shopping & Retail,Grocery stores,"Floyd County, Virginia",7,2026-12-14
 Shopping & Retail,Grocery stores,"City of Radford, Virginia",3,2026-12-14
 Shopping & Retail,Grocery stores,"Tazewell County, Virginia",0,
+Shopping & Retail,Grocery stores,"Bland County, Virginia",4,2026-12-26
 Shopping & Retail,Grocery stores,"Mercer County, West Virginia",10,2026-12-14
 Shopping & Retail,Grocery stores,"Monroe County, West Virginia",5,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Giles County, Virginia",5,2026-12-14
@@ -125,6 +140,7 @@ Shopping & Retail,Hardware & home improvement,"Montgomery County, Virginia",8,20
 Shopping & Retail,Hardware & home improvement,"Floyd County, Virginia",4,2026-12-14
 Shopping & Retail,Hardware & home improvement,"City of Radford, Virginia",1,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Tazewell County, Virginia",0,
+Shopping & Retail,Hardware & home improvement,"Bland County, Virginia",0,
 Shopping & Retail,Hardware & home improvement,"Mercer County, West Virginia",0,
 Shopping & Retail,Hardware & home improvement,"Monroe County, West Virginia",2,2026-12-14
 Shopping & Retail,Pawn shops,"Giles County, Virginia",1,2026-12-14
@@ -133,6 +149,7 @@ Shopping & Retail,Pawn shops,"Montgomery County, Virginia",5,2026-12-14
 Shopping & Retail,Pawn shops,"Floyd County, Virginia",0,
 Shopping & Retail,Pawn shops,"City of Radford, Virginia",0,
 Shopping & Retail,Pawn shops,"Tazewell County, Virginia",4,2026-12-14
+Shopping & Retail,Pawn shops,"Bland County, Virginia",0,
 Shopping & Retail,Pawn shops,"Mercer County, West Virginia",7,2026-12-14
 Shopping & Retail,Pawn shops,"Monroe County, West Virginia",0,
 Shopping & Retail,Precious metals & coins,"Giles County, Virginia",2,2026-12-14
@@ -141,6 +158,7 @@ Shopping & Retail,Precious metals & coins,"Montgomery County, Virginia",7,2026-1
 Shopping & Retail,Precious metals & coins,"Floyd County, Virginia",2,2026-12-14
 Shopping & Retail,Precious metals & coins,"City of Radford, Virginia",1,2026-12-14
 Shopping & Retail,Precious metals & coins,"Tazewell County, Virginia",4,2026-12-14
+Shopping & Retail,Precious metals & coins,"Bland County, Virginia",0,
 Shopping & Retail,Precious metals & coins,"Mercer County, West Virginia",5,2026-12-14
 Shopping & Retail,Precious metals & coins,"Monroe County, West Virginia",0,
 Shopping & Retail,(no subcategory),"Giles County, Virginia",1,2026-12-24
@@ -149,6 +167,7 @@ Shopping & Retail,(no subcategory),"Montgomery County, Virginia",0,
 Shopping & Retail,(no subcategory),"Floyd County, Virginia",0,
 Shopping & Retail,(no subcategory),"City of Radford, Virginia",0,
 Shopping & Retail,(no subcategory),"Tazewell County, Virginia",0,
+Shopping & Retail,(no subcategory),"Bland County, Virginia",0,
 Shopping & Retail,(no subcategory),"Mercer County, West Virginia",1,2026-12-14
 Shopping & Retail,(no subcategory),"Monroe County, West Virginia",2,2026-12-14
 Auto,Repair & service,"Giles County, Virginia",6,2026-12-14
@@ -157,6 +176,7 @@ Auto,Repair & service,"Montgomery County, Virginia",10,2026-12-14
 Auto,Repair & service,"Floyd County, Virginia",5,2026-12-14
 Auto,Repair & service,"City of Radford, Virginia",0,
 Auto,Repair & service,"Tazewell County, Virginia",27,2026-12-14
+Auto,Repair & service,"Bland County, Virginia",3,2026-12-26
 Auto,Repair & service,"Mercer County, West Virginia",34,2026-12-14
 Auto,Repair & service,"Monroe County, West Virginia",5,2026-12-14
 Auto,Dealers,"Giles County, Virginia",1,2026-12-14
@@ -165,6 +185,7 @@ Auto,Dealers,"Montgomery County, Virginia",4,2026-12-14
 Auto,Dealers,"Floyd County, Virginia",3,2026-12-26
 Auto,Dealers,"City of Radford, Virginia",0,
 Auto,Dealers,"Tazewell County, Virginia",13,2026-12-26
+Auto,Dealers,"Bland County, Virginia",2,2026-12-26
 Auto,Dealers,"Mercer County, West Virginia",23,2026-12-26
 Auto,Dealers,"Monroe County, West Virginia",0,
 Auto,Auto parts,"Giles County, Virginia",1,2026-12-14
@@ -173,6 +194,7 @@ Auto,Auto parts,"Montgomery County, Virginia",4,2026-12-14
 Auto,Auto parts,"Floyd County, Virginia",1,2026-12-14
 Auto,Auto parts,"City of Radford, Virginia",0,
 Auto,Auto parts,"Tazewell County, Virginia",7,2026-12-14
+Auto,Auto parts,"Bland County, Virginia",1,2026-12-26
 Auto,Auto parts,"Mercer County, West Virginia",9,2026-12-14
 Auto,Auto parts,"Monroe County, West Virginia",1,2026-12-14
 Auto,Tires,"Giles County, Virginia",2,2026-12-14
@@ -181,6 +203,7 @@ Auto,Tires,"Montgomery County, Virginia",3,2026-12-14
 Auto,Tires,"Floyd County, Virginia",2,2026-12-14
 Auto,Tires,"City of Radford, Virginia",0,
 Auto,Tires,"Tazewell County, Virginia",7,2026-12-14
+Auto,Tires,"Bland County, Virginia",1,2026-12-26
 Auto,Tires,"Mercer County, West Virginia",10,2026-12-14
 Auto,Tires,"Monroe County, West Virginia",1,2026-12-14
 Auto,Towing,"Giles County, Virginia",2,2026-12-14
@@ -189,6 +212,7 @@ Auto,Towing,"Montgomery County, Virginia",3,2026-12-14
 Auto,Towing,"Floyd County, Virginia",1,2026-12-14
 Auto,Towing,"City of Radford, Virginia",0,
 Auto,Towing,"Tazewell County, Virginia",4,2026-12-14
+Auto,Towing,"Bland County, Virginia",0,
 Auto,Towing,"Mercer County, West Virginia",7,2026-12-14
 Auto,Towing,"Monroe County, West Virginia",2,2026-12-14
 Auto,Car washes,"Giles County, Virginia",2,2026-12-14
@@ -197,6 +221,7 @@ Auto,Car washes,"Montgomery County, Virginia",0,
 Auto,Car washes,"Floyd County, Virginia",0,
 Auto,Car washes,"City of Radford, Virginia",0,
 Auto,Car washes,"Tazewell County, Virginia",7,2026-12-14
+Auto,Car washes,"Bland County, Virginia",0,
 Auto,Car washes,"Mercer County, West Virginia",9,2026-12-14
 Auto,Car washes,"Monroe County, West Virginia",0,
 Auto,Gas stations,"Giles County, Virginia",17,2026-12-24
@@ -205,6 +230,7 @@ Auto,Gas stations,"Montgomery County, Virginia",33,2026-12-14
 Auto,Gas stations,"Floyd County, Virginia",7,2026-12-14
 Auto,Gas stations,"City of Radford, Virginia",6,2026-12-14
 Auto,Gas stations,"Tazewell County, Virginia",36,2026-12-14
+Auto,Gas stations,"Bland County, Virginia",4,2026-12-26
 Auto,Gas stations,"Mercer County, West Virginia",34,2026-12-14
 Auto,Gas stations,"Monroe County, West Virginia",6,2026-12-14
 Auto,Car rentals,"Giles County, Virginia",0,
@@ -213,6 +239,7 @@ Auto,Car rentals,"Montgomery County, Virginia",0,
 Auto,Car rentals,"Floyd County, Virginia",0,
 Auto,Car rentals,"City of Radford, Virginia",0,
 Auto,Car rentals,"Tazewell County, Virginia",2,2026-12-14
+Auto,Car rentals,"Bland County, Virginia",0,
 Auto,Car rentals,"Mercer County, West Virginia",3,2026-12-14
 Auto,Car rentals,"Monroe County, West Virginia",0,
 Auto,(no subcategory),"Giles County, Virginia",1,2026-12-24
@@ -221,6 +248,7 @@ Auto,(no subcategory),"Montgomery County, Virginia",0,
 Auto,(no subcategory),"Floyd County, Virginia",0,
 Auto,(no subcategory),"City of Radford, Virginia",0,
 Auto,(no subcategory),"Tazewell County, Virginia",0,
+Auto,(no subcategory),"Bland County, Virginia",0,
 Auto,(no subcategory),"Mercer County, West Virginia",0,
 Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Plumbing,"Giles County, Virginia",2,2026-12-14
@@ -229,6 +257,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Plumbing,"Floyd County, Virginia",2,2026-12-14
 "Home, Building & Trades",Plumbing,"City of Radford, Virginia",0,
 "Home, Building & Trades",Plumbing,"Tazewell County, Virginia",4,2026-12-26
+"Home, Building & Trades",Plumbing,"Bland County, Virginia",2,2026-12-26
 "Home, Building & Trades",Plumbing,"Mercer County, West Virginia",3,2026-12-26
 "Home, Building & Trades",Plumbing,"Monroe County, West Virginia",3,2026-12-26
 "Home, Building & Trades",Handyman,"Giles County, Virginia",1,2026-12-14
@@ -237,6 +266,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Handyman,"Floyd County, Virginia",1,2026-12-14
 "Home, Building & Trades",Handyman,"City of Radford, Virginia",1,2026-12-26
 "Home, Building & Trades",Handyman,"Tazewell County, Virginia",1,2026-12-26
+"Home, Building & Trades",Handyman,"Bland County, Virginia",0,
 "Home, Building & Trades",Handyman,"Mercer County, West Virginia",0,
 "Home, Building & Trades",Handyman,"Monroe County, West Virginia",2,2026-12-26
 "Home, Building & Trades",Roofing,"Giles County, Virginia",2,2026-12-14
@@ -245,6 +275,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Roofing,"Floyd County, Virginia",1,2026-12-14
 "Home, Building & Trades",Roofing,"City of Radford, Virginia",4,2026-12-26
 "Home, Building & Trades",Roofing,"Tazewell County, Virginia",5,2026-12-26
+"Home, Building & Trades",Roofing,"Bland County, Virginia",0,
 "Home, Building & Trades",Roofing,"Mercer County, West Virginia",3,2026-12-26
 "Home, Building & Trades",Roofing,"Monroe County, West Virginia",1,2026-12-26
 "Home, Building & Trades",Electrical,"Giles County, Virginia",1,2026-12-14
@@ -253,6 +284,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Electrical,"Floyd County, Virginia",1,2026-12-14
 "Home, Building & Trades",Electrical,"City of Radford, Virginia",0,
 "Home, Building & Trades",Electrical,"Tazewell County, Virginia",2,2026-12-26
+"Home, Building & Trades",Electrical,"Bland County, Virginia",0,
 "Home, Building & Trades",Electrical,"Mercer County, West Virginia",4,2026-12-26
 "Home, Building & Trades",Electrical,"Monroe County, West Virginia",2,2026-12-14
 "Home, Building & Trades",HVAC,"Giles County, Virginia",1,2026-12-14
@@ -261,6 +293,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",HVAC,"Floyd County, Virginia",3,2026-12-14
 "Home, Building & Trades",HVAC,"City of Radford, Virginia",2,2026-12-26
 "Home, Building & Trades",HVAC,"Tazewell County, Virginia",6,2026-12-26
+"Home, Building & Trades",HVAC,"Bland County, Virginia",2,2026-12-26
 "Home, Building & Trades",HVAC,"Mercer County, West Virginia",5,2026-12-26
 "Home, Building & Trades",HVAC,"Monroe County, West Virginia",3,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"Giles County, Virginia",1,2026-12-26
@@ -269,6 +302,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Carpentry & remodeling,"Floyd County, Virginia",1,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"City of Radford, Virginia",1,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"Tazewell County, Virginia",3,2026-12-26
+"Home, Building & Trades",Carpentry & remodeling,"Bland County, Virginia",2,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"Mercer County, West Virginia",5,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"Monroe County, West Virginia",1,2026-12-26
 "Home, Building & Trades",Landscaping,"Giles County, Virginia",2,2026-12-14
@@ -277,6 +311,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Landscaping,"Floyd County, Virginia",3,2026-12-14
 "Home, Building & Trades",Landscaping,"City of Radford, Virginia",0,
 "Home, Building & Trades",Landscaping,"Tazewell County, Virginia",1,2026-12-26
+"Home, Building & Trades",Landscaping,"Bland County, Virginia",0,
 "Home, Building & Trades",Landscaping,"Mercer County, West Virginia",0,
 "Home, Building & Trades",Landscaping,"Monroe County, West Virginia",0,
 "Home, Building & Trades",Tree service,"Giles County, Virginia",2,2026-12-14
@@ -285,6 +320,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Tree service,"Floyd County, Virginia",1,2026-12-14
 "Home, Building & Trades",Tree service,"City of Radford, Virginia",1,2026-12-26
 "Home, Building & Trades",Tree service,"Tazewell County, Virginia",1,2026-12-26
+"Home, Building & Trades",Tree service,"Bland County, Virginia",0,
 "Home, Building & Trades",Tree service,"Mercer County, West Virginia",1,2026-12-26
 "Home, Building & Trades",Tree service,"Monroe County, West Virginia",0,
 "Home, Building & Trades",Pest control,"Giles County, Virginia",0,
@@ -293,6 +329,7 @@ Auto,(no subcategory),"Monroe County, West Virginia",0,
 "Home, Building & Trades",Pest control,"Floyd County, Virginia",0,
 "Home, Building & Trades",Pest control,"City of Radford, Virginia",1,2026-12-26
 "Home, Building & Trades",Pest control,"Tazewell County, Virginia",1,2026-12-26
+"Home, Building & Trades",Pest control,"Bland County, Virginia",0,
 "Home, Building & Trades",Pest control,"Mercer County, West Virginia",2,2026-12-26
 "Home, Building & Trades",Pest control,"Monroe County, West Virginia",0,
 Professional & Financial Services,Legal,"Giles County, Virginia",4,2026-12-14
@@ -301,6 +338,7 @@ Professional & Financial Services,Legal,"Montgomery County, Virginia",12,2026-12
 Professional & Financial Services,Legal,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Legal,"City of Radford, Virginia",5,2026-12-14
 Professional & Financial Services,Legal,"Tazewell County, Virginia",5,2026-12-26
+Professional & Financial Services,Legal,"Bland County, Virginia",0,
 Professional & Financial Services,Legal,"Mercer County, West Virginia",5,2026-12-26
 Professional & Financial Services,Legal,"Monroe County, West Virginia",3,2026-12-14
 Professional & Financial Services,Accounting & tax,"Giles County, Virginia",1,2026-12-14
@@ -309,6 +347,7 @@ Professional & Financial Services,Accounting & tax,"Montgomery County, Virginia"
 Professional & Financial Services,Accounting & tax,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Accounting & tax,"City of Radford, Virginia",3,2026-12-14
 Professional & Financial Services,Accounting & tax,"Tazewell County, Virginia",3,2026-12-26
+Professional & Financial Services,Accounting & tax,"Bland County, Virginia",0,
 Professional & Financial Services,Accounting & tax,"Mercer County, West Virginia",5,2026-12-26
 Professional & Financial Services,Accounting & tax,"Monroe County, West Virginia",1,2026-12-14
 Professional & Financial Services,Tax preparation,"Giles County, Virginia",2,2026-12-14
@@ -317,6 +356,7 @@ Professional & Financial Services,Tax preparation,"Montgomery County, Virginia",
 Professional & Financial Services,Tax preparation,"Floyd County, Virginia",3,2026-12-14
 Professional & Financial Services,Tax preparation,"City of Radford, Virginia",1,2026-12-14
 Professional & Financial Services,Tax preparation,"Tazewell County, Virginia",0,
+Professional & Financial Services,Tax preparation,"Bland County, Virginia",0,
 Professional & Financial Services,Tax preparation,"Mercer County, West Virginia",0,
 Professional & Financial Services,Tax preparation,"Monroe County, West Virginia",2,2026-12-14
 Professional & Financial Services,Insurance,"Giles County, Virginia",0,
@@ -325,6 +365,7 @@ Professional & Financial Services,Insurance,"Montgomery County, Virginia",0,
 Professional & Financial Services,Insurance,"Floyd County, Virginia",0,
 Professional & Financial Services,Insurance,"City of Radford, Virginia",0,
 Professional & Financial Services,Insurance,"Tazewell County, Virginia",6,2026-12-26
+Professional & Financial Services,Insurance,"Bland County, Virginia",2,2026-12-26
 Professional & Financial Services,Insurance,"Mercer County, West Virginia",3,2026-12-26
 Professional & Financial Services,Insurance,"Monroe County, West Virginia",0,
 Professional & Financial Services,Real estate,"Giles County, Virginia",0,
@@ -333,6 +374,7 @@ Professional & Financial Services,Real estate,"Montgomery County, Virginia",0,
 Professional & Financial Services,Real estate,"Floyd County, Virginia",0,
 Professional & Financial Services,Real estate,"City of Radford, Virginia",0,
 Professional & Financial Services,Real estate,"Tazewell County, Virginia",3,2026-12-26
+Professional & Financial Services,Real estate,"Bland County, Virginia",1,2026-12-26
 Professional & Financial Services,Real estate,"Mercer County, West Virginia",2,2026-12-26
 Professional & Financial Services,Real estate,"Monroe County, West Virginia",0,
 Professional & Financial Services,Banks,"Giles County, Virginia",5,2026-12-14
@@ -341,6 +383,7 @@ Professional & Financial Services,Banks,"Montgomery County, Virginia",28,2026-12
 Professional & Financial Services,Banks,"Floyd County, Virginia",4,2026-12-14
 Professional & Financial Services,Banks,"City of Radford, Virginia",6,2026-12-14
 Professional & Financial Services,Banks,"Tazewell County, Virginia",0,
+Professional & Financial Services,Banks,"Bland County, Virginia",1,2026-12-26
 Professional & Financial Services,Banks,"Mercer County, West Virginia",0,
 Professional & Financial Services,Banks,"Monroe County, West Virginia",2,2026-12-14
 Professional & Financial Services,Credit unions,"Giles County, Virginia",2,2026-12-14
@@ -349,6 +392,7 @@ Professional & Financial Services,Credit unions,"Montgomery County, Virginia",5,
 Professional & Financial Services,Credit unions,"Floyd County, Virginia",0,
 Professional & Financial Services,Credit unions,"City of Radford, Virginia",1,2026-12-14
 Professional & Financial Services,Credit unions,"Tazewell County, Virginia",0,
+Professional & Financial Services,Credit unions,"Bland County, Virginia",0,
 Professional & Financial Services,Credit unions,"Mercer County, West Virginia",0,
 Professional & Financial Services,Credit unions,"Monroe County, West Virginia",0,
 Professional & Financial Services,IT & web,"Giles County, Virginia",0,
@@ -357,6 +401,7 @@ Professional & Financial Services,IT & web,"Montgomery County, Virginia",2,2026-
 Professional & Financial Services,IT & web,"Floyd County, Virginia",2,2026-12-26
 Professional & Financial Services,IT & web,"City of Radford, Virginia",1,2026-12-26
 Professional & Financial Services,IT & web,"Tazewell County, Virginia",1,2026-12-26
+Professional & Financial Services,IT & web,"Bland County, Virginia",0,
 Professional & Financial Services,IT & web,"Mercer County, West Virginia",2,2026-12-26
 Professional & Financial Services,IT & web,"Monroe County, West Virginia",0,
 Professional & Financial Services,Newspapers & media,"Giles County, Virginia",1,2026-12-14
@@ -365,6 +410,7 @@ Professional & Financial Services,Newspapers & media,"Montgomery County, Virgini
 Professional & Financial Services,Newspapers & media,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Newspapers & media,"City of Radford, Virginia",1,2026-12-14
 Professional & Financial Services,Newspapers & media,"Tazewell County, Virginia",0,
+Professional & Financial Services,Newspapers & media,"Bland County, Virginia",0,
 Professional & Financial Services,Newspapers & media,"Mercer County, West Virginia",0,
 Professional & Financial Services,Newspapers & media,"Monroe County, West Virginia",1,2026-12-14
 Professional & Financial Services,Printing,"Giles County, Virginia",0,
@@ -373,6 +419,7 @@ Professional & Financial Services,Printing,"Montgomery County, Virginia",9,2026-
 Professional & Financial Services,Printing,"Floyd County, Virginia",0,
 Professional & Financial Services,Printing,"City of Radford, Virginia",3,2026-12-14
 Professional & Financial Services,Printing,"Tazewell County, Virginia",0,
+Professional & Financial Services,Printing,"Bland County, Virginia",0,
 Professional & Financial Services,Printing,"Mercer County, West Virginia",0,
 Professional & Financial Services,Printing,"Monroe County, West Virginia",1,2026-12-14
 Professional & Financial Services,Marketing & advertising,"Giles County, Virginia",1,2026-12-14
@@ -381,6 +428,7 @@ Professional & Financial Services,Marketing & advertising,"Montgomery County, Vi
 Professional & Financial Services,Marketing & advertising,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Marketing & advertising,"City of Radford, Virginia",0,
 Professional & Financial Services,Marketing & advertising,"Tazewell County, Virginia",0,
+Professional & Financial Services,Marketing & advertising,"Bland County, Virginia",0,
 Professional & Financial Services,Marketing & advertising,"Mercer County, West Virginia",0,
 Professional & Financial Services,Marketing & advertising,"Monroe County, West Virginia",0,
 Professional & Financial Services,Graphic & logo design,"Giles County, Virginia",1,2026-12-14
@@ -389,6 +437,7 @@ Professional & Financial Services,Graphic & logo design,"Montgomery County, Virg
 Professional & Financial Services,Graphic & logo design,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Graphic & logo design,"City of Radford, Virginia",0,
 Professional & Financial Services,Graphic & logo design,"Tazewell County, Virginia",0,
+Professional & Financial Services,Graphic & logo design,"Bland County, Virginia",0,
 Professional & Financial Services,Graphic & logo design,"Mercer County, West Virginia",0,
 Professional & Financial Services,Graphic & logo design,"Monroe County, West Virginia",1,2026-12-14
 Professional & Financial Services,Web design,"Giles County, Virginia",1,2026-12-14
@@ -397,6 +446,7 @@ Professional & Financial Services,Web design,"Montgomery County, Virginia",8,202
 Professional & Financial Services,Web design,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Web design,"City of Radford, Virginia",0,
 Professional & Financial Services,Web design,"Tazewell County, Virginia",0,
+Professional & Financial Services,Web design,"Bland County, Virginia",0,
 Professional & Financial Services,Web design,"Mercer County, West Virginia",0,
 Professional & Financial Services,Web design,"Monroe County, West Virginia",1,2026-12-14
 Professional & Financial Services,Signs & promotional products,"Giles County, Virginia",1,2026-12-14
@@ -405,6 +455,7 @@ Professional & Financial Services,Signs & promotional products,"Montgomery Count
 Professional & Financial Services,Signs & promotional products,"Floyd County, Virginia",1,2026-12-14
 Professional & Financial Services,Signs & promotional products,"City of Radford, Virginia",2,2026-12-14
 Professional & Financial Services,Signs & promotional products,"Tazewell County, Virginia",0,
+Professional & Financial Services,Signs & promotional products,"Bland County, Virginia",0,
 Professional & Financial Services,Signs & promotional products,"Mercer County, West Virginia",0,
 Professional & Financial Services,Signs & promotional products,"Monroe County, West Virginia",1,2026-12-14
 Professional & Financial Services,Business services & consulting,"Giles County, Virginia",0,
@@ -413,6 +464,7 @@ Professional & Financial Services,Business services & consulting,"Montgomery Cou
 Professional & Financial Services,Business services & consulting,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Business services & consulting,"City of Radford, Virginia",1,2026-12-14
 Professional & Financial Services,Business services & consulting,"Tazewell County, Virginia",3,2026-12-26
+Professional & Financial Services,Business services & consulting,"Bland County, Virginia",0,
 Professional & Financial Services,Business services & consulting,"Mercer County, West Virginia",3,2026-12-26
 Professional & Financial Services,Business services & consulting,"Monroe County, West Virginia",0,
 Professional & Financial Services,Staffing,"Giles County, Virginia",0,
@@ -421,6 +473,7 @@ Professional & Financial Services,Staffing,"Montgomery County, Virginia",3,2026-
 Professional & Financial Services,Staffing,"Floyd County, Virginia",0,
 Professional & Financial Services,Staffing,"City of Radford, Virginia",0,
 Professional & Financial Services,Staffing,"Tazewell County, Virginia",0,
+Professional & Financial Services,Staffing,"Bland County, Virginia",0,
 Professional & Financial Services,Staffing,"Mercer County, West Virginia",0,
 Professional & Financial Services,Staffing,"Monroe County, West Virginia",0,
 Professional & Financial Services,"Copy, print & shipping","Giles County, Virginia",0,
@@ -429,6 +482,7 @@ Professional & Financial Services,"Copy, print & shipping","Montgomery County, V
 Professional & Financial Services,"Copy, print & shipping","Floyd County, Virginia",0,
 Professional & Financial Services,"Copy, print & shipping","City of Radford, Virginia",1,2026-12-14
 Professional & Financial Services,"Copy, print & shipping","Tazewell County, Virginia",0,
+Professional & Financial Services,"Copy, print & shipping","Bland County, Virginia",0,
 Professional & Financial Services,"Copy, print & shipping","Mercer County, West Virginia",0,
 Professional & Financial Services,"Copy, print & shipping","Monroe County, West Virginia",0,
 Professional & Financial Services,Coworking spaces,"Giles County, Virginia",0,
@@ -437,6 +491,7 @@ Professional & Financial Services,Coworking spaces,"Montgomery County, Virginia"
 Professional & Financial Services,Coworking spaces,"Floyd County, Virginia",1,2026-12-14
 Professional & Financial Services,Coworking spaces,"City of Radford, Virginia",1,2026-12-14
 Professional & Financial Services,Coworking spaces,"Tazewell County, Virginia",0,
+Professional & Financial Services,Coworking spaces,"Bland County, Virginia",0,
 Professional & Financial Services,Coworking spaces,"Mercer County, West Virginia",0,
 Professional & Financial Services,Coworking spaces,"Monroe County, West Virginia",0,
 Health & Wellness,Clinics & doctors,"Giles County, Virginia",6,2026-12-26
@@ -445,6 +500,7 @@ Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",11,2026-12-26
 Health & Wellness,Clinics & doctors,"Floyd County, Virginia",5,2026-12-26
 Health & Wellness,Clinics & doctors,"City of Radford, Virginia",4,2026-12-26
 Health & Wellness,Clinics & doctors,"Tazewell County, Virginia",3,2026-12-26
+Health & Wellness,Clinics & doctors,"Bland County, Virginia",4,2026-12-26
 Health & Wellness,Clinics & doctors,"Mercer County, West Virginia",5,2026-12-26
 Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",7,2026-12-26
 Health & Wellness,Dentists,"Giles County, Virginia",4,2026-12-14
@@ -453,6 +509,7 @@ Health & Wellness,Dentists,"Montgomery County, Virginia",20,2026-12-14
 Health & Wellness,Dentists,"Floyd County, Virginia",2,2026-12-14
 Health & Wellness,Dentists,"City of Radford, Virginia",3,2026-12-14
 Health & Wellness,Dentists,"Tazewell County, Virginia",10,2026-12-14
+Health & Wellness,Dentists,"Bland County, Virginia",2,2026-12-26
 Health & Wellness,Dentists,"Mercer County, West Virginia",19,2026-12-14
 Health & Wellness,Dentists,"Monroe County, West Virginia",3,2026-12-14
 Health & Wellness,Pharmacies,"Giles County, Virginia",5,2026-12-14
@@ -461,6 +518,7 @@ Health & Wellness,Pharmacies,"Montgomery County, Virginia",17,2026-12-14
 Health & Wellness,Pharmacies,"Floyd County, Virginia",2,2026-12-14
 Health & Wellness,Pharmacies,"City of Radford, Virginia",3,2026-12-14
 Health & Wellness,Pharmacies,"Tazewell County, Virginia",17,2026-12-14
+Health & Wellness,Pharmacies,"Bland County, Virginia",1,2026-12-26
 Health & Wellness,Pharmacies,"Mercer County, West Virginia",16,2026-12-14
 Health & Wellness,Pharmacies,"Monroe County, West Virginia",2,2026-12-14
 Health & Wellness,Mental health,"Giles County, Virginia",0,
@@ -469,6 +527,7 @@ Health & Wellness,Mental health,"Montgomery County, Virginia",0,
 Health & Wellness,Mental health,"Floyd County, Virginia",0,
 Health & Wellness,Mental health,"City of Radford, Virginia",0,
 Health & Wellness,Mental health,"Tazewell County, Virginia",0,
+Health & Wellness,Mental health,"Bland County, Virginia",0,
 Health & Wellness,Mental health,"Mercer County, West Virginia",0,
 Health & Wellness,Mental health,"Monroe County, West Virginia",1,2026-12-14
 Health & Wellness,Fitness,"Giles County, Virginia",0,
@@ -477,6 +536,7 @@ Health & Wellness,Fitness,"Montgomery County, Virginia",0,
 Health & Wellness,Fitness,"Floyd County, Virginia",0,
 Health & Wellness,Fitness,"City of Radford, Virginia",0,
 Health & Wellness,Fitness,"Tazewell County, Virginia",0,
+Health & Wellness,Fitness,"Bland County, Virginia",0,
 Health & Wellness,Fitness,"Mercer County, West Virginia",0,
 Health & Wellness,Fitness,"Monroe County, West Virginia",0,
 Health & Wellness,Salons & barbers,"Giles County, Virginia",2,2026-12-24
@@ -485,6 +545,7 @@ Health & Wellness,Salons & barbers,"Montgomery County, Virginia",7,2026-12-14
 Health & Wellness,Salons & barbers,"Floyd County, Virginia",4,2026-12-14
 Health & Wellness,Salons & barbers,"City of Radford, Virginia",3,2026-12-14
 Health & Wellness,Salons & barbers,"Tazewell County, Virginia",0,
+Health & Wellness,Salons & barbers,"Bland County, Virginia",0,
 Health & Wellness,Salons & barbers,"Mercer County, West Virginia",0,
 Health & Wellness,Salons & barbers,"Monroe County, West Virginia",5,2026-12-14
 Health & Wellness,Tattoo & piercing,"Giles County, Virginia",0,
@@ -493,6 +554,7 @@ Health & Wellness,Tattoo & piercing,"Montgomery County, Virginia",10,2026-12-14
 Health & Wellness,Tattoo & piercing,"Floyd County, Virginia",1,2026-12-14
 Health & Wellness,Tattoo & piercing,"City of Radford, Virginia",3,2026-12-14
 Health & Wellness,Tattoo & piercing,"Tazewell County, Virginia",1,2026-12-14
+Health & Wellness,Tattoo & piercing,"Bland County, Virginia",0,
 Health & Wellness,Tattoo & piercing,"Mercer County, West Virginia",12,2026-12-14
 Health & Wellness,Tattoo & piercing,"Monroe County, West Virginia",1,2026-12-14
 Farms & Markets,Farmers markets,"Giles County, Virginia",2,2026-12-14
@@ -501,6 +563,7 @@ Farms & Markets,Farmers markets,"Montgomery County, Virginia",2,2026-12-14
 Farms & Markets,Farmers markets,"Floyd County, Virginia",1,2026-12-14
 Farms & Markets,Farmers markets,"City of Radford, Virginia",1,2026-12-14
 Farms & Markets,Farmers markets,"Tazewell County, Virginia",0,
+Farms & Markets,Farmers markets,"Bland County, Virginia",1,2026-12-26
 Farms & Markets,Farmers markets,"Mercer County, West Virginia",0,
 Farms & Markets,Farmers markets,"Monroe County, West Virginia",0,
 Farms & Markets,Farm stands,"Giles County, Virginia",1,2026-12-21
@@ -509,6 +572,7 @@ Farms & Markets,Farm stands,"Montgomery County, Virginia",0,
 Farms & Markets,Farm stands,"Floyd County, Virginia",1,2026-12-21
 Farms & Markets,Farm stands,"City of Radford, Virginia",0,
 Farms & Markets,Farm stands,"Tazewell County, Virginia",0,
+Farms & Markets,Farm stands,"Bland County, Virginia",1,2026-12-26
 Farms & Markets,Farm stands,"Mercer County, West Virginia",0,
 Farms & Markets,Farm stands,"Monroe County, West Virginia",0,
 Farms & Markets,CSAs,"Giles County, Virginia",0,
@@ -517,6 +581,7 @@ Farms & Markets,CSAs,"Montgomery County, Virginia",0,
 Farms & Markets,CSAs,"Floyd County, Virginia",0,
 Farms & Markets,CSAs,"City of Radford, Virginia",0,
 Farms & Markets,CSAs,"Tazewell County, Virginia",0,
+Farms & Markets,CSAs,"Bland County, Virginia",0,
 Farms & Markets,CSAs,"Mercer County, West Virginia",0,
 Farms & Markets,CSAs,"Monroe County, West Virginia",0,
 Farms & Markets,Orchards,"Giles County, Virginia",0,
@@ -525,6 +590,7 @@ Farms & Markets,Orchards,"Montgomery County, Virginia",0,
 Farms & Markets,Orchards,"Floyd County, Virginia",0,
 Farms & Markets,Orchards,"City of Radford, Virginia",0,
 Farms & Markets,Orchards,"Tazewell County, Virginia",0,
+Farms & Markets,Orchards,"Bland County, Virginia",0,
 Farms & Markets,Orchards,"Mercer County, West Virginia",0,
 Farms & Markets,Orchards,"Monroe County, West Virginia",0,
 Farms & Markets,Meat & dairy,"Giles County, Virginia",0,
@@ -533,6 +599,7 @@ Farms & Markets,Meat & dairy,"Montgomery County, Virginia",0,
 Farms & Markets,Meat & dairy,"Floyd County, Virginia",0,
 Farms & Markets,Meat & dairy,"City of Radford, Virginia",0,
 Farms & Markets,Meat & dairy,"Tazewell County, Virginia",0,
+Farms & Markets,Meat & dairy,"Bland County, Virginia",1,2026-12-26
 Farms & Markets,Meat & dairy,"Mercer County, West Virginia",0,
 Farms & Markets,Meat & dairy,"Monroe County, West Virginia",0,
 Farms & Markets,Nurseries,"Giles County, Virginia",1,2026-12-21
@@ -541,6 +608,7 @@ Farms & Markets,Nurseries,"Montgomery County, Virginia",1,2026-12-21
 Farms & Markets,Nurseries,"Floyd County, Virginia",2,2026-12-21
 Farms & Markets,Nurseries,"City of Radford, Virginia",0,
 Farms & Markets,Nurseries,"Tazewell County, Virginia",1,2026-12-21
+Farms & Markets,Nurseries,"Bland County, Virginia",0,
 Farms & Markets,Nurseries,"Mercer County, West Virginia",1,2026-12-21
 Farms & Markets,Nurseries,"Monroe County, West Virginia",0,
 Farms & Markets,(no subcategory),"Giles County, Virginia",3,2026-12-21
@@ -549,6 +617,7 @@ Farms & Markets,(no subcategory),"Montgomery County, Virginia",2,2026-12-21
 Farms & Markets,(no subcategory),"Floyd County, Virginia",2,2026-12-21
 Farms & Markets,(no subcategory),"City of Radford, Virginia",0,
 Farms & Markets,(no subcategory),"Tazewell County, Virginia",2,2026-12-21
+Farms & Markets,(no subcategory),"Bland County, Virginia",0,
 Farms & Markets,(no subcategory),"Mercer County, West Virginia",2,2026-12-21
 Farms & Markets,(no subcategory),"Monroe County, West Virginia",1,2026-12-21
 Arts & Cultural Resources,Visual artists & galleries,"Giles County, Virginia",0,
@@ -557,6 +626,7 @@ Arts & Cultural Resources,Visual artists & galleries,"Montgomery County, Virgini
 Arts & Cultural Resources,Visual artists & galleries,"Floyd County, Virginia",2,2026-12-14
 Arts & Cultural Resources,Visual artists & galleries,"City of Radford, Virginia",0,
 Arts & Cultural Resources,Visual artists & galleries,"Tazewell County, Virginia",0,
+Arts & Cultural Resources,Visual artists & galleries,"Bland County, Virginia",0,
 Arts & Cultural Resources,Visual artists & galleries,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Visual artists & galleries,"Monroe County, West Virginia",0,
 Arts & Cultural Resources,Craft makers,"Giles County, Virginia",0,
@@ -565,6 +635,7 @@ Arts & Cultural Resources,Craft makers,"Montgomery County, Virginia",1,2026-12-2
 Arts & Cultural Resources,Craft makers,"Floyd County, Virginia",3,2026-12-25
 Arts & Cultural Resources,Craft makers,"City of Radford, Virginia",0,
 Arts & Cultural Resources,Craft makers,"Tazewell County, Virginia",0,
+Arts & Cultural Resources,Craft makers,"Bland County, Virginia",1,2026-12-26
 Arts & Cultural Resources,Craft makers,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Craft makers,"Monroe County, West Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"Giles County, Virginia",0,
@@ -573,6 +644,7 @@ Arts & Cultural Resources,Musicians & bands,"Montgomery County, Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"Floyd County, Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"City of Radford, Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"Tazewell County, Virginia",0,
+Arts & Cultural Resources,Musicians & bands,"Bland County, Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"Monroe County, West Virginia",0,
 Arts & Cultural Resources,Theaters & venues,"Giles County, Virginia",0,
@@ -581,6 +653,7 @@ Arts & Cultural Resources,Theaters & venues,"Montgomery County, Virginia",2,2026
 Arts & Cultural Resources,Theaters & venues,"Floyd County, Virginia",2,2026-12-14
 Arts & Cultural Resources,Theaters & venues,"City of Radford, Virginia",0,
 Arts & Cultural Resources,Theaters & venues,"Tazewell County, Virginia",0,
+Arts & Cultural Resources,Theaters & venues,"Bland County, Virginia",0,
 Arts & Cultural Resources,Theaters & venues,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Theaters & venues,"Monroe County, West Virginia",2,2026-12-14
 Arts & Cultural Resources,Museums,"Giles County, Virginia",1,2026-12-14
@@ -589,6 +662,7 @@ Arts & Cultural Resources,Museums,"Montgomery County, Virginia",6,2026-12-14
 Arts & Cultural Resources,Museums,"Floyd County, Virginia",1,2026-12-14
 Arts & Cultural Resources,Museums,"City of Radford, Virginia",2,2026-12-14
 Arts & Cultural Resources,Museums,"Tazewell County, Virginia",0,
+Arts & Cultural Resources,Museums,"Bland County, Virginia",2,2026-12-26
 Arts & Cultural Resources,Museums,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Museums,"Monroe County, West Virginia",2,2026-12-14
 Arts & Cultural Resources,Libraries,"Giles County, Virginia",3,2026-12-14
@@ -597,6 +671,7 @@ Arts & Cultural Resources,Libraries,"Montgomery County, Virginia",3,2026-12-14
 Arts & Cultural Resources,Libraries,"Floyd County, Virginia",1,2026-12-14
 Arts & Cultural Resources,Libraries,"City of Radford, Virginia",1,2026-12-14
 Arts & Cultural Resources,Libraries,"Tazewell County, Virginia",5,2026-12-14
+Arts & Cultural Resources,Libraries,"Bland County, Virginia",1,2026-12-26
 Arts & Cultural Resources,Libraries,"Mercer County, West Virginia",4,2026-12-14
 Arts & Cultural Resources,Libraries,"Monroe County, West Virginia",2,2026-12-14
 Arts & Cultural Resources,Cultural centers & festivals,"Giles County, Virginia",0,
@@ -605,6 +680,7 @@ Arts & Cultural Resources,Cultural centers & festivals,"Montgomery County, Virgi
 Arts & Cultural Resources,Cultural centers & festivals,"Floyd County, Virginia",1,2026-12-14
 Arts & Cultural Resources,Cultural centers & festivals,"City of Radford, Virginia",0,
 Arts & Cultural Resources,Cultural centers & festivals,"Tazewell County, Virginia",0,
+Arts & Cultural Resources,Cultural centers & festivals,"Bland County, Virginia",0,
 Arts & Cultural Resources,Cultural centers & festivals,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Cultural centers & festivals,"Monroe County, West Virginia",1,2026-12-14
 Recreation,Parks,"Giles County, Virginia",10,2026-12-14
@@ -613,6 +689,7 @@ Recreation,Parks,"Montgomery County, Virginia",11,2026-12-14
 Recreation,Parks,"Floyd County, Virginia",3,2026-12-14
 Recreation,Parks,"City of Radford, Virginia",3,2026-12-14
 Recreation,Parks,"Tazewell County, Virginia",0,
+Recreation,Parks,"Bland County, Virginia",2,2026-12-26
 Recreation,Parks,"Mercer County, West Virginia",0,
 Recreation,Parks,"Monroe County, West Virginia",2,2026-12-14
 Recreation,Trails,"Giles County, Virginia",3,2026-12-14
@@ -621,6 +698,7 @@ Recreation,Trails,"Montgomery County, Virginia",3,2026-12-14
 Recreation,Trails,"Floyd County, Virginia",2,2026-12-14
 Recreation,Trails,"City of Radford, Virginia",1,2026-12-14
 Recreation,Trails,"Tazewell County, Virginia",0,
+Recreation,Trails,"Bland County, Virginia",0,
 Recreation,Trails,"Mercer County, West Virginia",0,
 Recreation,Trails,"Monroe County, West Virginia",2,2026-12-14
 Recreation,River & lake access,"Giles County, Virginia",4,2026-12-14
@@ -629,6 +707,7 @@ Recreation,River & lake access,"Montgomery County, Virginia",0,
 Recreation,River & lake access,"Floyd County, Virginia",0,
 Recreation,River & lake access,"City of Radford, Virginia",0,
 Recreation,River & lake access,"Tazewell County, Virginia",0,
+Recreation,River & lake access,"Bland County, Virginia",0,
 Recreation,River & lake access,"Mercer County, West Virginia",0,
 Recreation,River & lake access,"Monroe County, West Virginia",1,2026-12-14
 Recreation,Campgrounds,"Giles County, Virginia",2,2026-12-14
@@ -637,6 +716,7 @@ Recreation,Campgrounds,"Montgomery County, Virginia",0,
 Recreation,Campgrounds,"Floyd County, Virginia",1,2026-12-14
 Recreation,Campgrounds,"City of Radford, Virginia",0,
 Recreation,Campgrounds,"Tazewell County, Virginia",0,
+Recreation,Campgrounds,"Bland County, Virginia",1,2026-12-26
 Recreation,Campgrounds,"Mercer County, West Virginia",0,
 Recreation,Campgrounds,"Monroe County, West Virginia",1,2026-12-14
 Recreation,Sports & recreation centers,"Giles County, Virginia",2,2026-12-14
@@ -645,6 +725,7 @@ Recreation,Sports & recreation centers,"Montgomery County, Virginia",5,2026-12-2
 Recreation,Sports & recreation centers,"Floyd County, Virginia",2,2026-12-14
 Recreation,Sports & recreation centers,"City of Radford, Virginia",2,2026-12-21
 Recreation,Sports & recreation centers,"Tazewell County, Virginia",1,2026-12-21
+Recreation,Sports & recreation centers,"Bland County, Virginia",1,2026-12-26
 Recreation,Sports & recreation centers,"Mercer County, West Virginia",2,2026-12-21
 Recreation,Sports & recreation centers,"Monroe County, West Virginia",1,2026-12-14
 Recreation,Outfitters & rentals,"Giles County, Virginia",0,
@@ -653,6 +734,7 @@ Recreation,Outfitters & rentals,"Montgomery County, Virginia",0,
 Recreation,Outfitters & rentals,"Floyd County, Virginia",0,
 Recreation,Outfitters & rentals,"City of Radford, Virginia",0,
 Recreation,Outfitters & rentals,"Tazewell County, Virginia",0,
+Recreation,Outfitters & rentals,"Bland County, Virginia",0,
 Recreation,Outfitters & rentals,"Mercer County, West Virginia",0,
 Recreation,Outfitters & rentals,"Monroe County, West Virginia",2,2026-12-14
 Lodging & Visitor Services,Hotels & motels,"Giles County, Virginia",5,2026-12-14
@@ -661,6 +743,7 @@ Lodging & Visitor Services,Hotels & motels,"Montgomery County, Virginia",30,2026
 Lodging & Visitor Services,Hotels & motels,"Floyd County, Virginia",5,2026-12-14
 Lodging & Visitor Services,Hotels & motels,"City of Radford, Virginia",4,2026-12-14
 Lodging & Visitor Services,Hotels & motels,"Tazewell County, Virginia",8,2026-12-14
+Lodging & Visitor Services,Hotels & motels,"Bland County, Virginia",1,2026-12-26
 Lodging & Visitor Services,Hotels & motels,"Mercer County, West Virginia",14,2026-12-14
 Lodging & Visitor Services,Hotels & motels,"Monroe County, West Virginia",0,
 Lodging & Visitor Services,Cabins & rentals,"Giles County, Virginia",2,2026-12-14
@@ -669,6 +752,7 @@ Lodging & Visitor Services,Cabins & rentals,"Montgomery County, Virginia",0,
 Lodging & Visitor Services,Cabins & rentals,"Floyd County, Virginia",13,2026-12-14
 Lodging & Visitor Services,Cabins & rentals,"City of Radford, Virginia",0,
 Lodging & Visitor Services,Cabins & rentals,"Tazewell County, Virginia",8,2026-12-14
+Lodging & Visitor Services,Cabins & rentals,"Bland County, Virginia",5,2026-12-26
 Lodging & Visitor Services,Cabins & rentals,"Mercer County, West Virginia",27,2026-12-14
 Lodging & Visitor Services,Cabins & rentals,"Monroe County, West Virginia",6,2026-12-14
 Lodging & Visitor Services,Bed & breakfasts,"Giles County, Virginia",3,2026-12-14
@@ -677,6 +761,7 @@ Lodging & Visitor Services,Bed & breakfasts,"Montgomery County, Virginia",3,2026
 Lodging & Visitor Services,Bed & breakfasts,"Floyd County, Virginia",3,2026-12-14
 Lodging & Visitor Services,Bed & breakfasts,"City of Radford, Virginia",0,
 Lodging & Visitor Services,Bed & breakfasts,"Tazewell County, Virginia",3,2026-12-14
+Lodging & Visitor Services,Bed & breakfasts,"Bland County, Virginia",0,
 Lodging & Visitor Services,Bed & breakfasts,"Mercer County, West Virginia",1,2026-12-14
 Lodging & Visitor Services,Bed & breakfasts,"Monroe County, West Virginia",3,2026-12-14
 Lodging & Visitor Services,Campgrounds (lodging),"Giles County, Virginia",2,2026-12-14
@@ -685,6 +770,7 @@ Lodging & Visitor Services,Campgrounds (lodging),"Montgomery County, Virginia",0
 Lodging & Visitor Services,Campgrounds (lodging),"Floyd County, Virginia",7,2026-12-14
 Lodging & Visitor Services,Campgrounds (lodging),"City of Radford, Virginia",0,
 Lodging & Visitor Services,Campgrounds (lodging),"Tazewell County, Virginia",2,2026-12-14
+Lodging & Visitor Services,Campgrounds (lodging),"Bland County, Virginia",1,2026-12-26
 Lodging & Visitor Services,Campgrounds (lodging),"Mercer County, West Virginia",7,2026-12-14
 Lodging & Visitor Services,Campgrounds (lodging),"Monroe County, West Virginia",2,2026-12-14
 Lodging & Visitor Services,Visitor centers,"Giles County, Virginia",0,
@@ -693,6 +779,7 @@ Lodging & Visitor Services,Visitor centers,"Montgomery County, Virginia",0,
 Lodging & Visitor Services,Visitor centers,"Floyd County, Virginia",0,
 Lodging & Visitor Services,Visitor centers,"City of Radford, Virginia",0,
 Lodging & Visitor Services,Visitor centers,"Tazewell County, Virginia",0,
+Lodging & Visitor Services,Visitor centers,"Bland County, Virginia",1,2026-12-26
 Lodging & Visitor Services,Visitor centers,"Mercer County, West Virginia",0,
 Lodging & Visitor Services,Visitor centers,"Monroe County, West Virginia",0,
 Government Offices & Services,"Town, county & city offices","Giles County, Virginia",5,2026-12-14
@@ -701,6 +788,7 @@ Government Offices & Services,"Town, county & city offices","Montgomery County, 
 Government Offices & Services,"Town, county & city offices","Floyd County, Virginia",2,2026-12-14
 Government Offices & Services,"Town, county & city offices","City of Radford, Virginia",1,2026-12-14
 Government Offices & Services,"Town, county & city offices","Tazewell County, Virginia",0,
+Government Offices & Services,"Town, county & city offices","Bland County, Virginia",1,2026-12-26
 Government Offices & Services,"Town, county & city offices","Mercer County, West Virginia",0,
 Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",5,2026-12-14
 Government Offices & Services,Courts & clerks,"Giles County, Virginia",2,2026-12-14
@@ -709,6 +797,7 @@ Government Offices & Services,Courts & clerks,"Montgomery County, Virginia",1,20
 Government Offices & Services,Courts & clerks,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Courts & clerks,"City of Radford, Virginia",1,2026-12-14
 Government Offices & Services,Courts & clerks,"Tazewell County, Virginia",0,
+Government Offices & Services,Courts & clerks,"Bland County, Virginia",1,2026-12-26
 Government Offices & Services,Courts & clerks,"Mercer County, West Virginia",0,
 Government Offices & Services,Courts & clerks,"Monroe County, West Virginia",3,2026-12-14
 Government Offices & Services,DMV,"Giles County, Virginia",1,2026-12-14
@@ -717,6 +806,7 @@ Government Offices & Services,DMV,"Montgomery County, Virginia",1,2026-12-14
 Government Offices & Services,DMV,"Floyd County, Virginia",0,
 Government Offices & Services,DMV,"City of Radford, Virginia",1,2026-12-14
 Government Offices & Services,DMV,"Tazewell County, Virginia",0,
+Government Offices & Services,DMV,"Bland County, Virginia",0,
 Government Offices & Services,DMV,"Mercer County, West Virginia",0,
 Government Offices & Services,DMV,"Monroe County, West Virginia",0,
 Government Offices & Services,Social services,"Giles County, Virginia",1,2026-12-14
@@ -725,6 +815,7 @@ Government Offices & Services,Social services,"Montgomery County, Virginia",1,20
 Government Offices & Services,Social services,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Social services,"City of Radford, Virginia",1,2026-12-14
 Government Offices & Services,Social services,"Tazewell County, Virginia",0,
+Government Offices & Services,Social services,"Bland County, Virginia",1,2026-12-26
 Government Offices & Services,Social services,"Mercer County, West Virginia",0,
 Government Offices & Services,Social services,"Monroe County, West Virginia",1,2026-12-14
 Government Offices & Services,Health departments,"Giles County, Virginia",1,2026-12-14
@@ -733,6 +824,7 @@ Government Offices & Services,Health departments,"Montgomery County, Virginia",1
 Government Offices & Services,Health departments,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Health departments,"City of Radford, Virginia",1,2026-12-14
 Government Offices & Services,Health departments,"Tazewell County, Virginia",0,
+Government Offices & Services,Health departments,"Bland County, Virginia",1,2026-12-26
 Government Offices & Services,Health departments,"Mercer County, West Virginia",0,
 Government Offices & Services,Health departments,"Monroe County, West Virginia",1,2026-12-14
 Government Offices & Services,Law enforcement,"Giles County, Virginia",3,2026-12-14
@@ -741,6 +833,7 @@ Government Offices & Services,Law enforcement,"Montgomery County, Virginia",3,20
 Government Offices & Services,Law enforcement,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Law enforcement,"City of Radford, Virginia",2,2026-12-14
 Government Offices & Services,Law enforcement,"Tazewell County, Virginia",0,
+Government Offices & Services,Law enforcement,"Bland County, Virginia",1,2026-12-26
 Government Offices & Services,Law enforcement,"Mercer County, West Virginia",0,
 Government Offices & Services,Law enforcement,"Monroe County, West Virginia",2,2026-12-14
 Government Offices & Services,Post offices,"Giles County, Virginia",3,2026-12-24
@@ -749,6 +842,7 @@ Government Offices & Services,Post offices,"Montgomery County, Virginia",1,2026-
 Government Offices & Services,Post offices,"Floyd County, Virginia",5,2026-12-14
 Government Offices & Services,Post offices,"City of Radford, Virginia",0,
 Government Offices & Services,Post offices,"Tazewell County, Virginia",0,
+Government Offices & Services,Post offices,"Bland County, Virginia",4,2026-12-26
 Government Offices & Services,Post offices,"Mercer County, West Virginia",0,
 Government Offices & Services,Post offices,"Monroe County, West Virginia",10,2026-12-14
 Government Offices & Services,Libraries,"Giles County, Virginia",3,2026-12-14
@@ -757,6 +851,7 @@ Government Offices & Services,Libraries,"Montgomery County, Virginia",3,2026-12-
 Government Offices & Services,Libraries,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Libraries,"City of Radford, Virginia",1,2026-12-14
 Government Offices & Services,Libraries,"Tazewell County, Virginia",5,2026-12-14
+Government Offices & Services,Libraries,"Bland County, Virginia",1,2026-12-26
 Government Offices & Services,Libraries,"Mercer County, West Virginia",4,2026-12-14
 Government Offices & Services,Libraries,"Monroe County, West Virginia",2,2026-12-14
 Government Offices & Services,Emergency services,"Giles County, Virginia",0,
@@ -765,6 +860,7 @@ Government Offices & Services,Emergency services,"Montgomery County, Virginia",0
 Government Offices & Services,Emergency services,"Floyd County, Virginia",0,
 Government Offices & Services,Emergency services,"City of Radford, Virginia",0,
 Government Offices & Services,Emergency services,"Tazewell County, Virginia",0,
+Government Offices & Services,Emergency services,"Bland County, Virginia",0,
 Government Offices & Services,Emergency services,"Mercer County, West Virginia",0,
 Government Offices & Services,Emergency services,"Monroe County, West Virginia",1,2026-12-14
 Community & Education,Nonprofits,"Giles County, Virginia",0,
@@ -773,6 +869,7 @@ Community & Education,Nonprofits,"Montgomery County, Virginia",0,
 Community & Education,Nonprofits,"Floyd County, Virginia",0,
 Community & Education,Nonprofits,"City of Radford, Virginia",0,
 Community & Education,Nonprofits,"Tazewell County, Virginia",5,2026-12-26
+Community & Education,Nonprofits,"Bland County, Virginia",2,2026-12-26
 Community & Education,Nonprofits,"Mercer County, West Virginia",6,2026-12-26
 Community & Education,Nonprofits,"Monroe County, West Virginia",0,
 Community & Education,Food pantries,"Giles County, Virginia",0,
@@ -781,6 +878,7 @@ Community & Education,Food pantries,"Montgomery County, Virginia",0,
 Community & Education,Food pantries,"Floyd County, Virginia",0,
 Community & Education,Food pantries,"City of Radford, Virginia",0,
 Community & Education,Food pantries,"Tazewell County, Virginia",1,2026-12-26
+Community & Education,Food pantries,"Bland County, Virginia",1,2026-12-26
 Community & Education,Food pantries,"Mercer County, West Virginia",1,2026-12-26
 Community & Education,Food pantries,"Monroe County, West Virginia",0,
 Community & Education,Senior services,"Giles County, Virginia",0,
@@ -789,6 +887,7 @@ Community & Education,Senior services,"Montgomery County, Virginia",0,
 Community & Education,Senior services,"Floyd County, Virginia",0,
 Community & Education,Senior services,"City of Radford, Virginia",0,
 Community & Education,Senior services,"Tazewell County, Virginia",1,2026-12-26
+Community & Education,Senior services,"Bland County, Virginia",0,
 Community & Education,Senior services,"Mercer County, West Virginia",0,
 Community & Education,Senior services,"Monroe County, West Virginia",0,
 Community & Education,Churches & faith groups,"Giles County, Virginia",9,2026-12-14
@@ -797,6 +896,7 @@ Community & Education,Churches & faith groups,"Montgomery County, Virginia",18,2
 Community & Education,Churches & faith groups,"Floyd County, Virginia",18,2026-12-14
 Community & Education,Churches & faith groups,"City of Radford, Virginia",6,2026-12-14
 Community & Education,Churches & faith groups,"Tazewell County, Virginia",5,2026-12-26
+Community & Education,Churches & faith groups,"Bland County, Virginia",2,2026-12-26
 Community & Education,Churches & faith groups,"Mercer County, West Virginia",5,2026-12-26
 Community & Education,Churches & faith groups,"Monroe County, West Virginia",8,2026-12-14
 Community & Education,Schools & colleges,"Giles County, Virginia",1,2026-12-14
@@ -805,6 +905,7 @@ Community & Education,Schools & colleges,"Montgomery County, Virginia",3,2026-12
 Community & Education,Schools & colleges,"Floyd County, Virginia",0,
 Community & Education,Schools & colleges,"City of Radford, Virginia",1,2026-12-14
 Community & Education,Schools & colleges,"Tazewell County, Virginia",4,2026-12-26
+Community & Education,Schools & colleges,"Bland County, Virginia",2,2026-12-26
 Community & Education,Schools & colleges,"Mercer County, West Virginia",5,2026-12-26
 Community & Education,Schools & colleges,"Monroe County, West Virginia",0,
 Community & Education,Youth & family,"Giles County, Virginia",0,
@@ -813,6 +914,7 @@ Community & Education,Youth & family,"Montgomery County, Virginia",0,
 Community & Education,Youth & family,"Floyd County, Virginia",0,
 Community & Education,Youth & family,"City of Radford, Virginia",0,
 Community & Education,Youth & family,"Tazewell County, Virginia",0,
+Community & Education,Youth & family,"Bland County, Virginia",0,
 Community & Education,Youth & family,"Mercer County, West Virginia",0,
 Community & Education,Youth & family,"Monroe County, West Virginia",0,
 Community & Education,(no subcategory),"Giles County, Virginia",4,2026-12-26
@@ -821,5 +923,6 @@ Community & Education,(no subcategory),"Montgomery County, Virginia",7,2026-12-2
 Community & Education,(no subcategory),"Floyd County, Virginia",3,2026-12-26
 Community & Education,(no subcategory),"City of Radford, Virginia",2,2026-12-26
 Community & Education,(no subcategory),"Tazewell County, Virginia",10,2026-12-26
+Community & Education,(no subcategory),"Bland County, Virginia",1,2026-12-26
 Community & Education,(no subcategory),"Mercer County, West Virginia",11,2026-12-26
 Community & Education,(no subcategory),"Monroe County, West Virginia",5,2026-12-26
