@@ -77001,6 +77001,1482 @@
       "source_url": "https://www.nnlm.gov/membership/directory/6660",
       "date_verified": "2026-12-26",
       "status": "real"
+    },
+    {
+      "id": "REAL-NI0139",
+      "slug": "kibbles-on-main-blacksburg",
+      "name": "Kibbles on Main (Blacksburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "pet supplies",
+        "dog food",
+        "dog wash",
+        "cat supplies"
+      ],
+      "address": "1520 N Main St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 961-5410",
+      "website": "https://www.kibblesonmain.com/",
+      "hours_note": "Monday-Wednesday 10 AM to 7 PM; Thursday-Saturday 10 AM to 6 PM; Sunday closed",
+      "description": "Locally owned pet supply store at 1520 North Main Street in Blacksburg, carrying dog and cat food, treats, toys, and gear for active pets, with self-serve dog wash stations. A sister store is on West Main Street in Radford.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website; Loc8NearMe",
+      "source_url": "https://www.kibblesonmain.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0140",
+      "slug": "petsmart-christiansburg",
+      "name": "PetSmart (Christiansburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "pet supplies",
+        "dog training",
+        "grooming",
+        "aquarium",
+        "reptiles",
+        "pet adoption"
+      ],
+      "address": "165 Shoppers Way",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-7290",
+      "website": "https://www.petsmart.com/stores/us/va/christiansburg-store1716.html",
+      "hours_note": "",
+      "description": "Pet supply store (store #1716) at 165 Shoppers Way in the New River Valley Center in Christiansburg, selling food, treats, toys, and supplies for dogs, cats, fish, reptiles, and small animals, with a grooming salon, dog training classes, and pet adoptions.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "PetSmart store page",
+      "source_url": "https://www.petsmart.com/stores/us/va/christiansburg-store1716.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0141",
+      "slug": "petco-christiansburg",
+      "name": "Petco (Christiansburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "pet supplies",
+        "dog training",
+        "grooming",
+        "aquarium",
+        "small animals"
+      ],
+      "address": "180 Conston Ave",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 251-8171",
+      "website": "https://stores.petco.com/va/christiansburg/pet-supplies-christiansburg-va-3833.html",
+      "hours_note": "Monday-Saturday 9 AM to 9 PM; Sunday 10 AM to 8 PM",
+      "description": "Pet supply store at 180 Conston Avenue in Spradlin Farm in Christiansburg, selling pet food, supplies, and habitats, with an aquatics department, full-service grooming, and dog training.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Petco store page",
+      "source_url": "https://stores.petco.com/va/christiansburg/pet-supplies-christiansburg-va-3833.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0142",
+      "slug": "wings-tails-and-fins-pulaski",
+      "name": "Wings Tails & Fins",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "exotic pets",
+        "birds",
+        "reptiles",
+        "aquarium",
+        "fish"
+      ],
+      "address": "6 W Main St",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 268-0983",
+      "website": "",
+      "hours_note": "Tuesday-Saturday 12 PM to 6 PM; Sunday-Monday closed",
+      "description": "Exotic pet store at 6 West Main Street in downtown Pulaski, specializing in birds, reptiles, and fish, including hand-raised parrots and parakeets and freshwater and saltwater fish, along with pet food and accessories.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe; Yelp",
+      "source_url": "https://www.loc8nearme.com/virginia/pulaski/wings-tails-and-fins/2889758/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0143",
+      "slug": "henrys-pets-floyd",
+      "name": "Henry's Pets",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "pet supplies",
+        "small animals",
+        "healthy pet food"
+      ],
+      "address": "158 Pioneer Way Ste 1",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-3334",
+      "website": "https://henryspets.com/",
+      "hours_note": "Monday-Friday 9 AM to 5 PM; Saturday-Sunday closed",
+      "description": "Pet supply store at 158 Pioneer Way, Suite 1, in Floyd, also known as Henry's Healthy Pets, offering pet food, cage gear, toys, and supplies, with an online store.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website; Loc8NearMe",
+      "source_url": "https://henryspets.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0144",
+      "slug": "kibbles-on-main-radford",
+      "name": "Kibbles on Main (Radford)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "pet supplies",
+        "dog food",
+        "cat supplies"
+      ],
+      "address": "337 W Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 838-2407",
+      "website": "https://www.kibblesonmain.com/",
+      "hours_note": "",
+      "description": "Locally owned pet supply store at 337 West Main Street in Radford, carrying pet food, treats, toys, and supplies for dogs and cats. A sister store is on North Main Street in Blacksburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website; Loc8NearMe",
+      "source_url": "https://www.kibblesonmain.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0145",
+      "slug": "kimz-pet-express-princeton",
+      "name": "Kimz Pet Express",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "pet supplies",
+        "exotic pets",
+        "fish",
+        "birds",
+        "reptiles"
+      ],
+      "address": "127 Brick St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-4567",
+      "website": "",
+      "hours_note": "",
+      "description": "Pet store at 127 Brick Street in downtown Princeton, open since 2008, selling dogs, cats, fish, birds, small animals, and reptiles along with pet supplies.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "ChamberofCommerce.com; Superpages; Nextdoor",
+      "source_url": "https://www.superpages.com/princeton-wv/pet-stores",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0146",
+      "slug": "personal-touch-fish-superstore-princeton",
+      "name": "Personal Touch The Fish Superstore",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "aquarium",
+        "fish",
+        "reptiles",
+        "small animals",
+        "pond supplies"
+      ],
+      "address": "118 Needham Pl",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.3735,
+      "lon": -81.0048,
+      "online_only": false,
+      "phone": "(304) 487-0742",
+      "website": "",
+      "hours_note": "Tuesday-Saturday 11 AM to 6 PM; Sunday-Monday closed",
+      "description": "Family-owned aquarium and pet store at 118 Needham Place in Princeton, selling freshwater and saltwater fish, reptiles, small animals, and related supplies.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe; FishStores.org",
+      "source_url": "https://www.loc8nearme.com/west-virginia/princeton/personal-touch-the-fish-superstore/2887140/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0147",
+      "slug": "the-aquarium-bluefield-wv",
+      "name": "The Aquarium (Bluefield, WV)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "aquarium",
+        "fish",
+        "reptiles",
+        "small animals"
+      ],
+      "address": "831 Coal Heritage Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 910-6443",
+      "website": "",
+      "hours_note": "",
+      "description": "Locally owned pet shop at 831 Coal Heritage Road in Bluefield, West Virginia, with fish, reptiles, and small animals and pet supplies.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "FishStores.org; LocalityBiz; Petzooie",
+      "source_url": "https://localitybiz.com/28677709/the-aquarium-bluefield",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0148",
+      "slug": "creature-comforts-bluefield-wv",
+      "name": "Creature Comforts (Bluefield, WV)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "pet supplies",
+        "dog supplies",
+        "pet treats",
+        "pet toys"
+      ],
+      "address": "6637 Falls Mills Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 248-7312",
+      "website": "",
+      "hours_note": "",
+      "description": "Pet supply shop at 6637 Falls Mills Road in Bluefield, West Virginia, offering pet products such as bowls, all-natural treats, and toys for dogs and cats.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yellow Pages listing; MapQuest; Nextdoor",
+      "source_url": "https://www.mapquest.com/us/west-virginia/creature-comforts-291704423",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0149",
+      "slug": "xtreme-exotic-pets-doran",
+      "name": "Xtreme Exotic Pets (Doran)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "pet store",
+        "exotic pets",
+        "reptiles"
+      ],
+      "address": "5836 Governor George C Peery Hwy",
+      "town": "Doran",
+      "zip": "24612",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1015,
+      "lon": -81.8498,
+      "online_only": false,
+      "phone": "(276) 244-1805",
+      "website": "",
+      "hours_note": "Monday-Thursday 10 AM to 7 PM; Friday 10 AM to 9 PM; Saturday 10 AM to 4 PM; Sunday 12 PM to 6 PM",
+      "description": "Locally owned exotic pet store at 5836 Governor George C. Peery Highway in Doran, near Richlands, with a selection of reptiles and other exotic animals and pet supplies.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yelp business page (updated December 2026); MapQuest",
+      "source_url": "https://www.yelp.com/biz/xtreme-exotic-pets-richlands",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0150",
+      "slug": "off-leash-k9-training-christiansburg",
+      "name": "Off Leash K9 Training of Christiansburg",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [],
+      "tags": [
+        "dog training",
+        "dog trainer",
+        "obedience",
+        "board and train",
+        "puppy training",
+        "behavior modification"
+      ],
+      "address": "300-B Roanoke St",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 750-1955",
+      "website": "https://nrvandroanokedogtrainer.com/",
+      "hours_note": "By appointment only",
+      "description": "Dog training facility at 300-B Roanoke Street in Christiansburg, part of Off Leash K9 Training of the New River and Roanoke Valleys. Programs include private obedience lessons, board and train, puppy training, behavior modification, and therapy dog preparation, by appointment.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Business website; Goody Doggy",
+      "source_url": "https://nrvandroanokedogtrainer.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0151",
+      "slug": "off-leash-k9-training-blacksburg-christiansburg",
+      "name": "Off Leash K9 Training of Blacksburg (Christiansburg facility)",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [],
+      "tags": [
+        "dog training",
+        "dog trainer",
+        "obedience",
+        "board and train",
+        "puppy training",
+        "behavior modification"
+      ],
+      "address": "3225 N Franklin St #7",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 750-1955",
+      "website": "https://www.offleashk9training.com/locations/blacksburg-va/",
+      "hours_note": "By appointment only",
+      "description": "Dog training facility at 3225 North Franklin Street, Suite 7, in Christiansburg, operated as Off Leash K9 Training of Blacksburg. Programs include private obedience lessons, board and train, puppy training, and behavior modification, by appointment.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Off Leash K9 Training location page; Goody Doggy",
+      "source_url": "https://www.offleashk9training.com/locations/blacksburg-va/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0152",
+      "slug": "all-american-dog-sports-blacksburg",
+      "name": "All-American Dog Sports",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [],
+      "tags": [
+        "dog training",
+        "dog trainer",
+        "dog agility",
+        "obedience",
+        "clicker training",
+        "nosework",
+        "positive reinforcement"
+      ],
+      "address": "",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "",
+      "website": "https://allamericandogsports.com/",
+      "hours_note": "",
+      "description": "Blacksburg dog training business offering private agility and obedience training, clicker training, nosework, and agility events and trials, using positive reinforcement. Beginner agility classes are held at Flying Fur! Dog Daycare.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Business website; Goody Doggy",
+      "source_url": "https://allamericandogsports.com/About_AADS.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0153",
+      "slug": "hi-d-ho-dog-training",
+      "name": "Hi-D-Ho Dog Training",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [],
+      "tags": [
+        "dog training",
+        "dog trainer",
+        "obedience classes",
+        "puppy kindergarten",
+        "group classes",
+        "positive reinforcement"
+      ],
+      "address": "",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 552-9112",
+      "website": "",
+      "hours_note": "",
+      "description": "Dog training business serving Blacksburg, Christiansburg, and the New River Valley, offering six-week group obedience classes, puppy kindergarten, and private instruction using positive reinforcement. Classes have been held through Christiansburg Parks and Recreation.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Goody Doggy profile; business schedule page (search index)",
+      "source_url": "https://goodydoggy.com/profile/hi-d-ho-dog-training/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0154",
+      "slug": "solo-paws-grooming-and-training-christiansburg",
+      "name": "SoLo Paws Grooming and Training",
+      "categories": [
+        "health"
+      ],
+      "subcategories": [],
+      "tags": [
+        "dog training",
+        "dog trainer",
+        "obedience",
+        "dog grooming",
+        "boarding"
+      ],
+      "address": "",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Family-owned dog grooming and training business in Christiansburg offering grooming, obedience training, and boarding.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "BestProsInTown; Yahoo Local; Virginia SCC listing",
+      "source_url": "https://www.bestprosintown.com/va/christiansburg/solo-paws-grooming-and-training-/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0155",
+      "slug": "grand-home-furnishings-christiansburg",
+      "name": "Grand Home Furnishings (Christiansburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "home furnishings"
+      ],
+      "address": "220 Laurel St NE",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 381-4000",
+      "website": "https://www.grandhf.com/christiansburg",
+      "hours_note": "Monday-Friday 10 AM to 7 PM; Saturday 10 AM to 6 PM; Sunday 12 PM to 5 PM",
+      "description": "Furniture and mattress showroom at 220 Laurel Street NE in Christiansburg, carrying brand-name furniture, mattresses, and home decor.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Grand Home Furnishings store page",
+      "source_url": "https://www.grandhf.com/christiansburg",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0156",
+      "slug": "schewels-home-christiansburg",
+      "name": "Schewels Home (Christiansburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "appliances",
+        "electronics"
+      ],
+      "address": "1055 Peppers Ferry Rd NW",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 381-8021",
+      "website": "https://www.schewelshome.com/",
+      "hours_note": "Monday-Tuesday 10 AM to 6 PM; Wednesday closed; Thursday-Friday 10 AM to 6 PM; Saturday 10 AM to 5 PM; Sunday closed",
+      "description": "Furniture store at 1055 Peppers Ferry Road NW in Christiansburg, part of the family-owned Schewels Home chain, selling furniture, mattresses, appliances, and electronics.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Schewels Home store locator; Loc8NearMe",
+      "source_url": "https://www.schewelshome.com/stores",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0157",
+      "slug": "virginia-furniture-market-christiansburg",
+      "name": "Virginia Furniture Market (Christiansburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "furniture outlet",
+        "mattresses",
+        "American-made furniture"
+      ],
+      "address": "201 Farmview Rd NW",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 251-3050",
+      "website": "https://www.vafurnituremarket.com/",
+      "hours_note": "Monday-Friday 10 AM to 6 PM; Saturday 9 AM to 6 PM; Sunday 12 PM to 6 PM",
+      "description": "Large furniture showroom at 201 Farmview Road NW in Christiansburg, with more than 60,000 square feet of furniture, a dedicated outlet section, and a selection of American-made and solid wood pieces.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe; Virginia Furniture Market website",
+      "source_url": "https://www.loc8nearme.com/virginia/christiansburg/virginia-furniture-market-christiansburg/5277990/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0158",
+      "slug": "mattress-firm-christiansburg",
+      "name": "Mattress Firm (Christiansburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "mattress store",
+        "mattresses",
+        "adjustable beds"
+      ],
+      "address": "10 Spradlin Farm Dr",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-8981",
+      "website": "https://www.mattressfirm.com/en-us/stores/va/christiansburg/079006",
+      "hours_note": "",
+      "description": "Mattress store at 10 Spradlin Farm Drive in Christiansburg, selling brand-name mattresses, adjustable bases, and bedding.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Mattress Firm store page",
+      "source_url": "https://www.mattressfirm.com/en-us/stores/va/christiansburg/079006",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0159",
+      "slug": "mattress-warehouse-christiansburg",
+      "name": "Mattress Warehouse (Christiansburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "mattress store",
+        "mattresses",
+        "bunk beds",
+        "futons"
+      ],
+      "address": "290 Peppers Ferry Rd NE #104",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "",
+      "website": "https://mattresswarehouse.com/store-locator/mattress-warehouse-of-christiansburg_va-0079-christiansburg-virginia",
+      "hours_note": "",
+      "description": "Mattress store at 290 Peppers Ferry Road NE, Suite 104, in Christiansburg, selling mattresses and accessories plus bunk beds, futons, and headboards.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Mattress Warehouse store page",
+      "source_url": "https://mattresswarehouse.com/store-locator/mattress-warehouse-of-christiansburg_va-0079-christiansburg-virginia",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0160",
+      "slug": "aarons-pulaski",
+      "name": "Aaron's (Pulaski)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "rent to own",
+        "mattresses",
+        "appliances"
+      ],
+      "address": "1112 E Main St",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 980-6100",
+      "website": "https://www.aarons.com/locations/us/va/pulaski/1112-e-main-st",
+      "hours_note": "Monday-Thursday 10 AM to 7 PM; Friday closed; Saturday 10 AM to 6 PM; Sunday closed",
+      "description": "Rent-to-own furniture store at 1112 East Main Street in Pulaski, offering lease-to-own furniture, mattresses, appliances, and electronics.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Aaron's store page",
+      "source_url": "https://www.aarons.com/locations/us/va/pulaski/1112-e-main-st",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0161",
+      "slug": "a-plus-rentals-home-furnishings-pulaski",
+      "name": "A+ Rentals Home Furnishings (Pulaski)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "rent to own",
+        "home furnishings",
+        "electronics"
+      ],
+      "address": "1925 Monte Vista Dr",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Rent-to-own home furnishings store at 1925 Monte Vista Drive in Pulaski, offering furniture and electronics.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "ABLocal; AllBiz; Yelp",
+      "source_url": "https://www.ablocal.com/us/pulaski-va/LX9044007-a-rentals-home-furnishings/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0162",
+      "slug": "virginia-furniture-market-fairlawn",
+      "name": "Virginia Furniture Market (Fairlawn)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattress store",
+        "mattresses"
+      ],
+      "address": "7429 Lee Hwy",
+      "town": "Fairlawn",
+      "zip": "24141",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 838-2299",
+      "website": "https://www.vafurnituremarket.com/stores/radford-coming-soon!-virginia/56334",
+      "hours_note": "Monday-Thursday 10 AM to 6 PM; Friday 10 AM to 7 PM; Saturday 10 AM to 6 PM; Sunday 12 PM to 5 PM",
+      "description": "Virginia Furniture Market furniture and mattress store at 7429 Lee Highway in Fairlawn, listed by the company as its Radford-area store.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Virginia Furniture Market store page",
+      "source_url": "https://www.vafurnituremarket.com/stores/radford-coming-soon!-virginia/56334",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0163",
+      "slug": "allens-furniture-pearisburg",
+      "name": "Allen's Furniture (Pearisburg)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "appliances",
+        "discount furniture"
+      ],
+      "address": "114 S Main St",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 921-1921",
+      "website": "https://www.allensfurniturestores.com/",
+      "hours_note": "Monday-Saturday 9 AM to 5 PM; Sunday closed",
+      "description": "Family-owned discount furniture store at 114 South Main Street in Pearisburg, selling living room, bedroom, and dining room furniture, mattresses, and appliances. Other Allen's Furniture stores are in Rich Creek and Princeton, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Allen's Furniture website; Furniture.com; Yelp",
+      "source_url": "https://www.allensfurniturestores.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0164",
+      "slug": "allens-furniture-rich-creek",
+      "name": "Allen's Furniture (Rich Creek)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "appliances",
+        "discount furniture"
+      ],
+      "address": "386 Old Virginia Ave",
+      "town": "Rich Creek",
+      "zip": "24147",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.4015,
+      "lon": -80.8236,
+      "online_only": false,
+      "phone": "(540) 726-2628",
+      "website": "https://www.allensfurniturestores.com/",
+      "hours_note": "Monday-Saturday 9 AM to 5 PM; Sunday closed",
+      "description": "Family-owned discount furniture store at 386 Old Virginia Avenue in Rich Creek, selling furniture, bedding and mattresses, and appliances.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Allen's Furniture website; WhereToBuyAMattress",
+      "source_url": "https://www.allensfurniturestores.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0165",
+      "slug": "phoenix-hardwoods-floyd",
+      "name": "Phoenix Hardwoods",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture maker",
+        "handcrafted furniture",
+        "live edge furniture",
+        "hardwood slabs"
+      ],
+      "address": "2540 Floyd Hwy N",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 4 PM; Saturday hours vary",
+      "description": "Floyd workshop and shop making handcrafted live edge furniture from local hardwood slabs that are milled and dried on site, including beds, tables, benches, desks, and slab stools. Visits can be arranged by calling ahead.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Visit Southwest Virginia listing; Trees Virginia",
+      "source_url": "https://visitswva.org/shop/phoenix-hardwoods/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0166",
+      "slug": "southern-furniture-and-warehouse-radford",
+      "name": "Southern Furniture & Warehouse",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "home decor"
+      ],
+      "address": "2110 W Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 639-3046",
+      "website": "https://southernfurniturewarehouse.com/",
+      "hours_note": "Monday-Friday 10 AM to 6 PM; Saturday 10 AM to 5 PM; Sunday closed",
+      "description": "Family-owned furniture and mattress store at 2110 West Main Street in Radford, selling living room, dining room, bedroom, and home office furniture, mattresses, and accessories, with delivery available.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Business website",
+      "source_url": "https://southernfurniturewarehouse.com/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0167",
+      "slug": "nrv-furniture-and-mattress-center-radford",
+      "name": "NRV Furniture & Mattress Center",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses"
+      ],
+      "address": "125 W Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 633-1000",
+      "website": "",
+      "hours_note": "",
+      "description": "Furniture and mattress store at 125 West Main Street in downtown Radford.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "FindGlocal (posts through May 2026); Furniture.com",
+      "source_url": "https://www.findglocal.com/US/Radford/410863315697391/NRV-Furniture%2C-Inc",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0168",
+      "slug": "schewels-home-princeton",
+      "name": "Schewels Home (Princeton)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "appliances",
+        "electronics"
+      ],
+      "address": "1123 Stafford Dr",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 323-3500",
+      "website": "https://www.schewelshome.com/",
+      "hours_note": "Monday-Thursday 10 AM to 6 PM; Friday 10 AM to 7 PM; Saturday 10 AM to 5 PM; Sunday closed",
+      "description": "Furniture store at 1123 Stafford Drive in Princeton, part of the family-owned Schewels Home chain, selling furniture, mattresses, appliances, and electronics.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Schewels Home store locator; Loc8NearMe",
+      "source_url": "https://www.schewelshome.com/stores",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0169",
+      "slug": "grand-home-furnishings-princeton",
+      "name": "Grand Home Furnishings (Princeton)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "home furnishings"
+      ],
+      "address": "206 Oakvale Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-0039",
+      "website": "https://www.grandhf.com/princeton",
+      "hours_note": "",
+      "description": "Furniture and mattress showroom at 206 Oakvale Road in Princeton, near Route 460 and Interstate 77.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Grand Home Furnishings store page",
+      "source_url": "https://www.grandhf.com/princeton",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0170",
+      "slug": "allens-furniture-princeton",
+      "name": "Allen's Furniture (Princeton)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "appliances",
+        "discount furniture"
+      ],
+      "address": "423 Mercer St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 425-8111",
+      "website": "https://www.allensfurniturestores.com/",
+      "hours_note": "Monday-Saturday 9 AM to 5 PM; Sunday closed",
+      "description": "Family-owned discount furniture store at 423 Mercer Street in Princeton, selling furniture, mattresses, and appliances.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Loc8NearMe; Allen's Furniture website",
+      "source_url": "https://www.loc8nearme.com/west-virginia/princeton/allens-furniture/2886882/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0171",
+      "slug": "boxdrop-princeton",
+      "name": "BoxDrop Princeton",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattress store",
+        "furniture clearance",
+        "mattresses"
+      ],
+      "address": "1279 Stafford Dr",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "(304) 993-2313",
+      "website": "",
+      "hours_note": "",
+      "description": "Family-owned furniture and mattress clearance center at 1279 Stafford Drive in the Kroger Plaza in Princeton, offering delivery and payment plans.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "BoxDrop Princeton Facebook page (June 2026); WVVA (2024)",
+      "source_url": "https://www.facebook.com/boxdropprinceton",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0172",
+      "slug": "kammer-furniture-and-appliance-bluefield-wv",
+      "name": "Kammer Furniture & Appliance",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "appliances",
+        "mattresses"
+      ],
+      "address": "400 Bland St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 327-6917",
+      "website": "",
+      "hours_note": "",
+      "description": "Furniture and appliance store at 400 Bland Street in downtown Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "ChamberofCommerce.com; Yelp (updated September 2026)",
+      "source_url": "https://www.chamberofcommerce.com/business-directory/west-virginia/bluefield/furniture-store/5109989-kammer-furniture",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0173",
+      "slug": "friday-furniture-and-mattress-bluefield-wv",
+      "name": "Friday Furniture & Mattress",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattress store",
+        "mattresses"
+      ],
+      "address": "163 Airport Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 327-6288",
+      "website": "",
+      "hours_note": "",
+      "description": "Furniture and mattress store at 163 Airport Road in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Birdeye; LocalityBiz",
+      "source_url": "https://reviews.birdeye.com/d/furniture-stores/bluefield-wv/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0174",
+      "slug": "mercer-mattress-outlet-bluefield-wv",
+      "name": "Mercer Mattress Outlet",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "mattress store",
+        "mattresses"
+      ],
+      "address": "1188 Coal Heritage Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Mattress outlet at 1188 Coal Heritage Road in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Birdeye furniture store listing",
+      "source_url": "https://reviews.birdeye.com/d/furniture-stores/bluefield-wv/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0175",
+      "slug": "charlies-used-furniture-bluefield-wv",
+      "name": "Charlie's Used Furniture",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "used furniture",
+        "furniture store",
+        "appliances"
+      ],
+      "address": "2061 Coal Heritage Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.306,
+      "lon": -81.2049,
+      "online_only": false,
+      "phone": "(304) 920-2859",
+      "website": "",
+      "hours_note": "",
+      "description": "Used furniture store at 2061 Coal Heritage Road in Bluefield, West Virginia, buying and selling pre-owned furniture and appliances.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yelp (updated August 2026); MapQuest; USDOT record",
+      "source_url": "https://www.yelp.com/biz/charlies-used-furniture-bluefield",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0176",
+      "slug": "ashley-bluefield-va",
+      "name": "Ashley (Bluefield, VA)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "home decor",
+        "Ashley Luxe"
+      ],
+      "address": "560 Commerce Dr",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.2351,
+      "lon": -81.3749,
+      "online_only": false,
+      "phone": "(276) 322-7676",
+      "website": "https://stores.ashleyfurniture.com/store/us/virginia/bluefield/560-commerce-dr/luxe/",
+      "hours_note": "Monday-Saturday 10 AM to 7 PM; Sunday 12 PM to 5 PM",
+      "description": "Ashley furniture store at 560 Commerce Drive in Bluefield, Virginia, designated an Ashley Luxe location, with living room, bedroom, and dining room furniture, mattresses, and home decor.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Ashley store page",
+      "source_url": "https://stores.ashleyfurniture.com/store/us/virginia/bluefield/560-commerce-dr/luxe/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0177",
+      "slug": "schewels-home-richlands",
+      "name": "Schewels Home (Richlands)",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattresses",
+        "appliances",
+        "electronics"
+      ],
+      "address": "2400 S Front St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1118,
+      "lon": -81.8024,
+      "online_only": false,
+      "phone": "(276) 963-8733",
+      "website": "https://www.schewelshome.com/",
+      "hours_note": "Monday-Tuesday 10 AM to 6 PM; Thursday-Friday 10 AM to 6 PM; Saturday 10 AM to 5 PM",
+      "description": "Furniture store at 2400 South Front Street in Richlands, part of the family-owned Schewels Home chain, selling furniture, mattresses, appliances, and electronics.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Schewels Home store locator; LocalityBiz",
+      "source_url": "https://www.schewelshome.com/stores",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0178",
+      "slug": "boxdrop-richlands",
+      "name": "BoxDrop Richlands",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "mattress store",
+        "mattresses"
+      ],
+      "address": "1501 Front St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1118,
+      "lon": -81.8024,
+      "online_only": false,
+      "phone": "(276) 880-8646",
+      "website": "",
+      "hours_note": "",
+      "description": "Mattress and furniture store at 1501 Front Street in Richlands, selling mattresses, platform frames, and adjustable bases.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "LocalityBiz; Yelp (updated December 2026)",
+      "source_url": "https://localitybiz.com/28726190/boxdrop-richlands",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0179",
+      "slug": "clinch-mountain-amish-furniture-tazewell",
+      "name": "Clinch Mountain Amish Furniture",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores"
+      ],
+      "tags": [
+        "furniture store",
+        "Amish furniture",
+        "hardwood furniture",
+        "American-made furniture"
+      ],
+      "address": "",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0755,
+      "lon": -81.5031,
+      "online_only": false,
+      "phone": "(276) 988-5095",
+      "website": "",
+      "hours_note": "",
+      "description": "Family-owned furniture store on Main Street in Tazewell specializing in solid hardwood furniture handcrafted by Amish craftsmen and other American-made products.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Yelp (updated September 2026); Visit Southwest Virginia",
+      "source_url": "https://www.yelp.com/biz/clinch-mountain-amish-furniture-tazewell",
+      "date_verified": "2026-12-26",
+      "status": "real"
     }
   ]
 }

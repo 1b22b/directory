@@ -9,14 +9,14 @@ top category,Food & Drink,,"Bland County, Virginia",6
 top category,Food & Drink,,"Mercer County, West Virginia",121
 top category,Food & Drink,,"Monroe County, West Virginia",16
 top category,Food & Drink,,"Summers County, West Virginia",19
-top category,Shopping & Retail,,"Giles County, Virginia",21
-top category,Shopping & Retail,,"Pulaski County, Virginia",22
-top category,Shopping & Retail,,"Montgomery County, Virginia",58
-top category,Shopping & Retail,,"Floyd County, Virginia",23
-top category,Shopping & Retail,,"City of Radford, Virginia",13
-top category,Shopping & Retail,,"Tazewell County, Virginia",29
+top category,Shopping & Retail,,"Giles County, Virginia",23
+top category,Shopping & Retail,,"Pulaski County, Virginia",26
+top category,Shopping & Retail,,"Montgomery County, Virginia",66
+top category,Shopping & Retail,,"Floyd County, Virginia",25
+top category,Shopping & Retail,,"City of Radford, Virginia",16
+top category,Shopping & Retail,,"Tazewell County, Virginia",34
 top category,Shopping & Retail,,"Bland County, Virginia",7
-top category,Shopping & Retail,,"Mercer County, West Virginia",46
+top category,Shopping & Retail,,"Mercer County, West Virginia",58
 top category,Shopping & Retail,,"Monroe County, West Virginia",15
 top category,Shopping & Retail,,"Summers County, West Virginia",14
 top category,Auto,,"Giles County, Virginia",27
@@ -51,7 +51,7 @@ top category,Professional & Financial Services,,"Monroe County, West Virginia",1
 top category,Professional & Financial Services,,"Summers County, West Virginia",7
 top category,Health & Wellness,,"Giles County, Virginia",16
 top category,Health & Wellness,,"Pulaski County, Virginia",29
-top category,Health & Wellness,,"Montgomery County, Virginia",64
+top category,Health & Wellness,,"Montgomery County, Virginia",69
 top category,Health & Wellness,,"Floyd County, Virginia",14
 top category,Health & Wellness,,"City of Radford, Virginia",16
 top category,Health & Wellness,,"Tazewell County, Virginia",31
@@ -249,14 +249,14 @@ subcategory,Shopping & Retail,Books,"Bland County, Virginia",0
 subcategory,Shopping & Retail,Books,"Mercer County, West Virginia",0
 subcategory,Shopping & Retail,Books,"Monroe County, West Virginia",0
 subcategory,Shopping & Retail,Books,"Summers County, West Virginia",0
-subcategory,Shopping & Retail,Specialty stores,"Giles County, Virginia",2
-subcategory,Shopping & Retail,Specialty stores,"Pulaski County, Virginia",3
-subcategory,Shopping & Retail,Specialty stores,"Montgomery County, Virginia",12
-subcategory,Shopping & Retail,Specialty stores,"Floyd County, Virginia",1
-subcategory,Shopping & Retail,Specialty stores,"City of Radford, Virginia",4
-subcategory,Shopping & Retail,Specialty stores,"Tazewell County, Virginia",6
+subcategory,Shopping & Retail,Specialty stores,"Giles County, Virginia",4
+subcategory,Shopping & Retail,Specialty stores,"Pulaski County, Virginia",7
+subcategory,Shopping & Retail,Specialty stores,"Montgomery County, Virginia",20
+subcategory,Shopping & Retail,Specialty stores,"Floyd County, Virginia",3
+subcategory,Shopping & Retail,Specialty stores,"City of Radford, Virginia",7
+subcategory,Shopping & Retail,Specialty stores,"Tazewell County, Virginia",11
 subcategory,Shopping & Retail,Specialty stores,"Bland County, Virginia",1
-subcategory,Shopping & Retail,Specialty stores,"Mercer County, West Virginia",7
+subcategory,Shopping & Retail,Specialty stores,"Mercer County, West Virginia",19
 subcategory,Shopping & Retail,Specialty stores,"Monroe County, West Virginia",2
 subcategory,Shopping & Retail,Specialty stores,"Summers County, West Virginia",5
 subcategory,Shopping & Retail,Grocery stores,"Giles County, Virginia",6
@@ -739,6 +739,16 @@ subcategory,Health & Wellness,Tattoo & piercing,"Bland County, Virginia",0
 subcategory,Health & Wellness,Tattoo & piercing,"Mercer County, West Virginia",12
 subcategory,Health & Wellness,Tattoo & piercing,"Monroe County, West Virginia",1
 subcategory,Health & Wellness,Tattoo & piercing,"Summers County, West Virginia",0
+subcategory,Health & Wellness,(no subcategory),"Giles County, Virginia",0
+subcategory,Health & Wellness,(no subcategory),"Pulaski County, Virginia",0
+subcategory,Health & Wellness,(no subcategory),"Montgomery County, Virginia",5
+subcategory,Health & Wellness,(no subcategory),"Floyd County, Virginia",0
+subcategory,Health & Wellness,(no subcategory),"City of Radford, Virginia",0
+subcategory,Health & Wellness,(no subcategory),"Tazewell County, Virginia",0
+subcategory,Health & Wellness,(no subcategory),"Bland County, Virginia",0
+subcategory,Health & Wellness,(no subcategory),"Mercer County, West Virginia",0
+subcategory,Health & Wellness,(no subcategory),"Monroe County, West Virginia",0
+subcategory,Health & Wellness,(no subcategory),"Summers County, West Virginia",0
 subcategory,Farms & Markets,Farmers markets,"Giles County, Virginia",2
 subcategory,Farms & Markets,Farmers markets,"Pulaski County, Virginia",1
 subcategory,Farms & Markets,Farmers markets,"Montgomery County, Virginia",2
