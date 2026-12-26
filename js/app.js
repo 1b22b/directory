@@ -53,7 +53,7 @@
     var res = NRVSearch.search(data, zips, r.opts);
     if (res.error === 'unknown-zip') {
       status.className = 'status warn';
-      status.textContent = 'ZIP ' + r.zipTyped + ' is not in this prototype\u2019s New River Valley table. Showing listings by name.';
+      status.textContent = 'ZIP ' + r.zipTyped + ' is not in our New River Valley table. Showing listings by name.';
       var o2 = {}; for (var k in r.opts) o2[k] = r.opts[k]; delete o2.zip; res = NRVSearch.search(data, zips, o2);
     } else if (res.origin) {
       var rad = r.opts.radius ? ' within ' + r.opts.radius + ' miles of ' : ', nearest first, from ';
