@@ -79539,6 +79539,2321 @@
       "source_url": "https://visitswva.org/play/julies-handmade-country-crafts/",
       "date_verified": "2026-12-26",
       "status": "real"
+    },
+    {
+      "id": "REAL-NI0210",
+      "slug": "tazewell-county-administration",
+      "name": "Tazewell County Administration",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "county administration",
+        "board of supervisors"
+      ],
+      "address": "197 Main St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-1213",
+      "website": "https://tazewellcountyva.org/departments/administrator/",
+      "hours_note": "",
+      "description": "County administration offices for Tazewell County, Virginia, at 197 Main Street in Tazewell, where the Board of Supervisors meets.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Tazewell County Administrator page",
+      "source_url": "https://tazewellcountyva.org/departments/administrator/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0211",
+      "slug": "tazewell-county-treasurer",
+      "name": "Tazewell County Treasurer",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "treasurer",
+        "tax collection"
+      ],
+      "address": "135 Court St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-1300",
+      "website": "https://tazewellcountyva.org/government/treasurer/",
+      "hours_note": "Monday-Friday 8 AM-4:30 PM",
+      "description": "Treasurer of Tazewell County, on the second floor of the county courthouse at 135 Court Street, collecting county taxes and other county funds.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Tazewell County Treasurer page",
+      "source_url": "https://tazewellcountyva.org/government/treasurer/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0212",
+      "slug": "tazewell-county-commissioner-of-the-revenue",
+      "name": "Tazewell County Commissioner of the Revenue",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "commissioner of the revenue",
+        "tax assessment"
+      ],
+      "address": "135 Court St, Suite 301",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-1235",
+      "website": "http://www.tazewellcountycor.org/",
+      "hours_note": "",
+      "description": "Commissioner of the Revenue for Tazewell County, in Suite 301 of the courthouse at 135 Court Street, handling personal property, real estate records and state income tax filings.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Tazewell County Commissioner of the Revenue website",
+      "source_url": "http://www.tazewellcountycor.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0213",
+      "slug": "tazewell-county-office-of-voter-registration",
+      "name": "Tazewell County Office of Voter Registration",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "voter registration",
+        "registrar",
+        "elections"
+      ],
+      "address": "2848 Riverside Dr",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-1305",
+      "website": "http://www.votetazewellcounty.org/",
+      "hours_note": "Monday-Friday 8 AM-4 PM",
+      "description": "General registrar and voter registration office for Tazewell County, at 2848 Riverside Drive in North Tazewell in the same building as the extension office.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Tazewell County Office of Voter Registration website",
+      "source_url": "http://www.votetazewellcounty.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1768,
+      "lon": -81.4754
+    },
+    {
+      "id": "REAL-NI0214",
+      "slug": "tazewell-county-circuit-court-clerk",
+      "name": "Tazewell County Circuit Court Clerk",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "circuit court",
+        "court clerk",
+        "land records"
+      ],
+      "address": "135 Court St, Suite 202",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-1200",
+      "website": "https://tazewellcountyva.org/government/clerk-of-the-circuit-court/",
+      "hours_note": "Monday-Friday 8 AM-4 PM",
+      "description": "Clerk of the Tazewell County Circuit Court, Suite 202 at 135 Court Street, handling court filings, deeds, wills and marriage licenses.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Courthouse",
+      "source": "Tazewell County Clerk of the Circuit Court page; Virginia Court System",
+      "source_url": "https://tazewellcountyva.org/government/clerk-of-the-circuit-court/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0215",
+      "slug": "tazewell-general-district-court",
+      "name": "Tazewell General District Court",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "general district court"
+      ],
+      "address": "135 Court St, Suite 300",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-1563",
+      "website": "https://www.vacourts.gov/courts/gd/tazewell/home",
+      "hours_note": "Clerk's office Monday-Friday 8:30 AM-4:30 PM",
+      "description": "Tazewell General District Court, Suite 300 at 135 Court Street in the county courthouse, in the 29th Judicial District.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Courthouse",
+      "source": "Virginia Court System, Tazewell General District Court",
+      "source_url": "https://www.vacourts.gov/courts/gd/tazewell/home",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0216",
+      "slug": "tazewell-juvenile-and-domestic-relations-district-court",
+      "name": "Tazewell Juvenile and Domestic Relations District Court",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "juvenile and domestic relations court"
+      ],
+      "address": "135 Court St",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 385-1290",
+      "website": "https://www.vacourts.gov/courts/jdr/tazewell/home",
+      "hours_note": "Clerk's office Monday-Friday 8:30 AM-4:30 PM",
+      "description": "Tazewell Juvenile and Domestic Relations District Court at 135 Court Street in Tazewell, in the 29th Judicial District.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Courthouse",
+      "source": "Virginia Court System, Tazewell Juvenile and Domestic Relations District Court",
+      "source_url": "https://www.vacourts.gov/courts/jdr/tazewell/home",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0217",
+      "slug": "tazewell-county-sheriffs-office",
+      "name": "Tazewell County Sheriff's Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "sheriff",
+        "law enforcement",
+        "911"
+      ],
+      "address": "140 School St, Suite 3",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-5970",
+      "website": "https://tazewellcountyva.org/government/sheriffs-office/",
+      "hours_note": "",
+      "description": "Sheriff's office and primary law enforcement agency for Tazewell County, at 140 School Street in Tazewell; the office also handles civil process and manages the county emergency 911 center.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Tazewell County Sheriff's Office page",
+      "source_url": "https://tazewellcountyva.org/government/sheriffs-office/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0218",
+      "slug": "town-of-tazewell",
+      "name": "Town of Tazewell",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "town hall",
+        "town government"
+      ],
+      "address": "211 Central Ave",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-2501",
+      "website": "https://www.townoftazewell.org/",
+      "hours_note": "Monday-Friday 8 AM-4:30 PM",
+      "description": "Town hall and municipal offices of the Town of Tazewell, at 211 Central Avenue.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Tazewell contact page",
+      "source_url": "https://www.townoftazewell.org/contact-info/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0219",
+      "slug": "town-of-tazewell-police-department",
+      "name": "Town of Tazewell Police Department",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "police",
+        "town police"
+      ],
+      "address": "140 Hillsboro Dr",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-2503",
+      "website": "https://www.townoftazewell.org/police/",
+      "hours_note": "",
+      "description": "Town police department of Tazewell, now located at 140 Hillsboro Drive in North Tazewell.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Tazewell Police Department page",
+      "source_url": "https://www.townoftazewell.org/police/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1768,
+      "lon": -81.4754
+    },
+    {
+      "id": "REAL-NI0220",
+      "slug": "town-of-richlands",
+      "name": "Town of Richlands",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "town hall",
+        "town government"
+      ],
+      "address": "200 Washington Square",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-2566",
+      "website": "https://www.town.richlands.va.us/",
+      "hours_note": "Monday-Friday 8 AM-4:30 PM",
+      "description": "Town hall of Richlands, at 200 Washington Square, handling town administration, utilities and taxes.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Richlands website",
+      "source_url": "https://www.town.richlands.va.us/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-NI0221",
+      "slug": "richlands-police-department",
+      "name": "Richlands Police Department",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "police",
+        "town police"
+      ],
+      "address": "1851 Cranwell Dr",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-9134",
+      "website": "https://www.town.richlands.va.us/pd/police.html",
+      "hours_note": "",
+      "description": "Town police department of Richlands, at 1851 Cranwell Drive.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Richlands police page and FAQ",
+      "source_url": "https://www.town.richlands.va.us/pd/police.html",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1118,
+      "lon": -81.8024
+    },
+    {
+      "id": "REAL-NI0222",
+      "slug": "town-of-bluefield-virginia",
+      "name": "Town of Bluefield, Virginia",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "town hall",
+        "town government"
+      ],
+      "address": "112 Huffard Dr",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 322-4626",
+      "website": "https://www.bluefieldva.org/",
+      "hours_note": "",
+      "description": "Town offices of Bluefield, Virginia, at 112 Huffard Drive.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Bluefield, Virginia website",
+      "source_url": "https://www.bluefieldva.org/contact_staff.php",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-NI0223",
+      "slug": "bluefield-virginia-police-department",
+      "name": "Bluefield, Virginia Police Department",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "police",
+        "town police"
+      ],
+      "address": "112 Huffard Dr",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 322-4626",
+      "website": "https://www.bluefieldva.org/our_community/emergency_services/police_department.php",
+      "hours_note": "",
+      "description": "Town police department of Bluefield, Virginia, headquartered in the municipal building at the town hall, 112 Huffard Drive.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Bluefield, Virginia police department page",
+      "source_url": "https://www.bluefieldva.org/our_community/emergency_services/police_department.php",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2351,
+      "lon": -81.3749
+    },
+    {
+      "id": "REAL-NI0224",
+      "slug": "town-of-cedar-bluff",
+      "name": "Town of Cedar Bluff",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "town hall",
+        "town government"
+      ],
+      "address": "115 Central Ave",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-4889",
+      "website": "https://www.townofcedarbluff.com/",
+      "hours_note": "Monday-Friday 8 AM-4:30 PM",
+      "description": "Town offices of Cedar Bluff, at 115 Central Avenue.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Cedar Bluff contact page",
+      "source_url": "https://www.townofcedarbluff.com/contact",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0161,
+      "lon": -81.7914
+    },
+    {
+      "id": "REAL-NI0225",
+      "slug": "town-of-pocahontas",
+      "name": "Town of Pocahontas",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "town hall",
+        "town government"
+      ],
+      "address": "300 Centre St",
+      "town": "Pocahontas",
+      "zip": "24635",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 945-9522",
+      "website": "http://pocahontasva.org/",
+      "hours_note": "",
+      "description": "Town hall of Pocahontas, Virginia, at 300 Centre Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Pocahontas website",
+      "source_url": "http://pocahontasva.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.3079,
+      "lon": -81.3488
+    },
+    {
+      "id": "REAL-NI0226",
+      "slug": "dmv-customer-service-center-tazewell",
+      "name": "DMV Customer Service Center - Tazewell",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "DMV"
+      ],
+      "tags": [
+        "dmv",
+        "driver licensing"
+      ],
+      "address": "1151 Tazewell Ave",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "",
+      "website": "https://www.dmv.virginia.gov/locations/tazewell",
+      "hours_note": "Monday-Friday 8 AM-5 PM, Saturday 8 AM-noon",
+      "description": "Virginia DMV customer service center at 1151 Tazewell Avenue in Tazewell, offering road skills testing and HAZMAT background check applications.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Virginia Department of Motor Vehicles, Tazewell location page",
+      "source_url": "https://www.dmv.virginia.gov/locations/tazewell",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0227",
+      "slug": "tazewell-county-health-department",
+      "name": "Tazewell County Health Department",
+      "categories": [
+        "health",
+        "gov"
+      ],
+      "subcategories": [
+        "Clinics & doctors",
+        "Health departments"
+      ],
+      "tags": [
+        "health department"
+      ],
+      "address": "253 Chamber Dr",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-5585",
+      "website": "https://www.vdh.virginia.gov/cumberland-plateau/",
+      "hours_note": "Monday-Friday 8 AM-4:30 PM",
+      "description": "Local office of the Virginia Department of Health for Tazewell County, part of the Cumberland Plateau Health District, at 253 Chamber Drive in Tazewell.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Virginia Department of Health, Cumberland Plateau Health District offices",
+      "source_url": "https://www.vdh.virginia.gov/cumberland-plateau/offices/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0228",
+      "slug": "tazewell-county-department-of-social-services",
+      "name": "Tazewell County Department of Social Services",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Social services"
+      ],
+      "tags": [
+        "social services",
+        "snap",
+        "medicaid"
+      ],
+      "address": "253 Chamber Dr",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-8500",
+      "website": "https://tazewellcountyva.org/government/department-of-social-services/",
+      "hours_note": "Monday-Friday 8 AM-4:30 PM",
+      "description": "Local department of social services for Tazewell County, at 253 Chamber Drive, handling SNAP, Medicaid, TANF, energy assistance and protective services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Tazewell County Department of Social Services page",
+      "source_url": "https://tazewellcountyva.org/government/department-of-social-services/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0229",
+      "slug": "tazewell-county-public-service-authority",
+      "name": "Tazewell County Public Service Authority",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "public service authority",
+        "water",
+        "sewer"
+      ],
+      "address": "168 Tazewell Mall Circle",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-1822",
+      "website": "http://www.tcpsa.org/",
+      "hours_note": "Monday-Friday 8 AM-4:30 PM",
+      "description": "Tazewell County Public Service Authority office at 168 Tazewell Mall Circle, the county water and sewer authority.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Tazewell County PSA location page",
+      "source_url": "http://www.tcpsa.org/location/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0755,
+      "lon": -81.5031
+    },
+    {
+      "id": "REAL-NI0230",
+      "slug": "mercer-county-commission",
+      "name": "Mercer County Commission",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "county commission",
+        "courthouse"
+      ],
+      "address": "1501 W Main St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-8306",
+      "website": "https://mercercountywv.com/agencies/commission/",
+      "hours_note": "Monday-Friday 8:30 AM-4:30 PM",
+      "description": "Mercer County Commission, the county governing body, at the Mercer County Courthouse, 1501 West Main Street in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Commission website",
+      "source_url": "https://mercercountywv.com/agencies/commission/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0231",
+      "slug": "mercer-county-clerk",
+      "name": "Mercer County Clerk",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "county clerk",
+        "vital records",
+        "voter registration"
+      ],
+      "address": "1501 W Main St, Suite 121",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-8312",
+      "website": "https://mercercountywv.com/offices/county-clerk/",
+      "hours_note": "Monday-Friday 8:30 AM-4:30 PM",
+      "description": "Mercer County Clerk, Suite 121 at 1501 West Main Street in the courthouse, handling vital records, voter registration and county records.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Clerk page",
+      "source_url": "https://mercercountywv.com/offices/county-clerk/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0232",
+      "slug": "mercer-county-assessor",
+      "name": "Mercer County Assessor",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "assessor",
+        "property assessment"
+      ],
+      "address": "1501 W Main St, Suite 110",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-8397",
+      "website": "https://mercercountywv.com/offices/assessor/",
+      "hours_note": "Monday-Friday 8:30 AM-4:30 PM",
+      "description": "Mercer County Assessor, Suite 110 in the courthouse at 1501 West Main Street, responsible for property valuation.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Assessor page",
+      "source_url": "https://mercercountywv.com/offices/assessor/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0233",
+      "slug": "mercer-county-circuit-clerk",
+      "name": "Mercer County Circuit Clerk",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "circuit clerk",
+        "circuit court"
+      ],
+      "address": "1501 W Main St, Suite 111",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-8323",
+      "website": "https://mercercountywv.com/offices/circuit-clerk/",
+      "hours_note": "Monday-Friday 8:30 AM-4:30 PM",
+      "description": "Clerk of the Mercer County Circuit Court, Suite 111 at 1501 West Main Street in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Circuit Clerk page; West Virginia Judiciary",
+      "source_url": "https://mercercountywv.com/offices/circuit-clerk/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0234",
+      "slug": "mercer-county-magistrate-court",
+      "name": "Mercer County Magistrate Court",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "magistrate court"
+      ],
+      "address": "120 Scott St, Suite 103",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 431-7115",
+      "website": "https://www.courtswv.gov/public-resources/court-information-county/mercer_county",
+      "hours_note": "",
+      "description": "Magistrate court clerk for Mercer County, Suite 103 at 120 Scott Street in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "West Virginia Judiciary, Mercer County information",
+      "source_url": "https://www.courtswv.gov/public-resources/court-information-county/mercer_county",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0235",
+      "slug": "mercer-county-family-court",
+      "name": "Mercer County Family Court",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Courts & clerks"
+      ],
+      "tags": [
+        "family court"
+      ],
+      "address": "120 Scott St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-8423",
+      "website": "https://www.courtswv.gov/public-resources/court-information-county/mercer_county",
+      "hours_note": "",
+      "description": "Family court for Mercer County, at 120 Scott Street in Princeton, in the Twelfth Family Court Circuit.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "West Virginia Judiciary, Mercer County information",
+      "source_url": "https://www.courtswv.gov/public-resources/court-information-county/mercer_county",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0236",
+      "slug": "mercer-county-sheriffs-department",
+      "name": "Mercer County Sheriff's Department",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "sheriff",
+        "law enforcement"
+      ],
+      "address": "1439 E Main St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-8364",
+      "website": "https://wvmcsd.org/",
+      "hours_note": "",
+      "description": "Law enforcement division of the Mercer County Sheriff's Department, at 1439 East Main Street in Princeton since September 2025; the sheriff's tax office remains at the courthouse, 1501 East Main Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Sheriff's Department website",
+      "source_url": "https://wvmcsd.org/2025/weve-moved-a-new-home-for-the-mercer-county-sheriffs-department/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0237",
+      "slug": "mercer-county-911-center",
+      "name": "Mercer County 911 Center",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Emergency services"
+      ],
+      "tags": [
+        "911",
+        "emergency communications"
+      ],
+      "address": "911 Shelter Rd",
+      "town": "Princeton",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-4911",
+      "website": "https://www.mercer911.com/",
+      "hours_note": "",
+      "description": "Mercer County emergency communications center at 911 Shelter Road in Princeton, answering 911 calls for the county.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County 911 website; Mercer County Commission 911 page",
+      "source_url": "https://www.mercer911.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.3735,
+      "lon": -81.0048
+    },
+    {
+      "id": "REAL-NI0238",
+      "slug": "mercer-county-office-of-emergency-management",
+      "name": "Mercer County Office of Emergency Management",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Emergency services"
+      ],
+      "tags": [
+        "emergency management"
+      ],
+      "address": "1500 W Main St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-8448",
+      "website": "https://mercercountywv.com/agencies/emergency/",
+      "hours_note": "",
+      "description": "Mercer County Office of Emergency Management, at 1500 West Main Street in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Office of Emergency Management page",
+      "source_url": "https://mercercountywv.com/agencies/emergency/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0239",
+      "slug": "city-of-princeton",
+      "name": "City of Princeton",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "city hall",
+        "city government"
+      ],
+      "address": "800 Bee St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-5020",
+      "website": "https://cityofprinceton.org/",
+      "hours_note": "",
+      "description": "City Municipal Complex and city hall of Princeton, at 800 Bee Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "City of Princeton contact page",
+      "source_url": "https://cityofprinceton.org/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0240",
+      "slug": "princeton-police-department",
+      "name": "Princeton Police Department",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "police",
+        "city police"
+      ],
+      "address": "100 Courthouse Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 487-5000",
+      "website": "https://cityofprinceton.org/departments/police-department/",
+      "hours_note": "",
+      "description": "City police department of Princeton, at 100 Courthouse Road.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "City of Princeton Police Department page",
+      "source_url": "https://cityofprinceton.org/departments/police-department/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0241",
+      "slug": "city-of-bluefield-west-virginia",
+      "name": "City of Bluefield, West Virginia",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "city hall",
+        "city government"
+      ],
+      "address": "200 Rogers St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-2401",
+      "website": "https://www.bluefieldwv.gov/",
+      "hours_note": "Monday-Friday 8 AM-4:30 PM",
+      "description": "City hall of Bluefield, West Virginia, at 200 Rogers Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "City of Bluefield, WV website",
+      "source_url": "https://www.bluefieldwv.gov/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-NI0242",
+      "slug": "bluefield-west-virginia-police-department",
+      "name": "Bluefield, West Virginia Police Department",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Law enforcement"
+      ],
+      "tags": [
+        "police",
+        "city police"
+      ],
+      "address": "200 S Mercer St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 327-6101",
+      "website": "https://www.bluefieldwv.gov/police",
+      "hours_note": "",
+      "description": "City police department of Bluefield, West Virginia, at 200 South Mercer Street, where the municipal court clerk office is also located.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "City of Bluefield, WV police page and staff directory",
+      "source_url": "https://www.bluefieldwv.gov/police",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-NI0243",
+      "slug": "town-of-athens",
+      "name": "Town of Athens",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "town hall",
+        "town government"
+      ],
+      "address": "202 S State St",
+      "town": "Athens",
+      "zip": "24712",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 384-3525",
+      "website": "http://www.townofathens.com/",
+      "hours_note": "",
+      "description": "Town hall of Athens, West Virginia, at 202 South State Street.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Athens website; Mercer County Commission agencies page",
+      "source_url": "http://www.townofathens.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4796,
+      "lon": -81.0347
+    },
+    {
+      "id": "REAL-NI0244",
+      "slug": "town-of-bramwell",
+      "name": "Town of Bramwell",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "town hall",
+        "town government"
+      ],
+      "address": "100 Simmons Ave",
+      "town": "Bramwell",
+      "zip": "24715",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(681) 284-2061",
+      "website": "https://mercercountywv.com/agencies/bramwell/",
+      "hours_note": "",
+      "description": "Town offices of Bramwell, at 100 Simmons Avenue.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Commission, Town of Bramwell page",
+      "source_url": "https://mercercountywv.com/agencies/bramwell/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.3352,
+      "lon": -81.3334
+    },
+    {
+      "id": "REAL-NI0245",
+      "slug": "town-of-oakvale",
+      "name": "Town of Oakvale",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "town hall",
+        "town government"
+      ],
+      "address": "13610 Ingleside Rd",
+      "town": "Oakvale",
+      "zip": "24739",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 898-2431",
+      "website": "https://local.wv.gov/Oakvale/Pages/default.aspx",
+      "hours_note": "",
+      "description": "Town offices of Oakvale, at 13610 Ingleside Road.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Town of Oakvale official site on local.wv.gov; Mercer County Commission",
+      "source_url": "https://local.wv.gov/Oakvale/Pages/Contact.aspx",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.3735,
+      "lon": -81.0048
+    },
+    {
+      "id": "REAL-NI0246",
+      "slug": "wv-dmv-regional-office-princeton",
+      "name": "WV DMV Regional Office - Princeton",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "DMV"
+      ],
+      "tags": [
+        "dmv",
+        "driver licensing"
+      ],
+      "address": "198 Davis St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 558-3900",
+      "website": "https://dmv.wv.gov/offices/princeton",
+      "hours_note": "Monday-Friday 8:30 AM-5 PM",
+      "description": "West Virginia DMV regional office at 198 Davis Street in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "West Virginia Division of Motor Vehicles, Princeton office",
+      "source_url": "https://dmv.wv.gov/offices/princeton",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0247",
+      "slug": "mercer-county-health-department",
+      "name": "Mercer County Health Department",
+      "categories": [
+        "health",
+        "gov"
+      ],
+      "subcategories": [
+        "Clinics & doctors",
+        "Health departments"
+      ],
+      "tags": [
+        "health department"
+      ],
+      "address": "978 Blue Prince Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 324-8367",
+      "website": "https://www.mercercountyhealthwv.com/",
+      "hours_note": "Monday-Friday 8 AM-4 PM",
+      "description": "Mercer County Health Department at 978 Blue Prince Road in Bluefield, West Virginia, offering clinic services, immunizations and environmental health services.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Health Department website",
+      "source_url": "https://www.mercercountyhealthwv.com/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-NI0248",
+      "slug": "mercer-county-dohs-office",
+      "name": "Mercer County DoHS Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Social services"
+      ],
+      "tags": [
+        "human services",
+        "social services"
+      ],
+      "address": "350 Davis St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-8738",
+      "website": "https://dohs.wv.gov/offices/mercer-county-dohs-office",
+      "hours_note": "Monday-Friday 8:30 AM-5 PM",
+      "description": "Local office of the West Virginia Department of Human Services (formerly DHHR) at 350 Davis Street in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "West Virginia Department of Human Services, Mercer County office",
+      "source_url": "https://dohs.wv.gov/offices/mercer-county-dohs-office",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0249",
+      "slug": "bluefield-sanitary-board",
+      "name": "Bluefield Sanitary Board",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "sanitary board",
+        "sewer"
+      ],
+      "address": "100 Rogers St",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-3681",
+      "website": "https://www.bluefieldsanitary.org/",
+      "hours_note": "Monday-Friday 8 AM-4 PM",
+      "description": "Sanitary Board of Bluefield office at 100 Rogers Street, handling sewer service accounts for Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Sanitary Board of Bluefield customer service page",
+      "source_url": "https://www.bluefieldsanitary.org/customer-service/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.306,
+      "lon": -81.2049
+    },
+    {
+      "id": "REAL-NI0250",
+      "slug": "princeton-sanitary-board",
+      "name": "Princeton Sanitary Board",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "sanitary board",
+        "sewer"
+      ],
+      "address": "327 S Wickham Ave",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-9599",
+      "website": "https://www.princetonsanitaryboard.org/",
+      "hours_note": "Monday-Friday 7:45 AM-3:30 PM",
+      "description": "Princeton Sanitary Board office at 327 South Wickham Avenue, handling sewer service for Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Princeton Sanitary Board website",
+      "source_url": "https://www.princetonsanitaryboard.org/",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.4034,
+      "lon": -81.1065
+    },
+    {
+      "id": "REAL-NI0251",
+      "slug": "richlands-post-office",
+      "name": "Richlands Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "1430 Front St",
+      "town": "Richlands",
+      "zip": "24641",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-9550",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 4:30 PM; closed Saturday",
+      "description": "U.S. Post Office at 1430 Front Street in Richlands.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1379241",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.093526,
+      "lon": -81.799216
+    },
+    {
+      "id": "REAL-NI0252",
+      "slug": "bluefield-post-office-virginia",
+      "name": "Bluefield Post Office (Virginia)",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "507 Virginia Ave",
+      "town": "Bluefield",
+      "zip": "24605",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-1553",
+      "website": "",
+      "hours_note": "Monday-Friday 8:30 AM to 1 PM and 2 PM to 4:30 PM; Saturday 10 AM to 11:30 AM",
+      "description": "U.S. Post Office at 507 Virginia Avenue in Bluefield, Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1355273",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.252876,
+      "lon": -81.2700579
+    },
+    {
+      "id": "REAL-NI0253",
+      "slug": "cedar-bluff-post-office",
+      "name": "Cedar Bluff Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "1126 Cedar Valley Dr",
+      "town": "Cedar Bluff",
+      "zip": "24609",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-4216",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 11:30 AM and 12:30 PM to 4:30 PM; Saturday 10 AM to 12 PM",
+      "description": "U.S. Post Office at 1126 Cedar Valley Drive in Cedar Bluff.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1357351",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.088799,
+      "lon": -81.764456
+    },
+    {
+      "id": "REAL-NI0254",
+      "slug": "pocahontas-post-office",
+      "name": "Pocahontas Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "300 Centre St",
+      "town": "Pocahontas",
+      "zip": "24635",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 945-9514",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 1 PM and 2 PM to 4 PM; Saturday 9 AM to 11:30 AM",
+      "description": "U.S. Post Office at 300 Centre Street in Pocahontas.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1377883",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.304035,
+      "lon": -81.339974
+    },
+    {
+      "id": "REAL-NI0255",
+      "slug": "pounding-mill-post-office",
+      "name": "Pounding Mill Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "380 Adair Dr",
+      "town": "Pounding Mill",
+      "zip": "24637",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 963-9259",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 12:30 PM and 1:30 PM to 5 PM; Saturday 9 AM to 10:30 AM",
+      "description": "U.S. Post Office at 380 Adair Drive in Pounding Mill.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1378267",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.062051,
+      "lon": -81.7473359
+    },
+    {
+      "id": "REAL-NI0256",
+      "slug": "raven-post-office",
+      "name": "Raven Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "561 Raven Rd",
+      "town": "Raven",
+      "zip": "24639",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-2678",
+      "website": "",
+      "hours_note": "Monday-Friday 8:30 AM to 12 PM and 1 PM to 4 PM; Saturday 9:30 AM to 10:30 AM",
+      "description": "U.S. Post Office at 561 Raven Road in Raven.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1378839",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.08708,
+      "lon": -81.853934
+    },
+    {
+      "id": "REAL-NI0257",
+      "slug": "boissevain-post-office",
+      "name": "Boissevain Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "102 Creekview Rd",
+      "town": "Boissevain",
+      "zip": "24606",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 945-5800",
+      "website": "",
+      "hours_note": "Monday-Friday 8:30 AM to 12:30 PM; Saturday 9 AM to 10:45 AM",
+      "description": "U.S. Post Office at 102 Creekview Road in Boissevain.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1355346",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.28405,
+      "lon": -81.3811499
+    },
+    {
+      "id": "REAL-NI0258",
+      "slug": "falls-mills-post-office",
+      "name": "Falls Mills Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "401 Brushfork Rd",
+      "town": "Falls Mills",
+      "zip": "24613",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 326-2167",
+      "website": "",
+      "hours_note": "Monday-Friday 8 AM to 12 PM; Saturday 9 AM to 11:30 AM",
+      "description": "U.S. Post Office at 401 Brushfork Road in Falls Mills.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1363095",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.277628,
+      "lon": -81.3042069
+    },
+    {
+      "id": "REAL-NI0259",
+      "slug": "doran-post-office",
+      "name": "Doran Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "5947 Governor G C Perry Hwy Suite 1",
+      "town": "Doran",
+      "zip": "24612",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 963-9420",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 1 PM and 2 PM to 4 PM; Saturday 9 AM to 10 AM",
+      "description": "U.S. Post Office at 5947 Governor G. C. Perry Highway, Suite 1, in Doran.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1361042",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.093126,
+      "lon": -81.833664
+    },
+    {
+      "id": "REAL-NI0260",
+      "slug": "princeton-post-office",
+      "name": "Princeton Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "1000 Mercer St",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-3075",
+      "website": "",
+      "hours_note": "Monday-Friday 8:30 AM to 4:30 PM; Saturday 8:30 AM to 11:30 AM",
+      "description": "U.S. Post Office at 1000 Mercer Street in Princeton.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1378434",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.369071,
+      "lon": -81.0981039
+    },
+    {
+      "id": "REAL-NI0261",
+      "slug": "bluefield-post-office-west-virginia",
+      "name": "Bluefield Post Office (West Virginia)",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "3010 E Cumberland Rd",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-9196",
+      "website": "",
+      "hours_note": "Monday-Friday 8 AM to 5 PM; closed Saturday",
+      "description": "U.S. Post Office at 3010 East Cumberland Road in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1355272",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.251943,
+      "lon": -81.205647
+    },
+    {
+      "id": "REAL-NI0262",
+      "slug": "federal-post-office",
+      "name": "Federal Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "601 Federal St Bsmt",
+      "town": "Bluefield",
+      "zip": "24701",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 325-9242",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 2 PM; closed Saturday",
+      "description": "U.S. Post Office in the basement at 601 Federal Street in Bluefield, West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1363262",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.267207,
+      "lon": -81.2215109
+    },
+    {
+      "id": "REAL-NI0263",
+      "slug": "athens-post-office",
+      "name": "Athens Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "203 Vermillion St",
+      "town": "Athens",
+      "zip": "24712",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 384-7056",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 12:30 PM and 1:30 PM to 4:30 PM; Saturday 10 AM to 12 PM",
+      "description": "U.S. Post Office at 203 Vermillion Street in Athens.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1353567",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.423601,
+      "lon": -81.0145479
+    },
+    {
+      "id": "REAL-NI0264",
+      "slug": "bramwell-post-office",
+      "name": "Bramwell Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "137 Main St",
+      "town": "Bramwell",
+      "zip": "24715",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 248-7000",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 1 PM; Saturday 9 AM to 10:45 AM",
+      "description": "U.S. Post Office at 137 Main Street in Bramwell.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1355666",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.325131,
+      "lon": -81.312157
+    },
+    {
+      "id": "REAL-NI0265",
+      "slug": "matoaka-post-office",
+      "name": "Matoaka Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "103 Main St",
+      "town": "Matoaka",
+      "zip": "24736",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 467-7366",
+      "website": "",
+      "hours_note": "Monday-Friday 8 AM to 12 PM; Saturday 8 AM to 12 PM",
+      "description": "U.S. Post Office at 103 Main Street in Matoaka.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1372143",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.419565,
+      "lon": -81.243642
+    },
+    {
+      "id": "REAL-NI0266",
+      "slug": "nemours-post-office",
+      "name": "Nemours Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "5609 Falls Mills Rd",
+      "town": "Nemours",
+      "zip": "24738",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 248-7091",
+      "website": "",
+      "hours_note": "Monday-Friday 1 PM to 3 PM; Saturday 8:30 AM to 10:15 AM",
+      "description": "U.S. Post Office at 5609 Falls Mills Road in Nemours.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1374568",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.302392,
+      "lon": -81.305201
+    },
+    {
+      "id": "REAL-NI0267",
+      "slug": "kegley-post-office",
+      "name": "Kegley Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "3376 Beckley Rd",
+      "town": "Kegley",
+      "zip": "24731",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-6832",
+      "website": "",
+      "hours_note": "Monday-Friday 8 AM to 12 PM; Saturday 10 AM to 11:30 AM",
+      "description": "U.S. Post Office at 3376 Beckley Road in Kegley.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1368775",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.396766,
+      "lon": -81.132082
+    },
+    {
+      "id": "REAL-NI0268",
+      "slug": "lashmeet-post-office",
+      "name": "Lashmeet Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "4226 Matoaka Rd",
+      "town": "Lashmeet",
+      "zip": "24733",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 467-7700",
+      "website": "",
+      "hours_note": "Monday-Friday 8:30 AM to 12:15 PM and 1 PM to 3:15 PM; Saturday 8:15 AM to 10:45 AM",
+      "description": "U.S. Post Office at 4226 Matoaka Road in Lashmeet.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1369908",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.421907,
+      "lon": -81.201319
+    },
+    {
+      "id": "REAL-NI0269",
+      "slug": "montcalm-post-office",
+      "name": "Montcalm Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "5427 Simmons River Rd",
+      "town": "Montcalm",
+      "zip": "24737",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 589-6117",
+      "website": "",
+      "hours_note": "Monday-Friday 9 AM to 12 PM and 1 PM to 4 PM; Saturday 8 AM to 10:45 AM",
+      "description": "U.S. Post Office at 5427 Simmons River Road in Montcalm.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1373573",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.347426,
+      "lon": -81.252875
+    },
+    {
+      "id": "REAL-NI0270",
+      "slug": "rock-post-office",
+      "name": "Rock Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "2757 Rock Rd",
+      "town": "Rock",
+      "zip": "24747",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 589-5745",
+      "website": "",
+      "hours_note": "Monday-Friday 8 AM to 12 PM; Saturday 7:30 AM to 10:15 AM",
+      "description": "U.S. Post Office at 2757 Rock Road in Rock.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1379622",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.368725,
+      "lon": -81.222444
+    },
+    {
+      "id": "REAL-NI0271",
+      "slug": "spanishburg-post-office",
+      "name": "Spanishburg Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "8781 Beckley Rd",
+      "town": "Spanishburg",
+      "zip": "25922",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 425-1222",
+      "website": "",
+      "hours_note": "Monday-Friday 8:30 AM to 12:15 PM and 1 PM to 3:15 PM; Saturday 8:45 AM to 11:15 AM",
+      "description": "U.S. Post Office at 8781 Beckley Road in Spanishburg.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1382423",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.441745,
+      "lon": -81.121336
+    },
+    {
+      "id": "REAL-NI0272",
+      "slug": "lerona-post-office",
+      "name": "Lerona Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "6832 Hinton Rd",
+      "town": "Lerona",
+      "zip": "25971",
+      "county": "Mercer",
+      "state": "WV",
+      "online_only": false,
+      "phone": "(304) 384-7950",
+      "website": "",
+      "hours_note": "Monday-Friday 8:30 AM to 12 PM and 1 PM to 3:30 PM; Saturday 8:30 AM to 12:15 PM",
+      "description": "U.S. Post Office at 6832 Hinton Road in Lerona.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS location details",
+      "source_url": "https://tools.usps.com/locations/details/1370267",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.49966,
+      "lon": -80.978752
+    },
+    {
+      "id": "REAL-NI0273",
+      "slug": "amonate-post-office",
+      "name": "Amonate Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "5185 Amonate Rd",
+      "town": "Amonate",
+      "zip": "24601",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-7690",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 5185 Amonate Road in Amonate.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS leased facilities list (FOIA, va.csv); post office directories",
+      "source_url": "https://about.usps.com/who/legal/foia/documents/leased-facilities/va.csv",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1906,
+      "lon": -81.6406
+    },
+    {
+      "id": "REAL-NI0274",
+      "slug": "bandy-post-office",
+      "name": "Bandy Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "4284 Ravens Nest Branch Rd",
+      "town": "Bandy",
+      "zip": "24602",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 964-5101",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 4284 Ravens Nest Branch Road in Bandy.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS owned facilities list (FOIA, va.csv); post office directories",
+      "source_url": "https://about.usps.com/who/legal/foia/documents/owned-facilities/va.csv",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.1832,
+      "lon": -81.6585
+    },
+    {
+      "id": "REAL-NI0275",
+      "slug": "bishop-post-office",
+      "name": "Bishop Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "3978 Stoney Ridge Rd",
+      "town": "Bishop",
+      "zip": "24604",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 988-3043",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 3978 Stoney Ridge Road in Bishop.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS leased facilities list (FOIA, va.csv); post office directories",
+      "source_url": "https://about.usps.com/who/legal/foia/documents/leased-facilities/va.csv",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.212,
+      "lon": -81.5397
+    },
+    {
+      "id": "REAL-NI0276",
+      "slug": "jewell-ridge-post-office",
+      "name": "Jewell Ridge Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "978 Jewell Main Rd",
+      "town": "Jewell Ridge",
+      "zip": "24622",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 881-8665",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 978 Jewell Main Road in Jewell Ridge.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS leased facilities list (FOIA, va.csv); post office directories",
+      "source_url": "https://about.usps.com/who/legal/foia/documents/leased-facilities/va.csv",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.2147,
+      "lon": -81.7899
+    },
+    {
+      "id": "REAL-NI0277",
+      "slug": "tannersville-post-office",
+      "name": "Tannersville Post Office",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Post offices"
+      ],
+      "tags": [
+        "post office",
+        "usps"
+      ],
+      "address": "1347 Freestone Valley Rd",
+      "town": "Tannersville",
+      "zip": "24377",
+      "county": "Tazewell",
+      "state": "VA",
+      "online_only": false,
+      "phone": "(276) 496-3322",
+      "website": "",
+      "hours_note": "",
+      "description": "U.S. Post Office at 1347 Freestone Valley Road in Tannersville.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "PostOffice",
+      "source": "USPS leased facilities list (FOIA, va.csv); post office directories",
+      "source_url": "https://about.usps.com/who/legal/foia/documents/leased-facilities/va.csv",
+      "date_verified": "2026-12-26",
+      "status": "real",
+      "lat": 37.0021,
+      "lon": -81.5687
     }
   ]
 }

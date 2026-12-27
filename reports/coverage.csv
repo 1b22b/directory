@@ -554,9 +554,9 @@ Health & Wellness,Clinics & doctors,"Pulaski County, Virginia",7,2026-12-26
 Health & Wellness,Clinics & doctors,"Montgomery County, Virginia",11,2026-12-26
 Health & Wellness,Clinics & doctors,"Floyd County, Virginia",5,2026-12-26
 Health & Wellness,Clinics & doctors,"City of Radford, Virginia",4,2026-12-26
-Health & Wellness,Clinics & doctors,"Tazewell County, Virginia",3,2026-12-26
+Health & Wellness,Clinics & doctors,"Tazewell County, Virginia",4,2026-12-26
 Health & Wellness,Clinics & doctors,"Bland County, Virginia",4,2026-12-26
-Health & Wellness,Clinics & doctors,"Mercer County, West Virginia",5,2026-12-26
+Health & Wellness,Clinics & doctors,"Mercer County, West Virginia",6,2026-12-26
 Health & Wellness,Clinics & doctors,"Monroe County, West Virginia",7,2026-12-26
 Health & Wellness,Clinics & doctors,"Summers County, West Virginia",3,2026-12-26
 Health & Wellness,Dentists,"Giles County, Virginia",4,2026-12-14
@@ -884,9 +884,9 @@ Government Offices & Services,"Town, county & city offices","Pulaski County, Vir
 Government Offices & Services,"Town, county & city offices","Montgomery County, Virginia",4,2026-12-26
 Government Offices & Services,"Town, county & city offices","Floyd County, Virginia",3,2026-12-26
 Government Offices & Services,"Town, county & city offices","City of Radford, Virginia",1,2026-12-14
-Government Offices & Services,"Town, county & city offices","Tazewell County, Virginia",1,2026-12-26
+Government Offices & Services,"Town, county & city offices","Tazewell County, Virginia",11,2026-12-26
 Government Offices & Services,"Town, county & city offices","Bland County, Virginia",1,2026-12-26
-Government Offices & Services,"Town, county & city offices","Mercer County, West Virginia",1,2026-12-26
+Government Offices & Services,"Town, county & city offices","Mercer County, West Virginia",10,2026-12-26
 Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",6,2026-12-26
 Government Offices & Services,"Town, county & city offices","Summers County, West Virginia",4,2026-12-26
 Government Offices & Services,Courts & clerks,"Giles County, Virginia",2,2026-12-14
@@ -894,9 +894,9 @@ Government Offices & Services,Courts & clerks,"Pulaski County, Virginia",1,2026-
 Government Offices & Services,Courts & clerks,"Montgomery County, Virginia",1,2026-12-14
 Government Offices & Services,Courts & clerks,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Courts & clerks,"City of Radford, Virginia",1,2026-12-14
-Government Offices & Services,Courts & clerks,"Tazewell County, Virginia",0,
+Government Offices & Services,Courts & clerks,"Tazewell County, Virginia",3,2026-12-26
 Government Offices & Services,Courts & clerks,"Bland County, Virginia",1,2026-12-26
-Government Offices & Services,Courts & clerks,"Mercer County, West Virginia",0,
+Government Offices & Services,Courts & clerks,"Mercer County, West Virginia",4,2026-12-26
 Government Offices & Services,Courts & clerks,"Monroe County, West Virginia",3,2026-12-14
 Government Offices & Services,Courts & clerks,"Summers County, West Virginia",1,2026-12-26
 Government Offices & Services,DMV,"Giles County, Virginia",1,2026-12-14
@@ -904,9 +904,9 @@ Government Offices & Services,DMV,"Pulaski County, Virginia",1,2026-12-14
 Government Offices & Services,DMV,"Montgomery County, Virginia",1,2026-12-14
 Government Offices & Services,DMV,"Floyd County, Virginia",0,
 Government Offices & Services,DMV,"City of Radford, Virginia",1,2026-12-14
-Government Offices & Services,DMV,"Tazewell County, Virginia",0,
+Government Offices & Services,DMV,"Tazewell County, Virginia",1,2026-12-26
 Government Offices & Services,DMV,"Bland County, Virginia",0,
-Government Offices & Services,DMV,"Mercer County, West Virginia",0,
+Government Offices & Services,DMV,"Mercer County, West Virginia",1,2026-12-26
 Government Offices & Services,DMV,"Monroe County, West Virginia",0,
 Government Offices & Services,DMV,"Summers County, West Virginia",0,
 Government Offices & Services,Social services,"Giles County, Virginia",1,2026-12-14
@@ -914,9 +914,9 @@ Government Offices & Services,Social services,"Pulaski County, Virginia",1,2026-
 Government Offices & Services,Social services,"Montgomery County, Virginia",1,2026-12-14
 Government Offices & Services,Social services,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Social services,"City of Radford, Virginia",1,2026-12-14
-Government Offices & Services,Social services,"Tazewell County, Virginia",0,
+Government Offices & Services,Social services,"Tazewell County, Virginia",1,2026-12-26
 Government Offices & Services,Social services,"Bland County, Virginia",1,2026-12-26
-Government Offices & Services,Social services,"Mercer County, West Virginia",0,
+Government Offices & Services,Social services,"Mercer County, West Virginia",1,2026-12-26
 Government Offices & Services,Social services,"Monroe County, West Virginia",1,2026-12-14
 Government Offices & Services,Social services,"Summers County, West Virginia",0,
 Government Offices & Services,Health departments,"Giles County, Virginia",1,2026-12-14
@@ -924,9 +924,9 @@ Government Offices & Services,Health departments,"Pulaski County, Virginia",1,20
 Government Offices & Services,Health departments,"Montgomery County, Virginia",1,2026-12-14
 Government Offices & Services,Health departments,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Health departments,"City of Radford, Virginia",1,2026-12-14
-Government Offices & Services,Health departments,"Tazewell County, Virginia",0,
+Government Offices & Services,Health departments,"Tazewell County, Virginia",1,2026-12-26
 Government Offices & Services,Health departments,"Bland County, Virginia",1,2026-12-26
-Government Offices & Services,Health departments,"Mercer County, West Virginia",0,
+Government Offices & Services,Health departments,"Mercer County, West Virginia",1,2026-12-26
 Government Offices & Services,Health departments,"Monroe County, West Virginia",1,2026-12-14
 Government Offices & Services,Health departments,"Summers County, West Virginia",1,2026-12-26
 Government Offices & Services,Law enforcement,"Giles County, Virginia",3,2026-12-14
@@ -934,9 +934,9 @@ Government Offices & Services,Law enforcement,"Pulaski County, Virginia",2,2026-
 Government Offices & Services,Law enforcement,"Montgomery County, Virginia",3,2026-12-14
 Government Offices & Services,Law enforcement,"Floyd County, Virginia",1,2026-12-14
 Government Offices & Services,Law enforcement,"City of Radford, Virginia",2,2026-12-14
-Government Offices & Services,Law enforcement,"Tazewell County, Virginia",0,
+Government Offices & Services,Law enforcement,"Tazewell County, Virginia",4,2026-12-26
 Government Offices & Services,Law enforcement,"Bland County, Virginia",1,2026-12-26
-Government Offices & Services,Law enforcement,"Mercer County, West Virginia",0,
+Government Offices & Services,Law enforcement,"Mercer County, West Virginia",3,2026-12-26
 Government Offices & Services,Law enforcement,"Monroe County, West Virginia",2,2026-12-14
 Government Offices & Services,Law enforcement,"Summers County, West Virginia",2,2026-12-26
 Government Offices & Services,Post offices,"Giles County, Virginia",3,2026-12-24
@@ -944,9 +944,9 @@ Government Offices & Services,Post offices,"Pulaski County, Virginia",0,
 Government Offices & Services,Post offices,"Montgomery County, Virginia",1,2026-12-14
 Government Offices & Services,Post offices,"Floyd County, Virginia",5,2026-12-14
 Government Offices & Services,Post offices,"City of Radford, Virginia",0,
-Government Offices & Services,Post offices,"Tazewell County, Virginia",0,
+Government Offices & Services,Post offices,"Tazewell County, Virginia",14,2026-12-26
 Government Offices & Services,Post offices,"Bland County, Virginia",4,2026-12-26
-Government Offices & Services,Post offices,"Mercer County, West Virginia",0,
+Government Offices & Services,Post offices,"Mercer County, West Virginia",13,2026-12-26
 Government Offices & Services,Post offices,"Monroe County, West Virginia",10,2026-12-14
 Government Offices & Services,Post offices,"Summers County, West Virginia",3,2026-12-26
 Government Offices & Services,Libraries,"Giles County, Virginia",3,2026-12-14
@@ -966,7 +966,7 @@ Government Offices & Services,Emergency services,"Floyd County, Virginia",0,
 Government Offices & Services,Emergency services,"City of Radford, Virginia",0,
 Government Offices & Services,Emergency services,"Tazewell County, Virginia",0,
 Government Offices & Services,Emergency services,"Bland County, Virginia",0,
-Government Offices & Services,Emergency services,"Mercer County, West Virginia",0,
+Government Offices & Services,Emergency services,"Mercer County, West Virginia",2,2026-12-26
 Government Offices & Services,Emergency services,"Monroe County, West Virginia",1,2026-12-14
 Government Offices & Services,Emergency services,"Summers County, West Virginia",0,
 Community & Education,Nonprofits,"Giles County, Virginia",0,
