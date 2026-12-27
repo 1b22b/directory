@@ -27,8 +27,8 @@ Food & Drink,Bakeries,"City of Radford, Virginia",4,2026-12-14
 Food & Drink,Bakeries,"Tazewell County, Virginia",6,2026-12-14
 Food & Drink,Bakeries,"Bland County, Virginia",0,
 Food & Drink,Bakeries,"Mercer County, West Virginia",7,2026-12-14
-Food & Drink,Bakeries,"Monroe County, West Virginia",1,2026-12-14
-Food & Drink,Bakeries,"Summers County, West Virginia",0,
+Food & Drink,Bakeries,"Monroe County, West Virginia",2,2026-12-26
+Food & Drink,Bakeries,"Summers County, West Virginia",1,2026-12-26
 Food & Drink,"Breweries, wineries & cideries","Giles County, Virginia",1,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Pulaski County, Virginia",5,2026-12-14
 Food & Drink,"Breweries, wineries & cideries","Montgomery County, Virginia",8,2026-12-14
@@ -90,12 +90,12 @@ Shopping & Retail,Malls & shopping centers,"Mercer County, West Virginia",10,202
 Shopping & Retail,Malls & shopping centers,"Monroe County, West Virginia",0,
 Shopping & Retail,Malls & shopping centers,"Summers County, West Virginia",0,
 Shopping & Retail,Gifts & crafts,"Giles County, Virginia",2,2026-12-25
-Shopping & Retail,Gifts & crafts,"Pulaski County, Virginia",1,2026-12-25
-Shopping & Retail,Gifts & crafts,"Montgomery County, Virginia",3,2026-12-25
-Shopping & Retail,Gifts & crafts,"Floyd County, Virginia",4,2026-12-25
-Shopping & Retail,Gifts & crafts,"City of Radford, Virginia",1,2026-12-25
+Shopping & Retail,Gifts & crafts,"Pulaski County, Virginia",2,2026-12-26
+Shopping & Retail,Gifts & crafts,"Montgomery County, Virginia",4,2026-12-26
+Shopping & Retail,Gifts & crafts,"Floyd County, Virginia",5,2026-12-26
+Shopping & Retail,Gifts & crafts,"City of Radford, Virginia",2,2026-12-26
 Shopping & Retail,Gifts & crafts,"Tazewell County, Virginia",5,2026-12-25
-Shopping & Retail,Gifts & crafts,"Bland County, Virginia",3,2026-12-26
+Shopping & Retail,Gifts & crafts,"Bland County, Virginia",4,2026-12-26
 Shopping & Retail,Gifts & crafts,"Mercer County, West Virginia",6,2026-12-25
 Shopping & Retail,Gifts & crafts,"Monroe County, West Virginia",3,2026-12-25
 Shopping & Retail,Gifts & crafts,"Summers County, West Virginia",5,2026-12-26
@@ -123,7 +123,7 @@ Shopping & Retail,Books,"Giles County, Virginia",0,
 Shopping & Retail,Books,"Pulaski County, Virginia",0,
 Shopping & Retail,Books,"Montgomery County, Virginia",0,
 Shopping & Retail,Books,"Floyd County, Virginia",0,
-Shopping & Retail,Books,"City of Radford, Virginia",0,
+Shopping & Retail,Books,"City of Radford, Virginia",1,2026-12-26
 Shopping & Retail,Books,"Tazewell County, Virginia",0,
 Shopping & Retail,Books,"Bland County, Virginia",0,
 Shopping & Retail,Books,"Mercer County, West Virginia",0,
@@ -131,8 +131,8 @@ Shopping & Retail,Books,"Monroe County, West Virginia",0,
 Shopping & Retail,Books,"Summers County, West Virginia",0,
 Shopping & Retail,Specialty stores,"Giles County, Virginia",4,2026-12-26
 Shopping & Retail,Specialty stores,"Pulaski County, Virginia",7,2026-12-26
-Shopping & Retail,Specialty stores,"Montgomery County, Virginia",20,2026-12-26
-Shopping & Retail,Specialty stores,"Floyd County, Virginia",3,2026-12-26
+Shopping & Retail,Specialty stores,"Montgomery County, Virginia",21,2026-12-26
+Shopping & Retail,Specialty stores,"Floyd County, Virginia",4,2026-12-26
 Shopping & Retail,Specialty stores,"City of Radford, Virginia",7,2026-12-26
 Shopping & Retail,Specialty stores,"Tazewell County, Virginia",11,2026-12-26
 Shopping & Retail,Specialty stores,"Bland County, Virginia",2,2026-12-26
@@ -148,7 +148,7 @@ Shopping & Retail,Grocery stores,"Tazewell County, Virginia",0,
 Shopping & Retail,Grocery stores,"Bland County, Virginia",4,2026-12-26
 Shopping & Retail,Grocery stores,"Mercer County, West Virginia",10,2026-12-14
 Shopping & Retail,Grocery stores,"Monroe County, West Virginia",5,2026-12-14
-Shopping & Retail,Grocery stores,"Summers County, West Virginia",1,2026-12-26
+Shopping & Retail,Grocery stores,"Summers County, West Virginia",2,2026-12-26
 Shopping & Retail,Hardware & home improvement,"Giles County, Virginia",5,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Pulaski County, Virginia",4,2026-12-14
 Shopping & Retail,Hardware & home improvement,"Montgomery County, Virginia",8,2026-12-14
@@ -330,15 +330,15 @@ Auto,(no subcategory),"Summers County, West Virginia",0,
 "Home, Building & Trades",HVAC,"Monroe County, West Virginia",3,2026-12-26
 "Home, Building & Trades",HVAC,"Summers County, West Virginia",1,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"Giles County, Virginia",1,2026-12-26
-"Home, Building & Trades",Carpentry & remodeling,"Pulaski County, Virginia",3,2026-12-26
-"Home, Building & Trades",Carpentry & remodeling,"Montgomery County, Virginia",3,2026-12-26
-"Home, Building & Trades",Carpentry & remodeling,"Floyd County, Virginia",1,2026-12-26
+"Home, Building & Trades",Carpentry & remodeling,"Pulaski County, Virginia",4,2026-12-26
+"Home, Building & Trades",Carpentry & remodeling,"Montgomery County, Virginia",5,2026-12-26
+"Home, Building & Trades",Carpentry & remodeling,"Floyd County, Virginia",3,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"City of Radford, Virginia",1,2026-12-26
-"Home, Building & Trades",Carpentry & remodeling,"Tazewell County, Virginia",3,2026-12-26
-"Home, Building & Trades",Carpentry & remodeling,"Bland County, Virginia",2,2026-12-26
+"Home, Building & Trades",Carpentry & remodeling,"Tazewell County, Virginia",4,2026-12-26
+"Home, Building & Trades",Carpentry & remodeling,"Bland County, Virginia",3,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"Mercer County, West Virginia",5,2026-12-26
 "Home, Building & Trades",Carpentry & remodeling,"Monroe County, West Virginia",1,2026-12-26
-"Home, Building & Trades",Carpentry & remodeling,"Summers County, West Virginia",2,2026-12-26
+"Home, Building & Trades",Carpentry & remodeling,"Summers County, West Virginia",3,2026-12-26
 "Home, Building & Trades",Landscaping,"Giles County, Virginia",2,2026-12-14
 "Home, Building & Trades",Landscaping,"Pulaski County, Virginia",1,2026-12-14
 "Home, Building & Trades",Landscaping,"Montgomery County, Virginia",2,2026-12-14
@@ -511,7 +511,7 @@ Professional & Financial Services,Signs & promotional products,"Monroe County, W
 Professional & Financial Services,Signs & promotional products,"Summers County, West Virginia",0,
 Professional & Financial Services,Business services & consulting,"Giles County, Virginia",0,
 Professional & Financial Services,Business services & consulting,"Pulaski County, Virginia",2,2026-12-14
-Professional & Financial Services,Business services & consulting,"Montgomery County, Virginia",4,2026-12-14
+Professional & Financial Services,Business services & consulting,"Montgomery County, Virginia",5,2026-12-26
 Professional & Financial Services,Business services & consulting,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Business services & consulting,"City of Radford, Virginia",1,2026-12-14
 Professional & Financial Services,Business services & consulting,"Tazewell County, Virginia",3,2026-12-26
@@ -715,7 +715,7 @@ Arts & Cultural Resources,Craft makers,"Montgomery County, Virginia",1,2026-12-2
 Arts & Cultural Resources,Craft makers,"Floyd County, Virginia",3,2026-12-25
 Arts & Cultural Resources,Craft makers,"City of Radford, Virginia",0,
 Arts & Cultural Resources,Craft makers,"Tazewell County, Virginia",0,
-Arts & Cultural Resources,Craft makers,"Bland County, Virginia",1,2026-12-26
+Arts & Cultural Resources,Craft makers,"Bland County, Virginia",2,2026-12-26
 Arts & Cultural Resources,Craft makers,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Craft makers,"Monroe County, West Virginia",0,
 Arts & Cultural Resources,Craft makers,"Summers County, West Virginia",0,
@@ -879,16 +879,16 @@ Lodging & Visitor Services,Visitor centers,"Bland County, Virginia",1,2026-12-26
 Lodging & Visitor Services,Visitor centers,"Mercer County, West Virginia",0,
 Lodging & Visitor Services,Visitor centers,"Monroe County, West Virginia",0,
 Lodging & Visitor Services,Visitor centers,"Summers County, West Virginia",1,2026-12-26
-Government Offices & Services,"Town, county & city offices","Giles County, Virginia",5,2026-12-14
-Government Offices & Services,"Town, county & city offices","Pulaski County, Virginia",3,2026-12-14
-Government Offices & Services,"Town, county & city offices","Montgomery County, Virginia",3,2026-12-14
-Government Offices & Services,"Town, county & city offices","Floyd County, Virginia",2,2026-12-14
+Government Offices & Services,"Town, county & city offices","Giles County, Virginia",6,2026-12-26
+Government Offices & Services,"Town, county & city offices","Pulaski County, Virginia",4,2026-12-26
+Government Offices & Services,"Town, county & city offices","Montgomery County, Virginia",4,2026-12-26
+Government Offices & Services,"Town, county & city offices","Floyd County, Virginia",3,2026-12-26
 Government Offices & Services,"Town, county & city offices","City of Radford, Virginia",1,2026-12-14
-Government Offices & Services,"Town, county & city offices","Tazewell County, Virginia",0,
+Government Offices & Services,"Town, county & city offices","Tazewell County, Virginia",1,2026-12-26
 Government Offices & Services,"Town, county & city offices","Bland County, Virginia",1,2026-12-26
-Government Offices & Services,"Town, county & city offices","Mercer County, West Virginia",0,
-Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",5,2026-12-14
-Government Offices & Services,"Town, county & city offices","Summers County, West Virginia",3,2026-12-26
+Government Offices & Services,"Town, county & city offices","Mercer County, West Virginia",1,2026-12-26
+Government Offices & Services,"Town, county & city offices","Monroe County, West Virginia",6,2026-12-26
+Government Offices & Services,"Town, county & city offices","Summers County, West Virginia",4,2026-12-26
 Government Offices & Services,Courts & clerks,"Giles County, Virginia",2,2026-12-14
 Government Offices & Services,Courts & clerks,"Pulaski County, Virginia",1,2026-12-14
 Government Offices & Services,Courts & clerks,"Montgomery County, Virginia",1,2026-12-14

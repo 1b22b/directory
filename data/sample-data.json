@@ -78682,6 +78682,863 @@
       "source_url": "https://www.shisha.com/listing/virginia/bland/main-street-vape-tobacco-bland-co/",
       "date_verified": "2026-12-26",
       "status": "real"
+    },
+    {
+      "id": "REAL-NI0186",
+      "slug": "shady-hillside-variety-store-forest-hill",
+      "name": "Shady Hillside Variety Store & Kountry Krust Bakery",
+      "categories": [
+        "shopping",
+        "food"
+      ],
+      "subcategories": [
+        "Grocery stores",
+        "Bakeries"
+      ],
+      "tags": [
+        "Amish",
+        "variety store",
+        "bakery",
+        "bulk foods"
+      ],
+      "address": "11 Grampys Lane",
+      "town": "Forest Hill",
+      "zip": "24935",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.5661,
+      "lon": -80.8056,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Amish variety store and bakery at 11 Grampys Lane in Forest Hill, Summers County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GroceryStore",
+      "source": "Amish America, The Amish in West Virginia; Visit The Amish; West Virginia Secretary of State business record",
+      "source_url": "https://amishamerica.com/west-virginia-amish/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0187",
+      "slug": "kitchen-creek-bakery-gap-mills",
+      "name": "Kitchen Creek Bakery",
+      "categories": [
+        "food"
+      ],
+      "subcategories": [
+        "Bakeries"
+      ],
+      "tags": [
+        "bakery",
+        "Amish",
+        "Mennonite",
+        "baked goods"
+      ],
+      "address": "5510 Sweet Springs Valley",
+      "town": "Gap Mills",
+      "zip": "24941",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.5863,
+      "lon": -80.351,
+      "online_only": false,
+      "phone": "(304) 772-4253",
+      "website": "",
+      "hours_note": "Seasonal hours; call ahead",
+      "description": "Amish-Mennonite bakery at 5510 Sweet Springs Valley in Gap Mills, baking breads, pepperoni rolls, pies, cookies and doughnuts from scratch.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Bakery",
+      "source": "Travel Monroe shopping guide; Visit The Amish",
+      "source_url": "https://travelmonroe.com/shopping/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0188",
+      "slug": "turman-lumber-company-christiansburg",
+      "name": "Turman Lumber Company",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "sawmill",
+        "hardwood lumber",
+        "lumber mill"
+      ],
+      "address": "3504 Mudpike Rd",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "",
+      "website": "https://www.turmanlumber.com/home/",
+      "hours_note": "",
+      "description": "Hardwood sawmill off Interstate 81 exit 109 on the edge of Christiansburg, in operation since 1979 and part of The Turman Group.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Turman Lumber website; AXE USA / Primary Forest Products Network listing checked 2026",
+      "source_url": "https://www.turmanlumber.com/home/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0189",
+      "slug": "smiths-sawmill-christiansburg",
+      "name": "Smith's Sawmill",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "sawmill",
+        "custom milling",
+        "survey stakes",
+        "custom woodworking"
+      ],
+      "address": "789 Talon Ln",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 230-1007",
+      "website": "",
+      "hours_note": "",
+      "description": "Custom sawmill at 789 Talon Lane in Christiansburg, sawing logs and resawing lumber since 1994, with custom woodworking, bandsaw blade sharpening and survey stakes.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Trees Virginia urban wood directory; business directory listing",
+      "source_url": "https://treesvirginia.org/smiths-sawmill",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0190",
+      "slug": "griffith-lumber-company-floyd-sawmill",
+      "name": "Griffith Lumber Company (Floyd sawmill)",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "sawmill",
+        "hardwood lumber",
+        "lumber mill"
+      ],
+      "address": "1399 Franklin Pike SE",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(276) 692-8754",
+      "website": "https://griffithlumber.net/",
+      "hours_note": "",
+      "description": "Griffith Lumber Company sawmill on Franklin Pike southeast of Floyd, cutting Appalachian hardwoods, eastern white pine, cross ties and reclaimed antique lumber.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Griffith Lumber website; AXE USA / Primary Forest Products Network listing checked 2026",
+      "source_url": "https://griffithlumber.net/lumber",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0191",
+      "slug": "st-pierre-woodworking-and-sawmill-floyd",
+      "name": "St. Pierre Woodworking and Sawmill",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "sawmill",
+        "custom milling",
+        "slabs",
+        "reclaimed wood"
+      ],
+      "address": "2431 Cannady School Rd",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 797-3496",
+      "website": "https://www.stpierrewoodworking.com/",
+      "hours_note": "Monday-Thursday 7 AM to 5 PM; Friday-Saturday by appointment; Sunday closed",
+      "description": "Woodworking shop and sawmill at 2431 Cannady School Road in Floyd that mills and dries its own wood, does custom milling of mantels, beams and flooring, and sells slabs and reclaimed wood.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Business website contact page",
+      "source_url": "https://www.stpierrewoodworking.com/contact",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0192",
+      "slug": "rustys-custom-lumber-pulaski",
+      "name": "Rusty's Custom Lumber",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "sawmill",
+        "custom lumber",
+        "lumber yard",
+        "landscaping supplies"
+      ],
+      "address": "327 E Main St",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 994-9436",
+      "website": "",
+      "hours_note": "",
+      "description": "Family-operated sawmill and lumber yard at 327 East Main Street in Pulaski, selling rough green sawmill lumber, bulk mulch and landscaping gravel, with seasonal firewood.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Trees Virginia urban wood directory",
+      "source_url": "https://treesvirginia.org/rustys-custom-lumber",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0193",
+      "slug": "bradshaw-lumber-co-bland",
+      "name": "Bradshaw Lumber Co.",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "sawmill",
+        "lumber mill",
+        "hardwood lumber"
+      ],
+      "address": "9700 Wilderness Rd",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Sawmill at 9700 Wilderness Road in Bland, listed among Bland County sawmills in state forest-products records.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "AXE USA / Primary Forest Products Network listing checked 2026",
+      "source_url": "https://axe-usa.com/sawmills/va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0194",
+      "slug": "clinch-river-forest-products-tazewell",
+      "name": "Clinch River Forest Products, Inc.",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "sawmill",
+        "lumber mill",
+        "hardwood lumber"
+      ],
+      "address": "316 Crosstie Ln",
+      "town": "Tazewell",
+      "zip": "24651",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.0755,
+      "lon": -81.5031,
+      "online_only": false,
+      "phone": "(540) 392-2175",
+      "website": "",
+      "hours_note": "",
+      "description": "Sawmill at 316 Crosstie Lane in Tazewell, listed among Tazewell County sawmills in state forest-products records.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "AXE USA / Primary Forest Products Network listing checked 2026; FMCSA carrier record updated January 2026",
+      "source_url": "https://axe-usa.com/sawmills/va",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0195",
+      "slug": "greens-sawmill-services-hinton",
+      "name": "Green's Sawmill Services",
+      "categories": [
+        "home"
+      ],
+      "subcategories": [
+        "Carpentry & remodeling"
+      ],
+      "tags": [
+        "sawmill",
+        "portable sawmill",
+        "custom milling"
+      ],
+      "address": "",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 466-2336",
+      "website": "http://www.greenssawmillservices.com/gs/",
+      "hours_note": "",
+      "description": "Portable Woodmizer sawmill service based in Hinton, cutting lumber at the operator's home or on the customer's site in southern West Virginia.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Business website",
+      "source_url": "http://www.greenssawmillservices.com/gs/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0196",
+      "slug": "montgomery-regional-solid-waste-authority-recycling-center",
+      "name": "Montgomery Regional Solid Waste Authority Recycling Center",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "recycling center",
+        "recycling processing facility",
+        "transfer station"
+      ],
+      "address": "555 Authority Dr",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 381-2820",
+      "website": "https://mrswa.com/index.php/solid-waste",
+      "hours_note": "Recycling processing facility Monday-Friday 8 AM to 4 PM; transfer station Monday-Friday 8 AM to 4 PM and Saturday 8 AM to 12:30 PM",
+      "description": "Regional transfer station and recycling processing facility at 555 Authority Drive in Christiansburg, serving Montgomery County, Blacksburg, Christiansburg and Virginia Tech.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Montgomery Regional Solid Waste Authority website",
+      "source_url": "https://mrswa.com/index.php/solid-waste",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0197",
+      "slug": "new-river-recycling-christiansburg",
+      "name": "New River Recycling",
+      "categories": [
+        "pro"
+      ],
+      "subcategories": [
+        "Business services & consulting"
+      ],
+      "tags": [
+        "scrap metal recycling",
+        "recycling",
+        "roll-off containers",
+        "waste removal"
+      ],
+      "address": "3431 Radford Rd",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 633-0407",
+      "website": "https://www.newriverrecycling.net/",
+      "hours_note": "",
+      "description": "Scrap metal recycling yard at 3431 Radford Road in Christiansburg, buying ferrous and non-ferrous metals and offering waste removal and roll-off containers.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "LocalBusiness",
+      "source": "Business website",
+      "source_url": "https://www.newriverrecycling.net/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0198",
+      "slug": "pulaski-county-convenience-and-recycling-centers",
+      "name": "Pulaski County Convenience and Recycling Centers",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "recycling center",
+        "convenience center",
+        "solid waste"
+      ],
+      "address": "",
+      "town": "Dublin",
+      "zip": "24084",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.1676,
+      "lon": -80.7176,
+      "online_only": false,
+      "phone": "(540) 674-8720",
+      "website": "https://pulaskicounty.org/utilities-psa.html",
+      "hours_note": "Dublin site Monday-Saturday 8 AM to 5 PM and Sunday 1 PM to 5 PM; Pulaski and Fairlawn sites weekday afternoons, Saturday 8 AM to 5 PM; hours change with daylight saving time",
+      "description": "Pulaski County Public Service Authority convenience and recycling centers on Bagging Plant Road in Dublin, Dora Highway in Pulaski, and Mason Street in Fairlawn, accepting glass, metal, newspaper, plastics and other recyclables.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Pulaski County PSA page; PSA convenience center hours sheet",
+      "source_url": "https://pulaskicounty.org/utilities-psa.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0199",
+      "slug": "giles-county-psa-convenience-and-recycling-centers",
+      "name": "Giles County PSA Convenience and Recycling Centers",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "recycling center",
+        "convenience center",
+        "solid waste"
+      ],
+      "address": "",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 921-2525",
+      "website": "https://virginiasmtnplayground.com/psa/",
+      "hours_note": "Monday-Saturday 7 AM to 7 PM in summer and 7 AM to 6 PM in winter; Sunday closed",
+      "description": "Giles County Public Service Authority convenience centers with recycling containers, including sites on Route 100 near Pearisburg, Route 460 at Hoges Chapel in Pembroke, Winding Way Drive in Newport, and Lurich Road in Narrows.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Giles County PSA page on Virginia's Mountain Playground",
+      "source_url": "https://virginiasmtnplayground.com/psa/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0200",
+      "slug": "floyd-county-solid-waste-and-recycling",
+      "name": "Floyd County Solid Waste & Recycling",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "recycling center",
+        "transfer station",
+        "solid waste"
+      ],
+      "address": "139 Transfer Station Rd SE",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-9367",
+      "website": "https://www.floydcova.gov/solid-waste",
+      "hours_note": "Monday-Friday 8 AM to 4 PM; Saturday 8 AM to 11 AM; Sunday closed",
+      "description": "Floyd County transfer station and recycling facility at 139 Transfer Station Road southeast of Floyd.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Floyd County government solid waste and recycling page",
+      "source_url": "https://www.floydcova.gov/solid-waste",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0201",
+      "slug": "mercer-county-recycling-drop-off-center-princeton",
+      "name": "Mercer County Recycling Drop-off Center",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "recycling center",
+        "recycling drop-off",
+        "landfill"
+      ],
+      "address": "749 Frontage Rd",
+      "town": "Princeton",
+      "zip": "24740",
+      "county": "Mercer",
+      "state": "WV",
+      "lat": 37.4034,
+      "lon": -81.1065,
+      "online_only": false,
+      "phone": "",
+      "website": "https://www.mcswa-wv.com/recycling.html",
+      "hours_note": "Monday-Friday 7 AM to 5 PM; Saturday 8 AM to 1 PM",
+      "description": "Mercer County recycling drop-off center at the sanitary landfill, 749 Frontage Road in Princeton, accepting plastics, metals, aluminum, newspaper, cardboard and mixed paper.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Mercer County Solid Waste Authority recycling page",
+      "source_url": "https://www.mcswa-wv.com/recycling.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0202",
+      "slug": "summers-county-recycling-collections-center-hinton",
+      "name": "Summers County Recycling Collections Center",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "recycling center",
+        "recycling",
+        "solid waste"
+      ],
+      "address": "2128 Greenbrier Dr",
+      "town": "Hinton",
+      "zip": "25951",
+      "county": "Summers",
+      "state": "WV",
+      "lat": 37.6552,
+      "lon": -80.8755,
+      "online_only": false,
+      "phone": "(304) 250-4350",
+      "website": "",
+      "hours_note": "Tuesday 9 AM to 6:30 PM; Wednesday-Saturday 9 AM to 3 PM",
+      "description": "Summers County recycling collections center at 2128 Greenbrier Drive in Hinton, accepting plastics, cardboard, tin, aluminum, paper and tires.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "The Hinton News, June 3, 2024",
+      "source_url": "https://hintonnews.com/2024/06/03/did-you-know-summers-county-has-a-recycling-center/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0203",
+      "slug": "tazewell-county-landfill-recycling",
+      "name": "Tazewell County Landfill Recycling",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "recycling center",
+        "landfill",
+        "solid waste"
+      ],
+      "address": "3013 Lynn Hollow Rd",
+      "town": "North Tazewell",
+      "zip": "24630",
+      "county": "Tazewell",
+      "state": "VA",
+      "lat": 37.1768,
+      "lon": -81.4754,
+      "online_only": false,
+      "phone": "(276) 988-4003",
+      "website": "https://tazewellcountyva.org/departments/landfill/",
+      "hours_note": "Monday-Saturday 8 AM to 4 PM",
+      "description": "Tazewell County landfill at 3013 Lynn Hollow Road in North Tazewell, a county recycling drop-off for cardboard, metals, antifreeze and used oil.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Tazewell County landfill page",
+      "source_url": "https://tazewellcountyva.org/departments/landfill/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0204",
+      "slug": "ham-sanitary-landfill-recycling-monroe",
+      "name": "HAM Sanitary Landfill Recycling (Monroe County)",
+      "categories": [
+        "gov"
+      ],
+      "subcategories": [
+        "Town, county & city offices"
+      ],
+      "tags": [
+        "recycling center",
+        "landfill",
+        "solid waste"
+      ],
+      "address": "519 Roy Martin Rd",
+      "town": "Peterstown",
+      "zip": "24963",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4364,
+      "lon": -80.7585,
+      "online_only": false,
+      "phone": "(304) 753-9470",
+      "website": "",
+      "hours_note": "Monday-Friday 8 AM to 4 PM; Saturday 8 AM to noon",
+      "description": "Recycling drop-off at HAM Sanitary Landfill, 519 Roy Martin Road in Peterstown, for Monroe County, open weekdays and Saturday mornings.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "GovernmentOffice",
+      "source": "Monroe County Solid Waste Authority recycling schedule; place listing for HAM Sanitary Landfill",
+      "source_url": "http://www.monroecountywv.net/Forms/Recycling.pdf",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0205",
+      "slug": "new-river-art-and-fiber-blacksburg",
+      "name": "New River Art & Fiber",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Gifts & crafts",
+        "Specialty stores"
+      ],
+      "tags": [
+        "craft supply",
+        "yarn shop",
+        "art supplies",
+        "knitting"
+      ],
+      "address": "102 Roanoke St",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 944-8221",
+      "website": "https://www.newriverartandfiber.com/",
+      "hours_note": "Monday-Saturday 10 AM to 6 PM; Sunday 12 PM to 6 PM",
+      "description": "Yarn and art-supply shop at 102 Roanoke Street in Blacksburg, selling natural-fiber yarn, craft supplies and art materials, with knitting classes.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Ravelry shop listing; Art & Fiber Gallery contact page",
+      "source_url": "https://www.ravelry.com/shops/new-river-art--fiber",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0206",
+      "slug": "schoolhouse-fabrics-floyd",
+      "name": "Schoolhouse Fabrics",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Specialty stores",
+        "Gifts & crafts"
+      ],
+      "tags": [
+        "fabric store",
+        "craft supply",
+        "yarn",
+        "sewing"
+      ],
+      "address": "220 N Locust St",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-4561",
+      "website": "",
+      "hours_note": "Monday-Saturday 9 AM to 5:30 PM",
+      "description": "Fabric and craft-supply store in a converted school building at 220 North Locust Street in Floyd, with three floors of fabric plus yarn, craft supplies and upholstery fabrics.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Visit SWVA listing; December 2026 feature on the store",
+      "source_url": "https://visitswva.org/shop/schoolhouse-fabrics/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0207",
+      "slug": "gem-city-market-pulaski",
+      "name": "Gem City Market",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Gifts & crafts"
+      ],
+      "tags": [
+        "gift shop",
+        "handmade jewelry",
+        "gifts"
+      ],
+      "address": "16 E Main St",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Gift shop at 16 East Main Street in downtown Pulaski, selling gifts and handmade jewelry.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Pulaski on Main shop list; Patriot Publishing, March 2024",
+      "source_url": "https://www.pulaskionmain.org/shop-local",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0208",
+      "slug": "paper-assembly-house-radford",
+      "name": "Paper Assembly House",
+      "categories": [
+        "shopping"
+      ],
+      "subcategories": [
+        "Gifts & crafts",
+        "Books"
+      ],
+      "tags": [
+        "gift shop",
+        "stationery",
+        "paper goods",
+        "locally made goods"
+      ],
+      "address": "225 W Main St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Stationery and gift shop at 225 West Main Street in Radford, opened in August 2026, with greeting cards, journals, books, candles, art prints and gifts from independent designers and artists.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "NRVNews, July 29, 2026; Small Business Saturday listing, November 2026",
+      "source_url": "https://nrvnews.com/8-1-paper-assembly-house-grand-opening/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0209",
+      "slug": "julies-handmade-country-crafts-bland",
+      "name": "Julie's Handmade Country Crafts",
+      "categories": [
+        "shopping",
+        "arts"
+      ],
+      "subcategories": [
+        "Gifts & crafts",
+        "Craft makers"
+      ],
+      "tags": [
+        "craft store",
+        "handmade crafts",
+        "wood crafts",
+        "artisan"
+      ],
+      "address": "1099 White Pine Dr",
+      "town": "Bland",
+      "zip": "24315",
+      "county": "Bland",
+      "state": "VA",
+      "lat": 37.1336,
+      "lon": -81.0632,
+      "online_only": false,
+      "phone": "(276) 688-4949",
+      "website": "",
+      "hours_note": "Call ahead to arrange a visit",
+      "description": "Craft studio at 1099 White Pine Drive in Bland, a Mountain Crossroads Artisan Trail site specializing in wood furniture, children's furniture, wood crafts, wreaths and swags.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "Store",
+      "source": "Visit SWVA listing",
+      "source_url": "https://visitswva.org/play/julies-handmade-country-crafts/",
+      "date_verified": "2026-12-26",
+      "status": "real"
     }
   ]
 }
