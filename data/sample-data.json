@@ -84016,6 +84016,78 @@
    "source_url": "https://locations.familydollar.com/wv/hinton/202-pleasant-street",
    "date_verified": "2026-12-26",
    "status": "real"
+  },
+  {
+   "id": "REAL-NI0339",
+   "slug": "cato-fashions-fairlawn",
+   "name": "Cato Fashions (Fairlawn)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "plus sizes",
+    "shoes",
+    "accessories"
+   ],
+   "address": "7385 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.152603,
+   "lon": -80.583144,
+   "online_only": false,
+   "phone": "(540) 639-5885",
+   "website": "https://stores.catofashions.com/va/radford/7385-peppers-ferry-boulevard",
+   "hours_note": "Monday-Friday 10 AM-7 PM; Saturday 10 AM-5 PM; Sunday 1-6 PM",
+   "description": "Cato Fashions women's clothing store in Peppers Ferry Centre at 7385 Peppers Ferry Boulevard in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Cato Fashions official store locator",
+   "source_url": "https://stores.catofashions.com/va/radford/7385-peppers-ferry-boulevard",
+   "date_verified": "2026-12-27",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0340",
+   "slug": "cato-fashions-bluefield-va",
+   "name": "Cato Fashions (Bluefield, VA)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Clothing"
+   ],
+   "tags": [
+    "women's clothing",
+    "plus sizes",
+    "shoes",
+    "accessories"
+   ],
+   "address": "4007 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.237822,
+   "lon": -81.255861,
+   "online_only": false,
+   "phone": "(276) 322-3366",
+   "website": "https://stores.catofashions.com/va/bluefield/4007-college-avenue",
+   "hours_note": "Monday-Saturday 10 AM-8 PM; Sunday 1-6 PM",
+   "description": "Cato Fashions women's clothing store in Ridgeview Plaza at 4007 College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Cato Fashions official store locator",
+   "source_url": "https://stores.catofashions.com/va/bluefield/4007-college-avenue",
+   "date_verified": "2026-12-27",
+   "status": "real"
   }
  ]
 }
