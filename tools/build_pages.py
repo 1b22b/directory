@@ -213,6 +213,8 @@ def landing_page(listings, loc=None):
         scope = '<script>window.NRV_BASE="../";window.NRV_SCOPE={county:%s,state:%s};</script>' % (json.dumps(loc["county"]), json.dumps(loc["state"]))
         default_radius = 0
         crumbs = '<nav class="crumbs top" aria-label="Breadcrumb"><a href="../index.html">Home</a> &rsaquo; <span>%s</span></nav>' % esc(loc["name"])
+        n_pop = POPULATION_2025.get((loc["county"], loc["state"]))
+        pop = ('<p class="pop-est">Estimated population: %s (U.S. Census Bureau, July 1, 2025)</p>' % format(n_pop, ",")) if n_pop else ""
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": loc["title"], "url": canon, "description": meta,
               "mainEntity": {"@type": "ItemList", "itemListElement": [
                   {"@type": "ListItem", "position": i + 1, "url": "%s/listing/%s.html" % (DOMAIN, l["slug"]), "name": l["name"]} for i, l in enumerate(listings)]}}
@@ -226,6 +228,7 @@ def landing_page(listings, loc=None):
         scope = '<script>window.NRV_BASE="";window.NRV_SCOPE=null;</script>'
         default_radius = 25
         crumbs = ""
+        pop = ""
         ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "NRV Directory", "url": canon}
         bc = None
     radius_opts = "".join('<option value="%s"%s>%s</option>' % (v, " selected" if v == default_radius else "", t) for v, t in
@@ -273,7 +276,7 @@ def landing_page(listings, loc=None):
 %(locales)s
 </header>
 <main class="wrap">
-%(crumbs)s<ul class="tiles" id="tiles">%(tiles)s</ul>
+%(crumbs)s%(pop)s<ul class="tiles" id="tiles">%(tiles)s</ul>
 
 <h2 class="sec" id="search" style="margin-top:22px">Find what is closest</h2>
 <section class="search" aria-label="Search options">
@@ -294,7 +297,7 @@ def landing_page(listings, loc=None):
 ''' % dict(title=esc(title), meta=esc(meta), robots=robots_meta(), canon=canon, base=base, ld=ld_tags, head=head_block, wavy=WAVY,
            locales=locales_nav(base, loc["slug"] if loc else None), crumbs=crumbs, tiles=tiles_html(listings, sample), bar=bar, radius=radius_opts,
            status=status, items="".join(doc_li(l, base, sample) for l in listings), scope=scope,
-           footerlinks=footer_links(base))
+           footerlinks=footer_links(base), pop=pop)
 
 
 # ---------------------------------------------------------------- listing pages (design B)
@@ -520,6 +523,23 @@ def listing_page(l):
                  else 'The listing image is the "NRV Business" placeholder until a photo is added.') + ' ' + footer_links("../"))
 
 
+# U.S. Census Bureau Population Estimates Program, Vintage 2025: resident population estimate for July 1, 2025,
+# from co-est2025-alldata.csv (POPESTIMATE2025). Keyed by (county, state) as used in LOCALITIES.
+POP_VINTAGE = "U.S. Census Bureau, July 1, 2025 estimate (Vintage 2025)"
+POPULATION_2025 = {
+    ("Montgomery", "VA"): 98434,
+    ("Pulaski", "VA"): 33586,
+    ("Giles", "VA"): 16564,
+    ("Floyd", "VA"): 15789,
+    ("Radford", "VA"): 17243,
+    ("Tazewell", "VA"): 38635,
+    ("Bland", "VA"): 6151,
+    ("Mercer", "WV"): 57503,
+    ("Monroe", "WV"): 12491,
+    ("Summers", "WV"): 11532,
+}
+
+
 # ---------------------------------------------------------------- public data page
 DATA_PAGE = "about-the-data"
 DATA_CSV = "public-counts.csv"
@@ -556,7 +576,11 @@ def write_data_page(data):
             h += '<tr><th scope="row">%s%s</th>%s<td>%d</td></tr>' % (dot, esc(label), "".join("<td>%d</td>" % n for n in cells), total)
         h += "</tbody>"
         if foot:
-            h += '<tfoot><tr><th scope="row">%s</th>%s<td>%d</td></tr></tfoot>' % (esc(foot[0]), "".join("<td>%d</td>" % n for n in foot[1]), foot[2])
+            h += '<tfoot><tr><th scope="row">%s</th>%s<td>%d</td></tr>' % (esc(foot[0]), "".join("<td>%d</td>" % n for n in foot[1]), foot[2])
+            if len(foot) > 3:   # optional extra footer rows of already formatted cells: (label, [cells], total)
+                for label, cells, total in foot[3]:
+                    h += '<tr class="poprow"><th scope="row">%s</th>%s<td>%s</td></tr>' % (esc(label), "".join("<td>%s</td>" % esc(x) for x in cells), esc(total))
+            h += "</tfoot>"
         return h + "</table></div>"
 
     # top category x locality
@@ -568,7 +592,9 @@ def write_data_page(data):
             csv_rows.append(["top category", c["name"], "", loc["full"], n])
     # totals count each listing once, even when it is listed under more than one top category
     col_tot = [sum(1 for l in real if in_loc(l, loc)) for loc in locs]
-    grid = table("Top category", grid_rows, ("All listings (each counted once)", col_tot, sum(col_tot)))
+    pops = [POPULATION_2025.get((loc["county"], loc["state"])) for loc in locs]
+    pop_row = ("Population (2025 est.)", [format(n, ",") if n else "" for n in pops], format(sum(n for n in pops if n), ","))
+    grid = table("Top category", grid_rows, ("All listings (each counted once)", col_tot, sum(col_tot), [pop_row]))
 
     # per-category subcategory tables
     subs_html, subs_nav = [], []
@@ -633,6 +659,7 @@ def write_data_page(data):
 <h2 class="sec">Listings by top category and locality</h2>
 <p class="note">Verified public listings. Columns are localities; the last column is the total.</p>
 %(grid)s
+<p class="note pop-src">Population estimates: %(popsrc)s.</p>
 <h2 class="sec">Listings by subcategory and locality</h2>
 <ul class="jump">%(nav)s</ul>
 %(subs)s
@@ -640,7 +667,7 @@ def write_data_page(data):
 <footer class="footband">%(locales)s<p>New River Directory. Photos from Wikimedia Commons are credited in <a href="../photo-credits.csv">photo-credits.csv</a>.</p><p class="data-link">%(footerlinks)s</p></footer>
 </body></html>
 ''' % dict(title=esc(title), meta=esc(meta), robots=robots_meta(), domain=DOMAIN, page=DATA_PAGE, mini=mini, intro=intro, csv=DATA_CSV,
-           grid=grid, nav="".join(subs_nav), subs="\n".join(subs_html), locales=locales_nav("../"),
+           grid=grid, popsrc=esc(POP_VINTAGE), nav="".join(subs_nav), subs="\n".join(subs_html), locales=locales_nav("../"),
            footerlinks=footer_links("../", "about"))
     write("%s/index.html" % DATA_PAGE, page)
 

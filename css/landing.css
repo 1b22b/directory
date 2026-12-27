@@ -20,6 +20,7 @@
 .locales [aria-current] { font-weight:bold; color:var(--ink); }
 .footband .locales ul { margin:0 0 14px; }
 .crumbs.top { margin:14px 0 0; font:14px Arial, Helvetica, sans-serif; color:var(--muted); }
+.pop-est { margin:6px 0 0; font:14px Arial, Helvetica, sans-serif; color:var(--muted); }
 .tiles { margin-top:14px; }
 .tile:disabled { opacity:.45; cursor:default; box-shadow:none; transform:none !important; }
 .tile:disabled:hover { transform:none; box-shadow:none; }

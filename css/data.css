@@ -6,6 +6,7 @@
 .data .dl { margin:16px 0 4px; }
 .data .dl .btn { display:inline-block; text-decoration:none; }
 .data .note { margin:4px 0 10px; color:var(--muted); font:14px Arial, Helvetica, sans-serif; }
+.data .pop-src { margin-top:-4px; }
 .tscroll { overflow-x:auto; margin:6px 0 10px; }
 .dtable { border-collapse:collapse; width:100%; background:var(--paper); font:15px Arial, Helvetica, sans-serif; }
 .dtable th, .dtable td { border:1px solid var(--rule); padding:6px 10px; text-align:right; }
@@ -14,6 +15,7 @@
 .dtable tbody th { font-weight:normal; }
 .dtable tbody th .cat-dot { margin-right:6px; vertical-align:middle; }
 .dtable tfoot th, .dtable tfoot td { font-weight:bold; background:#eef4f0; }
+.dtable tfoot tr.poprow th, .dtable tfoot tr.poprow td { font-weight:normal; background:var(--paper); color:var(--muted); }
 .data h3 { font-weight:normal; font-size:24px; margin:22px 0 6px; display:flex; align-items:center; gap:8px; }
 .data .jump { list-style:none; margin:8px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:4px 16px; font:14px Arial, Helvetica, sans-serif; }
 .footband .data-link { margin:10px 0 0; font-size:13px; }
