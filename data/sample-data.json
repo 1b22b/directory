@@ -5219,8 +5219,10 @@
    "website": "",
    "hours_note": "",
    "description": "Chinese buffet on Peppers Ferry Boulevard in Fairlawn.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/king-buffet.webp"
+   ],
+   "photo": "images/listings/king-buffet-thumb.webp",
    "schema_type": "Restaurant",
    "source": "Pulaski County tourism Wine & Dine page; Restaurantji; Apple Maps",
    "source_url": "https://www.restaurantji.com/va/fairlawn/king-buffet-/",
@@ -5254,8 +5256,10 @@
    "website": "https://salsjr.com/",
    "hours_note": "",
    "description": "Full-service Italian restaurant and pizzeria on Peppers Ferry Boulevard in Fairlawn.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/sals-jr-pizzeria-italian-restaurant.webp"
+   ],
+   "photo": "images/listings/sals-jr-pizzeria-italian-restaurant-thumb.webp",
    "schema_type": "Restaurant",
    "source": "Business website; Pulaski County tourism Wine & Dine page",
    "source_url": "https://salsjr.com/contact",
@@ -6836,8 +6840,10 @@
    "website": "",
    "hours_note": "",
    "description": "Wendy's restaurant on Peppers Ferry Road in Fairlawn.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/wendys-fairlawn.webp"
+   ],
+   "photo": "images/listings/wendys-fairlawn-thumb.webp",
    "schema_type": "FastFoodRestaurant",
    "source": "Wendy's location page; Visit Southwest Virginia (Fairlawn)",
    "source_url": "https://locations.wendys.com/united-states/va/radford/7370-peppers-ferry-road",
@@ -6906,8 +6912,11 @@
    "website": "",
    "hours_note": "",
    "description": "Pizza Hut location on Fulk Drive in Fairlawn.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/pizza-hut-fairlawn.webp",
+    "images/listings/pizza-hut-fairlawn-2.webp"
+   ],
+   "photo": "images/listings/pizza-hut-fairlawn-thumb.webp",
    "schema_type": "FastFoodRestaurant",
    "source": "Pizza Hut location page; Waze and Restaurantji (Fairlawn)",
    "source_url": "https://locations.pizzahut.com/va/fairlawn/6103-fulk-drive",
@@ -23505,8 +23514,10 @@
    "website": "https://www.lowes.com/store/VA-Radford/2458",
    "hours_note": "Mon-Sat 6-9, Sun 8-8",
    "description": "Home improvement store on Lowes Drive in the Fairlawn area, with lumber, building supplies, appliances and a garden center.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/lowes-fairlawn.webp"
+   ],
+   "photo": "images/listings/lowes-fairlawn-thumb.webp",
    "schema_type": "HardwareStore",
    "source": "Lowe's store page (search excerpt)",
    "source_url": "https://www.lowes.com/store/VA-Radford/2458",
@@ -25865,8 +25876,10 @@
    "website": "",
    "hours_note": "",
    "description": "bp fuel station on Broad Street in Dublin.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/bp-broad-st-dublin.webp"
+   ],
+   "photo": "images/listings/bp-broad-st-dublin-thumb.webp",
    "schema_type": "GasStation",
    "source": "bp station locator (Dublin list); FuelFi",
    "source_url": "https://map.bp.com/en-US/US/gas-station/va/dublin",
@@ -26069,8 +26082,10 @@
    "website": "",
    "hours_note": "Daily 6-11",
    "description": "Mobil fuel station and Quick Pause store on Broad Street in Dublin.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/mobil-quick-pause-dublin.webp"
+   ],
+   "photo": "images/listings/mobil-quick-pause-dublin-thumb.webp",
    "schema_type": "GasStation",
    "source": "ExxonMobil station locator; GasBuddy; FuelFi; GasWiser",
    "source_url": "https://www.exxonmobilfuels.com/en/mobil/mobilgas/find-gas-station/mobil-dublin-va-quickpause-200329204",
@@ -50189,8 +50204,10 @@
    "website": "https://www.martinsrx.com/dublin",
    "hours_note": "",
    "description": "Martin's Pharmacy location on Broad Street in Dublin.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/martins-pharmacy-dublin.webp"
+   ],
+   "photo": "images/listings/martins-pharmacy-dublin-thumb.webp",
    "schema_type": "Pharmacy",
    "source": "Martin's Pharmacy Dublin page; map listings",
    "source_url": "https://www.martinsrx.com/dublin",
@@ -83379,8 +83396,10 @@
    "website": "https://locations.familydollar.com/va/dublin/200-broad-street",
    "hours_note": "Daily 8 AM-10 PM",
    "description": "Family Dollar discount store at 200 Broad Street in Dublin.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/family-dollar-dublin.webp"
+   ],
+   "photo": "images/listings/family-dollar-dublin-thumb.webp",
    "schema_type": "Store",
    "source": "Family Dollar official store locator",
    "source_url": "https://locations.familydollar.com/va/dublin/200-broad-street",
@@ -84045,8 +84064,10 @@
    "website": "https://stores.catofashions.com/va/radford/7385-peppers-ferry-boulevard",
    "hours_note": "Monday-Friday 10 AM-7 PM; Saturday 10 AM-5 PM; Sunday 1-6 PM",
    "description": "Cato Fashions women's clothing store in Peppers Ferry Centre at 7385 Peppers Ferry Boulevard in Fairlawn.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/cato-fashions-fairlawn.webp"
+   ],
+   "photo": "images/listings/cato-fashions-fairlawn-thumb.webp",
    "schema_type": "Store",
    "source": "Cato Fashions official store locator",
    "source_url": "https://stores.catofashions.com/va/radford/7385-peppers-ferry-boulevard",
@@ -84115,8 +84136,10 @@
    "website": "https://restaurants.subway.com/united-states/va/radford/7397-peppers-ferry-blvd",
    "hours_note": "Sunday-Wednesday 9 AM-11 PM; Thursday 9 AM-8 PM; Friday-Saturday 9 AM-11 PM",
    "description": "Subway sandwich shop in Peppers Ferry Shopping Center at 7397 Peppers Ferry Boulevard in Fairlawn, listed by Subway under Radford.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/subway-fairlawn.webp"
+   ],
+   "photo": "images/listings/subway-fairlawn-thumb.webp",
    "schema_type": "FastFoodRestaurant",
    "source": "Subway official store locator",
    "source_url": "https://restaurants.subway.com/united-states/va/radford/7397-peppers-ferry-blvd",
