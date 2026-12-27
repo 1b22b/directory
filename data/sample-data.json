@@ -81854,6 +81854,886 @@
       "status": "real",
       "lat": 37.0021,
       "lon": -81.5687
+    },
+    {
+      "id": "REAL-NI0278",
+      "name": "Blacksburg Interfaith Food Pantry",
+      "slug": "blacksburg-interfaith-food-pantry",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "food pantry",
+        "nonprofit",
+        "volunteer-run"
+      ],
+      "address": "708 Harding Ave",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 951-8134",
+      "website": "https://bifp.org/",
+      "hours_note": "",
+      "description": "Volunteer-run, customer-choice food pantry at 708 Harding Avenue in Blacksburg, serving the greater Blacksburg and McCoy communities since 1987.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Blacksburg Interfaith Food Pantry official site, contact page",
+      "source_url": "https://bifp.org/contact",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0279",
+      "name": "Montgomery County Emergency Assistance Program (MCEAP)",
+      "slug": "montgomery-county-emergency-assistance-program",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "nonprofit",
+        "food pantry",
+        "emergency assistance",
+        "thrift store",
+        "volunteer-run"
+      ],
+      "address": "400 W Main St",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 382-6186",
+      "website": "https://mceap.com/",
+      "hours_note": "Office: Monday-Thursday 7:30 AM-5 PM",
+      "description": "Volunteer-run 501(c)(3) nonprofit founded in 1975, with its administrative office and food pantry at 400 West Main Street in Christiansburg. MCEAP helps Montgomery County residents with food, clothing, household items and financial assistance, and runs thrift stores whose sales support the program.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "MCEAP official site, About Us page",
+      "source_url": "https://mceap.com/about-us/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0280",
+      "name": "The Agape Center NRV",
+      "slug": "agape-center-nrv",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "food pantry",
+        "diaper pantry",
+        "nonprofit"
+      ],
+      "address": "1175 Cambria St NE",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 251-5646",
+      "website": "https://www.agapecenternrv.org/",
+      "hours_note": "Wednesdays and Fridays 12-4 PM, first through fourth weeks of the month; call to schedule an appointment",
+      "description": "Multi-church outreach center at 1175 Cambria Street Northeast in Christiansburg, with a food pantry and a diaper pantry open to anyone in need.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Agape Center NRV official site, contact page; 211 Virginia",
+      "source_url": "https://www.agapecenternrv.org/contact",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0281",
+      "name": "Habitat for Humanity of the New River Valley ReStore",
+      "slug": "habitat-for-humanity-nrv-restore",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "nonprofit",
+        "habitat for humanity",
+        "restore",
+        "affordable housing",
+        "donation center"
+      ],
+      "address": "1675 N Franklin St",
+      "town": "Christiansburg",
+      "zip": "24073",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.1347,
+      "lon": -80.4231,
+      "online_only": false,
+      "phone": "(540) 381-1144",
+      "website": "https://www.habitatnrv.org/restore",
+      "hours_note": "ReStore: Tuesday-Saturday 10 AM-6:30 PM; office: Monday-Friday 10 AM-5 PM",
+      "description": "Habitat for Humanity of the New River Valley office and ReStore home improvement store and donation center at 1675 North Franklin Street in Christiansburg. Sales and donations support affordable housing in the New River Valley.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Habitat NRV official site, ReStore page",
+      "source_url": "https://www.habitatnrv.org/restore",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0282",
+      "name": "Community Foundation of the New River Valley",
+      "slug": "community-foundation-of-the-new-river-valley",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "nonprofit",
+        "community foundation",
+        "grants",
+        "scholarships"
+      ],
+      "address": "200 Professional Park Dr, Suite 4",
+      "town": "Blacksburg",
+      "zip": "24060",
+      "county": "Montgomery",
+      "state": "VA",
+      "lat": 37.2605,
+      "lon": -80.4167,
+      "online_only": false,
+      "phone": "(540) 381-8999",
+      "website": "https://cfnrv.org/",
+      "hours_note": "Monday-Friday 9 AM-5 PM; call ahead as staff may be working remotely",
+      "description": "Community foundation at 200 Professional Park Drive in Blacksburg that encourages charitable giving and awards grants and scholarships across the New River Valley, including work on food access, childcare and aging.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Community Foundation of the New River Valley official site, contact page",
+      "source_url": "https://cfnrv.org/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0283",
+      "name": "Pulaski Daily Bread",
+      "slug": "pulaski-daily-bread",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "food ministry",
+        "free meals",
+        "soup kitchen",
+        "nonprofit"
+      ],
+      "address": "408 N Jefferson Ave",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 980-2131",
+      "website": "https://sites.google.com/pulaskidailybread.org/pdb",
+      "hours_note": "Monday-Friday 10:30-11:55 AM",
+      "description": "Christian food ministry in the fellowship hall of First Presbyterian Church at 408 North Jefferson Avenue in Pulaski, serving a free weekday midday meal to anyone who comes, no questions asked.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Pulaski Daily Bread official site",
+      "source_url": "https://sites.google.com/pulaskidailybread.org/pdb",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0284",
+      "name": "New River Community Action - Pulaski County Emergency Assistance",
+      "slug": "new-river-community-action-pulaski-county",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "community action",
+        "emergency assistance",
+        "food pantry",
+        "nonprofit"
+      ],
+      "address": "412 N Jefferson Ave",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 980-5525",
+      "website": "https://newrivercommunityaction.org/",
+      "hours_note": "Monday-Friday 9 AM-12 PM and 1-3:30 PM",
+      "description": "Pulaski County office of New River Community Action at 412 North Jefferson Avenue in Pulaski, offering emergency assistance and a monthly food pantry for Pulaski County households. The office also supports the Emergency Needs Task Force of Pulaski County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "New River Community Action official site, contact page; 211 Virginia",
+      "source_url": "https://newrivercommunityaction.org/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0285",
+      "name": "Beans and Rice - Pulaski",
+      "slug": "beans-and-rice-pulaski",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "nonprofit",
+        "food security",
+        "mobile food market",
+        "youth development",
+        "small business assistance"
+      ],
+      "address": "246 N Washington Ave, Suite B",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 980-4111",
+      "website": "https://www.beansandrice.org/",
+      "hours_note": "",
+      "description": "Pulaski office of Beans and Rice, a community economic development nonprofit focused on food security, family stability and youth development, at 246 North Washington Avenue in Pulaski. Programs include the Pulaski Mobile Food Market.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Beans and Rice official site",
+      "source_url": "https://www.beansandrice.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0286",
+      "name": "New River Valley Agency on Aging",
+      "slug": "new-river-valley-agency-on-aging",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Senior services"
+      ],
+      "tags": [
+        "senior services",
+        "nonprofit",
+        "meals",
+        "area agency on aging"
+      ],
+      "address": "44 3rd St NW",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 980-7720",
+      "website": "https://www.nrvaoa.org/",
+      "hours_note": "",
+      "description": "Area agency on aging at 44 Third Street Northwest in Pulaski, providing services and nutrition programs for older adults across the New River Valley.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "New River Valley Agency on Aging official site, contact page",
+      "source_url": "https://www.nrvaoa.org/contact.html",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0287",
+      "name": "Calfee Community & Cultural Center",
+      "slug": "calfee-community-cultural-center",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "nonprofit",
+        "early childhood education",
+        "childcare",
+        "cultural center",
+        "historic school"
+      ],
+      "address": "1 Corbin-Harmon Dr",
+      "town": "Pulaski",
+      "zip": "24301",
+      "county": "Pulaski",
+      "state": "VA",
+      "lat": 37.065,
+      "lon": -80.8183,
+      "online_only": false,
+      "phone": "(540) 440-9080",
+      "website": "https://calfeeccc.org/",
+      "hours_note": "",
+      "description": "Nonprofit community and cultural center in the historic Calfee Training School at 1 Corbin-Harmon Drive in Pulaski, offering early childhood education and out-of-school care and community programs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Calfee Community & Cultural Center official site",
+      "source_url": "https://calfeeccc.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0288",
+      "name": "Giles County Christian Service Mission",
+      "slug": "giles-county-christian-service-mission",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "food pantry",
+        "nonprofit",
+        "emergency assistance",
+        "ministry"
+      ],
+      "address": "516 Wenonah Ave",
+      "town": "Pearisburg",
+      "zip": "24134",
+      "county": "Giles",
+      "state": "VA",
+      "lat": 37.2479,
+      "lon": -80.7776,
+      "online_only": false,
+      "phone": "(540) 921-3006",
+      "website": "",
+      "hours_note": "",
+      "description": "Inter-denominational nonprofit outreach ministry at 516 Wenonah Avenue in Pearisburg, serving Giles County residents since 1965 with its 512 Food Pantry, emergency assistance, clothing and senior food boxes. The Giles County emergency assistance office of New River Community Action is located inside the Mission.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "211 Virginia; GiveLocalNRV organization profile; New River Community Action contact page",
+      "source_url": "https://search.211virginia.org/search/7abf9ba9-52d3-558e-9402-7ed9dd0f4469",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0289",
+      "name": "Plenty! Farm & Food Bank",
+      "slug": "plenty-farm-and-food-bank",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "food pantry",
+        "food bank",
+        "farm",
+        "nonprofit"
+      ],
+      "address": "192 Elephant Curve Rd NW",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-3898",
+      "website": "https://plentyfoodpantry.org/",
+      "hours_note": "Drive-thru pantry: Monday 1-4 PM, Tuesday 10 AM-1 PM, Thursday 4-6:30 PM",
+      "description": "Local food pantry and farm at 192 Elephant Curve Road Northwest, less than 3 miles north of Floyd, offering Floyd County residents free fresh produce, meat, dairy, eggs, bread and pet food through a drive-thru pantry.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Plenty! official site, Fresh Food Pantry page",
+      "source_url": "https://plentyfoodpantry.org/fresh-food-pantry/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0290",
+      "name": "New River Community Action - Floyd County Emergency Assistance",
+      "slug": "new-river-community-action-floyd-county",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "community action",
+        "emergency assistance",
+        "food pantry",
+        "nonprofit"
+      ],
+      "address": "120 Epperly Mill Rd SW",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-2102",
+      "website": "https://newrivercommunityaction.org/",
+      "hours_note": "Monday, Tuesday, Thursday, Friday 9 AM-12 PM and 1-5 PM",
+      "description": "Floyd County office of New River Community Action at 120 Epperly Mill Road Southwest in Floyd, offering emergency assistance and a monthly food pantry for Floyd County households.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "New River Community Action official site, contact page; 211 Virginia",
+      "source_url": "https://newrivercommunityaction.org/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0291",
+      "name": "SustainFloyd",
+      "slug": "sustainfloyd",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "nonprofit",
+        "sustainability",
+        "farmers market",
+        "food guide",
+        "environment"
+      ],
+      "address": "203 S Locust St, Suite H",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-7333",
+      "website": "https://sustainfloyd.org/",
+      "hours_note": "",
+      "description": "Rural nonprofit at 203 South Locust Street in Floyd working on the environment, agriculture, renewable energy and community well-being, including the Floyd Farmers Market and the Floyd Food Guide.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "SustainFloyd official site",
+      "source_url": "https://sustainfloyd.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0292",
+      "name": "Floyd County Humane Society",
+      "slug": "floyd-county-humane-society",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "nonprofit",
+        "animal shelter",
+        "animal adoption",
+        "humane society"
+      ],
+      "address": "2136 Franklin Pike SE",
+      "town": "Floyd",
+      "zip": "24091",
+      "county": "Floyd",
+      "state": "VA",
+      "lat": 36.9198,
+      "lon": -80.3213,
+      "online_only": false,
+      "phone": "(540) 745-7207",
+      "website": "https://floydhumanesociety.org/",
+      "hours_note": "",
+      "description": "Nonprofit humane society and animal shelter at 2136 Franklin Pike Southeast in Floyd, caring for and adopting out animals. A permanent kennel building was under construction in 2026.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Floyd County Humane Society official site",
+      "source_url": "https://floydhumanesociety.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0293",
+      "name": "Radford-Fairlawn Daily Bread",
+      "slug": "radford-fairlawn-daily-bread",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "free meals",
+        "meals on wheels",
+        "soup kitchen",
+        "nonprofit"
+      ],
+      "address": "501 Second St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 838-2210",
+      "website": "https://sites.google.com/radfordfairlawndailybread.org/home",
+      "hours_note": "Free meals Monday-Friday 11 AM-12:15 PM",
+      "description": "Nonprofit meal program on the lower level at 501 Second Street in Radford, providing free dine-in and takeout meals and Meals on Wheels deliveries for people in Radford and Fairlawn.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Radford-Fairlawn Daily Bread official site",
+      "source_url": "https://sites.google.com/radfordfairlawndailybread.org/home",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0294",
+      "name": "Beans and Rice - Radford",
+      "slug": "beans-and-rice-radford",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "nonprofit",
+        "food pantry",
+        "food distribution",
+        "food security",
+        "youth development"
+      ],
+      "address": "140 E Main St, Suite B",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 980-4111",
+      "website": "https://www.beansandrice.org/",
+      "hours_note": "Food box distribution: Tuesdays 11 AM-4 PM",
+      "description": "Radford location of Beans and Rice, a community economic development nonprofit, at 140 East Main Street in Radford. The site distributes free weekly food boxes by signup and runs youth and family programs.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Beans and Rice official site; 211 Virginia",
+      "source_url": "https://www.beansandrice.org/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0295",
+      "name": "New River Community Action",
+      "slug": "new-river-community-action-radford",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "community action",
+        "emergency assistance",
+        "food pantry",
+        "head start",
+        "nonprofit"
+      ],
+      "address": "206 3rd Ave",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 633-5133",
+      "website": "https://newrivercommunityaction.org/",
+      "hours_note": "Main office: Monday-Friday 8:30 AM-5 PM",
+      "description": "Administrative office of New River Community Action at 206 Third Avenue in Radford, a nonprofit serving Floyd, Giles, Montgomery and Pulaski counties and the City of Radford. The Radford emergency assistance office and food pantry are at this location, and programs include Head Start, housing and homeless services, and the To Our House winter shelter.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "New River Community Action official site, contact page",
+      "source_url": "https://newrivercommunityaction.org/contact/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0296",
+      "name": "Women's Resource Center of the New River Valley",
+      "slug": "womens-resource-center-of-the-new-river-valley",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "nonprofit",
+        "domestic violence",
+        "sexual violence",
+        "hotline",
+        "advocacy"
+      ],
+      "address": "1217 Grove Ave",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 639-9592",
+      "website": "https://www.wrcnrv.org/",
+      "hours_note": "",
+      "description": "Nonprofit advocacy organization with its public office at 1217 Grove Avenue in Radford, offering a 24/7 hotline, counseling and support for people affected by domestic and sexual violence.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Women's Resource Center of the New River Valley official site, contact page",
+      "source_url": "https://www.wrcnrv.org/contact-us/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0297",
+      "name": "Radford Clothing Bank",
+      "slug": "radford-clothing-bank",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "nonprofit",
+        "clothing bank",
+        "free clothing"
+      ],
+      "address": "2000 West St",
+      "town": "Radford",
+      "zip": "24141",
+      "county": "Radford",
+      "state": "VA",
+      "lat": 37.1072,
+      "lon": -80.5619,
+      "online_only": false,
+      "phone": "(540) 633-5050",
+      "website": "",
+      "hours_note": "",
+      "description": "Nonprofit clothing bank at 2000 West Street in Radford, operated since 1981 as a ministry of several area churches, providing gently used clothing at no cost to people in need.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Patriot Publishing (pcpatriot.com), April 30, 2026; AllBiz listing",
+      "source_url": "https://pcpatriot.com/radford-clothing-bank-receives-award/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0298",
+      "name": "Monroe County Family Support Center - Union",
+      "slug": "monroe-county-family-support-center-union",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "family support center",
+        "food pantry",
+        "clothing",
+        "nonprofit"
+      ],
+      "address": "130 North St",
+      "town": "Union",
+      "zip": "24983",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.5961,
+      "lon": -80.5065,
+      "online_only": false,
+      "phone": "(304) 772-4987",
+      "website": "",
+      "hours_note": "",
+      "description": "Family support center at 130 North Street in Union, run under the Monroe County Coalition for Children and Families, offering family programs and free food and clothing to families in need.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "The Real WV, August 3, 2026; WVVA, October 27, 2025 and December 1, 2023",
+      "source_url": "https://therealwv.com/2026/08/03/monroe-county-family-support-center-to-host-community-open-house/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0299",
+      "name": "Monroe County Family Support Center - Peterstown",
+      "slug": "monroe-county-family-support-center-peterstown",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits"
+      ],
+      "tags": [
+        "family support center",
+        "nonprofit",
+        "family programs"
+      ],
+      "address": "109 Market St",
+      "town": "Peterstown",
+      "zip": "24963",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4364,
+      "lon": -80.7585,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Peterstown office of the Monroe County Family Support Center at 109 Market Street, offering family programs and support for children and parents in the southern end of Monroe County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "The Real WV, August 3, 2026",
+      "source_url": "https://therealwv.com/2026/08/03/monroe-county-family-support-center-to-host-community-open-house/",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0300",
+      "name": "Lindside Food Pantry",
+      "slug": "lindside-food-pantry",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Food pantries"
+      ],
+      "tags": [
+        "food pantry",
+        "nonprofit"
+      ],
+      "address": "8998 Seneca Trail S",
+      "town": "Lindside",
+      "zip": "24951",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4952,
+      "lon": -80.6241,
+      "online_only": false,
+      "phone": "",
+      "website": "",
+      "hours_note": "",
+      "description": "Nonprofit food pantry in Lindside, based at the Lindside Family Life Center, serving families in Monroe County.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "West Virginia Secretary of State business record (via OpenCorpData); WVVA, October 31, 2025 and April 2, 2026",
+      "source_url": "https://opencorpdata.com/us-wv/580432",
+      "date_verified": "2026-12-26",
+      "status": "real"
+    },
+    {
+      "id": "REAL-NI0301",
+      "name": "Monroe County Council on Aging",
+      "slug": "monroe-county-council-on-aging",
+      "categories": [
+        "community"
+      ],
+      "subcategories": [
+        "Nonprofits",
+        "Senior services"
+      ],
+      "tags": [
+        "senior services",
+        "senior centers",
+        "nonprofit"
+      ],
+      "address": "8395 Seneca Trail S",
+      "town": "Lindside",
+      "zip": "24951",
+      "county": "Monroe",
+      "state": "WV",
+      "lat": 37.4952,
+      "lon": -80.6241,
+      "online_only": false,
+      "phone": "(304) 753-4384",
+      "website": "https://www.mccoawv.net/",
+      "hours_note": "",
+      "description": "Nonprofit senior services organization formed in 1976, based at 8395 Seneca Trail South in Lindside, serving Monroe County seniors through senior centers, in-home services and senior housing.",
+      "photos": [],
+      "photo": "img/placeholder-nrv-business-thumb.svg",
+      "schema_type": "NGO",
+      "source": "Monroe County Council on Aging official site",
+      "source_url": "https://www.mccoawv.net/",
+      "date_verified": "2026-12-26",
+      "status": "real"
     }
   ]
 }
