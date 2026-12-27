@@ -1,6 +1,6 @@
 level,top_category,subcategory,locality,real_listings
 top category,Food & Drink,,"Giles County, Virginia",28
-top category,Food & Drink,,"Pulaski County, Virginia",54
+top category,Food & Drink,,"Pulaski County, Virginia",55
 top category,Food & Drink,,"Montgomery County, Virginia",54
 top category,Food & Drink,,"Floyd County, Virginia",18
 top category,Food & Drink,,"City of Radford, Virginia",32
@@ -40,7 +40,7 @@ top category,"Home, Building & Trades",,"Mercer County, West Virginia",20
 top category,"Home, Building & Trades",,"Monroe County, West Virginia",10
 top category,"Home, Building & Trades",,"Summers County, West Virginia",4
 top category,Professional & Financial Services,,"Giles County, Virginia",17
-top category,Professional & Financial Services,,"Pulaski County, Virginia",36
+top category,Professional & Financial Services,,"Pulaski County, Virginia",37
 top category,Professional & Financial Services,,"Montgomery County, Virginia",94
 top category,Professional & Financial Services,,"Floyd County, Virginia",18
 top category,Professional & Financial Services,,"City of Radford, Virginia",24
@@ -120,7 +120,7 @@ top category,Community & Education,,"Mercer County, West Virginia",28
 top category,Community & Education,,"Monroe County, West Virginia",17
 top category,Community & Education,,"Summers County, West Virginia",12
 subcategory,Food & Drink,Restaurants,"Giles County, Virginia",23
-subcategory,Food & Drink,Restaurants,"Pulaski County, Virginia",46
+subcategory,Food & Drink,Restaurants,"Pulaski County, Virginia",47
 subcategory,Food & Drink,Restaurants,"Montgomery County, Virginia",46
 subcategory,Food & Drink,Restaurants,"Floyd County, Virginia",14
 subcategory,Food & Drink,Restaurants,"City of Radford, Virginia",25
@@ -550,7 +550,7 @@ subcategory,Professional & Financial Services,Banks,"Mercer County, West Virgini
 subcategory,Professional & Financial Services,Banks,"Monroe County, West Virginia",2
 subcategory,Professional & Financial Services,Banks,"Summers County, West Virginia",2
 subcategory,Professional & Financial Services,Credit unions,"Giles County, Virginia",2
-subcategory,Professional & Financial Services,Credit unions,"Pulaski County, Virginia",1
+subcategory,Professional & Financial Services,Credit unions,"Pulaski County, Virginia",2
 subcategory,Professional & Financial Services,Credit unions,"Montgomery County, Virginia",5
 subcategory,Professional & Financial Services,Credit unions,"Floyd County, Virginia",0
 subcategory,Professional & Financial Services,Credit unions,"City of Radford, Virginia",1

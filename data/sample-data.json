@@ -84088,6 +84088,73 @@
    "source_url": "https://stores.catofashions.com/va/bluefield/4007-college-avenue",
    "date_verified": "2026-12-27",
    "status": "real"
+  },
+  {
+   "id": "REAL-NI0341",
+   "slug": "subway-fairlawn",
+   "name": "Subway (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches",
+    "fast food"
+   ],
+   "address": "7397 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.150612,
+   "lon": -80.581957,
+   "online_only": false,
+   "phone": "(540) 633-5027",
+   "website": "https://restaurants.subway.com/united-states/va/radford/7397-peppers-ferry-blvd",
+   "hours_note": "Sunday-Wednesday 9 AM-11 PM; Thursday 9 AM-8 PM; Friday-Saturday 9 AM-11 PM",
+   "description": "Subway sandwich shop in Peppers Ferry Shopping Center at 7397 Peppers Ferry Boulevard in Fairlawn, listed by Subway under Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway official store locator",
+   "source_url": "https://restaurants.subway.com/united-states/va/radford/7397-peppers-ferry-blvd",
+   "date_verified": "2026-12-27",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0342",
+   "slug": "virginia-credit-union-fairlawn",
+   "name": "Virginia Credit Union (Fairlawn)",
+   "categories": [
+    "pro"
+   ],
+   "subcategories": [
+    "Credit unions"
+   ],
+   "tags": [
+    "credit union"
+   ],
+   "address": "6103 Fulk Dr Ste C",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.150591,
+   "lon": -80.584721,
+   "online_only": false,
+   "phone": "(800) 285-6609",
+   "website": "",
+   "hours_note": "Monday-Thursday 9 AM-5 PM; Friday 9 AM-6 PM; Saturday-Sunday closed",
+   "description": "Virginia Credit Union Fairlawn Branch and ATM at 6103 Fulk Drive, Suite C, in Fairlawn, formerly the Member One Federal Credit Union Radford branch.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BankOrCreditUnion",
+   "source": "Virginia Credit Union official branch and ATM locator",
+   "source_url": "https://www.vacu.org/help/locations/branch-atm-locator",
+   "date_verified": "2026-12-27",
+   "status": "real"
   }
  ]
 }
