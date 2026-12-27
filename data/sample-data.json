@@ -84155,6 +84155,40 @@
    "source_url": "https://www.vacu.org/help/locations/branch-atm-locator",
    "date_verified": "2026-12-27",
    "status": "real"
+  },
+  {
+   "id": "REAL-NI0343",
+   "slug": "the-cut-fairlawn",
+   "name": "The Cut (Fairlawn)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Salons & barbers"
+   ],
+   "tags": [
+    "hair",
+    "salon"
+   ],
+   "address": "6103 Fulk Dr",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.15041,
+   "lon": -80.584603,
+   "online_only": false,
+   "phone": "(540) 267-3438",
+   "website": "",
+   "hours_note": "Monday closed; Tuesday-Wednesday 10 AM-8 PM; Thursday-Friday 10 AM-5 PM; Saturday 10 AM-4 PM; Sunday closed",
+   "description": "Hair salon at 6103 Fulk Drive in Fairlawn, listed on Facebook as The Cut - S/J Hair Salon.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "BeautySalon",
+   "source": "Google Maps listing data (via PlacesGuru); Facebook page The Cut - S/J Hair Salon",
+   "source_url": "https://placesguru.com/virginia/fairlawn/the-cut-6103-fulk-dr-va-24141",
+   "date_verified": "2026-12-27",
+   "status": "real"
   }
  ]
 }
