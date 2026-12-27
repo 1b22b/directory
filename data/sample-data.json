@@ -83281,6 +83281,741 @@
    "source_url": "https://www.autoyas.com/US/Pocahontas/426597331217375/Coal-Country-Car-Wash",
    "date_verified": "2026-12-26",
    "status": "real"
+  },
+  {
+   "id": "REAL-NI0318",
+   "slug": "dollar-tree-blacksburg",
+   "name": "Dollar Tree (Blacksburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "1341 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.216432,
+   "lon": -80.399694,
+   "online_only": false,
+   "phone": "(540) 418-6844",
+   "website": "https://locations.dollartree.com/va/blacksburg/1341-south-main-street",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store in Blacksburg Square at 1341 South Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/va/blacksburg/1341-south-main-street",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0319",
+   "slug": "dollar-tree-christiansburg",
+   "name": "Dollar Tree (Christiansburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "120 Laurel St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.16111,
+   "lon": -80.419873,
+   "online_only": false,
+   "phone": "(540) 251-6202",
+   "website": "https://locations.dollartree.com/va/christiansburg/120-laurel-street-ne",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store in Laurel Plaza at 120 Laurel Street NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/va/christiansburg/120-laurel-street-ne",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0320",
+   "slug": "family-dollar-dublin",
+   "name": "Family Dollar (Dublin)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "200 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.103925,
+   "lon": -80.687102,
+   "online_only": false,
+   "phone": "(540) 307-0326",
+   "website": "https://locations.familydollar.com/va/dublin/200-broad-street",
+   "hours_note": "Daily 8 AM-10 PM",
+   "description": "Family Dollar discount store at 200 Broad Street in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/va/dublin/200-broad-street",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0321",
+   "slug": "dollar-tree-dublin",
+   "name": "Dollar Tree (Dublin)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "4801 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.08968,
+   "lon": -80.689071,
+   "online_only": false,
+   "phone": "(540) 307-0255",
+   "website": "https://locations.dollartree.com/va/dublin/4801-cleburne-blvd",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store at 4801 Cleburne Boulevard in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/va/dublin/4801-cleburne-blvd",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0322",
+   "slug": "dollar-tree-pulaski",
+   "name": "Dollar Tree (Pulaski)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "1055 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.048966,
+   "lon": -80.759557,
+   "online_only": false,
+   "phone": "(540) 274-6514",
+   "website": "https://locations.dollartree.com/va/pulaski/1055-e-main-st",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store at 1055 East Main Street in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/va/pulaski/1055-e-main-st",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0323",
+   "slug": "dollar-tree-fairlawn",
+   "name": "Dollar Tree (Fairlawn)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "7520 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.141091,
+   "lon": -80.578457,
+   "online_only": false,
+   "phone": "(540) 744-2470",
+   "website": "https://locations.dollartree.com/va/radford/7520-lee-hwy",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store at 7520 Lee Highway in Fairlawn, listed by Dollar Tree under Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/va/radford/7520-lee-hwy",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0324",
+   "slug": "family-dollar-rich-creek",
+   "name": "Family Dollar (Rich Creek)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "841 Federal St",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.393099,
+   "lon": -80.805167,
+   "online_only": false,
+   "phone": "(540) 726-4970",
+   "website": "https://locations.familydollar.com/va/rich-creek/841-federal-st",
+   "hours_note": "Daily 8 AM-10 PM",
+   "description": "Family Dollar discount store at 841 Federal Street in Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/va/rich-creek/841-federal-st",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0325",
+   "slug": "dollar-tree-pearisburg",
+   "name": "Dollar Tree (Pearisburg)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "120 Kinter Way",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.327807,
+   "lon": -80.709458,
+   "online_only": false,
+   "phone": "(540) 235-8140",
+   "website": "https://locations.dollartree.com/va/pearisburg/120-kinter-way",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store in Pearisburg Square at 120 Kinter Way in Pearisburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/va/pearisburg/120-kinter-way",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0326",
+   "slug": "family-dollar-floyd",
+   "name": "Family Dollar (Floyd)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "369 Webbs Mill Rd",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.922384,
+   "lon": -80.324836,
+   "online_only": false,
+   "phone": "(540) 824-3575",
+   "website": "https://locations.familydollar.com/va/floyd/369-webbs-mill-rd",
+   "hours_note": "Daily 8 AM-10 PM",
+   "description": "Family Dollar discount store at 369 Webbs Mill Road in Floyd.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/va/floyd/369-webbs-mill-rd",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0327",
+   "slug": "family-dollar-princeton",
+   "name": "Family Dollar (Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "3523 New Hope Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.344593,
+   "lon": -81.15679,
+   "online_only": false,
+   "phone": "(304) 409-7576",
+   "website": "https://locations.familydollar.com/wv/princeton/3523-new-hope-rd",
+   "hours_note": "Daily 8 AM-10 PM",
+   "description": "Family Dollar discount store at 3523 New Hope Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/wv/princeton/3523-new-hope-rd",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0328",
+   "slug": "dollar-tree-athens-road-princeton",
+   "name": "Dollar Tree (Athens Road, Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "154 Athens Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.367093,
+   "lon": -81.072959,
+   "online_only": false,
+   "phone": "(304) 362-9017",
+   "website": "https://locations.dollartree.com/wv/princeton/154-athens-rd",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store in the IGA Center at 154 Athens Road in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/wv/princeton/154-athens-rd",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0329",
+   "slug": "dollar-tree-greasy-ridge-road-princeton",
+   "name": "Dollar Tree (Greasy Ridge Road, Princeton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "215 Greasy Ridge Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.359996,
+   "lon": -81.045207,
+   "online_only": false,
+   "phone": "(304) 716-4062",
+   "website": "https://locations.dollartree.com/wv/princeton/215-greasy-ridge-rd",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store at 215 Greasy Ridge Road in Princeton, in the East River Plaza expansion.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/wv/princeton/215-greasy-ridge-rd",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0330",
+   "slug": "family-dollar-airport-square-bluefield",
+   "name": "Family Dollar (Airport Square, Bluefield)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "2 Airport Square",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.285222,
+   "lon": -81.250552,
+   "online_only": false,
+   "phone": "(304) 409-7216",
+   "website": "https://locations.familydollar.com/wv/bluefield/2-airport-square",
+   "hours_note": "Daily 8 AM-9 PM",
+   "description": "Family Dollar discount store at 2 Airport Square on U.S. Route 52 in Bluefield, West Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/wv/bluefield/2-airport-square",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0331",
+   "slug": "family-dollar-coal-heritage-road-bluefield",
+   "name": "Family Dollar (Coal Heritage Road, Bluefield)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "4508 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.316462,
+   "lon": -81.265421,
+   "online_only": false,
+   "phone": "(304) 223-7094",
+   "website": "https://locations.familydollar.com/wv/bluefield/4508-coal-heritage-rd",
+   "hours_note": "Daily 8 AM-10 PM",
+   "description": "Family Dollar discount store at 4508 Coal Heritage Road in Bluefield, West Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/wv/bluefield/4508-coal-heritage-rd",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0332",
+   "slug": "dollar-tree-bluefield-plaza-bluefield",
+   "name": "Dollar Tree (Bluefield Plaza, Bluefield)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "3032 E Cumberland Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.252434,
+   "lon": -81.204826,
+   "online_only": false,
+   "phone": "(304) 809-9555",
+   "website": "https://locations.dollartree.com/wv/bluefield/3032-e-cumberland-road",
+   "hours_note": "Monday-Wednesday 9 AM-10 PM; Thursday-Friday 9 AM-7 PM; Saturday 9 AM-10 PM; Sunday 10 AM-9 PM",
+   "description": "Dollar Tree discount store in Bluefield Plaza at 3032 East Cumberland Road in Bluefield, West Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/wv/bluefield/3032-e-cumberland-road",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0333",
+   "slug": "dollar-tree-coal-heritage-road-bluefield",
+   "name": "Dollar Tree (Coal Heritage Road, Bluefield)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "4248 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.314918,
+   "lon": -81.262066,
+   "online_only": false,
+   "phone": "(681) 387-5285",
+   "website": "https://locations.dollartree.com/wv/bluefield/4248-coal-heritage-road",
+   "hours_note": "Monday-Wednesday 9 AM-10 PM; Thursday-Friday 9 AM-7 PM; Saturday 9 AM-10 PM; Sunday 9 AM-8 PM",
+   "description": "Dollar Tree discount store at 4248 Coal Heritage Road in Bluefield, West Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/wv/bluefield/4248-coal-heritage-road",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0334",
+   "slug": "family-dollar-north-tazewell",
+   "name": "Family Dollar (North Tazewell)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "168 Bluemont Ln",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.135564,
+   "lon": -81.493742,
+   "online_only": false,
+   "phone": "(276) 859-1053",
+   "website": "https://locations.familydollar.com/va/n-tazewell/168-bluemont-lane",
+   "hours_note": "Daily 8 AM-10 PM",
+   "description": "Family Dollar discount store in Cumberland Park Shopping Center at 168 Bluemont Lane in North Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/va/n-tazewell/168-bluemont-lane",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0335",
+   "slug": "family-dollar-richlands",
+   "name": "Family Dollar (Richlands)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "2631 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.094831,
+   "lon": -81.809332,
+   "online_only": false,
+   "phone": "(276) 345-0122",
+   "website": "https://locations.familydollar.com/va/richlands/2631-front-street",
+   "hours_note": "Daily 8 AM-10 PM",
+   "description": "Family Dollar discount store at 2631 Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/va/richlands/2631-front-street",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0336",
+   "slug": "dollar-tree-bluefield-va",
+   "name": "Dollar Tree (Bluefield, VA)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "4015 College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.237912,
+   "lon": -81.256399,
+   "online_only": false,
+   "phone": "(304) 409-6612",
+   "website": "https://locations.dollartree.com/va/bluefield/4015-college-ave",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store in Ridgeview Plaza at 4015 College Avenue in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/va/bluefield/4015-college-ave",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0337",
+   "slug": "dollar-tree-pounding-mill",
+   "name": "Dollar Tree (Pounding Mill)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "12964 Governor G C Peery Hwy",
+   "town": "Pounding Mill",
+   "zip": "24637",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.065106,
+   "lon": -81.734985,
+   "online_only": false,
+   "phone": "(276) 596-2027",
+   "website": "https://locations.dollartree.com/va/pounding-mill/12964-governor-gc-peery-hwy",
+   "hours_note": "Monday-Wednesday 9 AM-9 PM; Thursday-Friday 9 AM-7 PM; Saturday-Sunday 9 AM-9 PM",
+   "description": "Dollar Tree discount store at 12964 Governor G C Peery Highway in Pounding Mill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Dollar Tree official store locator",
+   "source_url": "https://locations.dollartree.com/va/pounding-mill/12964-governor-gc-peery-hwy",
+   "date_verified": "2026-12-26",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0338",
+   "slug": "family-dollar-hinton",
+   "name": "Family Dollar (Hinton)",
+   "categories": [
+    "shopping"
+   ],
+   "subcategories": [
+    "Grocery stores",
+    "Specialty stores"
+   ],
+   "tags": [
+    "dollar store",
+    "general merchandise"
+   ],
+   "address": "202 Pleasant St",
+   "town": "Hinton",
+   "zip": "25951",
+   "county": "Summers",
+   "state": "WV",
+   "lat": 37.661716,
+   "lon": -80.893096,
+   "online_only": false,
+   "phone": "(304) 309-0842",
+   "website": "https://locations.familydollar.com/wv/hinton/202-pleasant-street",
+   "hours_note": "Daily 8 AM-9 PM",
+   "description": "Family Dollar discount store at 202 Pleasant Street in Hinton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Store",
+   "source": "Family Dollar official store locator",
+   "source_url": "https://locations.familydollar.com/wv/hinton/202-pleasant-street",
+   "date_verified": "2026-12-26",
+   "status": "real"
   }
  ]
 }
