@@ -1,12 +1,12 @@
 level,top_category,subcategory,locality,real_listings
-top category,Food & Drink,,"Giles County, Virginia",30
-top category,Food & Drink,,"Pulaski County, Virginia",65
-top category,Food & Drink,,"Montgomery County, Virginia",146
-top category,Food & Drink,,"Floyd County, Virginia",21
+top category,Food & Drink,,"Giles County, Virginia",32
+top category,Food & Drink,,"Pulaski County, Virginia",71
+top category,Food & Drink,,"Montgomery County, Virginia",183
+top category,Food & Drink,,"Floyd County, Virginia",22
 top category,Food & Drink,,"City of Radford, Virginia",34
-top category,Food & Drink,,"Tazewell County, Virginia",84
+top category,Food & Drink,,"Tazewell County, Virginia",85
 top category,Food & Drink,,"Bland County, Virginia",7
-top category,Food & Drink,,"Mercer County, West Virginia",121
+top category,Food & Drink,,"Mercer County, West Virginia",124
 top category,Food & Drink,,"Monroe County, West Virginia",17
 top category,Food & Drink,,"Summers County, West Virginia",21
 top category,Shopping & Retail,,"Giles County, Virginia",25
@@ -119,30 +119,30 @@ top category,Community & Education,,"Bland County, Virginia",9
 top category,Community & Education,,"Mercer County, West Virginia",28
 top category,Community & Education,,"Monroe County, West Virginia",17
 top category,Community & Education,,"Summers County, West Virginia",12
-subcategory,Food & Drink,Restaurants,"Giles County, Virginia",25
-subcategory,Food & Drink,Restaurants,"Pulaski County, Virginia",56
-subcategory,Food & Drink,Restaurants,"Montgomery County, Virginia",123
+subcategory,Food & Drink,Restaurants,"Giles County, Virginia",27
+subcategory,Food & Drink,Restaurants,"Pulaski County, Virginia",62
+subcategory,Food & Drink,Restaurants,"Montgomery County, Virginia",155
 subcategory,Food & Drink,Restaurants,"Floyd County, Virginia",16
 subcategory,Food & Drink,Restaurants,"City of Radford, Virginia",26
-subcategory,Food & Drink,Restaurants,"Tazewell County, Virginia",77
+subcategory,Food & Drink,Restaurants,"Tazewell County, Virginia",78
 subcategory,Food & Drink,Restaurants,"Bland County, Virginia",6
-subcategory,Food & Drink,Restaurants,"Mercer County, West Virginia",100
+subcategory,Food & Drink,Restaurants,"Mercer County, West Virginia",102
 subcategory,Food & Drink,Restaurants,"Monroe County, West Virginia",14
 subcategory,Food & Drink,Restaurants,"Summers County, West Virginia",19
 subcategory,Food & Drink,Cafes & coffee,"Giles County, Virginia",2
 subcategory,Food & Drink,Cafes & coffee,"Pulaski County, Virginia",7
-subcategory,Food & Drink,Cafes & coffee,"Montgomery County, Virginia",16
+subcategory,Food & Drink,Cafes & coffee,"Montgomery County, Virginia",20
 subcategory,Food & Drink,Cafes & coffee,"Floyd County, Virginia",4
 subcategory,Food & Drink,Cafes & coffee,"City of Radford, Virginia",7
 subcategory,Food & Drink,Cafes & coffee,"Tazewell County, Virginia",6
 subcategory,Food & Drink,Cafes & coffee,"Bland County, Virginia",1
-subcategory,Food & Drink,Cafes & coffee,"Mercer County, West Virginia",17
+subcategory,Food & Drink,Cafes & coffee,"Mercer County, West Virginia",18
 subcategory,Food & Drink,Cafes & coffee,"Monroe County, West Virginia",2
 subcategory,Food & Drink,Cafes & coffee,"Summers County, West Virginia",2
 subcategory,Food & Drink,Bakeries,"Giles County, Virginia",1
 subcategory,Food & Drink,Bakeries,"Pulaski County, Virginia",2
-subcategory,Food & Drink,Bakeries,"Montgomery County, Virginia",8
-subcategory,Food & Drink,Bakeries,"Floyd County, Virginia",3
+subcategory,Food & Drink,Bakeries,"Montgomery County, Virginia",10
+subcategory,Food & Drink,Bakeries,"Floyd County, Virginia",4
 subcategory,Food & Drink,Bakeries,"City of Radford, Virginia",5
 subcategory,Food & Drink,Bakeries,"Tazewell County, Virginia",6
 subcategory,Food & Drink,Bakeries,"Bland County, Virginia",0
@@ -161,7 +161,7 @@ subcategory,Food & Drink,"Breweries, wineries & cideries","Monroe County, West V
 subcategory,Food & Drink,"Breweries, wineries & cideries","Summers County, West Virginia",0
 subcategory,Food & Drink,Bars,"Giles County, Virginia",4
 subcategory,Food & Drink,Bars,"Pulaski County, Virginia",2
-subcategory,Food & Drink,Bars,"Montgomery County, Virginia",23
+subcategory,Food & Drink,Bars,"Montgomery County, Virginia",24
 subcategory,Food & Drink,Bars,"Floyd County, Virginia",5
 subcategory,Food & Drink,Bars,"City of Radford, Virginia",6
 subcategory,Food & Drink,Bars,"Tazewell County, Virginia",10

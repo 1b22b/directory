@@ -74258,24 +74258,24 @@
    "tags": [
     "sandwiches"
    ],
-   "address": "",
+   "address": "482 Hinton Bypass",
    "town": "Hinton",
    "zip": "25951",
    "county": "Summers",
    "state": "WV",
-   "lat": 37.6552,
-   "lon": -80.8755,
+   "lat": 37.655838,
+   "lon": -80.894002,
    "online_only": false,
-   "phone": "",
-   "website": "",
+   "phone": "(304) 466-6878",
+   "website": "https://restaurants.subway.com/united-states/wv/hinton/482-hinton-bypass",
    "hours_note": "",
-   "description": "Subway on the Hinton Bypass in Hinton. Street address omitted because sources give only the bypass, and the phone is omitted because the City of Hinton and Explore Summers County disagree.",
+   "description": "Subway sandwich shop at 482 Hinton Bypass in Hinton.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "FastFoodRestaurant",
-   "source": "Explore Summers County",
-   "source_url": "https://www.exploresummerscounty.com/dining",
-   "date_verified": "2026-12-26",
+   "source": "Subway official location page; Explore Summers County",
+   "source_url": "https://restaurants.subway.com/united-states/wv/hinton/482-hinton-bypass",
+   "date_verified": "2026-12-30",
    "status": "real"
   },
   {
@@ -86341,14 +86341,14 @@
    "lon": -80.422654,
    "online_only": false,
    "phone": "(540) 382-3100",
-   "website": "",
+   "website": "https://locations.jimmyjohns.com/va/christiansburg/delivery-0798.html",
    "hours_note": "",
    "description": "Jimmy John's sandwich shop at 2457 North Franklin Street in Christiansburg.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "FastFoodRestaurant",
-   "source": "OpenStreetMap; Restaurantji",
-   "source_url": "https://www.restaurantji.com/va/christiansburg/jimmy-johns-/",
+   "source": "Jimmy John's official location page; OpenStreetMap; Restaurantji",
+   "source_url": "https://locations.jimmyjohns.com/va/christiansburg/delivery-0798.html",
    "date_verified": "2026-12-30",
    "status": "real"
   },
@@ -86374,14 +86374,14 @@
    "lon": -80.376876,
    "online_only": false,
    "phone": "(540) 382-7024",
-   "website": "",
+   "website": "https://www.ljsilvers.com/locations/va/christiansburg/1625-roanoke-street/",
    "hours_note": "",
    "description": "Long John Silver's seafood restaurant at 1625 Roanoke Street in Christiansburg.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "FastFoodRestaurant",
-   "source": "OpenStreetMap; Restaurantji",
-   "source_url": "https://www.restaurantji.com/va/christiansburg/long-john-silvers-/",
+   "source": "Long John Silver's official location page; OpenStreetMap; Restaurantji",
+   "source_url": "https://www.ljsilvers.com/locations/va/christiansburg/1625-roanoke-street/",
    "date_verified": "2026-12-30",
    "status": "real"
   },
@@ -86508,14 +86508,14 @@
    "lon": -80.423884,
    "online_only": false,
    "phone": "(540) 381-3240",
-   "website": "",
+   "website": "https://www.olivegarden.com/locations/va/christiansburg/christiansburg-new-river-mall/1746",
    "hours_note": "",
    "description": "Olive Garden Italian restaurant at 2590 North Franklin Street in Christiansburg.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "Restaurant",
-   "source": "OpenStreetMap; Restaurantji",
-   "source_url": "https://www.restaurantji.com/va/christiansburg/olive-garden-/",
+   "source": "Olive Garden official location page; OpenStreetMap; Restaurantji",
+   "source_url": "https://www.olivegarden.com/locations/va/christiansburg/christiansburg-new-river-mall/1746",
    "date_verified": "2026-12-30",
    "status": "real"
   },
@@ -87441,14 +87441,14 @@
    "lon": -80.582324,
    "online_only": false,
    "phone": "(540) 633-1111",
-   "website": "",
+   "website": "https://littlecaesars.com/en-us/store/2269/",
    "hours_note": "",
    "description": "Little Caesars pizza at 7414 Lee Highway in Fairlawn.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "FastFoodRestaurant",
-   "source": "OpenStreetMap; Restaurantji",
-   "source_url": "https://www.restaurantji.com/va/fairlawn/little-caesars-/",
+   "source": "Little Caesars official location page; OpenStreetMap; Restaurantji",
+   "source_url": "https://littlecaesars.com/en-us/store/2269/",
    "date_verified": "2026-12-30",
    "status": "real"
   },
@@ -87474,14 +87474,14 @@
    "lon": -80.582046,
    "online_only": false,
    "phone": "(540) 639-0304",
-   "website": "",
+   "website": "https://www.ljsilvers.com/locations/va/fairlawn/7420-lee-highway/",
    "hours_note": "",
    "description": "Long John Silver's seafood restaurant at 7420 Lee Highway in Fairlawn.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "FastFoodRestaurant",
-   "source": "OpenStreetMap; Restaurantji",
-   "source_url": "https://www.restaurantji.com/va/fairlawn/long-john-silvers-/",
+   "source": "Long John Silver's official location page; OpenStreetMap; Restaurantji",
+   "source_url": "https://www.ljsilvers.com/locations/va/fairlawn/7420-lee-highway/",
    "date_verified": "2026-12-30",
    "status": "real"
   },
@@ -87918,6 +87918,1668 @@
    "schema_type": "Restaurant",
    "source": "OpenStreetMap; RestaurantJump, April 2026",
    "source_url": "https://restaurantjump.com/chestnut-revival-25951/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0457",
+   "slug": "buffalo-wild-wings-blacksburg",
+   "name": "Buffalo Wild Wings (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants",
+    "Bars"
+   ],
+   "tags": [
+    "wings",
+    "sports bar"
+   ],
+   "address": "460 Turner St NW",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.233611,
+   "lon": -80.423014,
+   "online_only": false,
+   "phone": "(540) 552-9464",
+   "website": "https://www.buffalowildwings.com/locations/us/va/blacksburg/460-turner-street-nw/sports-bar-311/",
+   "hours_note": "",
+   "description": "Wing restaurant and sports bar at 460 Turner St NW in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Buffalo Wild Wings official location page; OpenStreetMap",
+   "source_url": "https://www.buffalowildwings.com/locations/us/va/blacksburg/460-turner-street-nw/sports-bar-311/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0458",
+   "slug": "chipotle-mexican-grill-north-main-street-blacksburg",
+   "name": "Chipotle Mexican Grill (North Main Street, Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "mexican"
+   ],
+   "address": "314 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.23106,
+   "lon": -80.415254,
+   "online_only": false,
+   "phone": "(540) 552-3860",
+   "website": "https://locations.chipotle.com/va/blacksburg/314-n-main-st",
+   "hours_note": "",
+   "description": "Mexican restaurant at 314 N Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Chipotle Mexican Grill official location page; OpenStreetMap",
+   "source_url": "https://locations.chipotle.com/va/blacksburg/314-n-main-st",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0459",
+   "slug": "chipotle-mexican-grill-prices-fork-road-blacksburg",
+   "name": "Chipotle Mexican Grill (Prices Fork Road, Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "mexican"
+   ],
+   "address": "868 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.231874,
+   "lon": -80.431215,
+   "online_only": false,
+   "phone": "(540) 552-0190",
+   "website": "https://locations.chipotle.com/va/blacksburg/868-prices-fork-rd",
+   "hours_note": "",
+   "description": "Mexican restaurant at 868 Prices Fork Rd in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Chipotle Mexican Grill official location page; OpenStreetMap",
+   "source_url": "https://locations.chipotle.com/va/blacksburg/868-prices-fork-rd",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0460",
+   "slug": "chipotle-mexican-grill-christiansburg",
+   "name": "Chipotle Mexican Grill (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "mexican"
+   ],
+   "address": "2545 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.1646,
+   "lon": -80.421102,
+   "online_only": false,
+   "phone": "(540) 251-0069",
+   "website": "https://locations.chipotle.com/va/christiansburg/2545-market-st",
+   "hours_note": "",
+   "description": "Mexican restaurant at 2545 Market St NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Chipotle Mexican Grill official location page; OpenStreetMap",
+   "source_url": "https://locations.chipotle.com/va/christiansburg/2545-market-st",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0461",
+   "slug": "waffle-house-blacksburg",
+   "name": "Waffle House (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "breakfast"
+   ],
+   "address": "610 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.233983,
+   "lon": -80.418812,
+   "online_only": false,
+   "phone": "(540) 951-5370",
+   "website": "https://locations.wafflehouse.com/blacksburg-va-1959/",
+   "hours_note": "",
+   "description": "Breakfast restaurant at 610 N Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Waffle House official location page; OpenStreetMap",
+   "source_url": "https://locations.wafflehouse.com/blacksburg-va-1959/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0462",
+   "slug": "bojangles-fairlawn",
+   "name": "Bojangles (Fairlawn)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "chicken"
+   ],
+   "address": "7455 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.143077,
+   "lon": -80.579263,
+   "online_only": false,
+   "phone": "(540) 838-2017",
+   "website": "https://bojangles.com/locations/va/radford/bojangles-1048-radford-virginia-fz-977130",
+   "hours_note": "",
+   "description": "Chicken restaurant at 7455 Lee Hwy in Fairlawn.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Bojangles official location page; OpenStreetMap",
+   "source_url": "https://bojangles.com/locations/va/radford/bojangles-1048-radford-virginia-fz-977130",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0463",
+   "slug": "bojangles-blacksburg",
+   "name": "Bojangles (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "chicken"
+   ],
+   "address": "2111 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.201353,
+   "lon": -80.398843,
+   "online_only": false,
+   "phone": "(540) 239-4835",
+   "website": "https://bojangles.com/locations/va/blacksburg/bojangles-1047-blacksburg-virginia-fz-920801",
+   "hours_note": "",
+   "description": "Chicken restaurant at 2111 S Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Bojangles official location page",
+   "source_url": "https://bojangles.com/locations/va/blacksburg/bojangles-1047-blacksburg-virginia-fz-920801",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0464",
+   "slug": "bojangles-christiansburg",
+   "name": "Bojangles (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "chicken"
+   ],
+   "address": "2195 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.15974,
+   "lon": -80.419869,
+   "online_only": false,
+   "phone": "(540) 449-5743",
+   "website": "https://bojangles.com/locations/va/christiansburg/bojangles-1383-christianburg-va-fz-25656687",
+   "hours_note": "",
+   "description": "Chicken restaurant at 2195 N Franklin St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Bojangles official location page; OpenStreetMap",
+   "source_url": "https://bojangles.com/locations/va/christiansburg/bojangles-1383-christianburg-va-fz-25656687",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0465",
+   "slug": "tropical-smoothie-cafe-blacksburg",
+   "name": "Tropical Smoothie Cafe (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "smoothies"
+   ],
+   "address": "896 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.231915,
+   "lon": -80.431705,
+   "online_only": false,
+   "phone": "(540) 951-4000",
+   "website": "https://locations.tropicalsmoothiecafe.com/va/blacksburg/896-prices-fork-rd",
+   "hours_note": "",
+   "description": "Smoothie and cafe restaurant at 896 Prices Fork Rd in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Tropical Smoothie Cafe official location page; OpenStreetMap",
+   "source_url": "https://locations.tropicalsmoothiecafe.com/va/blacksburg/896-prices-fork-rd",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0466",
+   "slug": "taco-bell-christiansburg",
+   "name": "Taco Bell (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "mexican"
+   ],
+   "address": "2500 Market St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.164322,
+   "lon": -80.422843,
+   "online_only": false,
+   "phone": "(540) 381-0641",
+   "website": "https://locations.tacobell.com/va/christiansburg/2500-market-st.html",
+   "hours_note": "",
+   "description": "Mexican restaurant at 2500 Market St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Taco Bell official location page; OpenStreetMap",
+   "source_url": "https://locations.tacobell.com/va/christiansburg/2500-market-st.html",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0467",
+   "slug": "taco-bell-blacksburg",
+   "name": "Taco Bell (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "mexican"
+   ],
+   "address": "608 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.23378,
+   "lon": -80.418429,
+   "online_only": false,
+   "phone": "(540) 552-6169",
+   "website": "https://locations.tacobell.com/va/blacksburg/608-n-main-st.html",
+   "hours_note": "",
+   "description": "Mexican restaurant at 608 N Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Taco Bell official location page; OpenStreetMap",
+   "source_url": "https://locations.tacobell.com/va/blacksburg/608-n-main-st.html",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0468",
+   "slug": "taco-bell-dublin",
+   "name": "Taco Bell (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "mexican"
+   ],
+   "address": "4692 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.085834,
+   "lon": -80.688895,
+   "online_only": false,
+   "phone": "(540) 307-5769",
+   "website": "https://locations.tacobell.com/va/dublin/4692-cleburne-blvd.html",
+   "hours_note": "",
+   "description": "Mexican restaurant at 4692 Cleburne Blvd in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Taco Bell official location page; OpenStreetMap",
+   "source_url": "https://locations.tacobell.com/va/dublin/4692-cleburne-blvd.html",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0469",
+   "slug": "subway-pembroke",
+   "name": "Subway (Pembroke)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches"
+   ],
+   "address": "5976 Virginia Ave",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.320375,
+   "lon": -80.632209,
+   "online_only": false,
+   "phone": "(540) 626-7827",
+   "website": "https://restaurants.subway.com/united-states/va/pembroke/5976-virginia-ave",
+   "hours_note": "",
+   "description": "Sandwich shop at 5976 Virginia Ave in Pembroke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway official location page; OpenStreetMap",
+   "source_url": "https://restaurants.subway.com/united-states/va/pembroke/5976-virginia-ave",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0470",
+   "slug": "subway-dublin",
+   "name": "Subway (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches"
+   ],
+   "address": "5225 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.083483,
+   "lon": -80.694285,
+   "online_only": false,
+   "phone": "(540) 674-3001",
+   "website": "https://restaurants.subway.com/united-states/va/dublin/5225-alexander-road",
+   "hours_note": "",
+   "description": "Sandwich shop at 5225 Alexander Rd in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway official location page; OpenStreetMap",
+   "source_url": "https://restaurants.subway.com/united-states/va/dublin/5225-alexander-road",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0471",
+   "slug": "subway-rich-creek",
+   "name": "Subway (Rich Creek)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches"
+   ],
+   "address": "955 Federal St",
+   "town": "Rich Creek",
+   "zip": "24147",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.396185,
+   "lon": -80.802388,
+   "online_only": false,
+   "phone": "(540) 726-8100",
+   "website": "https://restaurants.subway.com/united-states/va/rich-creek/955-federal-st",
+   "hours_note": "",
+   "description": "Sandwich shop at 955 Federal St in Rich Creek.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway official location page",
+   "source_url": "https://restaurants.subway.com/united-states/va/rich-creek/955-federal-st",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0472",
+   "slug": "subway-south-main-street-blacksburg",
+   "name": "Subway (South Main Street, Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches"
+   ],
+   "address": "1356 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.215787,
+   "lon": -80.401326,
+   "online_only": false,
+   "phone": "(540) 961-7827",
+   "website": "https://restaurants.subway.com/united-states/va/blacksburg/1356-south-main-street",
+   "hours_note": "",
+   "description": "Sandwich shop at 1356 S Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Subway official location page",
+   "source_url": "https://restaurants.subway.com/united-states/va/blacksburg/1356-south-main-street",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0473",
+   "slug": "dominos-roanoke-street-christiansburg",
+   "name": "Domino's (Roanoke Street, Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza"
+   ],
+   "address": "1655 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.131968,
+   "lon": -80.375953,
+   "online_only": false,
+   "phone": "(540) 585-4010",
+   "website": "https://pizza.dominos.com/virginia/christiansburg/1655-roanoke-st",
+   "hours_note": "",
+   "description": "Pizza restaurant at 1655 Roanoke St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Domino's official location page; OpenStreetMap",
+   "source_url": "https://pizza.dominos.com/virginia/christiansburg/1655-roanoke-st",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0474",
+   "slug": "dominos-peppers-ferry-road-christiansburg",
+   "name": "Domino's (Peppers Ferry Road, Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza"
+   ],
+   "address": "426 Peppers Ferry Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.161795,
+   "lon": -80.432295,
+   "online_only": false,
+   "phone": "(540) 382-0808",
+   "website": "https://pizza.dominos.com/virginia/christiansburg/426-peppers-ferry-rd",
+   "hours_note": "",
+   "description": "Pizza restaurant at 426 Peppers Ferry Rd in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Domino's official location page; OpenStreetMap",
+   "source_url": "https://pizza.dominos.com/virginia/christiansburg/426-peppers-ferry-rd",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0475",
+   "slug": "dominos-blacksburg",
+   "name": "Domino's (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza"
+   ],
+   "address": "905 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.238387,
+   "lon": -80.420767,
+   "online_only": false,
+   "phone": "(540) 953-4600",
+   "website": "https://pizza.dominos.com/virginia/blacksburg/905-n-main-st",
+   "hours_note": "",
+   "description": "Pizza restaurant at 905 N Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Domino's official location page; OpenStreetMap",
+   "source_url": "https://pizza.dominos.com/virginia/blacksburg/905-n-main-st",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0476",
+   "slug": "dominos-dublin",
+   "name": "Domino's (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza"
+   ],
+   "address": "5247 Alexander Rd",
+   "town": "Dublin",
+   "zip": "24080",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.082086,
+   "lon": -80.69417,
+   "online_only": false,
+   "phone": "(540) 518-0080",
+   "website": "https://pizza.dominos.com/virginia/dublin/5247-alexander-rd",
+   "hours_note": "",
+   "description": "Pizza restaurant at 5247 Alexander Rd in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Domino's official location page; OpenStreetMap",
+   "source_url": "https://pizza.dominos.com/virginia/dublin/5247-alexander-rd",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0477",
+   "slug": "dominos-pulaski",
+   "name": "Domino's (Pulaski)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza"
+   ],
+   "address": "1022 E Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.047487,
+   "lon": -80.76143,
+   "online_only": false,
+   "phone": "(540) 994-0200",
+   "website": "https://pizza.dominos.com/virginia/pulaski/1022-east-main-street",
+   "hours_note": "",
+   "description": "Pizza restaurant at 1022 E Main St in Pulaski.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Domino's official location page; OpenStreetMap",
+   "source_url": "https://pizza.dominos.com/virginia/pulaski/1022-east-main-street",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0478",
+   "slug": "papa-johns-bluefield-va",
+   "name": "Papa John's (Bluefield, VA)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "pizza"
+   ],
+   "address": "711 S College Ave",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.243663,
+   "lon": -81.262103,
+   "online_only": false,
+   "phone": "(276) 322-5646",
+   "website": "https://locations.papajohns.com/united-states/va/24605/bluefield/711-s-college-ave",
+   "hours_note": "",
+   "description": "Pizza restaurant at 711 S College Ave in Bluefield.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Papa John's official location page; OpenStreetMap",
+   "source_url": "https://locations.papajohns.com/united-states/va/24605/bluefield/711-s-college-ave",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0479",
+   "slug": "eggs-up-grill-blacksburg",
+   "name": "Eggs Up Grill (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "breakfast"
+   ],
+   "address": "1342 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.215736,
+   "lon": -80.401937,
+   "online_only": false,
+   "phone": "(540) 739-3067",
+   "website": "https://locations.eggsupgrill.com/va/blacksburg/68/",
+   "hours_note": "",
+   "description": "Breakfast restaurant at 1342 S Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Eggs Up Grill official location page; OpenStreetMap",
+   "source_url": "https://locations.eggsupgrill.com/va/blacksburg/68/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0480",
+   "slug": "crumbl-cookies-blacksburg",
+   "name": "Crumbl Cookies (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "cookies"
+   ],
+   "address": "884 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.231896,
+   "lon": -80.431514,
+   "online_only": false,
+   "phone": "(540) 527-8697",
+   "website": "https://crumblcookies.com/stores/va/vablacksburg",
+   "hours_note": "",
+   "description": "Cookie bakery at 884 Prices Fork Rd in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Crumbl Cookies official location page; OpenStreetMap",
+   "source_url": "https://crumblcookies.com/stores/va/vablacksburg",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0481",
+   "slug": "hello-bagel",
+   "name": "Hello Bagel",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "bagels"
+   ],
+   "address": "1344 S Main St Ste 2",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.215535,
+   "lon": -80.401843,
+   "online_only": false,
+   "phone": "(540) 953-7008",
+   "website": "https://hellobagel.com/",
+   "hours_note": "",
+   "description": "Bagel bakery at 1344 S Main St Ste 2 in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Hello Bagel official site; OpenStreetMap",
+   "source_url": "https://hellobagel.com/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0482",
+   "slug": "dunkin-blacksburg",
+   "name": "Dunkin' (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee",
+    "donuts"
+   ],
+   "address": "1705 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.210958,
+   "lon": -80.399149,
+   "online_only": false,
+   "phone": "(826) 253-4090",
+   "website": "https://www.dunkindonuts.com/locations/us/va/blacksburg/1705-south-main-street/store-365691/",
+   "hours_note": "",
+   "description": "Coffee and donut shop at 1705 S Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Dunkin' official location page; OpenStreetMap",
+   "source_url": "https://www.dunkindonuts.com/locations/us/va/blacksburg/1705-south-main-street/store-365691/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0483",
+   "slug": "dunkin-elliston",
+   "name": "Dunkin' (Elliston)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee",
+    "donuts"
+   ],
+   "address": "5250 N Fork Rd",
+   "town": "Elliston",
+   "zip": "24087",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.232984,
+   "lon": -80.236373,
+   "online_only": false,
+   "phone": "(540) 404-6706",
+   "website": "https://www.dunkindonuts.com/locations/us/va/elliston/5250-n-fork-rd/store-364691/",
+   "hours_note": "",
+   "description": "Coffee and donut shop at 5250 N Fork Rd in Elliston.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Dunkin' official location page",
+   "source_url": "https://www.dunkindonuts.com/locations/us/va/elliston/5250-n-fork-rd/store-364691/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0484",
+   "slug": "dunkin-christiansburg",
+   "name": "Dunkin' (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee",
+    "donuts"
+   ],
+   "address": "2384 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.137115,
+   "lon": -80.361239,
+   "online_only": false,
+   "phone": "(540) 750-9837",
+   "website": "https://www.dunkindonuts.com/",
+   "hours_note": "",
+   "description": "Coffee and donut shop at 2384 Roanoke St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "MapQuest, August 2026; Storesinfo, July 2026; OpenStreetMap",
+   "source_url": "https://www.mapquest.com/us/virginia/dunkin-657506163",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0485",
+   "slug": "dunkin-big-laurel-highway-princeton",
+   "name": "Dunkin' (Big Laurel Highway, Princeton)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee"
+   ],
+   "tags": [
+    "coffee",
+    "donuts"
+   ],
+   "address": "9562 Big Laurel Hwy",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.320794,
+   "lon": -81.134506,
+   "online_only": false,
+   "phone": "(304) 323-7053",
+   "website": "https://www.dunkindonuts.com/locations/us/wv/princeton/9562-big-laurel-highway/store-364292/",
+   "hours_note": "",
+   "description": "Coffee and donut shop at 9562 Big Laurel Hwy in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Dunkin' official location page; OpenStreetMap",
+   "source_url": "https://www.dunkindonuts.com/locations/us/wv/princeton/9562-big-laurel-highway/store-364292/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0486",
+   "slug": "arbys-christiansburg",
+   "name": "Arby's (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches"
+   ],
+   "address": "2650 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.165529,
+   "lon": -80.422433,
+   "online_only": false,
+   "phone": "(540) 666-8993",
+   "website": "https://www.arbys.com/locations/us/va/christianburg/2650-market-street/store-8156/",
+   "hours_note": "",
+   "description": "Sandwich shop at 2650 Market St NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Arby's official location page; OpenStreetMap",
+   "source_url": "https://www.arbys.com/locations/us/va/christianburg/2650-market-street/store-8156/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0487",
+   "slug": "arbys-elliston",
+   "name": "Arby's (Elliston)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches"
+   ],
+   "address": "5275 N Fork Rd",
+   "town": "Elliston",
+   "zip": "24087",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.234352,
+   "lon": -80.232473,
+   "online_only": false,
+   "phone": "(540) 404-6700",
+   "website": "https://www.arbys.com/locations/us/va/elliston/5275-north-fork-road/store-10082/",
+   "hours_note": "",
+   "description": "Sandwich shop at 5275 N Fork Rd in Elliston.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Arby's official location page",
+   "source_url": "https://www.arbys.com/locations/us/va/elliston/5275-north-fork-road/store-10082/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0488",
+   "slug": "arbys-oakvale-road-princeton",
+   "name": "Arby's (Oakvale Road, Princeton)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches"
+   ],
+   "address": "1000 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.363366,
+   "lon": -81.052579,
+   "online_only": false,
+   "phone": "(304) 431-2844",
+   "website": "https://www.arbys.com/locations/us/wv/princeton/1000-oakvale-rd/store-8249/",
+   "hours_note": "",
+   "description": "Sandwich shop at 1000 Oakvale Rd in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Arby's official location page",
+   "source_url": "https://www.arbys.com/locations/us/wv/princeton/1000-oakvale-rd/store-8249/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0489",
+   "slug": "sonic-christiansburg",
+   "name": "Sonic (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "drive-in"
+   ],
+   "address": "355 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.134583,
+   "lon": -80.412891,
+   "online_only": false,
+   "phone": "(540) 381-0007",
+   "website": "https://www.sonicdrivein.com/locations/us/va/christiansburg/355-north-franklin-street/store-1872/",
+   "hours_note": "",
+   "description": "Drive-in restaurant at 355 N Franklin St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Sonic official location page; OpenStreetMap",
+   "source_url": "https://www.sonicdrivein.com/locations/us/va/christiansburg/355-north-franklin-street/store-1872/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0490",
+   "slug": "ihop-christiansburg",
+   "name": "IHOP (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "breakfast"
+   ],
+   "address": "65 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.164417,
+   "lon": -80.424714,
+   "online_only": false,
+   "phone": "(540) 385-7400",
+   "website": "https://restaurants.ihop.com/en-us/va/christiansburg/breakfast-65-peppers-ferry-rd-nw-574",
+   "hours_note": "",
+   "description": "Breakfast restaurant at 65 Peppers Ferry Rd NW in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "IHOP official location page; OpenStreetMap",
+   "source_url": "https://restaurants.ihop.com/en-us/va/christiansburg/breakfast-65-peppers-ferry-rd-nw-574",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0491",
+   "slug": "noodles-and-company-christiansburg",
+   "name": "Noodles & Company (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "noodles"
+   ],
+   "address": "2531 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.164618,
+   "lon": -80.421842,
+   "online_only": false,
+   "phone": "(540) 251-6077",
+   "website": "https://locations.noodles.com/va/christiansburg/2767-market-street-ne",
+   "hours_note": "",
+   "description": "Noodle restaurant at 2531 Market St NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Noodles & Company official location page; OpenStreetMap",
+   "source_url": "https://locations.noodles.com/va/christiansburg/2767-market-street-ne",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0492",
+   "slug": "panera-bread-christiansburg",
+   "name": "Panera Bread (Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "sandwiches",
+    "bakery"
+   ],
+   "address": "2610 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.167107,
+   "lon": -80.4231,
+   "online_only": false,
+   "phone": "(540) 382-0970",
+   "website": "https://www.panerabread.com/en-us/cafe/locations/va/christiansburg/2610-n-franklin-street/",
+   "hours_note": "",
+   "description": "Sandwich shop at 2610 N Franklin St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Panera Bread official location page; OpenStreetMap",
+   "source_url": "https://www.panerabread.com/en-us/cafe/locations/va/christiansburg/2610-n-franklin-street/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0493",
+   "slug": "panda-express-blacksburg",
+   "name": "Panda Express (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "chinese"
+   ],
+   "address": "900 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.23193,
+   "lon": -80.431876,
+   "online_only": false,
+   "phone": "(540) 552-0261",
+   "website": "https://www.pandaexpress.com/locations/va/blacksburg/2680",
+   "hours_note": "",
+   "description": "Chinese restaurant at 900 Prices Fork Rd in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Panda Express official location page; OpenStreetMap",
+   "source_url": "https://www.pandaexpress.com/locations/va/blacksburg/2680",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0494",
+   "slug": "dairy-queen-oakvale-road-princeton",
+   "name": "Dairy Queen (Oakvale Road, Princeton)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "ice cream",
+    "burgers"
+   ],
+   "address": "519 Oakvale Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.3635,
+   "lon": -81.060752,
+   "online_only": false,
+   "phone": "(304) 425-3700",
+   "website": "https://www.dairyqueen.com/en-us/locations/wv/princeton/519-oakvale-rd/11825/",
+   "hours_note": "",
+   "description": "Ice cream and burger restaurant at 519 Oakvale Rd in Princeton.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Dairy Queen official location page; OpenStreetMap",
+   "source_url": "https://www.dairyqueen.com/en-us/locations/wv/princeton/519-oakvale-rd/11825/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0495",
+   "slug": "mcdonalds-blacksburg",
+   "name": "McDonald's (Blacksburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "burgers"
+   ],
+   "address": "110 Turner St NW",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.232775,
+   "lon": -80.418883,
+   "online_only": false,
+   "phone": "(540) 552-2667",
+   "website": "https://www.mcdonalds.com/us/en-us/location/va/blacksburg/110-turner-st/2514.html",
+   "hours_note": "",
+   "description": "Burger restaurant at 110 Turner St NW in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Restaurantji, December 2026; Storesinfo, October 2026; OpenStreetMap",
+   "source_url": "https://www.restaurantji.com/va/blacksburg/mcdonalds-/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0496",
+   "slug": "mcdonalds-north-franklin-street-christiansburg",
+   "name": "McDonald's (North Franklin Street, Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "burgers"
+   ],
+   "address": "1595 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.150672,
+   "lon": -80.414084,
+   "online_only": false,
+   "phone": "(540) 382-3477",
+   "website": "https://www.mcdonalds.com/us/en-us/location/5514.html",
+   "hours_note": "",
+   "description": "Burger restaurant at 1595 N Franklin St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Restaurantji, December 2026; Store Opening Hours; OpenStreetMap",
+   "source_url": "https://www.restaurantji.com/va/christiansburg/mcdonalds-/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0497",
+   "slug": "mcdonalds-roanoke-street-christiansburg",
+   "name": "McDonald's (Roanoke Street, Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "burgers"
+   ],
+   "address": "2385 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.136091,
+   "lon": -80.360891,
+   "online_only": false,
+   "phone": "(540) 382-4452",
+   "website": "https://www.mcdonalds.com/us/en-us/location/7863.html",
+   "hours_note": "",
+   "description": "Burger restaurant at 2385 Roanoke St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Restaurantji, December 2026; Grubhub, April 2026; OpenStreetMap",
+   "source_url": "https://www.restaurantji.com/va/christiansburg/mcdonalds-2/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0498",
+   "slug": "burger-king-west-main-street-christiansburg",
+   "name": "Burger King (West Main Street, Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "burgers"
+   ],
+   "address": "260 W Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.127308,
+   "lon": -80.411302,
+   "online_only": false,
+   "phone": "(540) 382-1770",
+   "website": "https://www.bk.com/",
+   "hours_note": "",
+   "description": "Burger restaurant at 260 W Main St in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Restaurantji, December 2026; Uber Eats; Apple Maps; OpenStreetMap",
+   "source_url": "https://www.restaurantji.com/va/christiansburg/burger-king-/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0499",
+   "slug": "burger-king-market-street-christiansburg",
+   "name": "Burger King (Market Street, Christiansburg)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "burgers"
+   ],
+   "address": "2680 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.166525,
+   "lon": -80.422003,
+   "online_only": false,
+   "phone": "(540) 381-1458",
+   "website": "https://burgerking.com/store-locator/store/restaurant_3776",
+   "hours_note": "",
+   "description": "Burger restaurant at 2680 Market St NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Burger King official location page; OpenStreetMap",
+   "source_url": "https://burgerking.com/store-locator/store/restaurant_3776",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0500",
+   "slug": "burger-king-dublin",
+   "name": "Burger King (Dublin)",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "burgers"
+   ],
+   "address": "4608 Cleburne Blvd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.081847,
+   "lon": -80.689957,
+   "online_only": false,
+   "phone": "(540) 674-1158",
+   "website": "https://www.bk.com/",
+   "hours_note": "",
+   "description": "Burger restaurant at 4608 Cleburne Blvd in Dublin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "FastFoodRestaurant",
+   "source": "Restaurantji, December 2026; Grubhub, February 2026; OpenStreetMap",
+   "source_url": "https://www.restaurantji.com/va/dublin/burger-king-/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0501",
+   "slug": "chinese-kitchen-blacksburg",
+   "name": "Chinese Kitchen",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "chinese"
+   ],
+   "address": "1409 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.247523,
+   "lon": -80.415181,
+   "online_only": false,
+   "phone": "(540) 552-7110",
+   "website": "https://www.chinesekitchenblacksburg.com/",
+   "hours_note": "",
+   "description": "Chinese restaurant at 1409 N Main St in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Chinese Kitchen official site; OpenStreetMap",
+   "source_url": "https://www.chinesekitchenblacksburg.com/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0502",
+   "slug": "draper-provisions-and-the-library-cafe-blacksburg",
+   "name": "Draper Provisions & The Library Caf\u00e9",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Cafes & coffee",
+    "Restaurants"
+   ],
+   "tags": [
+    "cafe",
+    "coffee"
+   ],
+   "address": "409 Draper Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.226443,
+   "lon": -80.411984,
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.draperprovisions.com/",
+   "hours_note": "",
+   "description": "Cafe and provisions shop at 409 Draper Rd in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "CafeOrCoffeeShop",
+   "source": "Draper Provisions & The Library Caf\u00e9 official site; OpenStreetMap",
+   "source_url": "https://www.draperprovisions.com/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0503",
+   "slug": "sicily-italian-and-mediterranean-grill-blacksburg",
+   "name": "Sicily Italian & Mediterranean Grill",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "italian",
+    "mediterranean"
+   ],
+   "address": "904 Prices Fork Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.231973,
+   "lon": -80.433872,
+   "online_only": false,
+   "phone": "(540) 315-9218",
+   "website": "https://www.sicilyitalianmediterraneangrill.com/",
+   "hours_note": "",
+   "description": "Italian and Mediterranean restaurant at 904 Prices Fork Rd in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Sicily Italian & Mediterranean Grill official site; OpenStreetMap",
+   "source_url": "https://www.sicilyitalianmediterraneangrill.com/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0504",
+   "slug": "yeah-siam-thai-blacksburg",
+   "name": "Yeah Siam Thai",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "thai"
+   ],
+   "address": "104 Jackson St NE",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.230275,
+   "lon": -80.41415,
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.yeahsiamthai.com/",
+   "hours_note": "",
+   "description": "Thai restaurant at 104 Jackson St NE in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Yeah Siam Thai official site; OpenStreetMap",
+   "source_url": "https://www.yeahsiamthai.com/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0505",
+   "slug": "empanadas-meraki-blacksburg",
+   "name": "Empanadas Meraki",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Restaurants"
+   ],
+   "tags": [
+    "empanadas"
+   ],
+   "address": "4237 Prices Fork Rd Ste C",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.208663,
+   "lon": -80.491438,
+   "online_only": false,
+   "phone": "(540) 577-2392",
+   "website": "https://www.empanadasmeraki.com/",
+   "hours_note": "",
+   "description": "Empanada restaurant at 4237 Prices Fork Rd Ste C in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Restaurant",
+   "source": "Empanadas Meraki official site",
+   "source_url": "https://www.empanadasmeraki.com/",
+   "date_verified": "2026-12-30",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0506",
+   "slug": "copper-hill-cakes-and-goodies-copper-hill",
+   "name": "Copper Hill Cakes & Goodies",
+   "categories": [
+    "food"
+   ],
+   "subcategories": [
+    "Bakeries"
+   ],
+   "tags": [
+    "bakery",
+    "cakes"
+   ],
+   "address": "8687 Floyd Hwy N",
+   "town": "Copper Hill",
+   "zip": "24079",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 37.081782,
+   "lon": -80.134105,
+   "online_only": false,
+   "phone": "(540) 651-5253",
+   "website": "http://www.chkake.com/",
+   "hours_note": "",
+   "description": "Custom cake bakery at 8687 Floyd Hwy N in Copper Hill.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Bakery",
+   "source": "Copper Hill Cakes & Goodies official site; Visit Floyd, September 2026",
+   "source_url": "http://www.chkake.com/",
    "date_verified": "2026-12-30",
    "status": "real"
   }
