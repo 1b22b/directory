@@ -89582,6 +89582,839 @@
    "source_url": "http://www.chkake.com/",
    "date_verified": "2026-12-30",
    "status": "real"
+  },
+  {
+   "id": "REAL-NI0507",
+   "slug": "rooted-by-lyon-family-farm-pulaski",
+   "name": "Rooted by Lyon Family Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farm stands"
+   ],
+   "tags": [
+    "farm stand",
+    "eggs",
+    "baked goods",
+    "produce"
+   ],
+   "address": "4271 Lee Hwy",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.094511,
+   "lon": -80.739851,
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open daily, 9 a.m. until dark (per farm posts, fall 2026)",
+   "description": "Self-service farm stand at 4271 Lee Highway in Pulaski selling produce, farm eggs, baked goods, jams and pickles from the family farm.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Rooted by Lyon Family Farm Facebook page posts (Sept-Nov 2026); Redfin address listing",
+   "source_url": "https://www.restaurants10.com/US/Pulaski/100612743076542/Rooted-by-Lyon-Family-Farm",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0508",
+   "slug": "draper-village-heritage-market",
+   "name": "Draper Village Heritage Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "monthly",
+    "artisans"
+   ],
+   "address": "2980 Brown Rd",
+   "town": "Draper",
+   "zip": "24324",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.000129,
+   "lon": -80.73904,
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "First Saturday of the month, 8 a.m.-1 p.m., April-December",
+   "description": "Monthly farmers and artisans market at Merc Farms, 2980 Brown Road in Draper, with produce, farm-raised meat, eggs, baked goods, jams and crafts, held the first Saturday of each month from April through December.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Marketspread listing; NRVNews (Oct 2026); Macaroni KID New River Valley orchard and farm market guide; Patriot Publishing (2025)",
+   "source_url": "https://marketspread.com/market/33025/draper-village-heritage-market/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0509",
+   "slug": "good-neighbor-market-dublin",
+   "name": "The Good Neighbor Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "monthly",
+    "vendors",
+    "live music"
+   ],
+   "address": "101 Dublin Park Rd",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.092336,
+   "lon": -80.682393,
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Last Friday of every month, evening (launched July 2026)",
+   "description": "Monthly farmers market at the Dublin Town Center, 101 Dublin Park Road in Dublin, with local vendors, food trucks and live music, held on the last Friday of each month.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "WDBJ7 (July 20, 2026); NRVNews (Oct 25, 2026)",
+   "source_url": "https://www.wdbj7.com/2026/07/20/grown-here-home-good-neighbor-market-brings-music-food-vendors-town-dublin/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0510",
+   "slug": "honaker-house-farm-draper",
+   "name": "Honaker House Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Meat & dairy"
+   ],
+   "tags": [
+    "beef",
+    "angus",
+    "farm"
+   ],
+   "address": "3137 Honaker Rd",
+   "town": "Draper",
+   "zip": "24324",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 36.995708,
+   "lon": -80.800063,
+   "online_only": false,
+   "phone": "(540) 440-0282",
+   "website": "https://www.honakerhousefarm.com",
+   "hours_note": "",
+   "description": "Family beef farm at 3137 Honaker Road in Draper selling locally raised Angus beef by the whole, half or quarter.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Farm website; Virginia Beef Directory (Virginia Cattlemen); NRV Food & Farm Guide",
+   "source_url": "https://www.honakerhousefarm.com",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0511",
+   "slug": "pulaski-livestock-market-dublin",
+   "name": "Pulaski Livestock Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [],
+   "tags": [
+    "livestock auction",
+    "cattle",
+    "livestock"
+   ],
+   "address": "5509 Banks Ave",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.097992,
+   "lon": -80.691939,
+   "online_only": false,
+   "phone": "(540) 674-5311",
+   "website": "https://www.pulaskilivestockmarket.com",
+   "hours_note": "Cattle sales 2nd and 4th Wednesdays at 6 p.m. and 3rd Saturday at 2:30 p.m.; small livestock sales monthly",
+   "description": "Livestock auction at 5509 Banks Avenue in Dublin, serving New River Valley cattle producers since 1963, with regular cattle sales and monthly small livestock sales.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Pulaski Livestock Market website (contact page and sale schedule, next sale Jan 13, 2027)",
+   "source_url": "https://www.pulaskilivestockmarket.com/contact",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0512",
+   "slug": "sunset-berry-farm-alderson",
+   "name": "Sunset Berry Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farm stands",
+    "CSAs"
+   ],
+   "tags": [
+    "u-pick",
+    "strawberries",
+    "csa",
+    "farm market",
+    "agritourism"
+   ],
+   "address": "791 Sunset School Rd",
+   "town": "Alderson",
+   "zip": "24910",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.679719,
+   "lon": -80.590441,
+   "online_only": false,
+   "phone": "(304) 646-3784",
+   "website": "https://sunsetberryfarmwv.com/",
+   "hours_note": "",
+   "description": "Family berry farm at 791 Sunset School Road near Alderson, on the Monroe County side of town, with u-pick strawberries, peaches and sunflowers, a CSA, the Appalachian Market and a family adventure park.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Farm website; WVU Extension agritourism guide; WV Department of Agriculture farmers market list; Visit Southern West Virginia events (Oct 2026)",
+   "source_url": "https://sunsetberryfarmwv.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0513",
+   "slug": "jarhead-farms-alderson",
+   "name": "JarHead Farms",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farm stands"
+   ],
+   "tags": [
+    "fruit",
+    "jams",
+    "veteran-owned",
+    "mobile market"
+   ],
+   "address": "13722 Wolf Creek Rd",
+   "town": "Alderson",
+   "zip": "24910",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.714414,
+   "lon": -80.649819,
+   "online_only": false,
+   "phone": "(304) 445-5464",
+   "website": "https://www.jarheadfarms.com/",
+   "hours_note": "",
+   "description": "Veteran-owned family fruit farm at 13722 Wolf Creek Road near Alderson in Monroe County, growing fruit and making jams, jellies, syrups and apple butter, and running a mobile market.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Farm website; WV Department of Agriculture farmers market list and WV Grown directory; The Real WV (May 2026)",
+   "source_url": "https://www.jarheadfarms.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0514",
+   "slug": "radford-plant-radford",
+   "name": "Radford Plant",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Nurseries"
+   ],
+   "tags": [
+    "houseplants",
+    "nursery",
+    "plants"
+   ],
+   "address": "101 Felix Dr",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "lat": 37.123597,
+   "lon": -80.540327,
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Mon-Fri 9 a.m.-3 p.m., Sat 9 a.m.-noon (Yahoo Local)",
+   "description": "Small plant nursery at 101 Felix Drive in Radford growing small-batch houseplants, with in-home plant consultations.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Yahoo Local listing; Yelp listing (updated Oct 2026); MapQuest listing",
+   "source_url": "https://local.yahoo.com/info-240881574-radford-plant-radford/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0515",
+   "slug": "blacksburg-post-office-university-city-blvd",
+   "name": "Blacksburg Post Office (University City Blvd)",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [
+    "post office",
+    "usps"
+   ],
+   "address": "909 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.236393,
+   "lon": -80.435449,
+   "online_only": false,
+   "phone": "(540) 552-2751",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30 a.m.-5 p.m., Sat 9:30 a.m.-1 p.m.",
+   "description": "U.S. Post Office at 909 University City Boulevard in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directory (postallocations.com); USPS owned facilities list (FOIA); OpenStreetMap",
+   "source_url": "https://www.postallocations.com/va/blacksburg/blacksburg",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0516",
+   "slug": "christiansburg-post-office-arbor-dr",
+   "name": "Christiansburg Post Office (Arbor Drive)",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [
+    "post office",
+    "usps"
+   ],
+   "address": "350 Arbor Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.168351,
+   "lon": -80.417295,
+   "online_only": false,
+   "phone": "(540) 382-8584",
+   "website": "",
+   "hours_note": "Mon-Fri 9 a.m.-5 p.m., Sat 9 a.m.-noon",
+   "description": "U.S. Post Office at 350 Arbor Drive in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directory (postofficefinder.org); USPS owned facilities list (FOIA); OpenStreetMap",
+   "source_url": "https://postofficefinder.org/va/montgomery/christiansburg/24073/christiansburg/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0517",
+   "slug": "downtown-christiansburg-post-office",
+   "name": "Downtown Christiansburg Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [
+    "post office",
+    "usps"
+   ],
+   "address": "2 E Main St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.130312,
+   "lon": -80.409081,
+   "online_only": false,
+   "phone": "(540) 382-7147",
+   "website": "",
+   "hours_note": "Mon-Fri 9 a.m.-1:30 p.m. and 2:30-4:30 p.m.",
+   "description": "U.S. Post Office at 2 E Main Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directories (postofficefinder.org; postofficedetails.com); USPS owned facilities list (FOIA); OpenStreetMap",
+   "source_url": "https://postofficefinder.org/va/montgomery/christiansburg/24073/downtown-christiansburg/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0518",
+   "slug": "shawsville-post-office",
+   "name": "Shawsville Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [
+    "post office",
+    "usps"
+   ],
+   "address": "6914 Roanoke Rd",
+   "town": "Shawsville",
+   "zip": "24162",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.168245,
+   "lon": -80.257428,
+   "online_only": false,
+   "phone": "(540) 268-2895",
+   "website": "",
+   "hours_note": "Mon-Fri 8:30 a.m.-12:30 p.m. and 1:30-4:30 p.m., Sat 8:30-11 a.m.",
+   "description": "U.S. Post Office at 6914 Roanoke Road in Shawsville.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directory (postallocations.com); USPS leased facilities list (FOIA); OpenStreetMap",
+   "source_url": "https://www.postallocations.com/va/shawsville/shawsville",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0519",
+   "slug": "elliston-post-office",
+   "name": "Elliston Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [
+    "post office",
+    "usps"
+   ],
+   "address": "9420 Roanoke Rd",
+   "town": "Elliston",
+   "zip": "24087",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.220779,
+   "lon": -80.228251,
+   "online_only": false,
+   "phone": "(540) 268-5767",
+   "website": "",
+   "hours_note": "Mon-Fri 8 a.m.-11:30 a.m. and 12:30-4:30 p.m., Sat 9-11 a.m.",
+   "description": "U.S. Post Office at 9420 Roanoke Road in Elliston.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directory (postofficefinder.org); USPS leased facilities list (FOIA); OpenStreetMap",
+   "source_url": "https://postofficefinder.org/va/montgomery/elliston/24087/elliston/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0520",
+   "slug": "riner-post-office",
+   "name": "Riner Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [
+    "post office",
+    "usps"
+   ],
+   "address": "3955 Riner Rd",
+   "town": "Riner",
+   "zip": "24149",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.067185,
+   "lon": -80.44191,
+   "online_only": false,
+   "phone": "(540) 382-7530",
+   "website": "",
+   "hours_note": "Mon-Fri 8 a.m.-noon and 1-4:30 p.m., Sat 8-11 a.m.",
+   "description": "U.S. Post Office at 3955 Riner Road in Riner.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directory (postofficefinder.org); USPS leased facilities list (FOIA); OpenStreetMap",
+   "source_url": "https://postofficefinder.org/va/montgomery/riner/24149/riner/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0521",
+   "slug": "pilot-post-office",
+   "name": "Pilot Post Office",
+   "categories": [
+    "gov"
+   ],
+   "subcategories": [
+    "Post offices"
+   ],
+   "tags": [
+    "post office",
+    "usps"
+   ],
+   "address": "5044 Pilot Rd",
+   "town": "Pilot",
+   "zip": "24138",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.053485,
+   "lon": -80.359439,
+   "online_only": false,
+   "phone": "(540) 382-8321",
+   "website": "",
+   "hours_note": "Mon-Sat 10 a.m.-2 p.m.",
+   "description": "U.S. Post Office at 5044 Pilot Road in Pilot.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PostOffice",
+   "source": "Post office directory (postallocations.com); USPS leased facilities list (FOIA); OpenStreetMap",
+   "source_url": "https://www.postallocations.com/va/pilot/pilot",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0522",
+   "slug": "southern-team-nissan-of-new-river-valley",
+   "name": "Southern Team Nissan of New River Valley",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Dealers"
+   ],
+   "tags": [
+    "nissan",
+    "new cars",
+    "used cars",
+    "service"
+   ],
+   "address": "2130 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.158275,
+   "lon": -80.419341,
+   "online_only": false,
+   "phone": "(540) 385-4256",
+   "website": "",
+   "hours_note": "",
+   "description": "Nissan dealership at 2130 North Franklin Street in Christiansburg, with new and used vehicles and a service department.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoDealer",
+   "source": "Cars.com dealer page; Nissan USA dealer listing; OpenStreetMap",
+   "source_url": "https://www.cars.com/dealers/6000945/southern-team-nissan-of-new-river-valley/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0523",
+   "slug": "autozone-christiansburg",
+   "name": "AutoZone (Christiansburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Auto parts"
+   ],
+   "tags": [
+    "auto parts",
+    "batteries"
+   ],
+   "address": "1100 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.134805,
+   "lon": -80.387703,
+   "online_only": false,
+   "phone": "(540) 382-8678",
+   "website": "https://www.autozone.com/locations/va/christiansburg/1100-roanoke-st.html",
+   "hours_note": "",
+   "description": "AutoZone auto parts store (store #2014) at 1100 Roanoke Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "AutoZone official store page; OpenStreetMap",
+   "source_url": "https://www.autozone.com/locations/va/christiansburg/1100-roanoke-st.html",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0524",
+   "slug": "discount-tire-christiansburg",
+   "name": "Discount Tire (Christiansburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires"
+   ],
+   "tags": [
+    "tires",
+    "wheels"
+   ],
+   "address": "2175 N Franklin St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.159318,
+   "lon": -80.419452,
+   "online_only": false,
+   "phone": "(540) 251-8103",
+   "website": "https://www.discounttire.com/store/va/christiansburg/s/2402/",
+   "hours_note": "",
+   "description": "Discount Tire tire and wheel store at 2175 North Franklin Street in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Discount Tire official store page; News Messenger (Aug 2025); OpenStreetMap",
+   "source_url": "https://www.discounttire.com/store/va/christiansburg/s/2402/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0525",
+   "slug": "ntb-christiansburg",
+   "name": "NTB Tire & Service Centers (Christiansburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Tires",
+    "Repair & service"
+   ],
+   "tags": [
+    "tires",
+    "auto repair"
+   ],
+   "address": "400 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.161623,
+   "lon": -80.431419,
+   "online_only": false,
+   "phone": "(540) 418-6191",
+   "website": "https://www.ntb.com/store/va/christiansburg/400-peppers-fry-rd-nw-24073/4537",
+   "hours_note": "",
+   "description": "NTB tire and auto service center at 400 Peppers Ferry Road NW in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "NTB official store page; OpenStreetMap",
+   "source_url": "https://www.ntb.com/store/va/christiansburg/400-peppers-fry-rd-nw-24073/4537",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0526",
+   "slug": "take-5-oil-change-christiansburg",
+   "name": "Take 5 Oil Change (Christiansburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "oil change",
+    "auto service"
+   ],
+   "address": "195 Peppers Ferry Rd NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.163258,
+   "lon": -80.427059,
+   "online_only": false,
+   "phone": "(540) 795-2225",
+   "website": "https://www.take5.com/locations/virginia/christiansburg/31196/",
+   "hours_note": "Mon-Fri 7 a.m.-8 p.m., Sat 8 a.m.-7 p.m., Sun 9 a.m.-5 p.m.",
+   "description": "Take 5 Oil Change (shop #1196) at 195 Peppers Ferry Road NW in Christiansburg, offering stay-in-your-car oil changes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Take 5 official location page; OpenStreetMap",
+   "source_url": "https://www.take5.com/locations/virginia/christiansburg/31196/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0527",
+   "slug": "caliber-collision-blacksburg",
+   "name": "Caliber Collision (Blacksburg)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "collision repair",
+    "auto body"
+   ],
+   "address": "1200 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.241627,
+   "lon": -80.417905,
+   "online_only": false,
+   "phone": "(540) 232-9700",
+   "website": "https://www.caliber.com/find-a-location/blacksburg",
+   "hours_note": "Mon-Fri 7:30 a.m.-5:30 p.m.",
+   "description": "Caliber Collision auto body and collision repair shop at 1200 North Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Caliber Collision official location page; OpenStreetMap",
+   "source_url": "https://www.caliber.com/find-a-location/blacksburg",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0528",
+   "slug": "aa-automatic-transmissions-christiansburg",
+   "name": "AA Automatic Transmissions",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "transmission repair",
+    "auto repair"
+   ],
+   "address": "591 Depot St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.141015,
+   "lon": -80.405194,
+   "online_only": false,
+   "phone": "(540) 382-5959",
+   "website": "https://aaautomatictransmissions.com/",
+   "hours_note": "",
+   "description": "Transmission repair and full-service auto care shop at 591 Depot Street NE in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website; OpenStreetMap",
+   "source_url": "https://aaautomatictransmissions.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0529",
+   "slug": "bibb-auto-repair-and-diesel-christiansburg",
+   "name": "Bibb Auto Repair & Diesel",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service"
+   ],
+   "tags": [
+    "auto repair",
+    "diesel",
+    "veteran-owned"
+   ],
+   "address": "1990 Palmer St NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.15702,
+   "lon": -80.41762,
+   "online_only": false,
+   "phone": "(540) 240-3117",
+   "website": "https://www.bibbautorepair.com/",
+   "hours_note": "",
+   "description": "Veteran-owned auto and diesel repair shop at 1990 Palmer Street NW in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website",
+   "source_url": "https://www.bibbautorepair.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0530",
+   "slug": "e-and-e-automotive-shawsville",
+   "name": "E & E Automotive",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Repair & service",
+    "Towing"
+   ],
+   "tags": [
+    "auto repair",
+    "towing"
+   ],
+   "address": "6453 Roanoke Rd",
+   "town": "Shawsville",
+   "zip": "24162",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.171124,
+   "lon": -80.270333,
+   "online_only": false,
+   "phone": "(540) 268-1202",
+   "website": "https://eandeautomotive.com/",
+   "hours_note": "",
+   "description": "Family-owned auto repair and towing shop at 6453 Roanoke Road in Shawsville, serving Montgomery County since 2000.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoRepair",
+   "source": "Business website; OpenStreetMap",
+   "source_url": "https://eandeautomotive.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
   }
  ]
 }

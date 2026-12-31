@@ -191,7 +191,7 @@ Shopping & Retail,(no subcategory),"Monroe County, West Virginia",2,2026-12-14
 Shopping & Retail,(no subcategory),"Summers County, West Virginia",0,
 Auto,Repair & service,"Giles County, Virginia",6,2026-12-14
 Auto,Repair & service,"Pulaski County, Virginia",0,
-Auto,Repair & service,"Montgomery County, Virginia",10,2026-12-14
+Auto,Repair & service,"Montgomery County, Virginia",16,2026-12-31
 Auto,Repair & service,"Floyd County, Virginia",5,2026-12-14
 Auto,Repair & service,"City of Radford, Virginia",0,
 Auto,Repair & service,"Tazewell County, Virginia",27,2026-12-14
@@ -201,7 +201,7 @@ Auto,Repair & service,"Monroe County, West Virginia",5,2026-12-14
 Auto,Repair & service,"Summers County, West Virginia",1,2026-12-26
 Auto,Dealers,"Giles County, Virginia",1,2026-12-14
 Auto,Dealers,"Pulaski County, Virginia",1,2026-12-26
-Auto,Dealers,"Montgomery County, Virginia",4,2026-12-14
+Auto,Dealers,"Montgomery County, Virginia",5,2026-12-31
 Auto,Dealers,"Floyd County, Virginia",3,2026-12-26
 Auto,Dealers,"City of Radford, Virginia",0,
 Auto,Dealers,"Tazewell County, Virginia",13,2026-12-26
@@ -211,7 +211,7 @@ Auto,Dealers,"Monroe County, West Virginia",0,
 Auto,Dealers,"Summers County, West Virginia",0,
 Auto,Auto parts,"Giles County, Virginia",1,2026-12-14
 Auto,Auto parts,"Pulaski County, Virginia",0,
-Auto,Auto parts,"Montgomery County, Virginia",4,2026-12-14
+Auto,Auto parts,"Montgomery County, Virginia",5,2026-12-31
 Auto,Auto parts,"Floyd County, Virginia",1,2026-12-14
 Auto,Auto parts,"City of Radford, Virginia",0,
 Auto,Auto parts,"Tazewell County, Virginia",7,2026-12-14
@@ -221,7 +221,7 @@ Auto,Auto parts,"Monroe County, West Virginia",1,2026-12-14
 Auto,Auto parts,"Summers County, West Virginia",1,2026-12-26
 Auto,Tires,"Giles County, Virginia",2,2026-12-14
 Auto,Tires,"Pulaski County, Virginia",0,
-Auto,Tires,"Montgomery County, Virginia",3,2026-12-14
+Auto,Tires,"Montgomery County, Virginia",5,2026-12-31
 Auto,Tires,"Floyd County, Virginia",2,2026-12-14
 Auto,Tires,"City of Radford, Virginia",0,
 Auto,Tires,"Tazewell County, Virginia",7,2026-12-14
@@ -231,7 +231,7 @@ Auto,Tires,"Monroe County, West Virginia",1,2026-12-14
 Auto,Tires,"Summers County, West Virginia",0,
 Auto,Towing,"Giles County, Virginia",2,2026-12-14
 Auto,Towing,"Pulaski County, Virginia",0,
-Auto,Towing,"Montgomery County, Virginia",3,2026-12-14
+Auto,Towing,"Montgomery County, Virginia",4,2026-12-31
 Auto,Towing,"Floyd County, Virginia",1,2026-12-14
 Auto,Towing,"City of Radford, Virginia",0,
 Auto,Towing,"Tazewell County, Virginia",4,2026-12-14
@@ -630,7 +630,7 @@ Health & Wellness,(no subcategory),"Mercer County, West Virginia",0,
 Health & Wellness,(no subcategory),"Monroe County, West Virginia",0,
 Health & Wellness,(no subcategory),"Summers County, West Virginia",0,
 Farms & Markets,Farmers markets,"Giles County, Virginia",2,2026-12-14
-Farms & Markets,Farmers markets,"Pulaski County, Virginia",1,2026-12-14
+Farms & Markets,Farmers markets,"Pulaski County, Virginia",3,2026-12-31
 Farms & Markets,Farmers markets,"Montgomery County, Virginia",2,2026-12-14
 Farms & Markets,Farmers markets,"Floyd County, Virginia",1,2026-12-14
 Farms & Markets,Farmers markets,"City of Radford, Virginia",1,2026-12-14
@@ -640,14 +640,14 @@ Farms & Markets,Farmers markets,"Mercer County, West Virginia",0,
 Farms & Markets,Farmers markets,"Monroe County, West Virginia",0,
 Farms & Markets,Farmers markets,"Summers County, West Virginia",1,2026-12-26
 Farms & Markets,Farm stands,"Giles County, Virginia",1,2026-12-21
-Farms & Markets,Farm stands,"Pulaski County, Virginia",0,
+Farms & Markets,Farm stands,"Pulaski County, Virginia",1,2026-12-31
 Farms & Markets,Farm stands,"Montgomery County, Virginia",0,
 Farms & Markets,Farm stands,"Floyd County, Virginia",1,2026-12-21
 Farms & Markets,Farm stands,"City of Radford, Virginia",0,
 Farms & Markets,Farm stands,"Tazewell County, Virginia",0,
 Farms & Markets,Farm stands,"Bland County, Virginia",1,2026-12-26
 Farms & Markets,Farm stands,"Mercer County, West Virginia",0,
-Farms & Markets,Farm stands,"Monroe County, West Virginia",0,
+Farms & Markets,Farm stands,"Monroe County, West Virginia",2,2026-12-31
 Farms & Markets,Farm stands,"Summers County, West Virginia",1,2026-12-26
 Farms & Markets,CSAs,"Giles County, Virginia",0,
 Farms & Markets,CSAs,"Pulaski County, Virginia",0,
@@ -657,7 +657,7 @@ Farms & Markets,CSAs,"City of Radford, Virginia",0,
 Farms & Markets,CSAs,"Tazewell County, Virginia",0,
 Farms & Markets,CSAs,"Bland County, Virginia",0,
 Farms & Markets,CSAs,"Mercer County, West Virginia",0,
-Farms & Markets,CSAs,"Monroe County, West Virginia",0,
+Farms & Markets,CSAs,"Monroe County, West Virginia",1,2026-12-31
 Farms & Markets,CSAs,"Summers County, West Virginia",0,
 Farms & Markets,Orchards,"Giles County, Virginia",0,
 Farms & Markets,Orchards,"Pulaski County, Virginia",0,
@@ -670,7 +670,7 @@ Farms & Markets,Orchards,"Mercer County, West Virginia",0,
 Farms & Markets,Orchards,"Monroe County, West Virginia",0,
 Farms & Markets,Orchards,"Summers County, West Virginia",0,
 Farms & Markets,Meat & dairy,"Giles County, Virginia",0,
-Farms & Markets,Meat & dairy,"Pulaski County, Virginia",0,
+Farms & Markets,Meat & dairy,"Pulaski County, Virginia",1,2026-12-31
 Farms & Markets,Meat & dairy,"Montgomery County, Virginia",0,
 Farms & Markets,Meat & dairy,"Floyd County, Virginia",0,
 Farms & Markets,Meat & dairy,"City of Radford, Virginia",0,
@@ -683,14 +683,14 @@ Farms & Markets,Nurseries,"Giles County, Virginia",1,2026-12-21
 Farms & Markets,Nurseries,"Pulaski County, Virginia",0,
 Farms & Markets,Nurseries,"Montgomery County, Virginia",1,2026-12-21
 Farms & Markets,Nurseries,"Floyd County, Virginia",2,2026-12-21
-Farms & Markets,Nurseries,"City of Radford, Virginia",0,
+Farms & Markets,Nurseries,"City of Radford, Virginia",1,2026-12-31
 Farms & Markets,Nurseries,"Tazewell County, Virginia",1,2026-12-21
 Farms & Markets,Nurseries,"Bland County, Virginia",0,
 Farms & Markets,Nurseries,"Mercer County, West Virginia",1,2026-12-21
 Farms & Markets,Nurseries,"Monroe County, West Virginia",0,
 Farms & Markets,Nurseries,"Summers County, West Virginia",0,
 Farms & Markets,(no subcategory),"Giles County, Virginia",3,2026-12-21
-Farms & Markets,(no subcategory),"Pulaski County, Virginia",0,
+Farms & Markets,(no subcategory),"Pulaski County, Virginia",1,2026-12-31
 Farms & Markets,(no subcategory),"Montgomery County, Virginia",2,2026-12-21
 Farms & Markets,(no subcategory),"Floyd County, Virginia",2,2026-12-21
 Farms & Markets,(no subcategory),"City of Radford, Virginia",0,
@@ -941,7 +941,7 @@ Government Offices & Services,Law enforcement,"Monroe County, West Virginia",2,2
 Government Offices & Services,Law enforcement,"Summers County, West Virginia",2,2026-12-26
 Government Offices & Services,Post offices,"Giles County, Virginia",3,2026-12-24
 Government Offices & Services,Post offices,"Pulaski County, Virginia",0,
-Government Offices & Services,Post offices,"Montgomery County, Virginia",1,2026-12-14
+Government Offices & Services,Post offices,"Montgomery County, Virginia",8,2026-12-31
 Government Offices & Services,Post offices,"Floyd County, Virginia",5,2026-12-14
 Government Offices & Services,Post offices,"City of Radford, Virginia",0,
 Government Offices & Services,Post offices,"Tazewell County, Virginia",14,2026-12-26
