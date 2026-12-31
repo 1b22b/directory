@@ -8405,7 +8405,8 @@
     "recreation"
    ],
    "subcategories": [
-    "Sports & recreation centers"
+    "Sports & recreation centers",
+    "Senior services"
    ],
    "tags": [],
    "address": "1600 N Franklin St",
@@ -8924,7 +8925,8 @@
     "recreation"
    ],
    "subcategories": [
-    "Sports & recreation centers"
+    "Sports & recreation centers",
+    "Senior services"
    ],
    "tags": [
     "rec center",
@@ -17286,10 +17288,12 @@
     "community"
    ],
    "subcategories": [
-    "Churches & faith groups"
+    "Churches & faith groups",
+    "Youth & family"
    ],
    "tags": [
-    "church"
+    "church",
+    "before and after school program"
    ],
    "address": "1820 2nd St",
    "town": "Radford",
@@ -17300,7 +17304,7 @@
    "phone": "(540) 639-6287",
    "website": "https://compassionradford.cc/",
    "hours_note": "",
-   "description": "Church on Second Street in Radford, formerly listed as Radford Worship Center.",
+   "description": "Church on Second Street in Radford, formerly listed as Radford Worship Center, and home of the R.O.C.K. Club before-school, after-school and summer program for children.",
    "photos": [],
    "photo": "img/placeholder-nrv-business-thumb.svg",
    "schema_type": "PlaceOfWorship",
@@ -66203,7 +66207,8 @@
     "community"
    ],
    "subcategories": [
-    "Nonprofits"
+    "Nonprofits",
+    "Youth & family"
    ],
    "tags": [
     "extension",
@@ -66761,7 +66766,8 @@
     "community"
    ],
    "subcategories": [
-    "Nonprofits"
+    "Nonprofits",
+    "Youth & family"
    ],
    "tags": [
     "extension",
@@ -90413,6 +90419,2506 @@
    "schema_type": "AutoRepair",
    "source": "Business website; OpenStreetMap",
    "source_url": "https://eandeautomotive.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0531",
+   "slug": "giles-county-wellness-center-narrows",
+   "name": "Giles County Wellness Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "fitness center",
+    "group exercise",
+    "senior fitness"
+   ],
+   "address": "140 Clendennin Rd",
+   "town": "Narrows",
+   "zip": "24124",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.355082,
+   "lon": -80.765209,
+   "online_only": false,
+   "phone": "(540) 921-4292",
+   "website": "https://gilescountywellness.com/GCWC/",
+   "hours_note": "Mon-Thu 5:30 a.m.-10 p.m., Fri 5:30 a.m.-9 p.m., Sat 9 a.m.-4 p.m., Sun noon-6 p.m.",
+   "description": "County fitness center at 140 Clendennin Road in Narrows with cardio equipment, strength training and free weights, group exercise and senior fitness classes, locker rooms and child care.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "VirginiaNavigator program listing; Giles County Wellness Center website; Yelp listing",
+   "source_url": "https://seniornavigator.org/program/36237/exercise-yoga-boot-camp-strength-training-fitness",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0532",
+   "slug": "ymca-of-pulaski-county",
+   "name": "YMCA of Pulaski County",
+   "categories": [
+    "health",
+    "recreation",
+    "community"
+   ],
+   "subcategories": [
+    "Fitness",
+    "Sports & recreation centers",
+    "Youth & family"
+   ],
+   "tags": [
+    "ymca",
+    "gym",
+    "pool",
+    "fitness classes",
+    "child care",
+    "youth programs"
+   ],
+   "address": "615 Oakhurst Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.062396,
+   "lon": -80.765557,
+   "online_only": false,
+   "phone": "(540) 980-3671",
+   "website": "https://www.pulaskiymca.org/",
+   "hours_note": "Mon-Fri 5:30 a.m.-8 p.m., Sat 7:30 a.m.-5 p.m., Sun 12:30-5 p.m.",
+   "description": "YMCA at 615 Oakhurst Avenue in Pulaski, formerly the Hensel Eckman YMCA, with a fitness center, pool, aerobics center and racquetball, plus swim lessons, youth programs and a child development center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "YMCA of Pulaski County website; YMCA of the USA location page (Nov 2026); SeniorNavigator exercise classes listing",
+   "source_url": "https://www.pulaskiymca.org/branch/pulaski/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0533",
+   "slug": "dublin-fitness-center-dublin",
+   "name": "Dublin Fitness Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym"
+   ],
+   "address": "123 Broad St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.10356,
+   "lon": -80.689543,
+   "online_only": false,
+   "phone": "(540) 674-4826",
+   "website": "https://www.dublinfitnesscenter.com/",
+   "hours_note": "",
+   "description": "24/7 gym at 123 Broad Street in Dublin with month-to-month memberships and no contracts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Dublin Fitness Center website; Yelp listing (updated Sept 2026)",
+   "source_url": "https://www.dublinfitnesscenter.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0534",
+   "slug": "anytime-fitness-fairlawn",
+   "name": "Anytime Fitness (Fairlawn)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym",
+    "personal training"
+   ],
+   "address": "7339 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.147109,
+   "lon": -80.588184,
+   "online_only": false,
+   "phone": "(540) 633-3004",
+   "website": "https://www.anytimefitness.com/gyms/2738/fairlawn-va-24141/",
+   "hours_note": "Open 24 hours",
+   "description": "24-hour Anytime Fitness gym at 7339 Lee Highway in Fairlawn, Pulaski County, with cardio and strength equipment and coaching.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Anytime Fitness location listing; OpenStreetMap; business directory listing (Dec 2026)",
+   "source_url": "https://www.anytimefitness.com/gyms/2738/fairlawn-va-24141/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0535",
+   "slug": "workout-anytime-radford-fairlawn",
+   "name": "Workout Anytime (Radford-Fairlawn)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym",
+    "free weights"
+   ],
+   "address": "7478 Lee Hwy",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.142549,
+   "lon": -80.579747,
+   "online_only": false,
+   "phone": "(540) 838-2101",
+   "website": "https://workoutanytime.com/radford-fairlawn/",
+   "hours_note": "",
+   "description": "Workout Anytime gym in Fairlawn Plaza at 7478 Lee Highway in Fairlawn, Pulaski County, with cardio equipment, free weights and 24-hour member access.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Workout Anytime official location page; Gymstracker listing (Oct 2026)",
+   "source_url": "https://workoutanytime.com/radford-fairlawn/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0536",
+   "slug": "iron-for-zion-training-center-fairlawn",
+   "name": "Iron for Zion Training Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "personal training",
+    "boot camp",
+    "group fitness"
+   ],
+   "address": "7318 Peppers Ferry Blvd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.147923,
+   "lon": -80.585075,
+   "online_only": false,
+   "phone": "",
+   "website": "https://ironforzion.com/",
+   "hours_note": "",
+   "description": "Personal training and group fitness studio at 7318 Peppers Ferry Boulevard in Fairlawn, Pulaski County, offering boot camp, group classes and strength and cardio equipment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Iron for Zion website; Yelp listing (updated Dec 2026)",
+   "source_url": "https://ironforzion.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0537",
+   "slug": "center-stage-dance-pulaski",
+   "name": "Center Stage Dance",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "dance studio",
+    "dance classes",
+    "youth dance"
+   ],
+   "address": "44 4th St NW",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.049965,
+   "lon": -80.780962,
+   "online_only": false,
+   "phone": "(540) 980-0632",
+   "website": "https://www.csds.dance/",
+   "hours_note": "",
+   "description": "Dance studio at 44 Fourth Street Northwest in Pulaski offering dance classes for children and adults.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Center Stage Dance Studio website; 411.info dance studio directory; business listing (Nov 2026)",
+   "source_url": "https://www.csds.dance/classes",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0538",
+   "slug": "tinsley-kenpo-karate-and-fitness-pulaski",
+   "name": "Tinsley Kenpo Karate & Fitness",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "martial arts",
+    "kenpo",
+    "jiu-jitsu",
+    "fitness"
+   ],
+   "address": "12 W Main St",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.047834,
+   "lon": -80.780233,
+   "online_only": false,
+   "phone": "(540) 750-3746",
+   "website": "",
+   "hours_note": "",
+   "description": "Martial arts school at 12 West Main Street in Pulaski teaching combative Kenpo and Brazilian jiu-jitsu, with fitness training.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Yelp listing (updated Sept 2026); MapQuest listing; ChamberofCommerce.com listing",
+   "source_url": "https://www.yelp.com/biz/tinsley-kenpo-karate-and-fitness-pulaski-4",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0539",
+   "slug": "floyd-fitness-floyd",
+   "name": "Floyd Fitness",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "personal training",
+    "sauna"
+   ],
+   "address": "119 Parkview Rd NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.921838,
+   "lon": -80.323443,
+   "online_only": false,
+   "phone": "(540) 745-7867",
+   "website": "https://www.floydfitness.com/",
+   "hours_note": "Mon-Fri 8 a.m.-8 p.m., Sat 9 a.m.-noon, Sun closed",
+   "description": "Community gym at 119 Parkview Road Northeast in Floyd, founded in 2008, with strength and cardio equipment, personal training and a sauna.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Floyd Fitness website; Yelp listing (updated Sept 2026)",
+   "source_url": "https://www.floydfitness.com/our-team",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0540",
+   "slug": "four-seasons-ymca-tazewell",
+   "name": "Four Seasons YMCA",
+   "categories": [
+    "health",
+    "recreation",
+    "community"
+   ],
+   "subcategories": [
+    "Fitness",
+    "Sports & recreation centers",
+    "Youth & family"
+   ],
+   "tags": [
+    "ymca",
+    "gym",
+    "pool",
+    "youth programs"
+   ],
+   "address": "106 Gratton Rd",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.124082,
+   "lon": -81.48622,
+   "online_only": false,
+   "phone": "(276) 979-0280",
+   "website": "https://fsymca.org/",
+   "hours_note": "",
+   "description": "Chartered YMCA at 106 Gratton Road in Tazewell, open since 2009, with a swimming pool, gym and programs for all ages, serving Tazewell County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Four Seasons YMCA website (Tazewell branch page); Yelp Tazewell County gyms list; OpenStreetMap",
+   "source_url": "https://fsymca.org/tazewell-branch",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0541",
+   "slug": "anytime-fitness-bluefield-va",
+   "name": "Anytime Fitness (Bluefield, VA)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym",
+    "personal training"
+   ],
+   "address": "537 Commerce Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.239348,
+   "lon": -81.249174,
+   "online_only": false,
+   "phone": "(276) 322-7781",
+   "website": "https://www.anytimefitness.com/locations/bluefield-virginia-3909",
+   "hours_note": "Open 24 hours",
+   "description": "24-hour Anytime Fitness gym at 537 Commerce Drive in Bluefield, Virginia, with cardio and strength equipment and coaching.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Anytime Fitness official location page (Oct 2026); OpenStreetMap",
+   "source_url": "https://www.anytimefitness.com/locations/bluefield-virginia-3909",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0542",
+   "slug": "elite-fitness-richlands",
+   "name": "Elite Fitness (Richlands)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym",
+    "locally owned"
+   ],
+   "address": "2010 2nd St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.095718,
+   "lon": -81.801469,
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Locally owned 24-hour gym at 2010 Second Street in Richlands with strength and cardio equipment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Yelp listing (updated Oct 2026); Gym Navigator (reviews Aug 2026); MapQuest listing",
+   "source_url": "https://www.yelp.com/biz/elite-fitness-richlands",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0543",
+   "slug": "kinetix-fitness-cedar-bluff",
+   "name": "Kinetix Fitness",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym",
+    "physical therapy"
+   ],
+   "address": "177 Wellness Dr",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.068129,
+   "lon": -81.761753,
+   "online_only": false,
+   "phone": "(276) 964-4018",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "24-hour fitness gym at 177 Wellness Drive in Cedar Bluff, operated alongside Claypool Hill Physical Therapy.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "SeniorNavigator listing (Nov 2026); GymBird Richlands gym list; OpenStreetMap (Wellness Drive)",
+   "source_url": "https://seniornavigator.org/program/18072/physical-therapy-and-kinetix-fitness-gym",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0544",
+   "slug": "weight-club-blacksburg",
+   "name": "Blacksburg Health and Fitness at the Weight Club",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "fitness center",
+    "weight training"
+   ],
+   "address": "801 University City Blvd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.234415,
+   "lon": -80.433433,
+   "online_only": false,
+   "phone": "(540) 951-2949",
+   "website": "https://www.theweightclub.com/",
+   "hours_note": "",
+   "description": "Gym at 801 University City Boulevard in Blacksburg offering weight training, cardio equipment and fitness programs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "The Weight Club website (join page); Yelp Blacksburg gyms list; 411.info directory",
+   "source_url": "https://www.theweightclub.com/join",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0545",
+   "slug": "anytime-fitness-blacksburg",
+   "name": "Anytime Fitness (Blacksburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym",
+    "personal training"
+   ],
+   "address": "1480 S Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.21425,
+   "lon": -80.400566,
+   "online_only": false,
+   "phone": "(540) 951-1340",
+   "website": "https://www.anytimefitness.com/locations/blacksburg-virginia-2737",
+   "hours_note": "Open 24 hours",
+   "description": "24-hour Anytime Fitness gym at 1480 South Main Street in Blacksburg with cardio and strength equipment and coaching.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Anytime Fitness official location page (Dec 2026); Gym.com listing (Dec 2026)",
+   "source_url": "https://www.anytimefitness.com/locations/blacksburg-virginia-2737",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0546",
+   "slug": "ymca-at-virginia-tech-blacksburg",
+   "name": "YMCA at Virginia Tech",
+   "categories": [
+    "health",
+    "community"
+   ],
+   "subcategories": [
+    "Fitness",
+    "Youth & family"
+   ],
+   "tags": [
+    "ymca",
+    "community programs",
+    "youth programs",
+    "fitness"
+   ],
+   "address": "1000 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.239148,
+   "lon": -80.419857,
+   "online_only": false,
+   "phone": "(540) 552-2633",
+   "website": "https://vtymca.org/",
+   "hours_note": "",
+   "description": "Independent nonprofit YMCA at 1000 North Main Street in Blacksburg, serving the New River Valley community since 1873 with youth, family and community programs; its thrift shop is next door.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "YMCA at Virginia Tech website; WFXR (Nov 2023); OpenStreetMap",
+   "source_url": "https://vtymca.org/about-us/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0547",
+   "slug": "blacksburg-aquatic-center",
+   "name": "Blacksburg Aquatic Center",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "indoor pool",
+    "swim lessons",
+    "lap swimming",
+    "hot tub",
+    "sauna"
+   ],
+   "address": "625 Patrick Henry Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.242666,
+   "lon": -80.409887,
+   "online_only": false,
+   "phone": "(540) 443-1120",
+   "website": "https://www.blacksburg.gov/residents/parks-and-recreation/aquatic-center",
+   "hours_note": "",
+   "description": "Town of Blacksburg indoor aquatic center at 625 Patrick Henry Drive with a six-lane lap pool, swim lessons, public swim times, a hot tub and sauna.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Town of Blacksburg Aquatic Center page and facility directory (Dec 2026); OpenStreetMap",
+   "source_url": "https://www.blacksburg.gov/Home/Components/FacilityDirectory/FacilityDirectory/10/2359?seldept=7&sortn=FCName&sortd=asc",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0548",
+   "slug": "blacksburg-community-center",
+   "name": "Blacksburg Community Center",
+   "categories": [
+    "recreation",
+    "community"
+   ],
+   "subcategories": [
+    "Sports & recreation centers",
+    "Senior services"
+   ],
+   "tags": [
+    "community center",
+    "fitness classes",
+    "senior center",
+    "basketball",
+    "meeting rooms"
+   ],
+   "address": "725 Patrick Henry Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.244091,
+   "lon": -80.411167,
+   "online_only": false,
+   "phone": "(540) 443-1140",
+   "website": "https://www.blacksburg.gov/departments/departments-l-z/parks-and-recreation/programs/community-center",
+   "hours_note": "Mon-Fri 8 a.m.-9 p.m., Sat 8 a.m.-5 p.m.",
+   "description": "Town of Blacksburg community center at 725 Patrick Henry Drive, the largest facility run by Blacksburg Parks and Recreation, with fitness classes, basketball courts, meeting rooms and the Blacksburg Senior Center.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Town of Blacksburg Community Center page (Dec 2026); VirginiaNavigator senior center listing (Sept 2026)",
+   "source_url": "https://www.blacksburg.gov/departments/departments-l-z/parks-and-recreation/programs/community-center",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0549",
+   "slug": "very-good-gym-christiansburg",
+   "name": "Very Good Gym",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym",
+    "free weights"
+   ],
+   "address": "200 Midway Plaza Dr NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.175377,
+   "lon": -80.421622,
+   "online_only": false,
+   "phone": "(540) 251-5069",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "Locally owned 24-hour gym at 200 Midway Plaza Drive Northwest in Christiansburg with free weights, strength and cardio equipment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Yelp Christiansburg gyms list; localgymsandfitness listing (Nov 2026); MapQuest listing",
+   "source_url": "https://www.localgymsandfitness.com/US/Christiansburg/111019595362894/Very-Good-Gym",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0550",
+   "slug": "planet-fitness-christiansburg",
+   "name": "Planet Fitness (Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "fitness center",
+    "cardio"
+   ],
+   "address": "782 New River Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.167572,
+   "lon": -80.427916,
+   "online_only": false,
+   "phone": "(540) 385-0350",
+   "website": "https://www.planetfitness.com/",
+   "hours_note": "",
+   "description": "Planet Fitness gym at 782 New River Road in Christiansburg with cardio and strength equipment and group fitness.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Yelp listing (updated Dec 2026); Gym.com listing (Dec 2026)",
+   "source_url": "https://www.yelp.com/biz/planet-fitness-christiansburg",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0551",
+   "slug": "orangetheory-fitness-christiansburg",
+   "name": "Orangetheory Fitness (Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "fitness studio",
+    "group fitness",
+    "interval training"
+   ],
+   "address": "2767 Market St NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.167503,
+   "lon": -80.420982,
+   "online_only": false,
+   "phone": "(540) 300-7022",
+   "website": "https://www.orangetheory.com/",
+   "hours_note": "",
+   "description": "Orangetheory Fitness studio at 2767 Market Street Northeast in Christiansburg offering coached group interval workouts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "OpenStreetMap; GymBird Christiansburg gym list",
+   "source_url": "https://www.orangetheory.com/en-us/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0552",
+   "slug": "burn-boot-camp-christiansburg",
+   "name": "Burn Boot Camp (Christiansburg)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "boot camp",
+    "group fitness",
+    "personal training"
+   ],
+   "address": "452 Peppers Ferry Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.162246,
+   "lon": -80.432653,
+   "online_only": false,
+   "phone": "(540) 443-8828",
+   "website": "https://locations.burnbootcamp.com/locations/blacksburg-va",
+   "hours_note": "",
+   "description": "Burn Boot Camp gym at 452 Peppers Ferry Road in Christiansburg offering coached group training camps and child watch.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Burn Boot Camp location page; OpenStreetMap",
+   "source_url": "https://locations.burnbootcamp.com/locations/blacksburg-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0553",
+   "slug": "crimpers-climbing-gym-christiansburg",
+   "name": "Crimper's Climbing Gym",
+   "categories": [
+    "health",
+    "recreation"
+   ],
+   "subcategories": [
+    "Fitness",
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "climbing gym",
+    "bouldering",
+    "rock climbing"
+   ],
+   "address": "100 Central Ave NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.151536,
+   "lon": -80.409921,
+   "online_only": false,
+   "phone": "(540) 251-3040",
+   "website": "https://www.crimpersclimbing.com/",
+   "hours_note": "",
+   "description": "Indoor climbing gym at 100 Central Avenue Northeast in Christiansburg with bouldering and roped climbing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Crimper's Climbing Gym website; OpenStreetMap",
+   "source_url": "https://www.crimpersclimbing.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0554",
+   "slug": "franklins-taekwondo-christiansburg",
+   "name": "Franklin's Taekwondo",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "martial arts",
+    "taekwondo",
+    "youth martial arts"
+   ],
+   "address": "7 Roanoke St",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.13097,
+   "lon": -80.407223,
+   "online_only": false,
+   "phone": "(540) 381-0207",
+   "website": "https://franklinstkd.com/",
+   "hours_note": "",
+   "description": "Taekwondo school at 7 Roanoke Street in Christiansburg offering martial arts classes for children and adults.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Franklin's Taekwondo website; OpenStreetMap; martial arts directory listing",
+   "source_url": "https://franklinstkd.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0555",
+   "slug": "tech-mma-and-fitness-academy-christiansburg",
+   "name": "Tech MMA & Fitness Academy",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "martial arts",
+    "jiu-jitsu",
+    "mma",
+    "kickboxing"
+   ],
+   "address": "215 County Dr NE",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.173447,
+   "lon": -80.41533,
+   "online_only": false,
+   "phone": "(540) 381-8324",
+   "website": "",
+   "hours_note": "",
+   "description": "Martial arts and fitness academy at 215 County Drive Northeast in Christiansburg offering Brazilian jiu-jitsu, MMA, cardio kickboxing and Krav Maga.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "411.info directory; Matmade gym listing; Yelp Christiansburg sports clubs list",
+   "source_url": "https://matmade.com/gyms/tech-mma-fitness-academy",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0556",
+   "slug": "new-river-fitness-radford",
+   "name": "New River Fitness",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym"
+   ],
+   "address": "51 W Main St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "lat": 37.137324,
+   "lon": -80.569567,
+   "online_only": false,
+   "phone": "(540) 633-1100",
+   "website": "",
+   "hours_note": "Open 24 hours",
+   "description": "24-hour gym at 51 West Main Street in downtown Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Gym directory listing; Yelp listing (updated Nov 2026); OpenStreetMap",
+   "source_url": "https://usa-services.worldorgs.com/catalog/radford/gym/new-river-fitness",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0557",
+   "slug": "derek-wagner-dance-center-radford",
+   "name": "Derek Wagner Dance Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "dance studio",
+    "ballet",
+    "dance classes"
+   ],
+   "address": "1129 E Main St Ste 100",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "lat": 37.140918,
+   "lon": -80.557223,
+   "online_only": false,
+   "phone": "(540) 835-3334",
+   "website": "http://www.radforddance.com/",
+   "hours_note": "",
+   "description": "Dance studio at 1129 East Main Street in Radford, established in 2016 by Derek Wagner, offering ballet, jazz, contemporary and other dance classes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Derek Wagner Dance Center website; dance studio listing (Nov 2025)",
+   "source_url": "http://www.radforddance.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0558",
+   "slug": "my-home-gym-alderson",
+   "name": "My Home Gym",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "yoga",
+    "zumba",
+    "tai chi",
+    "senior membership"
+   ],
+   "address": "105 Railroad Ave",
+   "town": "Alderson",
+   "zip": "24910",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.723953,
+   "lon": -80.643569,
+   "online_only": false,
+   "phone": "",
+   "website": "",
+   "hours_note": "",
+   "description": "Community gym at 105 Railroad Avenue on the Monroe County side of Alderson, opened in July 2026, with exercise equipment and yoga, Zumba and tai chi classes.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "West Virginia Daily News (Aug 2026); WVNS (Aug 2026)",
+   "source_url": "https://wvdn.com/201679/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0559",
+   "slug": "bobcat-fitness-center-hinton",
+   "name": "Bobcat Fitness Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "24/7 gym",
+    "group classes"
+   ],
+   "address": "301 Summers St",
+   "town": "Hinton",
+   "zip": "25951",
+   "county": "Summers",
+   "state": "WV",
+   "lat": 37.675166,
+   "lon": -80.890504,
+   "online_only": false,
+   "phone": "(304) 309-4181",
+   "website": "https://www.hintonwva.com/residents/bobcats_sports.php",
+   "hours_note": "Staffed Mon-Fri 10 a.m.-5 p.m.; members 24/7",
+   "description": "Community fitness center at 301 Summers Street in Hinton with weight and cardio equipment, group classes and 24/7 member access.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "City of Hinton website; Active Southern West Virginia fitness gym inventory (July 2026); OpenStreetMap",
+   "source_url": "https://www.hintonwva.com/residents/bobcats_sports.php",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0560",
+   "slug": "bluefield-fitness-and-recreation-center",
+   "name": "Bluefield Fitness & Recreation Center",
+   "categories": [
+    "recreation",
+    "health"
+   ],
+   "subcategories": [
+    "Sports & recreation centers",
+    "Fitness"
+   ],
+   "tags": [
+    "fitness center",
+    "recreation center",
+    "gym"
+   ],
+   "address": "703 College Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.253251,
+   "lon": -81.224536,
+   "online_only": false,
+   "phone": "(304) 325-5707",
+   "website": "https://www.playbluefieldwv.com/bluefieldfitrec",
+   "hours_note": "Mon-Thu 5 a.m.-9 p.m., Fri 5 a.m.-8 p.m., Sat 7 a.m.-5 p.m., Sun 1-6 p.m.",
+   "description": "City of Bluefield fitness and recreation center at 703 College Avenue in the Greater Bluefield Community Center, with fitness equipment and recreation programs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Bluefield Parks and Recreation website (PlayBluefieldWV); OpenStreetMap",
+   "source_url": "https://www.playbluefieldwv.com/bluefieldfitrec",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0561",
+   "slug": "planet-fitness-bluefield-wv",
+   "name": "Planet Fitness (Bluefield, WV)",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "fitness center",
+    "cardio"
+   ],
+   "address": "261 Mercer Mall Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.29646,
+   "lon": -81.16711,
+   "online_only": false,
+   "phone": "(304) 960-4950",
+   "website": "https://www.planetfitness.com/",
+   "hours_note": "Mon-Fri 5 a.m.-10 p.m., Sat-Sun 7 a.m.-7 p.m.",
+   "description": "Planet Fitness gym at 261 Mercer Mall Road in Bluefield, West Virginia, with cardio and strength equipment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Loc8NearMe listing (Sept 2026); Gymstracker listing (Oct 2026); OpenStreetMap",
+   "source_url": "https://www.loc8nearme.com/west-virginia/bluefield/planet-fitness/2210901/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0562",
+   "slug": "princeton-health-and-fitness-center",
+   "name": "Princeton Health & Fitness Center",
+   "categories": [
+    "health"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "gym",
+    "fitness center",
+    "group exercise",
+    "child care"
+   ],
+   "address": "321 12th Street Ext",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.361857,
+   "lon": -81.118397,
+   "online_only": false,
+   "phone": "(304) 487-7876",
+   "website": "https://princetonhealthandfitness.com/",
+   "hours_note": "",
+   "description": "Fitness center at 321 Twelfth Street Extension in Princeton offering more than 40 group exercise classes a week, fitness equipment and child care.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Princeton Health & Fitness Center website; WV child care licensing listing (active through Apr 2028); OpenStreetMap",
+   "source_url": "https://princetonhealthandfitness.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0563",
+   "slug": "virginia-cooperative-extension-giles-county",
+   "name": "Virginia Cooperative Extension - Giles County",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family",
+    "Nonprofits"
+   ],
+   "tags": [
+    "extension",
+    "4-H",
+    "youth programs",
+    "community education"
+   ],
+   "address": "507 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.326502,
+   "lon": -80.735005,
+   "online_only": false,
+   "phone": "(540) 921-3455",
+   "website": "https://giles.ext.vt.edu/",
+   "hours_note": "Monday-Friday 8:30 a.m.-5 p.m.",
+   "description": "Virginia Cooperative Extension office at 507 Wenonah Avenue in Pearisburg, offering 4-H youth programs, agriculture, and family and consumer sciences programs for Giles County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EducationalOrganization",
+   "source": "Virginia Cooperative Extension local offices directory",
+   "source_url": "https://offices.ext.vt.edu/index.html",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0564",
+   "slug": "virginia-cooperative-extension-pulaski-county",
+   "name": "Virginia Cooperative Extension - Pulaski County",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family",
+    "Nonprofits"
+   ],
+   "tags": [
+    "extension",
+    "4-H",
+    "youth programs",
+    "community education"
+   ],
+   "address": "143 3rd St NW Ste 3",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.048904,
+   "lon": -80.782992,
+   "online_only": false,
+   "phone": "(540) 980-7761",
+   "website": "https://pulaski.ext.vt.edu/",
+   "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+   "description": "Virginia Cooperative Extension office in the basement of the Pulaski County Administration Building, 143 Third Street Northwest in Pulaski, offering 4-H youth programs, agriculture, and family and consumer sciences programs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EducationalOrganization",
+   "source": "Virginia Cooperative Extension local offices directory; Patriot Publishing (Pulaski County 4-H)",
+   "source_url": "https://offices.ext.vt.edu/index.html",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0565",
+   "slug": "virginia-cooperative-extension-montgomery-county",
+   "name": "Virginia Cooperative Extension - Montgomery County",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family",
+    "Nonprofits"
+   ],
+   "tags": [
+    "extension",
+    "4-H",
+    "youth programs",
+    "community education"
+   ],
+   "address": "755 Roanoke St Ste 1G",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.131519,
+   "lon": -80.392925,
+   "online_only": false,
+   "phone": "(540) 382-5790",
+   "website": "https://montgomery.ext.vt.edu/",
+   "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+   "description": "Virginia Cooperative Extension office on the first floor of the Montgomery County Government Center, 755 Roanoke Street in Christiansburg, offering 4-H youth programs, agriculture, and family and consumer sciences programs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EducationalOrganization",
+   "source": "Virginia Cooperative Extension local offices directory; Montgomery County Extension website",
+   "source_url": "https://offices.ext.vt.edu/index.html",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0566",
+   "slug": "virginia-cooperative-extension-floyd-county",
+   "name": "Virginia Cooperative Extension - Floyd County",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family",
+    "Nonprofits"
+   ],
+   "tags": [
+    "extension",
+    "4-H",
+    "youth programs",
+    "community education"
+   ],
+   "address": "209 Fox St NW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.912373,
+   "lon": -80.322351,
+   "online_only": false,
+   "phone": "(540) 745-9307",
+   "website": "https://floyd.ext.vt.edu/",
+   "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+   "description": "Virginia Cooperative Extension office at 209 Fox Street Northwest in Floyd, offering 4-H youth programs, agriculture, and family and consumer sciences programs for Floyd County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EducationalOrganization",
+   "source": "Virginia Cooperative Extension local offices directory",
+   "source_url": "https://offices.ext.vt.edu/index.html",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0567",
+   "slug": "virginia-cooperative-extension-bland-county",
+   "name": "Virginia Cooperative Extension - Bland County",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family",
+    "Nonprofits"
+   ],
+   "tags": [
+    "extension",
+    "4-H",
+    "youth programs",
+    "community education"
+   ],
+   "address": "144 Seddon St",
+   "town": "Bland",
+   "zip": "24315",
+   "county": "Bland",
+   "state": "VA",
+   "lat": 37.102149,
+   "lon": -81.121296,
+   "online_only": false,
+   "phone": "(276) 688-3542",
+   "website": "https://bland.ext.vt.edu/",
+   "hours_note": "Monday-Friday 8 a.m.-5 p.m.",
+   "description": "Virginia Cooperative Extension office at 144 Seddon Street in Bland, offering 4-H youth programs, agriculture, and family and consumer sciences programs for Bland County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EducationalOrganization",
+   "source": "Virginia Cooperative Extension local offices directory",
+   "source_url": "https://offices.ext.vt.edu/index.html",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0568",
+   "slug": "wvu-extension-monroe-county",
+   "name": "WVU Extension - Monroe County",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family",
+    "Nonprofits"
+   ],
+   "tags": [
+    "extension",
+    "4-H",
+    "youth programs",
+    "community education"
+   ],
+   "address": "500-B Main St",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.594012,
+   "lon": -80.54378,
+   "online_only": false,
+   "phone": "(304) 772-3003",
+   "website": "https://extension.wvu.edu/monroe/",
+   "hours_note": "",
+   "description": "West Virginia University Extension office at 500-B Main Street in Union, offering 4-H youth development, agriculture and community education programs for Monroe County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EducationalOrganization",
+   "source": "West Virginia University calendar place page for the Monroe County Extension Office; WVU Extension Monroe County 4-H page",
+   "source_url": "https://cal.wvu.edu/monroe-extension-office",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0569",
+   "slug": "wvu-extension-summers-county",
+   "name": "WVU Extension - Summers County",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family",
+    "Nonprofits"
+   ],
+   "tags": [
+    "extension",
+    "4-H",
+    "youth programs",
+    "community education"
+   ],
+   "address": "451 1st Ave Ste 200",
+   "town": "Hinton",
+   "zip": "25951",
+   "county": "Summers",
+   "state": "WV",
+   "lat": 37.671928,
+   "lon": -80.891016,
+   "online_only": false,
+   "phone": "(304) 466-7113",
+   "website": "https://extension.wvu.edu/summers/",
+   "hours_note": "",
+   "description": "West Virginia University Extension office in the Summers County Memorial Building, 451 First Avenue, Suite 200, in Hinton, offering 4-H youth development, agriculture and community education programs.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "EducationalOrganization",
+   "source": "West Virginia University calendar place page for the Summers County Extension Office; WVU Extension Summers County faculty and staff page",
+   "source_url": "https://cal.wvu.edu/summers-extension-office",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0570",
+   "slug": "boys-and-girls-club-christiansburg-middle-school",
+   "name": "Boys & Girls Club - Christiansburg Middle School",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "boys & girls club",
+    "after-school program",
+    "youth mentoring",
+    "summer programs"
+   ],
+   "address": "1205 Buffalo Dr NW",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.121287,
+   "lon": -80.423264,
+   "online_only": false,
+   "phone": "(540) 986-6245",
+   "website": "https://bgcswva.org/",
+   "hours_note": "Mon-Fri 2:50-6 p.m.",
+   "description": "Boys & Girls Clubs of Southwest Virginia after-school club at Christiansburg Middle School, 1205 Buffalo Dr NW, with programs for youth ages 5 to 18.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NGO",
+   "source": "Boys & Girls Clubs of Southwest Virginia locations page",
+   "source_url": "https://bgcswva.org/locations/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0571",
+   "slug": "boys-and-girls-club-eastern-montgomery-elementary",
+   "name": "Boys & Girls Club - Eastern Montgomery Elementary School",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "boys & girls club",
+    "after-school program",
+    "youth mentoring",
+    "summer programs"
+   ],
+   "address": "4580 Eastern Montgomery Ln",
+   "town": "Elliston",
+   "zip": "24087",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.199043,
+   "lon": -80.232798,
+   "online_only": false,
+   "phone": "(540) 986-5258",
+   "website": "https://bgcswva.org/",
+   "hours_note": "Mon-Fri 3:45-6 p.m.",
+   "description": "Boys & Girls Clubs of Southwest Virginia after-school club at Eastern Montgomery Elementary School, 4580 Eastern Montgomery Ln, with programs for youth ages 5 to 18.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NGO",
+   "source": "Boys & Girls Clubs of Southwest Virginia locations page",
+   "source_url": "https://bgcswva.org/locations/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0572",
+   "slug": "boys-and-girls-club-shawsville-middle-school",
+   "name": "Boys & Girls Club - Shawsville Middle School",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "boys & girls club",
+    "after-school program",
+    "youth mentoring",
+    "summer programs"
+   ],
+   "address": "4179 Old Town Rd",
+   "town": "Shawsville",
+   "zip": "24162",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.172718,
+   "lon": -80.246518,
+   "online_only": false,
+   "phone": "(540) 986-6528",
+   "website": "https://bgcswva.org/",
+   "hours_note": "Mon-Fri 2:50-6 p.m.",
+   "description": "Boys & Girls Clubs of Southwest Virginia after-school club at Shawsville Middle School, 4179 Old Town Rd, with programs for youth ages 5 to 18.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NGO",
+   "source": "Boys & Girls Clubs of Southwest Virginia locations page",
+   "source_url": "https://bgcswva.org/locations/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0573",
+   "slug": "imagination-station-pearisburg",
+   "name": "The Imagination Station",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "11 Taylor Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.322998,
+   "lon": -80.722015,
+   "online_only": false,
+   "phone": "(540) 921-4191",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child day center at 11 Taylor Avenue in Pearisburg caring for children from infancy through school age.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/the_imagination_station_pearisburg_va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0574",
+   "slug": "giles-health-and-family-center-pearisburg",
+   "name": "Giles Health and Family Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "701 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.327325,
+   "lon": -80.732392,
+   "online_only": false,
+   "phone": "(540) 921-3024",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care center at 701 Wenonah Avenue in Pearisburg, home of the Kids & Co. program for infants, toddlers, preschoolers and school-age children.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/giles_health_family_center_pearisburg_va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0575",
+   "slug": "kids-kikkin-it-bland",
+   "name": "Kids Kikkin It - Bland",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "629 Main St",
+   "town": "Bland",
+   "zip": "24315",
+   "county": "Bland",
+   "state": "VA",
+   "lat": 37.100201,
+   "lon": -81.114625,
+   "online_only": false,
+   "phone": "(276) 232-1615",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care center at 629 Main Street in Bland.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/kids-kikkin-it-bland-bland-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0576",
+   "slug": "bland-head-start-center",
+   "name": "Clinch Valley Community Action Head Start - Bland",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "head start",
+    "preschool",
+    "early childhood"
+   ],
+   "address": "76 Seddon St",
+   "town": "Bland",
+   "zip": "24315",
+   "county": "Bland",
+   "state": "VA",
+   "lat": 37.10133,
+   "lon": -81.123065,
+   "online_only": false,
+   "phone": "(276) 988-5583",
+   "website": "",
+   "hours_note": "",
+   "description": "Head Start center run by Clinch Valley Community Action at 76 Seddon Street in Bland, providing early childhood education for young children.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/bland-head-start-center-bland-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0577",
+   "slug": "guided-by-grace-childcare-floyd",
+   "name": "Guided by Grace Childcare",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "3801 Floyd Hwy N",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "lat": 36.982774,
+   "lon": -80.22242,
+   "online_only": false,
+   "phone": "(540) 745-2462",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care center at 3801 Floyd Highway North in Floyd County.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/guided-by-grace-childcare-llc-floyd-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0578",
+   "slug": "shining-stars-child-development-center-tazewell",
+   "name": "Shining Stars Child Development Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "1609 Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.123566,
+   "lon": -81.496567,
+   "online_only": false,
+   "phone": "(276) 979-4078",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child development center at 1609 Fincastle Turnpike in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/bright-beginnings-child-development-center-llc-tazewell-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0579",
+   "slug": "little-steps-learning-center-tazewell",
+   "name": "Little Steps Learning Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "2169 Fincastle Tpke",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.130925,
+   "lon": -81.493146,
+   "online_only": false,
+   "phone": "(276) 385-7147",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care and learning center at 2169 Fincastle Turnpike in Tazewell.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/little-steps-learning-center-tazewell-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0580",
+   "slug": "world-of-learning-academy-richlands",
+   "name": "World of Learning Academy",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "1314 Front St",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.093127,
+   "lon": -81.797862,
+   "online_only": false,
+   "phone": "(276) 282-4198",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care and learning center at 1314 Front Street in Richlands.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/world-of-learning-academy-inc2-richlands-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0581",
+   "slug": "bluefield-academy-of-learning",
+   "name": "Bluefield Academy of Learning",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "117 Hockman Pike",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.237706,
+   "lon": -81.285583,
+   "online_only": false,
+   "phone": "(276) 322-1177",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care and learning center at 117 Hockman Pike in Bluefield, Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/kirks-blessings-llc-bluefield-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0582",
+   "slug": "kindercare-blacksburg-south",
+   "name": "KinderCare Learning Center (Blacksburg South)",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "1301 Rugby Ln",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.216577,
+   "lon": -80.404591,
+   "online_only": false,
+   "phone": "(540) 552-1469",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed KinderCare child care and early learning center at 1301 Rugby Lane in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/blacksburg-south-kindercare-learning-center-blacksburg-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0583",
+   "slug": "childrens-nest-blacksburg",
+   "name": "The Children's Nest Daycare and Preschool",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "1155 Draper Rd SW",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.21874,
+   "lon": -80.405407,
+   "online_only": false,
+   "phone": "(540) 953-3945",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed daycare and preschool at 1155 Draper Road Southwest in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/the_childrens_nest_daycare_center_blacksburg_va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0584",
+   "slug": "valley-interfaith-child-care-center-blacksburg",
+   "name": "Valley Interfaith Child Care Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "948 Heather Dr",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.221754,
+   "lon": -80.448474,
+   "online_only": false,
+   "phone": "(540) 951-8101",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed nonprofit child care center at 948 Heather Drive in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/valley-interfaith-child-care-center-blacksburg-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0585",
+   "slug": "little-sprouts-childcare-center-blacksburg",
+   "name": "Little Sprouts Childcare Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "106 Southpark Dr Ste B",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.199208,
+   "lon": -80.401765,
+   "online_only": false,
+   "phone": "(540) 577-9265",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care center at 106 South Park Drive, Suite B, in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/little-sprouts-childcare-center-llc-blacksburg-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0586",
+   "slug": "childrens-garden-primary-school-blacksburg",
+   "name": "The Children's Garden Primary School",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "2100 N Main St",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.25915,
+   "lon": -80.410942,
+   "online_only": false,
+   "phone": "(540) 750-1190",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care and primary school at 2100 North Main Street in Blacksburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/the_childrens_garden_primary_school_blacksburg_va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0587",
+   "slug": "open-arms-christiansburg",
+   "name": "Open Arms Inc.",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "2025 Sunset Dr",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "lat": 37.158122,
+   "lon": -80.416727,
+   "online_only": false,
+   "phone": "(540) 381-3800",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care center at 2025 Sunset Drive in Christiansburg.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/open_arms_inc_christiansburg_va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0588",
+   "slug": "monroe-early-childhood-association-union",
+   "name": "Monroe Early Childhood Association",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "60 Shanklin Ave",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.590609,
+   "lon": -80.54137,
+   "online_only": false,
+   "phone": "(304) 772-5240",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed early childhood center at 60 Shanklin Avenue in Union.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/monroe_early_childhood_association_union_wv",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0589",
+   "slug": "kids-learning-center-peterstown",
+   "name": "Kid's Learning Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "107 Rich Creek Valley Rd",
+   "town": "Peterstown",
+   "zip": "24963",
+   "county": "Monroe",
+   "state": "WV",
+   "lat": 37.397354,
+   "lon": -80.790835,
+   "online_only": false,
+   "phone": "(304) 753-4291",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care and learning center at 107 Rich Creek Valley Road in Peterstown.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/kids_learning_center_peterstown_wv",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0590",
+   "slug": "auntie-kias-daycare-bluefield-wv",
+   "name": "Auntie Kia's Daycare",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "2409 Bluefield Ave",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.259547,
+   "lon": -81.249451,
+   "online_only": false,
+   "phone": "(304) 324-7144",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed daycare at 2409 Bluefield Avenue in Bluefield, West Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/auntie-kias-daycare-bluefield-wv",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0591",
+   "slug": "imagination-station-day-care-bluefield-wv",
+   "name": "Imagination Station Day Care and Learning Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "172 Blue Prince Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.31519,
+   "lon": -81.137083,
+   "online_only": false,
+   "phone": "(304) 325-3300",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed day care and learning center at 172 Blue Prince Road in Bluefield, West Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/imagination_station_day_care_and_learning_center_bluefield_wv",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0592",
+   "slug": "little-blessings-child-care-bluefield-wv",
+   "name": "Little Blessings Child Care Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "1040 Blue Prince Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.305718,
+   "lon": -81.143328,
+   "online_only": false,
+   "phone": "(304) 922-5424",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care center at 1040 Blue Prince Road in Bluefield, West Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/little-blessings-child-care-center-llc-bluefield-wv",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0593",
+   "slug": "case-summers-county-head-start-hinton",
+   "name": "CASE Summers County Head Start",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "head start",
+    "preschool",
+    "early childhood"
+   ],
+   "address": "101 2nd St",
+   "town": "Hinton",
+   "zip": "25951",
+   "county": "Summers",
+   "state": "WV",
+   "lat": 37.6552,
+   "lon": -80.8755,
+   "online_only": false,
+   "phone": "(304) 466-6016",
+   "website": "",
+   "hours_note": "",
+   "description": "Head Start site run by Community Action of South Eastern West Virginia at 101 Second Street in Hinton, providing early childhood education.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license)",
+   "source_url": "https://childcarecenter.us/provider_detail/case-summers-county-head-start-site-hinton-wv",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0594",
+   "slug": "giles-county-senior-center-pearisburg",
+   "name": "Giles County Senior Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Senior services"
+   ],
+   "tags": [
+    "senior center",
+    "seniors",
+    "congregate meals"
+   ],
+   "address": "1320 Wenonah Ave",
+   "town": "Pearisburg",
+   "zip": "24134",
+   "county": "Giles",
+   "state": "VA",
+   "lat": 37.326928,
+   "lon": -80.723527,
+   "online_only": false,
+   "phone": "(540) 921-3924",
+   "website": "",
+   "hours_note": "Mon-Fri 9 a.m.-5 p.m.",
+   "description": "County senior center at 1320 Wenonah Avenue in Pearisburg offering recreation, education, fitness and social programs for older residents of Giles County, and host to the New River Valley Agency on Aging Friendship Cafe meals.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NGO",
+   "source": "VirginiaNavigator senior center listing (Sept 2026); VirginiaNavigator Friendship Cafe listing; business listing (Nov 2026)",
+   "source_url": "https://virginianavigator.org/program/14738/senior-center",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0595",
+   "slug": "town-of-pulaski-senior-center",
+   "name": "Town of Pulaski Senior Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Senior services"
+   ],
+   "tags": [
+    "senior center",
+    "seniors",
+    "congregate meals"
+   ],
+   "address": "106 N Washington Ave",
+   "town": "Pulaski",
+   "zip": "24301",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.046731,
+   "lon": -80.779902,
+   "online_only": false,
+   "phone": "(540) 994-8627",
+   "website": "https://www.pulaskitown.org/departments/senior_center/index.php",
+   "hours_note": "Mon-Fri 8:30 a.m.-5 p.m.",
+   "description": "Senior center run by the Town of Pulaski at 106 North Washington Avenue, offering recreation, trips, luncheons and social activities for adults 50 and older, and host to a New River Valley Agency on Aging Friendship Cafe.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GovernmentOffice",
+   "source": "Town of Pulaski Senior Center page; VirginiaNavigator senior center listing (Aug 2026)",
+   "source_url": "https://www.pulaskitown.org/departments/senior_center/index.php",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0596",
+   "slug": "pulaski-adult-day-service-dublin",
+   "name": "Pulaski Adult Day Service and Fall Prevention Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Senior services"
+   ],
+   "tags": [
+    "adult day care",
+    "adult day health care",
+    "seniors"
+   ],
+   "address": "211 5th St",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "lat": 37.109289,
+   "lon": -80.68902,
+   "online_only": false,
+   "phone": "(540) 307-5487",
+   "website": "https://pulaskiadultdayservice.org/",
+   "hours_note": "",
+   "description": "Local nonprofit adult day health care center at 211 Fifth Street in Dublin, across from the old Dublin Middle School, licensed by the Virginia Department of Social Services, with daytime care and fall prevention programs for adults.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NGO",
+   "source": "Pulaski Adult Day Service website; disAbilityNavigator listing (Oct 2026)",
+   "source_url": "https://pulaskiadultdayservice.org/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0597",
+   "slug": "tazewell-senior-center",
+   "name": "Tazewell Senior Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Senior services"
+   ],
+   "tags": [
+    "senior center",
+    "seniors",
+    "area agency on aging"
+   ],
+   "address": "237 Main St",
+   "town": "Tazewell",
+   "zip": "24651",
+   "county": "Tazewell",
+   "state": "VA",
+   "lat": 37.115614,
+   "lon": -81.521452,
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.aasc.org/",
+   "hours_note": "",
+   "description": "Senior center of the Appalachian Agency for Senior Citizens at 237 Main Street in downtown Tazewell, opened at this location in August 2024, with activities and meals for older adults.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NGO",
+   "source": "WVVA (Aug 27, 2024); Appalachian Agency for Senior Citizens website",
+   "source_url": "https://www.wvva.com/2024/08/27/tazewell-senior-center-has-new-home/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0598",
+   "slug": "casewv-commission-on-aging-senior-center-princeton",
+   "name": "CASEWV Commission on Aging Senior Center",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Senior services"
+   ],
+   "tags": [
+    "senior center",
+    "seniors",
+    "congregate meals",
+    "senior transportation"
+   ],
+   "address": "600 Trent St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "lat": 37.364615,
+   "lon": -81.095396,
+   "online_only": false,
+   "phone": "(304) 425-7111",
+   "website": "https://www.casewv.org/seniorservices",
+   "hours_note": "",
+   "description": "Mercer County senior center run by Community Action of South Eastern West Virginia at 600 Trent Street in Princeton, with congregate meals, exercise, line dancing, bingo and trips for adults over 60.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "NGO",
+   "source": "CASEWV senior services page; senior center listing; WV Bureau of Senior Services county aging providers",
+   "source_url": "https://www.casewv.org/seniorservices",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0599",
+   "slug": "wondertree-academy-radford",
+   "name": "WonderTree Academy",
+   "categories": [
+    "community"
+   ],
+   "subcategories": [
+    "Youth & family"
+   ],
+   "tags": [
+    "child care",
+    "daycare",
+    "preschool"
+   ],
+   "address": "602 13th St",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "lat": 37.12129,
+   "lon": -80.568781,
+   "online_only": false,
+   "phone": "(540) 831-7222",
+   "website": "",
+   "hours_note": "",
+   "description": "Licensed child care and learning center at 602 Thirteenth Street in Radford.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "ChildCare",
+   "source": "ChildcareCenter.us listing from state child care licensing records (active license through Feb 1, 2027)",
+   "source_url": "https://childcarecenter.us/provider_detail/wondertree-academy-radford-va",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0600",
+   "slug": "eupepsia-wellness-center-bland",
+   "name": "Eupepsia Wellness Center",
+   "categories": [
+    "health",
+    "lodging"
+   ],
+   "subcategories": [
+    "Fitness"
+   ],
+   "tags": [
+    "wellness retreat",
+    "yoga",
+    "fitness classes",
+    "guided hikes"
+   ],
+   "address": "12940 W Blue Grass Trail",
+   "town": "Bland",
+   "zip": "24315",
+   "county": "Bland",
+   "state": "VA",
+   "lat": 37.059793,
+   "lon": -81.209137,
+   "online_only": false,
+   "phone": "(276) 722-0584",
+   "website": "https://eupepsia.com/",
+   "hours_note": "",
+   "description": "Wellness retreat on 256 acres at 12940 West Blue Grass Trail in Bland County, offering yoga, fitness classes, guided hikes and vegetarian farm-to-table meals for overnight and day guests.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "HealthAndBeautyBusiness",
+   "source": "Eupepsia Wellness Center website; Virginia.org listing; BestProsInTown reviews (Dec 2026)",
+   "source_url": "https://eupepsia.com/wellnesscenter/",
    "date_verified": "2026-12-31",
    "status": "real"
   }

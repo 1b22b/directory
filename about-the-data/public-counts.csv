@@ -49,16 +49,16 @@ top category,Professional & Financial Services,,"Bland County, Virginia",4
 top category,Professional & Financial Services,,"Mercer County, West Virginia",20
 top category,Professional & Financial Services,,"Monroe County, West Virginia",11
 top category,Professional & Financial Services,,"Summers County, West Virginia",7
-top category,Health & Wellness,,"Giles County, Virginia",16
-top category,Health & Wellness,,"Pulaski County, Virginia",30
-top category,Health & Wellness,,"Montgomery County, Virginia",69
-top category,Health & Wellness,,"Floyd County, Virginia",14
-top category,Health & Wellness,,"City of Radford, Virginia",16
-top category,Health & Wellness,,"Tazewell County, Virginia",32
-top category,Health & Wellness,,"Bland County, Virginia",7
-top category,Health & Wellness,,"Mercer County, West Virginia",53
-top category,Health & Wellness,,"Monroe County, West Virginia",19
-top category,Health & Wellness,,"Summers County, West Virginia",6
+top category,Health & Wellness,,"Giles County, Virginia",17
+top category,Health & Wellness,,"Pulaski County, Virginia",37
+top category,Health & Wellness,,"Montgomery County, Virginia",79
+top category,Health & Wellness,,"Floyd County, Virginia",15
+top category,Health & Wellness,,"City of Radford, Virginia",18
+top category,Health & Wellness,,"Tazewell County, Virginia",36
+top category,Health & Wellness,,"Bland County, Virginia",8
+top category,Health & Wellness,,"Mercer County, West Virginia",56
+top category,Health & Wellness,,"Monroe County, West Virginia",20
+top category,Health & Wellness,,"Summers County, West Virginia",7
 top category,Farms & Markets,,"Giles County, Virginia",6
 top category,Farms & Markets,,"Pulaski County, Virginia",6
 top category,Farms & Markets,,"Montgomery County, Virginia",5
@@ -80,13 +80,13 @@ top category,Arts & Cultural Resources,,"Mercer County, West Virginia",4
 top category,Arts & Cultural Resources,,"Monroe County, West Virginia",7
 top category,Arts & Cultural Resources,,"Summers County, West Virginia",11
 top category,Recreation,,"Giles County, Virginia",13
-top category,Recreation,,"Pulaski County, Virginia",11
-top category,Recreation,,"Montgomery County, Virginia",17
+top category,Recreation,,"Pulaski County, Virginia",12
+top category,Recreation,,"Montgomery County, Virginia",20
 top category,Recreation,,"Floyd County, Virginia",5
 top category,Recreation,,"City of Radford, Virginia",5
-top category,Recreation,,"Tazewell County, Virginia",1
+top category,Recreation,,"Tazewell County, Virginia",2
 top category,Recreation,,"Bland County, Virginia",4
-top category,Recreation,,"Mercer County, West Virginia",2
+top category,Recreation,,"Mercer County, West Virginia",3
 top category,Recreation,,"Monroe County, West Virginia",5
 top category,Recreation,,"Summers County, West Virginia",9
 top category,Lodging & Visitor Services,,"Giles County, Virginia",11
@@ -95,7 +95,7 @@ top category,Lodging & Visitor Services,,"Montgomery County, Virginia",32
 top category,Lodging & Visitor Services,,"Floyd County, Virginia",25
 top category,Lodging & Visitor Services,,"City of Radford, Virginia",4
 top category,Lodging & Visitor Services,,"Tazewell County, Virginia",20
-top category,Lodging & Visitor Services,,"Bland County, Virginia",7
+top category,Lodging & Visitor Services,,"Bland County, Virginia",8
 top category,Lodging & Visitor Services,,"Mercer County, West Virginia",46
 top category,Lodging & Visitor Services,,"Monroe County, West Virginia",11
 top category,Lodging & Visitor Services,,"Summers County, West Virginia",6
@@ -109,16 +109,16 @@ top category,Government Offices & Services,,"Bland County, Virginia",10
 top category,Government Offices & Services,,"Mercer County, West Virginia",39
 top category,Government Offices & Services,,"Monroe County, West Virginia",26
 top category,Government Offices & Services,,"Summers County, West Virginia",12
-top category,Community & Education,,"Giles County, Virginia",15
-top category,Community & Education,,"Pulaski County, Virginia",22
-top category,Community & Education,,"Montgomery County, Virginia",33
-top category,Community & Education,,"Floyd County, Virginia",25
-top category,Community & Education,,"City of Radford, Virginia",14
-top category,Community & Education,,"Tazewell County, Virginia",26
-top category,Community & Education,,"Bland County, Virginia",9
-top category,Community & Education,,"Mercer County, West Virginia",28
-top category,Community & Education,,"Monroe County, West Virginia",17
-top category,Community & Education,,"Summers County, West Virginia",12
+top category,Community & Education,,"Giles County, Virginia",19
+top category,Community & Education,,"Pulaski County, Virginia",26
+top category,Community & Education,,"Montgomery County, Virginia",45
+top category,Community & Education,,"Floyd County, Virginia",27
+top category,Community & Education,,"City of Radford, Virginia",15
+top category,Community & Education,,"Tazewell County, Virginia",32
+top category,Community & Education,,"Bland County, Virginia",12
+top category,Community & Education,,"Mercer County, West Virginia",32
+top category,Community & Education,,"Monroe County, West Virginia",20
+top category,Community & Education,,"Summers County, West Virginia",14
 subcategory,Food & Drink,Restaurants,"Giles County, Virginia",27
 subcategory,Food & Drink,Restaurants,"Pulaski County, Virginia",62
 subcategory,Food & Drink,Restaurants,"Montgomery County, Virginia",155
@@ -709,16 +709,16 @@ subcategory,Health & Wellness,Mental health,"Bland County, Virginia",0
 subcategory,Health & Wellness,Mental health,"Mercer County, West Virginia",0
 subcategory,Health & Wellness,Mental health,"Monroe County, West Virginia",1
 subcategory,Health & Wellness,Mental health,"Summers County, West Virginia",0
-subcategory,Health & Wellness,Fitness,"Giles County, Virginia",0
-subcategory,Health & Wellness,Fitness,"Pulaski County, Virginia",0
-subcategory,Health & Wellness,Fitness,"Montgomery County, Virginia",0
-subcategory,Health & Wellness,Fitness,"Floyd County, Virginia",0
-subcategory,Health & Wellness,Fitness,"City of Radford, Virginia",0
-subcategory,Health & Wellness,Fitness,"Tazewell County, Virginia",0
-subcategory,Health & Wellness,Fitness,"Bland County, Virginia",0
-subcategory,Health & Wellness,Fitness,"Mercer County, West Virginia",0
-subcategory,Health & Wellness,Fitness,"Monroe County, West Virginia",0
-subcategory,Health & Wellness,Fitness,"Summers County, West Virginia",0
+subcategory,Health & Wellness,Fitness,"Giles County, Virginia",1
+subcategory,Health & Wellness,Fitness,"Pulaski County, Virginia",7
+subcategory,Health & Wellness,Fitness,"Montgomery County, Virginia",10
+subcategory,Health & Wellness,Fitness,"Floyd County, Virginia",1
+subcategory,Health & Wellness,Fitness,"City of Radford, Virginia",2
+subcategory,Health & Wellness,Fitness,"Tazewell County, Virginia",4
+subcategory,Health & Wellness,Fitness,"Bland County, Virginia",1
+subcategory,Health & Wellness,Fitness,"Mercer County, West Virginia",3
+subcategory,Health & Wellness,Fitness,"Monroe County, West Virginia",1
+subcategory,Health & Wellness,Fitness,"Summers County, West Virginia",1
 subcategory,Health & Wellness,Salons & barbers,"Giles County, Virginia",2
 subcategory,Health & Wellness,Salons & barbers,"Pulaski County, Virginia",4
 subcategory,Health & Wellness,Salons & barbers,"Montgomery County, Virginia",7
@@ -930,13 +930,13 @@ subcategory,Recreation,Campgrounds,"Mercer County, West Virginia",0
 subcategory,Recreation,Campgrounds,"Monroe County, West Virginia",1
 subcategory,Recreation,Campgrounds,"Summers County, West Virginia",1
 subcategory,Recreation,Sports & recreation centers,"Giles County, Virginia",2
-subcategory,Recreation,Sports & recreation centers,"Pulaski County, Virginia",0
-subcategory,Recreation,Sports & recreation centers,"Montgomery County, Virginia",5
+subcategory,Recreation,Sports & recreation centers,"Pulaski County, Virginia",1
+subcategory,Recreation,Sports & recreation centers,"Montgomery County, Virginia",8
 subcategory,Recreation,Sports & recreation centers,"Floyd County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"City of Radford, Virginia",2
-subcategory,Recreation,Sports & recreation centers,"Tazewell County, Virginia",1
+subcategory,Recreation,Sports & recreation centers,"Tazewell County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"Bland County, Virginia",1
-subcategory,Recreation,Sports & recreation centers,"Mercer County, West Virginia",2
+subcategory,Recreation,Sports & recreation centers,"Mercer County, West Virginia",3
 subcategory,Recreation,Sports & recreation centers,"Monroe County, West Virginia",1
 subcategory,Recreation,Sports & recreation centers,"Summers County, West Virginia",3
 subcategory,Recreation,Outfitters & rentals,"Giles County, Virginia",0
@@ -999,6 +999,16 @@ subcategory,Lodging & Visitor Services,Visitor centers,"Bland County, Virginia",
 subcategory,Lodging & Visitor Services,Visitor centers,"Mercer County, West Virginia",0
 subcategory,Lodging & Visitor Services,Visitor centers,"Monroe County, West Virginia",0
 subcategory,Lodging & Visitor Services,Visitor centers,"Summers County, West Virginia",1
+subcategory,Lodging & Visitor Services,(no subcategory),"Giles County, Virginia",0
+subcategory,Lodging & Visitor Services,(no subcategory),"Pulaski County, Virginia",0
+subcategory,Lodging & Visitor Services,(no subcategory),"Montgomery County, Virginia",0
+subcategory,Lodging & Visitor Services,(no subcategory),"Floyd County, Virginia",0
+subcategory,Lodging & Visitor Services,(no subcategory),"City of Radford, Virginia",0
+subcategory,Lodging & Visitor Services,(no subcategory),"Tazewell County, Virginia",0
+subcategory,Lodging & Visitor Services,(no subcategory),"Bland County, Virginia",1
+subcategory,Lodging & Visitor Services,(no subcategory),"Mercer County, West Virginia",0
+subcategory,Lodging & Visitor Services,(no subcategory),"Monroe County, West Virginia",0
+subcategory,Lodging & Visitor Services,(no subcategory),"Summers County, West Virginia",0
 subcategory,Government Offices & Services,"Town, county & city offices","Giles County, Virginia",6
 subcategory,Government Offices & Services,"Town, county & city offices","Pulaski County, Virginia",4
 subcategory,Government Offices & Services,"Town, county & city offices","Montgomery County, Virginia",4
@@ -1089,16 +1099,16 @@ subcategory,Government Offices & Services,Emergency services,"Bland County, Virg
 subcategory,Government Offices & Services,Emergency services,"Mercer County, West Virginia",2
 subcategory,Government Offices & Services,Emergency services,"Monroe County, West Virginia",1
 subcategory,Government Offices & Services,Emergency services,"Summers County, West Virginia",0
-subcategory,Community & Education,Nonprofits,"Giles County, Virginia",1
-subcategory,Community & Education,Nonprofits,"Pulaski County, Virginia",5
-subcategory,Community & Education,Nonprofits,"Montgomery County, Virginia",5
-subcategory,Community & Education,Nonprofits,"Floyd County, Virginia",4
+subcategory,Community & Education,Nonprofits,"Giles County, Virginia",2
+subcategory,Community & Education,Nonprofits,"Pulaski County, Virginia",6
+subcategory,Community & Education,Nonprofits,"Montgomery County, Virginia",6
+subcategory,Community & Education,Nonprofits,"Floyd County, Virginia",5
 subcategory,Community & Education,Nonprofits,"City of Radford, Virginia",5
 subcategory,Community & Education,Nonprofits,"Tazewell County, Virginia",5
-subcategory,Community & Education,Nonprofits,"Bland County, Virginia",2
+subcategory,Community & Education,Nonprofits,"Bland County, Virginia",3
 subcategory,Community & Education,Nonprofits,"Mercer County, West Virginia",6
-subcategory,Community & Education,Nonprofits,"Monroe County, West Virginia",4
-subcategory,Community & Education,Nonprofits,"Summers County, West Virginia",2
+subcategory,Community & Education,Nonprofits,"Monroe County, West Virginia",5
+subcategory,Community & Education,Nonprofits,"Summers County, West Virginia",3
 subcategory,Community & Education,Food pantries,"Giles County, Virginia",1
 subcategory,Community & Education,Food pantries,"Pulaski County, Virginia",2
 subcategory,Community & Education,Food pantries,"Montgomery County, Virginia",3
@@ -1109,14 +1119,14 @@ subcategory,Community & Education,Food pantries,"Bland County, Virginia",1
 subcategory,Community & Education,Food pantries,"Mercer County, West Virginia",1
 subcategory,Community & Education,Food pantries,"Monroe County, West Virginia",2
 subcategory,Community & Education,Food pantries,"Summers County, West Virginia",1
-subcategory,Community & Education,Senior services,"Giles County, Virginia",0
-subcategory,Community & Education,Senior services,"Pulaski County, Virginia",1
-subcategory,Community & Education,Senior services,"Montgomery County, Virginia",0
+subcategory,Community & Education,Senior services,"Giles County, Virginia",1
+subcategory,Community & Education,Senior services,"Pulaski County, Virginia",3
+subcategory,Community & Education,Senior services,"Montgomery County, Virginia",1
 subcategory,Community & Education,Senior services,"Floyd County, Virginia",0
 subcategory,Community & Education,Senior services,"City of Radford, Virginia",0
-subcategory,Community & Education,Senior services,"Tazewell County, Virginia",1
+subcategory,Community & Education,Senior services,"Tazewell County, Virginia",2
 subcategory,Community & Education,Senior services,"Bland County, Virginia",0
-subcategory,Community & Education,Senior services,"Mercer County, West Virginia",0
+subcategory,Community & Education,Senior services,"Mercer County, West Virginia",1
 subcategory,Community & Education,Senior services,"Monroe County, West Virginia",1
 subcategory,Community & Education,Senior services,"Summers County, West Virginia",1
 subcategory,Community & Education,Churches & faith groups,"Giles County, Virginia",9
@@ -1139,16 +1149,16 @@ subcategory,Community & Education,Schools & colleges,"Bland County, Virginia",2
 subcategory,Community & Education,Schools & colleges,"Mercer County, West Virginia",5
 subcategory,Community & Education,Schools & colleges,"Monroe County, West Virginia",0
 subcategory,Community & Education,Schools & colleges,"Summers County, West Virginia",5
-subcategory,Community & Education,Youth & family,"Giles County, Virginia",0
-subcategory,Community & Education,Youth & family,"Pulaski County, Virginia",0
-subcategory,Community & Education,Youth & family,"Montgomery County, Virginia",0
-subcategory,Community & Education,Youth & family,"Floyd County, Virginia",0
-subcategory,Community & Education,Youth & family,"City of Radford, Virginia",0
-subcategory,Community & Education,Youth & family,"Tazewell County, Virginia",0
-subcategory,Community & Education,Youth & family,"Bland County, Virginia",0
-subcategory,Community & Education,Youth & family,"Mercer County, West Virginia",0
-subcategory,Community & Education,Youth & family,"Monroe County, West Virginia",0
-subcategory,Community & Education,Youth & family,"Summers County, West Virginia",0
+subcategory,Community & Education,Youth & family,"Giles County, Virginia",3
+subcategory,Community & Education,Youth & family,"Pulaski County, Virginia",2
+subcategory,Community & Education,Youth & family,"Montgomery County, Virginia",11
+subcategory,Community & Education,Youth & family,"Floyd County, Virginia",2
+subcategory,Community & Education,Youth & family,"City of Radford, Virginia",2
+subcategory,Community & Education,Youth & family,"Tazewell County, Virginia",6
+subcategory,Community & Education,Youth & family,"Bland County, Virginia",3
+subcategory,Community & Education,Youth & family,"Mercer County, West Virginia",4
+subcategory,Community & Education,Youth & family,"Monroe County, West Virginia",3
+subcategory,Community & Education,Youth & family,"Summers County, West Virginia",2
 subcategory,Community & Education,(no subcategory),"Giles County, Virginia",4
 subcategory,Community & Education,(no subcategory),"Pulaski County, Virginia",8
 subcategory,Community & Education,(no subcategory),"Montgomery County, Virginia",7
