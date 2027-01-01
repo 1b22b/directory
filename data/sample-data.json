@@ -89773,14 +89773,17 @@
    ],
    "subcategories": [
     "Farm stands",
-    "CSAs"
+    "CSAs",
+    "Orchards"
    ],
    "tags": [
     "u-pick",
     "strawberries",
     "csa",
     "farm market",
-    "agritourism"
+    "agritourism",
+    "peaches",
+    "orchard"
    ],
    "address": "791 Sunset School Rd",
    "town": "Alderson",
@@ -92921,6 +92924,712 @@
    "source_url": "https://eupepsia.com/wellnesscenter/",
    "date_verified": "2026-12-31",
    "status": "real"
+  },
+  {
+   "id": "REAL-NI0601",
+   "slug": "glade-road-growing",
+   "name": "Glade Road Growing",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "CSAs",
+    "Farm stands"
+   ],
+   "tags": [
+    "csa",
+    "farm share",
+    "farm stand",
+    "vegetables",
+    "eggs",
+    "pork",
+    "poultry"
+   ],
+   "address": "2351 Glade Road",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://gladeroadgrowing.com/",
+   "hours_note": "Farm stand: Tue & Fri 9 am-5:30 pm, Sat 10 am-3 pm",
+   "description": "Family farm at 2351 Glade Road in Blacksburg offering a market-style CSA farm share with produce, eggs, pork and chicken, plus a farm stand. Now enrolling for the 2027 farm share, with on-farm pickup.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Farm website farm share page (2027 enrollment); LocalHarvest CSA listing",
+   "source_url": "https://gladeroadgrowing.com/product/veggie-shares/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.237387,
+   "lon": -80.461315
+  },
+  {
+   "id": "REAL-NI0602",
+   "slug": "seven-springs-farm-csa",
+   "name": "Seven Springs Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "CSAs"
+   ],
+   "tags": [
+    "csa",
+    "farm share",
+    "vegetables",
+    "eggs",
+    "herbs",
+    "beef"
+   ],
+   "address": "424 Jerry Lane NE",
+   "town": "Check",
+   "zip": "24072",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 651-3226",
+   "website": "https://7springscsa.com/",
+   "hours_note": "",
+   "description": "Community supported agriculture farm at 424 Jerry Lane NE in Check, Floyd County, offering weekly vegetable, herb and egg shares from mid-May until early December, with pickup at the farm and delivery sites in Floyd, Salem and Roanoke.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Farm CSA website (2026 logo and current delivery sites)",
+   "source_url": "https://7springscsa.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.017639,
+   "lon": -80.211245
+  },
+  {
+   "id": "REAL-NI0603",
+   "slug": "riverstone-organic-farm",
+   "name": "Riverstone Organic Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "CSAs",
+    "Farm stands"
+   ],
+   "tags": [
+    "csa",
+    "farm share",
+    "organic",
+    "vegetables",
+    "farm store"
+   ],
+   "address": "708 Thompson Road SE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-7700",
+   "website": "https://riverstoneorganicfarm.com/",
+   "hours_note": "Farm store open daily 9 am-7 pm",
+   "description": "Small certified organic farm at 708 Thompson Road SE in Floyd, growing vegetables for its CSA farm share, the Blacksburg and Floyd farmers markets, and an on-site farm store, with online ordering and pickup locations around the New River Valley.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Farm website (copyright 2026, CSA page); Real Organic Project directory (Oct 2026)",
+   "source_url": "https://riverstoneorganicfarm.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 36.959497,
+   "lon": -80.206022
+  },
+  {
+   "id": "REAL-NI0604",
+   "slug": "doe-creek-farm-pembroke",
+   "name": "Doe Creek Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Orchards"
+   ],
+   "tags": [
+    "orchard",
+    "apples",
+    "pick-your-own",
+    "u-pick",
+    "event venue"
+   ],
+   "address": "412 Doe Creek Farm Road",
+   "town": "Pembroke",
+   "zip": "24136",
+   "county": "Giles",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 922-2705",
+   "website": "https://www.doecreekfarm.com/",
+   "hours_note": "Fall pick-your-own season; closed for the 2026 season, returning in 2027",
+   "description": "Family-owned apple orchard and cattle farm at 412 Doe Creek Farm Road in eastern Giles County near Pembroke, where apples have been grown for more than 100 years. The former commercial orchard now operates as a retail pick-your-own apple orchard in the fall, and the renovated barn, The Bad Apple, hosts private events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Farm website (apples and contact pages); Macaroni KID New River Valley 2026 apple picking guide (Sept 17, 2026)",
+   "source_url": "https://www.doecreekfarm.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.328686,
+   "lon": -80.574831
+  },
+  {
+   "id": "REAL-NI0605",
+   "slug": "blue-sky-farm-and-orchard",
+   "name": "Blue Sky Farm and Orchard",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Orchards"
+   ],
+   "tags": [
+    "orchard",
+    "apples",
+    "peaches",
+    "cherries",
+    "blackberries",
+    "u-pick",
+    "eggs",
+    "honey"
+   ],
+   "address": "4121 Sandlick Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(608) 412-4720",
+   "website": "https://www.facebook.com/BlueSkyFarmandOrchard/",
+   "hours_note": "Seasonal, July through October",
+   "description": "Family-owned farm and orchard at 4121 Sandlick Road in Bluefield, Mercer County, growing apples, peaches, cherries and blackberries, with u-pick for in-season fruit and sales of duck and chicken eggs and local honey.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "FarmFreshWV listing; pickyourown.org southeastern West Virginia u-pick list; WV business registration Blue Sky Farm & Orchard LLC (formed April 2025)",
+   "source_url": "https://farmfreshwv.com/wv-agventures/blue-sky-orchards/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.341373,
+   "lon": -81.216872
+  },
+  {
+   "id": "REAL-NI0606",
+   "slug": "renaissance-music-academy",
+   "name": "Renaissance Music Academy of Virginia",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "music school",
+    "guitar",
+    "piano",
+    "strings",
+    "nonprofit"
+   ],
+   "address": "2020 Kraft Drive, Suite 1000",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 552-1383",
+   "website": "https://www.rmahome.com/",
+   "hours_note": "",
+   "description": "Nonprofit community music school in Blacksburg, founded in 1993, offering music study and lessons for ages 2 through adult. Semester 2 begins January 11, 2027.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "School website (fall/winter 2026-27 schedule); Virginia Tech Corporate Research Center profile (Oct 2026)",
+   "source_url": "https://www.rmahome.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.201147,
+   "lon": -80.409364
+  },
+  {
+   "id": "REAL-NI0607",
+   "slug": "performing-arts-institute-of-virginia",
+   "name": "Performing Arts Institute of Virginia",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "music school"
+   ],
+   "address": "922 University City Boulevard, Suite 203",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 449-4851",
+   "website": "https://www.blacksburgmusiclessons.com/",
+   "hours_note": "",
+   "description": "Music school at 922 University City Boulevard in Blacksburg, offering music lessons with artist faculty and serving Blacksburg, the New River Valley and Southwest Virginia.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "School website",
+   "source_url": "https://www.blacksburgmusiclessons.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.235706,
+   "lon": -80.433948
+  },
+  {
+   "id": "REAL-NI0608",
+   "slug": "bridge-kaldro-music",
+   "name": "Bridge Kaldro Music",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "music store",
+    "harp",
+    "guitar"
+   ],
+   "address": "2890 North Franklin Street",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 381-8383",
+   "website": "http://bridgekaldro.com/",
+   "hours_note": "",
+   "description": "Music store at 2890 North Franklin Street in Christiansburg offering in-person and online music lessons Monday through Friday, including harp, with no long-term lesson commitment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Store website lessons page; December 2026 business listing with reviews",
+   "source_url": "http://bridgekaldro.com/lessons",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.169194,
+   "lon": -80.421602
+  },
+  {
+   "id": "REAL-NI0609",
+   "slug": "creative-melodies-and-minds",
+   "name": "Creative Melodies & Minds",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "piano lessons",
+    "music lessons"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://creativemelodiesandminds.godaddysites.com/",
+   "hours_note": "",
+   "description": "Piano teacher in Blacksburg offering individual and group piano lessons, enrolling for fall 2026.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Teacher website (fall 2026 enrollment)",
+   "source_url": "https://creativemelodiesandminds.godaddysites.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-NI0610",
+   "slug": "mitchell-piano-studios",
+   "name": "Mitchell Piano Studios",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "piano lessons",
+    "music lessons"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://mitchellpianostudios.com/",
+   "hours_note": "",
+   "description": "Private piano studio in Blacksburg offering personalized piano lessons for students of all ages and levels.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Studio website",
+   "source_url": "https://mitchellpianostudios.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-NI0611",
+   "slug": "blacksburg-community-band",
+   "name": "Blacksburg Community Band",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "community band",
+    "concert band",
+    "nonprofit"
+   ],
+   "address": "",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://blacksburgcommunityband.org/",
+   "hours_note": "",
+   "description": "All-volunteer nonprofit community concert band founded in 1989, with musicians from across the New River Valley. The band plays marches, show tunes and popular music, and its concerts are generally free.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsGroup",
+   "source": "Band website",
+   "source_url": "https://blacksburgcommunityband.org/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.2605,
+   "lon": -80.4167
+  },
+  {
+   "id": "REAL-NI0612",
+   "slug": "montgomery-county-jam",
+   "name": "Montgomery County JAM",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "old-time",
+    "fiddle",
+    "banjo",
+    "guitar",
+    "youth"
+   ],
+   "address": "4 E Main Street",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://jamkids.org/montgomery",
+   "hours_note": "Mondays 4-6 pm",
+   "description": "Junior Appalachian Musicians program for children in grades 4-8, held Monday afternoons at the Montgomery Museum of Art and History in Christiansburg, teaching fiddle, clawhammer banjo and guitar.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsGroup",
+   "source": "Junior Appalachian Musicians affiliate page",
+   "source_url": "https://jamkids.org/montgomery",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.1347,
+   "lon": -80.4231
+  },
+  {
+   "id": "REAL-NI0613",
+   "slug": "floyd-music-school",
+   "name": "Floyd Music School",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "fiddle",
+    "banjo",
+    "guitar",
+    "piano",
+    "bluegrass",
+    "recording studio"
+   ],
+   "address": "3416 Christiansburg Pike NE",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://floydmusicschool.com/",
+   "hours_note": "",
+   "description": "Music school at 3416 Christiansburg Pike in Floyd, teaching since 2008, with lessons in violin, fiddle, piano, guitar, mandolin, flute, banjo and voice and an emphasis on traditional Appalachian music. Also represents the Arthur Conner Fiddle Shop and offers recording.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "School website (copyright 2026); Floyd County Chamber member directory",
+   "source_url": "https://floydmusicschool.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 36.996622,
+   "lon": -80.339093
+  },
+  {
+   "id": "REAL-NI0614",
+   "slug": "handmade-music-school",
+   "name": "Handmade Music School",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "old-time",
+    "bluegrass",
+    "banjo",
+    "fiddle",
+    "dance"
+   ],
+   "address": "110 Talley Aly SW",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.handmademusicschool.com/",
+   "hours_note": "",
+   "description": "Traditional music school founded in 2016 in Floyd, offering private and group lessons, workshops, youth string band programs and the annual Floyd County Old Time Music Get Together, focused on old-time, bluegrass and Appalachian music and dance. Its Handmade House is at 110 Talley Alley, with programs also at the Floyd Country Store and the Floyd EcoVillage.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "School website (10-year anniversary, March 2027 camp registration open); school About page; Visit SWVA listing",
+   "source_url": "https://www.handmademusicschool.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 36.910944,
+   "lon": -80.321175
+  },
+  {
+   "id": "REAL-NI0615",
+   "slug": "ashlee-watkins-and-andrew-small",
+   "name": "Ashlee Watkins & Andrew Small",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "old-time",
+    "bluegrass",
+    "duo",
+    "fiddle",
+    "banjo"
+   ],
+   "address": "",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://watkinsandsmall.com/",
+   "hours_note": "",
+   "description": "Old-time and bluegrass duo based in Floyd County, performing with fiddle, banjo, mandolin and guitar. They also lead the bluegrass band The Alum Ridge Boys & Ashlee and the old-time string band The New Floyd County Ramblers, and have 2027 dates posted on their schedule.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsGroup",
+   "source": "Performers' website and 2027 schedule; Bandcamp artist page",
+   "source_url": "https://watkinsandsmall.com/schedule",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213
+  },
+  {
+   "id": "REAL-NI0616",
+   "slug": "floyd-jams",
+   "name": "Floyd JAMS",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "old-time",
+    "bluegrass",
+    "youth"
+   ],
+   "address": "251 Parkway Ln S",
+   "town": "Floyd",
+   "zip": "24091",
+   "county": "Floyd",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 745-6550",
+   "website": "https://jamkids.org/floyd",
+   "hours_note": "Mondays 3:30-5:30 pm",
+   "description": "Junior Appalachian Musicians program started in 2010 for students ages 8-18, held Monday afternoons at the June Bug Center in Floyd, with instruction in fiddle, guitar, mandolin, banjo, dance, string band and singing.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsGroup",
+   "source": "Junior Appalachian Musicians affiliate page",
+   "source_url": "https://jamkids.org/floyd",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 36.9198,
+   "lon": -80.3213
+  },
+  {
+   "id": "REAL-NI0617",
+   "slug": "greater-pulaski-jam",
+   "name": "Greater Pulaski JAM",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "old-time",
+    "fiddle",
+    "banjo",
+    "guitar",
+    "mandolin",
+    "youth"
+   ],
+   "address": "1 Harvest Pl",
+   "town": "Dublin",
+   "zip": "24084",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://jamkids.org/greaterpulaski",
+   "hours_note": "Tuesdays 4-6 pm",
+   "description": "Junior Appalachian Musicians program for ages 8-18, meeting Tuesday afternoons at Valley Harvest Christian School in Dublin, with instruction in fiddle, clawhammer banjo, guitar and mandolin.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsGroup",
+   "source": "Junior Appalachian Musicians affiliate page",
+   "source_url": "https://jamkids.org/greaterpulaski",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.1676,
+   "lon": -80.7176
+  },
+  {
+   "id": "REAL-NI0618",
+   "slug": "bland-county-jams",
+   "name": "Bland County JAMS",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "old-time",
+    "fiddle",
+    "banjo",
+    "guitar",
+    "youth"
+   ],
+   "address": "31 Rocket Dr",
+   "town": "Bland",
+   "zip": "24315",
+   "county": "Bland",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://jamkids.org/bland",
+   "hours_note": "Mondays 4-6 pm",
+   "description": "Junior Appalachian Musicians program begun in 2016, hosted Monday afternoons at Bland County Elementary School, with fiddle, clawhammer banjo and guitar classes for students in grades 4-8.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "PerformingArtsGroup",
+   "source": "Junior Appalachian Musicians affiliate page",
+   "source_url": "https://jamkids.org/bland",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.102952,
+   "lon": -81.114454
+  },
+  {
+   "id": "REAL-NI0619",
+   "slug": "bluefield-university-fine-arts-community-school",
+   "name": "Bluefield University Fine Arts Community School",
+   "categories": [
+    "arts"
+   ],
+   "subcategories": [
+    "Musicians & bands"
+   ],
+   "tags": [
+    "music lessons",
+    "piano",
+    "voice",
+    "violin",
+    "cello"
+   ],
+   "address": "3000 College Avenue",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.bluefield.edu/academics/facs/",
+   "hours_note": "",
+   "description": "Community arts school of Bluefield University in Bluefield, Virginia, offering private music lessons in cello, piano, voice and violin, along with classes and summer camps, since 1993.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Bluefield University Fine Arts Community School page (copyright 2026); FACS tuition policy dated October 2025",
+   "source_url": "https://www.bluefield.edu/academics/facs/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.245954,
+   "lon": -81.242885
   }
  ]
 }

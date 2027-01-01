@@ -641,8 +641,8 @@ Farms & Markets,Farmers markets,"Monroe County, West Virginia",0,
 Farms & Markets,Farmers markets,"Summers County, West Virginia",1,2026-12-26
 Farms & Markets,Farm stands,"Giles County, Virginia",1,2026-12-21
 Farms & Markets,Farm stands,"Pulaski County, Virginia",1,2026-12-31
-Farms & Markets,Farm stands,"Montgomery County, Virginia",0,
-Farms & Markets,Farm stands,"Floyd County, Virginia",1,2026-12-21
+Farms & Markets,Farm stands,"Montgomery County, Virginia",1,2026-12-31
+Farms & Markets,Farm stands,"Floyd County, Virginia",2,2026-12-31
 Farms & Markets,Farm stands,"City of Radford, Virginia",0,
 Farms & Markets,Farm stands,"Tazewell County, Virginia",0,
 Farms & Markets,Farm stands,"Bland County, Virginia",1,2026-12-26
@@ -651,23 +651,23 @@ Farms & Markets,Farm stands,"Monroe County, West Virginia",2,2026-12-31
 Farms & Markets,Farm stands,"Summers County, West Virginia",1,2026-12-26
 Farms & Markets,CSAs,"Giles County, Virginia",0,
 Farms & Markets,CSAs,"Pulaski County, Virginia",0,
-Farms & Markets,CSAs,"Montgomery County, Virginia",0,
-Farms & Markets,CSAs,"Floyd County, Virginia",0,
+Farms & Markets,CSAs,"Montgomery County, Virginia",1,2026-12-31
+Farms & Markets,CSAs,"Floyd County, Virginia",2,2026-12-31
 Farms & Markets,CSAs,"City of Radford, Virginia",0,
 Farms & Markets,CSAs,"Tazewell County, Virginia",0,
 Farms & Markets,CSAs,"Bland County, Virginia",0,
 Farms & Markets,CSAs,"Mercer County, West Virginia",0,
 Farms & Markets,CSAs,"Monroe County, West Virginia",1,2026-12-31
 Farms & Markets,CSAs,"Summers County, West Virginia",0,
-Farms & Markets,Orchards,"Giles County, Virginia",0,
+Farms & Markets,Orchards,"Giles County, Virginia",1,2026-12-31
 Farms & Markets,Orchards,"Pulaski County, Virginia",0,
 Farms & Markets,Orchards,"Montgomery County, Virginia",0,
 Farms & Markets,Orchards,"Floyd County, Virginia",0,
 Farms & Markets,Orchards,"City of Radford, Virginia",0,
 Farms & Markets,Orchards,"Tazewell County, Virginia",0,
 Farms & Markets,Orchards,"Bland County, Virginia",0,
-Farms & Markets,Orchards,"Mercer County, West Virginia",0,
-Farms & Markets,Orchards,"Monroe County, West Virginia",0,
+Farms & Markets,Orchards,"Mercer County, West Virginia",1,2026-12-31
+Farms & Markets,Orchards,"Monroe County, West Virginia",1,2026-12-31
 Farms & Markets,Orchards,"Summers County, West Virginia",0,
 Farms & Markets,Meat & dairy,"Giles County, Virginia",0,
 Farms & Markets,Meat & dairy,"Pulaski County, Virginia",1,2026-12-31
@@ -720,12 +720,12 @@ Arts & Cultural Resources,Craft makers,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Craft makers,"Monroe County, West Virginia",0,
 Arts & Cultural Resources,Craft makers,"Summers County, West Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"Giles County, Virginia",0,
-Arts & Cultural Resources,Musicians & bands,"Pulaski County, Virginia",0,
-Arts & Cultural Resources,Musicians & bands,"Montgomery County, Virginia",0,
-Arts & Cultural Resources,Musicians & bands,"Floyd County, Virginia",0,
+Arts & Cultural Resources,Musicians & bands,"Pulaski County, Virginia",1,2026-12-31
+Arts & Cultural Resources,Musicians & bands,"Montgomery County, Virginia",7,2026-12-31
+Arts & Cultural Resources,Musicians & bands,"Floyd County, Virginia",4,2026-12-31
 Arts & Cultural Resources,Musicians & bands,"City of Radford, Virginia",0,
-Arts & Cultural Resources,Musicians & bands,"Tazewell County, Virginia",0,
-Arts & Cultural Resources,Musicians & bands,"Bland County, Virginia",0,
+Arts & Cultural Resources,Musicians & bands,"Tazewell County, Virginia",1,2026-12-31
+Arts & Cultural Resources,Musicians & bands,"Bland County, Virginia",1,2026-12-31
 Arts & Cultural Resources,Musicians & bands,"Mercer County, West Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"Monroe County, West Virginia",0,
 Arts & Cultural Resources,Musicians & bands,"Summers County, West Virginia",0,
