@@ -2542,8 +2542,10 @@
    "website": "https://www.carolleedonuts.com/",
    "hours_note": "Tuesday-Sunday 6:30 AM-1 PM, closed Monday",
    "description": "Donut shop on North Main Street in Blacksburg.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/carol-lee-donut-shop.webp"
+   ],
+   "photo": "images/listings/carol-lee-donut-shop-thumb.webp",
    "schema_type": "Bakery",
    "source": "Business website; Montgomery County VA Regional Tourism Office restaurant list",
    "source_url": "https://www.carolleedonuts.com/",
@@ -22640,8 +22642,10 @@
    "website": "https://www.walmart.com/store/2762-fairlawn-va/",
    "hours_note": "",
    "description": "Walmart Supercenter supermarket.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/walmart-supercenter-fairlawn.webp"
+   ],
+   "photo": "images/listings/walmart-supercenter-fairlawn-thumb.webp",
    "schema_type": "GroceryStore",
    "source": "Walmart store page (via search); BBB listing data; Google Maps listing data",
    "source_url": "https://www.walmart.com/store/2762-fairlawn-va/",
@@ -26254,8 +26258,10 @@
    "website": "",
    "hours_note": "",
    "description": "Walmart fuel station at the Fairlawn Walmart Supercenter on Peppers Ferry Boulevard.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/walmart-fuel-fairlawn.webp"
+   ],
+   "photo": "images/listings/walmart-fuel-fairlawn-thumb.webp",
    "schema_type": "GasStation",
    "source": "FuelFi; Exa Places",
    "source_url": "https://fuelfi.ca/gas-prices/dublin-va",
@@ -50343,8 +50349,10 @@
    "website": "",
    "hours_note": "",
    "description": "Pharmacy inside the Walmart Supercenter on Peppers Ferry Boulevard in Fairlawn.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/walmart-pharmacy-fairlawn.webp"
+   ],
+   "photo": "images/listings/walmart-pharmacy-fairlawn-thumb.webp",
    "schema_type": "Pharmacy",
    "source": "NPPES community pharmacy registry; Walmart store page (existing grocery listing)",
    "source_url": "https://pharmacylookup.com/registry/virginia/fairlawn",
@@ -61037,8 +61045,10 @@
    "website": "https://www.goodwillvalleys.com/",
    "hours_note": "Monday-Saturday 10 AM-7 PM; Sunday 12-6 PM",
    "description": "Goodwill thrift store and donation center at 1411 North Main Street in Blacksburg.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/goodwill-blacksburg.webp"
+   ],
+   "photo": "images/listings/goodwill-blacksburg-thumb.webp",
    "schema_type": "Store",
    "source": "Goodwill Industries of the Valleys locations page; Step Into Blacksburg",
    "source_url": "https://www.goodwillvalleys.com/locations",
@@ -69135,8 +69145,10 @@
    "website": "",
    "hours_note": "",
    "description": "Smoke shop at 420 North Main Street in Blacksburg.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/herban-legend-smoke-shop-blacksburg.webp"
+   ],
+   "photo": "images/listings/herban-legend-smoke-shop-blacksburg-thumb.webp",
    "schema_type": "Store",
    "source": "Tobacco shop directory",
    "source_url": "https://www.nationalcreditdirect.com/tobacco-shop-near-me/blacksburg-va",
@@ -79402,8 +79414,10 @@
    "website": "https://www.newriverartandfiber.com/",
    "hours_note": "Monday-Saturday 10 AM to 6 PM; Sunday 12 PM to 6 PM",
    "description": "Yarn and art-supply shop at 102 Roanoke Street in Blacksburg, selling natural-fiber yarn, craft supplies and art materials, with knitting classes.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/new-river-art-and-fiber-blacksburg.webp"
+   ],
+   "photo": "images/listings/new-river-art-and-fiber-blacksburg-thumb.webp",
    "schema_type": "Store",
    "source": "Ravelry shop listing; Art & Fiber Gallery contact page",
    "source_url": "https://www.ravelry.com/shops/new-river-art--fiber",
