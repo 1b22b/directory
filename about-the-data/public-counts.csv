@@ -67,7 +67,7 @@ top category,Farms & Markets,,"City of Radford, Virginia",2
 top category,Farms & Markets,,"Tazewell County, Virginia",5
 top category,Farms & Markets,,"Bland County, Virginia",2
 top category,Farms & Markets,,"Mercer County, West Virginia",5
-top category,Farms & Markets,,"Monroe County, West Virginia",3
+top category,Farms & Markets,,"Monroe County, West Virginia",10
 top category,Farms & Markets,,"Summers County, West Virginia",2
 top category,Arts & Cultural Resources,,"Giles County, Virginia",4
 top category,Arts & Cultural Resources,,"Pulaski County, Virginia",8
@@ -797,7 +797,7 @@ subcategory,Farms & Markets,Orchards,"City of Radford, Virginia",0
 subcategory,Farms & Markets,Orchards,"Tazewell County, Virginia",0
 subcategory,Farms & Markets,Orchards,"Bland County, Virginia",0
 subcategory,Farms & Markets,Orchards,"Mercer County, West Virginia",1
-subcategory,Farms & Markets,Orchards,"Monroe County, West Virginia",1
+subcategory,Farms & Markets,Orchards,"Monroe County, West Virginia",2
 subcategory,Farms & Markets,Orchards,"Summers County, West Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Giles County, Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Pulaski County, Virginia",1
@@ -807,7 +807,7 @@ subcategory,Farms & Markets,Meat & dairy,"City of Radford, Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Tazewell County, Virginia",0
 subcategory,Farms & Markets,Meat & dairy,"Bland County, Virginia",1
 subcategory,Farms & Markets,Meat & dairy,"Mercer County, West Virginia",0
-subcategory,Farms & Markets,Meat & dairy,"Monroe County, West Virginia",0
+subcategory,Farms & Markets,Meat & dairy,"Monroe County, West Virginia",3
 subcategory,Farms & Markets,Meat & dairy,"Summers County, West Virginia",0
 subcategory,Farms & Markets,Nurseries,"Giles County, Virginia",1
 subcategory,Farms & Markets,Nurseries,"Pulaski County, Virginia",0
@@ -827,7 +827,7 @@ subcategory,Farms & Markets,(no subcategory),"City of Radford, Virginia",0
 subcategory,Farms & Markets,(no subcategory),"Tazewell County, Virginia",2
 subcategory,Farms & Markets,(no subcategory),"Bland County, Virginia",0
 subcategory,Farms & Markets,(no subcategory),"Mercer County, West Virginia",2
-subcategory,Farms & Markets,(no subcategory),"Monroe County, West Virginia",1
+subcategory,Farms & Markets,(no subcategory),"Monroe County, West Virginia",4
 subcategory,Farms & Markets,(no subcategory),"Summers County, West Virginia",0
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Giles County, Virginia",0
 subcategory,Arts & Cultural Resources,Visual artists & galleries,"Pulaski County, Virginia",1

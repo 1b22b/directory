@@ -94952,6 +94952,241 @@
    "status": "real",
    "lat": 37.3603,
    "lon": -81.10127
+  },
+  {
+   "id": "REAL-NI0655",
+   "slug": "appalachian-forest-herbs-gap-mills",
+   "name": "Appalachian Forest Herbs",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [],
+   "tags": [
+    "herbs",
+    "vegetables",
+    "greenhouse",
+    "hydroponic vegetables"
+   ],
+   "address": "10049 Sweet Springs Valley Road",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 633-1332",
+   "website": "",
+   "hours_note": "",
+   "description": "Farm on Sweet Springs Valley Road in Gap Mills that grows native and culinary herbs and seasonal vegetables in a hoop greenhouse, and lettuce and tomatoes hydroponically indoors.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.565741,
+   "lon": -80.387817
+  },
+  {
+   "id": "REAL-NI0656",
+   "slug": "floral-ridge-farm-union",
+   "name": "Floral Ridge Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [],
+   "tags": [
+    "cut flowers",
+    "flower farm",
+    "flower subscriptions",
+    "wreaths"
+   ],
+   "address": "100 Maple Lane",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 661-6298",
+   "website": "https://floralridgefarm.com/",
+   "hours_note": "Open by appointment only",
+   "description": "Sustainable cut flower farm on Maple Lane in Union, selling flowers on site and at surrounding farmers markets, with flower subscription shares and seasonal events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026); Floral Ridge Farm website",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.573401,
+   "lon": -80.495115
+  },
+  {
+   "id": "REAL-NI0657",
+   "slug": "spanglers-family-farm-lindside",
+   "name": "Spangler's Family Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [],
+   "tags": [
+    "popcorn",
+    "Jumpin' Johnny's Popcorn"
+   ],
+   "address": "",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 320-7406",
+   "website": "",
+   "hours_note": "",
+   "description": "Family farm in Lindside that makes Jumpin' Johnny's Popcorn, sold at farmers markets and retailers and by mail order.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0658",
+   "slug": "waymakers-meadows-sinks-grove",
+   "name": "Waymaker's Meadows",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Meat & dairy"
+   ],
+   "tags": [
+    "lamb",
+    "eggs",
+    "produce",
+    "sheep farm"
+   ],
+   "address": "4086 Wolf Creek Road",
+   "town": "Sinks Grove",
+   "zip": "24976",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 667-9717",
+   "website": "",
+   "hours_note": "",
+   "description": "First-generation farm on Wolf Creek Road in Sinks Grove raising sheep since 2020 and selling lamb, eggs and produce directly to customers and at local seasonal farmers markets.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0659",
+   "slug": "winding-brook-farm-lindside",
+   "name": "Winding Brook Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Meat & dairy"
+   ],
+   "tags": [
+    "meat",
+    "poultry",
+    "breeding stock"
+   ],
+   "address": "1542 Cooks Run Road",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 646-0563",
+   "website": "",
+   "hours_note": "",
+   "description": "Meat and poultry farm on Cooks Run Road in Lindside that also offers registered breeding stock.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.495253,
+   "lon": -80.670294
+  },
+  {
+   "id": "REAL-NI0660",
+   "slug": "windy-meadows-farm-waiteville",
+   "name": "Windy Meadows Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Orchards"
+   ],
+   "tags": [
+    "eggs",
+    "apples",
+    "apple orchard"
+   ],
+   "address": "85 Train Depot Road",
+   "town": "Waiteville",
+   "zip": "24984",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3767",
+   "website": "",
+   "hours_note": "",
+   "description": "Family farm on Train Depot Road in Waiteville with an apple orchard, laying hens and a high tunnel; offers eggs and apples.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0661",
+   "slug": "blue-ray-ranch-union",
+   "name": "Blue Ray Ranch",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Meat & dairy"
+   ],
+   "tags": [
+    "grass-fed beef",
+    "pasture-raised eggs",
+    "farm tours"
+   ],
+   "address": "5750 Willow Bend Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 545-1104",
+   "website": "https://www.bluerayranch.com/",
+   "hours_note": "1st & 3rd Saturday 12 pm-3 pm; 2nd & 4th Friday 3 pm-6 pm. Visits by appointment.",
+   "description": "Family-operated ranch on Willow Bend Road in Union raising grass-finished Murray Gray and Black Angus cattle and heritage chickens, with local pickup, shipping within West Virginia, and farm visits by appointment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Blue Ray Ranch official website (updated September 2026)",
+   "source_url": "https://www.bluerayranch.com/contact/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.538217,
+   "lon": -80.538558
   }
  ]
 }
