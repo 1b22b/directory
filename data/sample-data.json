@@ -94004,6 +94004,1189 @@
    "status": "real",
    "lat": 37.103503,
    "lon": -81.79619
+  },
+  {
+   "id": "REAL-NI0629",
+   "slug": "lincolnshire-park-north-tazewell",
+   "name": "Lincolnshire Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "River & lake access"
+   ],
+   "tags": [
+    "park",
+    "pool",
+    "splash pad",
+    "lake",
+    "fishing",
+    "kayak",
+    "softball",
+    "tennis",
+    "playground"
+   ],
+   "address": "3119 Riverside Drive",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 988-2501",
+   "website": "https://www.townoftazewell.org/lincolnshirepark/",
+   "hours_note": "Pool and splash pad: Memorial Day weekend through Labor Day weekend. Pool hours Mon-Fri noon-5:15 pm, Sat 10 am-6 pm, Sun 1-6 pm, weather and swim meets permitting.",
+   "description": "Town of Tazewell park at 3119 Riverside Drive in North Tazewell, with softball fields, picnic shelters, a swimming pool, splash pad, walking trails, tennis courts, a basketball court and the Kidzown playground. Lincolnshire Lake is used for fishing, hiking, kayaking, paddle boarding and an inflatable aqua park.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Tazewell, Lincolnshire Park page",
+   "source_url": "https://www.townoftazewell.org/lincolnshirepark/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.133499,
+   "lon": -81.499739
+  },
+  {
+   "id": "REAL-NI0630",
+   "slug": "the-rink-north-tazewell",
+   "name": "The Rink",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "ice skating",
+    "skating rink",
+    "winter village"
+   ],
+   "address": "1615 Riverside Drive",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.townoftazewell.org/directory/the-rink/",
+   "hours_note": "2026-27 season: Sat Nov 28, 2026 through Sun Jan 3, 2027. Fri 6-8:30 pm, Sat 2-6:30 pm, Sun 2-6 pm. $6 per person, skates included.",
+   "description": "Seasonal synthetic-surface skating rink operated by the Town of Tazewell Recreation Department. For the 2027 season it is at the Clinch River Pavilion, 1615 Riverside Drive in North Tazewell, with a Winter Village of shopping and dining.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Town of Tazewell, The Rink page (2027 season location and hours)",
+   "source_url": "https://www.townoftazewell.org/directory/the-rink/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.133912,
+   "lon": -81.526063
+  },
+  {
+   "id": "REAL-NI0631",
+   "slug": "graham-recreation-park-bluefield-va",
+   "name": "Graham Recreation Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "park",
+    "softball",
+    "baseball",
+    "amphitheater",
+    "hiking trail",
+    "fitness trail",
+    "shelters"
+   ],
+   "address": "",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-4626",
+   "website": "http://www.bluefieldva.org/departments/parks_and_recreation_/parks/graham_recreation_park.php",
+   "hours_note": "",
+   "description": "The largest park in Bluefield, Virginia, with softball and baseball fields used by local leagues, reservable shelters, an amphitheater, a hiking trail and a fitness trail, plus a cross-country course.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Bluefield, VA, Parks and Recreation, Graham Recreation Park page",
+   "source_url": "http://www.bluefieldva.org/departments/parks_and_recreation_/parks/graham_recreation_park.php",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.237242,
+   "lon": -81.310049
+  },
+  {
+   "id": "REAL-NI0632",
+   "slug": "parkview-heights-park-bluefield-va",
+   "name": "Parkview Heights Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "park",
+    "playground",
+    "basketball",
+    "shelter",
+    "walking trail"
+   ],
+   "address": "",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-4626",
+   "website": "http://www.bluefieldva.org/departments/parks_and_recreation_/parks/parkviewheights_park.php",
+   "hours_note": "",
+   "description": "Neighborhood park in Bluefield, Virginia, with a playground, swings, a full basketball court, open space for field games, a picnic shelter, and a nearby pond and walking trail.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Bluefield, VA, Parks and Recreation, Parkview Heights Park page",
+   "source_url": "http://www.bluefieldva.org/departments/parks_and_recreation_/parks/parkviewheights_park.php",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.237764,
+   "lon": -81.283748
+  },
+  {
+   "id": "REAL-NI0633",
+   "slug": "jack-asbury-square-bluefield-va",
+   "name": "Jack Asbury Square",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "park",
+    "downtown",
+    "walking trail",
+    "veterans memorial"
+   ],
+   "address": "",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-4626",
+   "website": "http://www.bluefieldva.org/departments/parks_and_recreation_/parks/jack_asbury_square.php",
+   "hours_note": "",
+   "description": "Downtown park in Bluefield, Virginia, on the site of the former town hall, with a walking trail, a nearby veterans memorial, and the farmers market shelter close by.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Bluefield, VA, Parks and Recreation, Jack Asbury Square page",
+   "source_url": "http://www.bluefieldva.org/departments/parks_and_recreation_/parks/jack_asbury_square.php",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0634",
+   "slug": "warhawk-park-bluefield-va",
+   "name": "Warhawk Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "park",
+    "playground",
+    "basketball",
+    "pickleball",
+    "shelter"
+   ],
+   "address": "",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-4626",
+   "website": "http://www.bluefieldva.org/departments/parks_and_recreation_/parks/warhawk_park.php",
+   "hours_note": "",
+   "description": "Historic park in Bluefield, Virginia, named for a former high school, with a playground, swings, a full basketball court, a pickleball area, and a shelter used for picnics and community events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Bluefield, VA, Parks and Recreation, Warhawk Park page",
+   "source_url": "http://www.bluefieldva.org/departments/parks_and_recreation_/parks/warhawk_park.php",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0635",
+   "slug": "harmony-acres-pool-bluefield-va",
+   "name": "Harmony Acres Pool",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "swimming pool",
+    "water slides",
+    "diving boards",
+    "toddler pool"
+   ],
+   "address": "120 Harmony Acres Lane",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-3673",
+   "website": "http://www.bluefieldva.org/departments/parks_and_recreation_/harmony_acres.php",
+   "hours_note": "",
+   "description": "Town of Bluefield, Virginia, swimming pool at 120 Harmony Acres Lane, with high and low diving boards, two water slides, a toddler pool, lifeguards and a concession stand. A summer pool; weekday operation begins after the school year ends.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Town of Bluefield, VA, Harmony Acres Pool page",
+   "source_url": "http://www.bluefieldva.org/departments/parks_and_recreation_/harmony_acres.php",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.254758,
+   "lon": -81.282387
+  },
+  {
+   "id": "REAL-NI0636",
+   "slug": "fincastle-bluefield-va",
+   "name": "Fincastle",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "golf",
+    "public golf course",
+    "swimming pool",
+    "tennis",
+    "restaurant"
+   ],
+   "address": "1000 Country Club Dr",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 326-1178",
+   "website": "https://fincastlebluefieldva.com/",
+   "hours_note": "",
+   "description": "Town-owned recreation facility at the base of East River Mountain in Bluefield, Virginia, open to the public, with an 18-hole golf course, a restaurant and bar, an Olympic-size pool and tennis courts.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "GolfCourse",
+   "source": "Fincastle, Town of Bluefield VA, official site",
+   "source_url": "https://fincastlebluefieldva.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.227575,
+   "lon": -81.275378
+  },
+  {
+   "id": "REAL-NI0637",
+   "slug": "richlands-recreation-park",
+   "name": "Richlands Recreation Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "recreation center",
+    "swimming pool",
+    "tennis",
+    "basketball",
+    "weight room"
+   ],
+   "address": "126 Rec Park Drive",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-2599",
+   "website": "https://town.richlands.va.us/parkrec/recpark.html",
+   "hours_note": "Mon-Fri 8 am-9 pm, Sat 11 am-9 pm, Sun 1-9 pm. Pool opens Memorial Day weekend and closes after Labor Day.",
+   "description": "Town recreation park at 126 Rec Park Drive in Richlands, with community rooms, an indoor weight room, lighted indoor and outdoor tennis courts, indoor basketball courts and a seasonal swimming pool.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "Town of Richlands, Richlands Recreation Park page",
+   "source_url": "https://town.richlands.va.us/parkrec/recpark.html",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0638",
+   "slug": "williams-field-park-richlands",
+   "name": "Williams Field Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "park",
+    "playground",
+    "picnic shelter",
+    "walking trail",
+    "bike trail"
+   ],
+   "address": "",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-2599",
+   "website": "https://town.richlands.va.us/parkrec/williams.html",
+   "hours_note": "Clinch River Pedestrian Walkway and Bike Trail posted hours: 6 am-11 pm daily.",
+   "description": "Richlands park complex with the Critterville Playground, a picnic area and shelters, and the Clinch River Pedestrian Walkway and Bike Trail for walking, jogging and biking.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Richlands, Williams Field Park page",
+   "source_url": "https://town.richlands.va.us/parkrec/williams.html",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0639",
+   "slug": "cedar-bluff-overlook-park",
+   "name": "Cedar Bluff Overlook Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "park",
+    "overlook",
+    "trail",
+    "birdwatching",
+    "Clinch River"
+   ],
+   "address": "",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.townofcedarbluff.com/things-to-do",
+   "hours_note": "",
+   "description": "Town park perched above the Clinch River in Cedar Bluff, with panoramic views and the Overlook Trail, which has interpretive signs on local habitat, endangered species and the geology of the bluff.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Cedar Bluff, Things to Do page",
+   "source_url": "https://www.townofcedarbluff.com/things-to-do",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0640",
+   "slug": "jones-chapel-park-cedar-bluff",
+   "name": "Jones Chapel Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks"
+   ],
+   "tags": [
+    "park",
+    "picnic area",
+    "walking paths"
+   ],
+   "address": "",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.townofcedarbluff.com/things-to-do",
+   "hours_note": "",
+   "description": "Town park in Cedar Bluff near the historic Jones Chapel Cemetery, with shaded picnic areas and walking paths.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Cedar Bluff, Things to Do page",
+   "source_url": "https://www.townofcedarbluff.com/things-to-do",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0641",
+   "slug": "mcguire-mill-park-cedar-bluff",
+   "name": "McGuire Mill Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "River & lake access"
+   ],
+   "tags": [
+    "park",
+    "picnic area",
+    "fishing",
+    "Clinch River"
+   ],
+   "address": "",
+   "town": "Cedar Bluff",
+   "zip": "24609",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.townofcedarbluff.com/things-to-do",
+   "hours_note": "",
+   "description": "Town park in Cedar Bluff near the ruins of the old McGuire Mill dam, with a picnic area by the river and access to the Clinch River for fishing or walking along the water.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Town of Cedar Bluff, Things to Do page",
+   "source_url": "https://www.townofcedarbluff.com/things-to-do",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0642",
+   "slug": "spearhead-trails-original-pocahontas",
+   "name": "Spearhead Trails: Original Pocahontas",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Trails"
+   ],
+   "tags": [
+    "ATV trails",
+    "off-road trails",
+    "trail system",
+    "Hatfield-McCoy"
+   ],
+   "address": "156 Joe Hill Ballpark Road",
+   "town": "Pocahontas",
+   "zip": "24635",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.spearheadtrails.com/",
+   "hours_note": "",
+   "description": "Spearhead Trails off-road system of 94 miles through Tazewell County around Pocahontas, Virginia, connecting to the Hatfield-McCoy Trails and including single track. Trailheads are at 156 Joe Hill Ballpark Road in Pocahontas and at Miners Park, 132 Miners Park Lane in Boissevain. A permit is required.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Spearhead Trails, Original Pocahontas trail page",
+   "source_url": "https://www.spearheadtrails.com/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0643",
+   "slug": "spearhead-trails-laurel-creek",
+   "name": "Spearhead Trails: Laurel Creek",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Trails"
+   ],
+   "tags": [
+    "ATV trails",
+    "off-road trails",
+    "trail system"
+   ],
+   "address": "132 Miners Park Lane",
+   "town": "Boissevain",
+   "zip": "24606",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.spearheadtrails.com/pages/laurel-creek",
+   "hours_note": "",
+   "description": "Spearhead Trails off-road system based at Miners Park, 132 Miners Park Lane in Boissevain, Tazewell County, connecting to the Original Pocahontas trail and including VDOT-approved road sections. A permit is required.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Spearhead Trails, Laurel Creek trail page",
+   "source_url": "https://www.spearheadtrails.com/pages/laurel-creek",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.291596,
+   "lon": -81.369542
+  },
+  {
+   "id": "REAL-NI0644",
+   "slug": "glenwood-recreational-park-princeton",
+   "name": "Glenwood Recreational Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "River & lake access",
+    "Trails"
+   ],
+   "tags": [
+    "park",
+    "lake",
+    "fishing",
+    "boating",
+    "hiking",
+    "mountain biking",
+    "disc golf",
+    "miniature golf"
+   ],
+   "address": "4435 New Hope Road",
+   "town": "Princeton",
+   "zip": "24739",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://mercercountywv.com/parks/glenwood-recreational-park/",
+   "hours_note": "",
+   "description": "Mercer County park on Route 20 between Princeton and Bluewell, set around a lake, with boating, fishing, hiking and mountain biking trails, disc golf, miniature golf, picnic areas, and tennis, pickleball and basketball courts and playgrounds.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Mercer County Commission, Glenwood Recreational Park page",
+   "source_url": "https://mercercountywv.com/parks/glenwood-recreational-park/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0645",
+   "slug": "brush-creek-falls-and-preserve",
+   "name": "Brush Creek Falls and Preserve",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "waterfall",
+    "hiking",
+    "preserve",
+    "nature"
+   ],
+   "address": "Brush Creek Falls Rd",
+   "town": "Athens",
+   "zip": "24712",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://mercercountywv.com/parks/brush-creek-falls-and-preserve/",
+   "hours_note": "",
+   "description": "Natural preserve near Athens, open year-round, known for Brush Creek Falls and scenic hiking trails. The main trail is a mostly flat walk of about 2 miles from the parking lot along Brush Creek and the Bluestone River.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Mercer County Commission, Brush Creek Falls and Preserve page",
+   "source_url": "https://mercercountywv.com/parks/brush-creek-falls-and-preserve/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.464737,
+   "lon": -81.064069
+  },
+  {
+   "id": "REAL-NI0646",
+   "slug": "gardner-center-trails-and-recreation",
+   "name": "Gardner Center Trails and Recreation",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "trails",
+    "disc golf",
+    "horseshoes",
+    "hiking"
+   ],
+   "address": "241 Mercer Springs Road",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://mercercountywv.com/parks/gardener-center-trails-and-recreation/",
+   "hours_note": "Mon-Fri 7:30 am-dark, Sat 9 am-6 pm, Sun 2 pm-dark.",
+   "description": "Free public recreation area at 241 Mercer Springs Road in Princeton, on the former U.S. Forest Service forestry sciences laboratory grounds, with more than 6,000 feet of walking trails through 23 wooded acres, a 12-hole disc golf course and horseshoe pits.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Mercer County Commission, Gardener Center Trails and Recreation page",
+   "source_url": "https://mercercountywv.com/parks/gardener-center-trails-and-recreation/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.424721,
+   "lon": -81.071507
+  },
+  {
+   "id": "REAL-NI0647",
+   "slug": "pinnacle-rock-state-park",
+   "name": "Pinnacle Rock State Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "state park",
+    "overlook",
+    "hiking",
+    "picnic area"
+   ],
+   "address": "6407 Coal Heritage Rd",
+   "town": "Bramwell",
+   "zip": "24715",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://wvstateparks.com/park/pinnacle-rock-state-park/",
+   "hours_note": "",
+   "description": "Day-use state park near Bramwell known for the Pinnacle Rock overlook, a sandstone and shale formation with panoramic mountain views, plus hiking trails and picnic areas.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Mercer County Commission, Pinnacle Rock State Park page, linking West Virginia State Parks",
+   "source_url": "https://mercercountywv.com/parks/pinnacle-rock-state-park/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.315341,
+   "lon": -81.292136
+  },
+  {
+   "id": "REAL-NI0648",
+   "slug": "princeton-parks-and-recreation-center",
+   "name": "Princeton Parks and Recreation Center",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "recreation center",
+    "gymnasium",
+    "skatepark",
+    "dog park",
+    "playground",
+    "softball"
+   ],
+   "address": "201 Morrison Drive",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-5040",
+   "website": "https://cityofprinceton.org/departments/parks-and-recreation/",
+   "hours_note": "",
+   "description": "City of Princeton recreation center at 201 Morrison Drive, with a gymnasium, conference room and party room. The grounds include a playground, picnic shelter, dog park, skatepark and softball field, and the department runs youth leagues and summer day camp.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "City of Princeton, Parks and Recreation department page",
+   "source_url": "https://cityofprinceton.org/departments/parks-and-recreation/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.360657,
+   "lon": -81.109441
+  },
+  {
+   "id": "REAL-NI0649",
+   "slug": "princeton-city-park",
+   "name": "Princeton City Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "park",
+    "disc golf",
+    "walking trails",
+    "playground",
+    "swimming pool",
+    "shelters"
+   ],
+   "address": "",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 487-5040",
+   "website": "https://cityofprinceton.org/departments/parks-and-recreation/",
+   "hours_note": "",
+   "description": "Princeton city park with picnic shelters, a performance stage, a playground, walking trails, an 18-hole disc golf course and the seasonal Princeton City Pool.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "City of Princeton, Parks and Recreation department page",
+   "source_url": "https://cityofprinceton.org/departments/parks-and-recreation/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.368969,
+   "lon": -81.075368
+  },
+  {
+   "id": "REAL-NI0650",
+   "slug": "princeton-mini-golf-and-golf-simulator",
+   "name": "Princeton Mini Golf and Golf Simulator",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Sports & recreation centers"
+   ],
+   "tags": [
+    "miniature golf",
+    "golf simulator",
+    "dinosaurs"
+   ],
+   "address": "128 Brick St",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://cityofprinceton.org/departments/parks-and-recreation/",
+   "hours_note": "",
+   "description": "City-operated 18-hole miniature golf course on Brick Street in Princeton, with animatronic dinosaurs, a golf simulator and a walking track around the pond. It reopened to the public in August 2026 on the former Reel Catch site, next to the Princeton Pond House restaurant.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "SportsActivityLocation",
+   "source": "WVVA, Aug 21, 2026, on the public opening; Bluefield Daily Telegraph via West Virginia Press Association, Aug 17, 2026; Princeton Pond House listing address on the same grounds",
+   "source_url": "https://www.wvva.com/2026/08/21/princeton-mini-golf-course-with-dinosaur-theme-opens-public/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.364482,
+   "lon": -81.087362
+  },
+  {
+   "id": "REAL-NI0651",
+   "slug": "bluefield-city-park-wv",
+   "name": "Bluefield City Park",
+   "categories": [
+    "recreation"
+   ],
+   "subcategories": [
+    "Parks",
+    "Trails"
+   ],
+   "tags": [
+    "park",
+    "playground",
+    "splash pad",
+    "trails",
+    "pickleball",
+    "train ride"
+   ],
+   "address": "1780 Stadium Dr",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 325-5707",
+   "website": "https://www.playbluefieldwv.com/bluefieldcitypark",
+   "hours_note": "8 am-8 pm. Closed to vehicle traffic October through March, except for the Holiday of Lights.",
+   "description": "Bluefield, West Virginia, city park at 1780 Stadium Drive, with green space, a playground, trails, basketball, tennis, beach volleyball and pickleball courts, four reservable shelters, a seasonal splash pad and the seasonal Ridge Runner train.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "Park",
+   "source": "Bluefield Parks and Recreation, Bluefield City Park page (PlayBluefieldWV)",
+   "source_url": "https://www.playbluefieldwv.com/bluefieldcitypark",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.251258,
+   "lon": -81.240937
+  },
+  {
+   "id": "REAL-NI0652",
+   "slug": "tazewell-farmers-market",
+   "name": "Tazewell Farmers Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "produce",
+    "local farmers"
+   ],
+   "address": "1615 Riverside Drive",
+   "town": "North Tazewell",
+   "zip": "24630",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "",
+   "website": "https://www.wvva.com/2026/05/01/tazewell-opens-clinch-river-pavilion-giving-farmers-market-permanent-home/",
+   "hours_note": "",
+   "description": "Farmers market whose permanent home, since May 2026, is the Clinch River Pavilion at 1615 Riverside Drive in North Tazewell, with locally grown fruits and vegetables.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "WVVA, May 1, 2026, Tazewell opens Clinch River Pavilion, giving farmers market a permanent home",
+   "source_url": "https://www.wvva.com/2026/05/01/tazewell-opens-clinch-river-pavilion-giving-farmers-market-permanent-home/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.133912,
+   "lon": -81.526063
+  },
+  {
+   "id": "REAL-NI0653",
+   "slug": "bluefield-va-farmers-market",
+   "name": "Bluefield VA Farmers Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "produce",
+    "baked goods",
+    "eggs"
+   ],
+   "address": "Walnut Street",
+   "town": "Bluefield",
+   "zip": "24605",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 322-4626",
+   "website": "https://heartofappalachia.com/places/bluefield-va-farmers-market/",
+   "hours_note": "Fridays, seasonal. Listed 2026 schedule: May to October, Fri 8 am-noon.",
+   "description": "Seasonal farmers market on Walnut Street in downtown Bluefield, Virginia, near Jack Asbury Square, with locally grown produce, baked goods, eggs and pasture-raised beef and chicken.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Heart of Appalachia, Bluefield VA Farmers Market; Town of Bluefield VA Jack Asbury Square page; National Farmers Market Directory 2026 schedule",
+   "source_url": "https://heartofappalachia.com/places/bluefield-va-farmers-market/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.248518,
+   "lon": -81.274419
+  },
+  {
+   "id": "REAL-NI0654",
+   "slug": "mercer-county-tailgate-market",
+   "name": "Mercer County Tailgate Market",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Farmers markets"
+   ],
+   "tags": [
+    "farmers market",
+    "tailgate market",
+    "produce"
+   ],
+   "address": "1391 Stafford Dr",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "",
+   "website": "https://nfmd.org/wv/princeton/1002638/",
+   "hours_note": "",
+   "description": "Mercer County tailgate produce market at the Mercer County Technical Education Center, 1391 Stafford Drive in Princeton. A Christmas at the Tailgate Market event was held there on December 12, 2026.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "National Farmers Market Directory, Mercer County Tailgate Produce Market (2026); AllEvents listing for Christmas at the Tailgate Market, Dec 12, 2026",
+   "source_url": "https://nfmd.org/wv/princeton/1002638/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.3603,
+   "lon": -81.10127
+  },
+  {
+   "id": "REAL-NI0655",
+   "slug": "appalachian-forest-herbs-gap-mills",
+   "name": "Appalachian Forest Herbs",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [],
+   "tags": [
+    "herbs",
+    "vegetables",
+    "greenhouse",
+    "hydroponic vegetables"
+   ],
+   "address": "10049 Sweet Springs Valley Road",
+   "town": "Gap Mills",
+   "zip": "24941",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 633-1332",
+   "website": "",
+   "hours_note": "",
+   "description": "Farm on Sweet Springs Valley Road in Gap Mills that grows native and culinary herbs and seasonal vegetables in a hoop greenhouse, and lettuce and tomatoes hydroponically indoors.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.565741,
+   "lon": -80.387817
+  },
+  {
+   "id": "REAL-NI0656",
+   "slug": "floral-ridge-farm-union",
+   "name": "Floral Ridge Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [],
+   "tags": [
+    "cut flowers",
+    "flower farm",
+    "flower subscriptions",
+    "wreaths"
+   ],
+   "address": "100 Maple Lane",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 661-6298",
+   "website": "https://floralridgefarm.com/",
+   "hours_note": "Open by appointment only",
+   "description": "Sustainable cut flower farm on Maple Lane in Union, selling flowers on site and at surrounding farmers markets, with flower subscription shares and seasonal events.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026); Floral Ridge Farm website",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.573401,
+   "lon": -80.495115
+  },
+  {
+   "id": "REAL-NI0657",
+   "slug": "spanglers-family-farm-lindside",
+   "name": "Spangler's Family Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [],
+   "tags": [
+    "popcorn",
+    "Jumpin' Johnny's Popcorn"
+   ],
+   "address": "",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 320-7406",
+   "website": "",
+   "hours_note": "",
+   "description": "Family farm in Lindside that makes Jumpin' Johnny's Popcorn, sold at farmers markets and retailers and by mail order.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0658",
+   "slug": "waymakers-meadows-sinks-grove",
+   "name": "Waymaker's Meadows",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Meat & dairy"
+   ],
+   "tags": [
+    "lamb",
+    "eggs",
+    "produce",
+    "sheep farm"
+   ],
+   "address": "4086 Wolf Creek Road",
+   "town": "Sinks Grove",
+   "zip": "24976",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 667-9717",
+   "website": "",
+   "hours_note": "",
+   "description": "First-generation farm on Wolf Creek Road in Sinks Grove raising sheep since 2020 and selling lamb, eggs and produce directly to customers and at local seasonal farmers markets.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0659",
+   "slug": "winding-brook-farm-lindside",
+   "name": "Winding Brook Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Meat & dairy"
+   ],
+   "tags": [
+    "meat",
+    "poultry",
+    "breeding stock"
+   ],
+   "address": "1542 Cooks Run Road",
+   "town": "Lindside",
+   "zip": "24951",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 646-0563",
+   "website": "",
+   "hours_note": "",
+   "description": "Meat and poultry farm on Cooks Run Road in Lindside that also offers registered breeding stock.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.495253,
+   "lon": -80.670294
+  },
+  {
+   "id": "REAL-NI0660",
+   "slug": "windy-meadows-farm-waiteville",
+   "name": "Windy Meadows Farm",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Orchards"
+   ],
+   "tags": [
+    "eggs",
+    "apples",
+    "apple orchard"
+   ],
+   "address": "85 Train Depot Road",
+   "town": "Waiteville",
+   "zip": "24984",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 772-3767",
+   "website": "",
+   "hours_note": "",
+   "description": "Family farm on Train Depot Road in Waiteville with an apple orchard, laying hens and a high tunnel; offers eggs and apples.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "West Virginia Department of Agriculture, West Virginia Grown Southeast directory (February 2026)",
+   "source_url": "https://agriculture.wv.gov/wvg-directory-south-east/",
+   "date_verified": "2026-12-31",
+   "status": "real"
+  },
+  {
+   "id": "REAL-NI0661",
+   "slug": "blue-ray-ranch-union",
+   "name": "Blue Ray Ranch",
+   "categories": [
+    "farms"
+   ],
+   "subcategories": [
+    "Meat & dairy"
+   ],
+   "tags": [
+    "grass-fed beef",
+    "pasture-raised eggs",
+    "farm tours"
+   ],
+   "address": "5750 Willow Bend Rd",
+   "town": "Union",
+   "zip": "24983",
+   "county": "Monroe",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 545-1104",
+   "website": "https://www.bluerayranch.com/",
+   "hours_note": "1st & 3rd Saturday 12 pm-3 pm; 2nd & 4th Friday 3 pm-6 pm. Visits by appointment.",
+   "description": "Family-operated ranch on Willow Bend Road in Union raising grass-finished Murray Gray and Black Angus cattle and heritage chickens, with local pickup, shipping within West Virginia, and farm visits by appointment.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Blue Ray Ranch official website (updated September 2026)",
+   "source_url": "https://www.bluerayranch.com/contact/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.538217,
+   "lon": -80.538558
   }
  ]
 }
