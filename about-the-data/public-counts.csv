@@ -64,9 +64,9 @@ top category,Farms & Markets,,"Pulaski County, Virginia",6
 top category,Farms & Markets,,"Montgomery County, Virginia",6
 top category,Farms & Markets,,"Floyd County, Virginia",8
 top category,Farms & Markets,,"City of Radford, Virginia",2
-top category,Farms & Markets,,"Tazewell County, Virginia",3
+top category,Farms & Markets,,"Tazewell County, Virginia",5
 top category,Farms & Markets,,"Bland County, Virginia",2
-top category,Farms & Markets,,"Mercer County, West Virginia",4
+top category,Farms & Markets,,"Mercer County, West Virginia",5
 top category,Farms & Markets,,"Monroe County, West Virginia",3
 top category,Farms & Markets,,"Summers County, West Virginia",2
 top category,Arts & Cultural Resources,,"Giles County, Virginia",4
@@ -84,9 +84,9 @@ top category,Recreation,,"Pulaski County, Virginia",12
 top category,Recreation,,"Montgomery County, Virginia",20
 top category,Recreation,,"Floyd County, Virginia",5
 top category,Recreation,,"City of Radford, Virginia",5
-top category,Recreation,,"Tazewell County, Virginia",2
+top category,Recreation,,"Tazewell County, Virginia",17
 top category,Recreation,,"Bland County, Virginia",4
-top category,Recreation,,"Mercer County, West Virginia",3
+top category,Recreation,,"Mercer County, West Virginia",11
 top category,Recreation,,"Monroe County, West Virginia",5
 top category,Recreation,,"Summers County, West Virginia",9
 top category,Lodging & Visitor Services,,"Giles County, Virginia",11
@@ -764,9 +764,9 @@ subcategory,Farms & Markets,Farmers markets,"Pulaski County, Virginia",3
 subcategory,Farms & Markets,Farmers markets,"Montgomery County, Virginia",2
 subcategory,Farms & Markets,Farmers markets,"Floyd County, Virginia",1
 subcategory,Farms & Markets,Farmers markets,"City of Radford, Virginia",1
-subcategory,Farms & Markets,Farmers markets,"Tazewell County, Virginia",0
+subcategory,Farms & Markets,Farmers markets,"Tazewell County, Virginia",2
 subcategory,Farms & Markets,Farmers markets,"Bland County, Virginia",1
-subcategory,Farms & Markets,Farmers markets,"Mercer County, West Virginia",0
+subcategory,Farms & Markets,Farmers markets,"Mercer County, West Virginia",1
 subcategory,Farms & Markets,Farmers markets,"Monroe County, West Virginia",0
 subcategory,Farms & Markets,Farmers markets,"Summers County, West Virginia",1
 subcategory,Farms & Markets,Farm stands,"Giles County, Virginia",1
@@ -904,9 +904,9 @@ subcategory,Recreation,Parks,"Pulaski County, Virginia",8
 subcategory,Recreation,Parks,"Montgomery County, Virginia",11
 subcategory,Recreation,Parks,"Floyd County, Virginia",3
 subcategory,Recreation,Parks,"City of Radford, Virginia",3
-subcategory,Recreation,Parks,"Tazewell County, Virginia",0
+subcategory,Recreation,Parks,"Tazewell County, Virginia",9
 subcategory,Recreation,Parks,"Bland County, Virginia",2
-subcategory,Recreation,Parks,"Mercer County, West Virginia",0
+subcategory,Recreation,Parks,"Mercer County, West Virginia",6
 subcategory,Recreation,Parks,"Monroe County, West Virginia",2
 subcategory,Recreation,Parks,"Summers County, West Virginia",4
 subcategory,Recreation,Trails,"Giles County, Virginia",3
@@ -914,9 +914,9 @@ subcategory,Recreation,Trails,"Pulaski County, Virginia",3
 subcategory,Recreation,Trails,"Montgomery County, Virginia",3
 subcategory,Recreation,Trails,"Floyd County, Virginia",2
 subcategory,Recreation,Trails,"City of Radford, Virginia",1
-subcategory,Recreation,Trails,"Tazewell County, Virginia",0
+subcategory,Recreation,Trails,"Tazewell County, Virginia",5
 subcategory,Recreation,Trails,"Bland County, Virginia",0
-subcategory,Recreation,Trails,"Mercer County, West Virginia",0
+subcategory,Recreation,Trails,"Mercer County, West Virginia",6
 subcategory,Recreation,Trails,"Monroe County, West Virginia",2
 subcategory,Recreation,Trails,"Summers County, West Virginia",0
 subcategory,Recreation,River & lake access,"Giles County, Virginia",4
@@ -924,9 +924,9 @@ subcategory,Recreation,River & lake access,"Pulaski County, Virginia",2
 subcategory,Recreation,River & lake access,"Montgomery County, Virginia",0
 subcategory,Recreation,River & lake access,"Floyd County, Virginia",0
 subcategory,Recreation,River & lake access,"City of Radford, Virginia",0
-subcategory,Recreation,River & lake access,"Tazewell County, Virginia",0
+subcategory,Recreation,River & lake access,"Tazewell County, Virginia",2
 subcategory,Recreation,River & lake access,"Bland County, Virginia",0
-subcategory,Recreation,River & lake access,"Mercer County, West Virginia",0
+subcategory,Recreation,River & lake access,"Mercer County, West Virginia",1
 subcategory,Recreation,River & lake access,"Monroe County, West Virginia",1
 subcategory,Recreation,River & lake access,"Summers County, West Virginia",3
 subcategory,Recreation,Campgrounds,"Giles County, Virginia",2
@@ -944,9 +944,9 @@ subcategory,Recreation,Sports & recreation centers,"Pulaski County, Virginia",1
 subcategory,Recreation,Sports & recreation centers,"Montgomery County, Virginia",8
 subcategory,Recreation,Sports & recreation centers,"Floyd County, Virginia",2
 subcategory,Recreation,Sports & recreation centers,"City of Radford, Virginia",2
-subcategory,Recreation,Sports & recreation centers,"Tazewell County, Virginia",2
+subcategory,Recreation,Sports & recreation centers,"Tazewell County, Virginia",6
 subcategory,Recreation,Sports & recreation centers,"Bland County, Virginia",1
-subcategory,Recreation,Sports & recreation centers,"Mercer County, West Virginia",3
+subcategory,Recreation,Sports & recreation centers,"Mercer County, West Virginia",5
 subcategory,Recreation,Sports & recreation centers,"Monroe County, West Virginia",1
 subcategory,Recreation,Sports & recreation centers,"Summers County, West Virginia",3
 subcategory,Recreation,Outfitters & rentals,"Giles County, Virginia",0
