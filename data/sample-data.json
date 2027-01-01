@@ -85170,7 +85170,7 @@
    "phone": "(540) 806-1219",
    "website": "https://namastekitchen.site/",
    "hours_note": "",
-   "description": "Nepali restaurant at 239 North Main Street in Blacksburg.",
+   "description": "Nepali restaurant at 239 North Main Street in Blacksburg (formerly Moe's).",
    "photos": [
     "images/listings/namaste-kitchen-blacksburg.webp"
    ],
@@ -85179,7 +85179,13 @@
    "source": "Namaste Kitchen official site; Restaurantji; OpenStreetMap",
    "source_url": "https://namastekitchen.site/",
    "date_verified": "2026-12-30",
-   "status": "real"
+   "status": "real",
+   "former_businesses": [
+    {
+     "name": "Moe's",
+     "note": "Former restaurant at this address"
+    }
+   ]
   },
   {
    "id": "REAL-NI0372",
