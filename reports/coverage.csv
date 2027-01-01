@@ -211,7 +211,7 @@ Auto,Dealers,"Monroe County, West Virginia",0,
 Auto,Dealers,"Summers County, West Virginia",0,
 Auto,Auto parts,"Giles County, Virginia",1,2026-12-14
 Auto,Auto parts,"Pulaski County, Virginia",0,
-Auto,Auto parts,"Montgomery County, Virginia",5,2026-12-31
+Auto,Auto parts,"Montgomery County, Virginia",8,2026-12-31
 Auto,Auto parts,"Floyd County, Virginia",1,2026-12-14
 Auto,Auto parts,"City of Radford, Virginia",0,
 Auto,Auto parts,"Tazewell County, Virginia",7,2026-12-14
@@ -269,6 +269,16 @@ Auto,Car rentals,"Bland County, Virginia",0,
 Auto,Car rentals,"Mercer County, West Virginia",3,2026-12-14
 Auto,Car rentals,"Monroe County, West Virginia",0,
 Auto,Car rentals,"Summers County, West Virginia",0,
+Auto,Scrap yards & salvage,"Giles County, Virginia",0,
+Auto,Scrap yards & salvage,"Pulaski County, Virginia",1,2026-12-31
+Auto,Scrap yards & salvage,"Montgomery County, Virginia",5,2026-12-31
+Auto,Scrap yards & salvage,"Floyd County, Virginia",0,
+Auto,Scrap yards & salvage,"City of Radford, Virginia",1,2026-12-31
+Auto,Scrap yards & salvage,"Tazewell County, Virginia",1,2026-12-31
+Auto,Scrap yards & salvage,"Bland County, Virginia",0,
+Auto,Scrap yards & salvage,"Mercer County, West Virginia",2,2026-12-31
+Auto,Scrap yards & salvage,"Monroe County, West Virginia",0,
+Auto,Scrap yards & salvage,"Summers County, West Virginia",0,
 Auto,(no subcategory),"Giles County, Virginia",1,2026-12-24
 Auto,(no subcategory),"Pulaski County, Virginia",0,
 Auto,(no subcategory),"Montgomery County, Virginia",0,
@@ -511,7 +521,7 @@ Professional & Financial Services,Signs & promotional products,"Monroe County, W
 Professional & Financial Services,Signs & promotional products,"Summers County, West Virginia",0,
 Professional & Financial Services,Business services & consulting,"Giles County, Virginia",0,
 Professional & Financial Services,Business services & consulting,"Pulaski County, Virginia",2,2026-12-14
-Professional & Financial Services,Business services & consulting,"Montgomery County, Virginia",5,2026-12-26
+Professional & Financial Services,Business services & consulting,"Montgomery County, Virginia",4,2026-12-14
 Professional & Financial Services,Business services & consulting,"Floyd County, Virginia",2,2026-12-14
 Professional & Financial Services,Business services & consulting,"City of Radford, Virginia",1,2026-12-14
 Professional & Financial Services,Business services & consulting,"Tazewell County, Virginia",3,2026-12-26

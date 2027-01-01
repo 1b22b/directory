@@ -47,7 +47,8 @@
     "Towing",
     "Car washes",
     "Gas stations",
-    "Car rentals"
+    "Car rentals",
+    "Scrap yards & salvage"
    ]
   },
   {
@@ -79103,16 +79104,17 @@
    "slug": "new-river-recycling-christiansburg",
    "name": "New River Recycling",
    "categories": [
-    "pro"
+    "auto"
    ],
    "subcategories": [
-    "Business services & consulting"
+    "Scrap yards & salvage"
    ],
    "tags": [
     "scrap metal recycling",
     "recycling",
     "roll-off containers",
-    "waste removal"
+    "waste removal",
+    "scrap yard"
    ],
    "address": "3431 Radford Rd",
    "town": "Christiansburg",
@@ -93630,6 +93632,346 @@
    "status": "real",
    "lat": 37.245954,
    "lon": -81.242885
+  },
+  {
+   "id": "REAL-NI0620",
+   "slug": "new-river-recycling-steel-yard-radford",
+   "name": "New River Recycling Steel Yard (Radford)",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage"
+   ],
+   "tags": [
+    "scrap metal recycling",
+    "scrap yard",
+    "steel",
+    "iron",
+    "cars",
+    "scrap metal buying"
+   ],
+   "address": "840 Auburn Ave",
+   "town": "Radford",
+   "zip": "24141",
+   "county": "Radford",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 633-0407",
+   "website": "https://www.newriverrecycling.net/",
+   "hours_note": "Mon-Fri 7:30 am-12 pm and 12:30-4:30 pm; closed Saturday and Sunday",
+   "description": "Steel yard of New River Recycling at 840 Auburn Avenue in Radford, the company's second location alongside its non-ferrous yard on Radford Road in Christiansburg. Buys ferrous and non-ferrous scrap metal, including steel, iron and cars, and pays on the spot.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "New River Recycling website (lists the Radford steel yard, address, phone and hours; copyright 2027); ScrapMonster listing for the Radford yard",
+   "source_url": "https://www.newriverrecycling.net/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.122364,
+   "lon": -80.529111
+  },
+  {
+   "id": "REAL-NI0621",
+   "slug": "d-m-auto-parts-and-recycling-blacksburg",
+   "name": "D & M Auto Parts & Recycling",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage"
+   ],
+   "tags": [
+    "auto salvage",
+    "used auto parts",
+    "scrap metal buying",
+    "junkyard",
+    "junk cars",
+    "batteries"
+   ],
+   "address": "772 Brumfield Rd",
+   "town": "Blacksburg",
+   "zip": "24060",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 951-7791",
+   "website": "",
+   "hours_note": "Mon-Fri 9:30 am-4:30 pm; closed Saturday and Sunday",
+   "description": "Family-owned auto salvage yard and scrap recycler at 772 Brumfield Road in Blacksburg, selling used auto parts and buying vehicles and automotive scrap such as steel, aluminum and batteries.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "USJunkYards listing (146 reviews, latest Dec 2025); Loc8NearMe listing (reviews May 2026)",
+   "source_url": "https://www.loc8nearme.com/virginia/blacksburg/d-and-m-used-parts/4444798/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.188203,
+   "lon": -80.386799
+  },
+  {
+   "id": "REAL-NI0622",
+   "slug": "agees-auto-parts-christiansburg",
+   "name": "Agee's New & Used Auto Parts",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage",
+    "Auto parts"
+   ],
+   "tags": [
+    "auto salvage",
+    "used auto parts",
+    "salvage yard",
+    "car buyer",
+    "wrecked cars",
+    "used tires"
+   ],
+   "address": "1450 Radford Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-2477",
+   "website": "https://www.ageesautoparts.com/",
+   "hours_note": "Mon-Fri 8 am-5 pm",
+   "description": "Family-owned auto salvage yard and parts store at 1450 Radford Road in Christiansburg, in business since 1976, on a 27-acre yard with new and recycled auto parts, used tires and wheels. Buys late-model used, wrecked, salvage and unwanted vehicles for parting out and recycling.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Business website (sell-a-car page and hours); USJunkYards listing (235 reviews, latest Apr 2026)",
+   "source_url": "https://www.ageesautoparts.com/sell-a-wrecked-salvage-junk-car-in-va/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.127895,
+   "lon": -80.440103
+  },
+  {
+   "id": "REAL-NI0623",
+   "slug": "bills-used-parts-christiansburg",
+   "name": "Bill's Used Parts, Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage",
+    "Auto parts"
+   ],
+   "tags": [
+    "auto salvage",
+    "auto recycler",
+    "used auto parts",
+    "rebuilt transmissions",
+    "differentials"
+   ],
+   "address": "1415 Radford Rd",
+   "town": "Christiansburg",
+   "zip": "24073",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 382-3972",
+   "website": "https://www.billsusedparts.com/",
+   "hours_note": "",
+   "description": "Certified automotive recycler at 1415 Radford Road in Christiansburg, serving customers since 1944, with more than 60,000 square feet of warehouse space on 13 acres. Sells new and used car and truck parts, rebuilds differentials, manual transmissions and transfer cases, and is a member of the Team PRP recycler network.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Business website; USJunkYards listing (reviews Jan-Feb 2026); ScrapMonster listing (accepts cars and trucks)",
+   "source_url": "https://www.billsusedparts.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.127306,
+   "lon": -80.437919
+  },
+  {
+   "id": "REAL-NI0624",
+   "slug": "estes-auto-and-truck-parts-pilot",
+   "name": "Estes Auto & Truck Parts Inc.",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage",
+    "Auto parts"
+   ],
+   "tags": [
+    "auto salvage",
+    "salvage yard",
+    "used auto parts",
+    "truck parts"
+   ],
+   "address": "4337 Daniels Run Rd NE",
+   "town": "Pilot",
+   "zip": "24138",
+   "county": "Montgomery",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 651-4637",
+   "website": "http://www.estesautoparts.com/",
+   "hours_note": "Mon-Thu 8 am-5 pm; closed Friday-Sunday",
+   "description": "Auto salvage yard at 4337 Daniels Run Road NE in Pilot, Montgomery County, selling new, used and rebuilt parts for cars and trucks from 1940 to the present, with parts shipping.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "AutoPartsStore",
+   "source": "Business website (hours); USJunkYards listing (58 reviews, latest Dec 2025); Loc8NearMe listing (reviews Nov 2025)",
+   "source_url": "http://www.estesautoparts.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.049521,
+   "lon": -80.291228
+  },
+  {
+   "id": "REAL-NI0625",
+   "slug": "j-j-sales-and-salvage-fairlawn",
+   "name": "J & J Sales and Salvage, LLC",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage"
+   ],
+   "tags": [
+    "auto salvage",
+    "salvage yard",
+    "used auto parts",
+    "junk cars",
+    "towing"
+   ],
+   "address": "7054 Falling Branch Rd",
+   "town": "Fairlawn",
+   "zip": "24141",
+   "county": "Pulaski",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(540) 731-1200",
+   "website": "https://www.j-jsalesandsalvage.com/",
+   "hours_note": "Mon-Fri 8 am-5 pm, Sat 9:30 am-1:30 pm; closed Sunday",
+   "description": "Family-owned salvage yard at 7054 Falling Branch Road (State Road 798) in Fairlawn, Pulaski County, operating since 1980. Sells used auto parts from its salvage yard, buys and picks up junk vehicles, and offers towing and lockout service.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Business website (services, address and hours); USJunkYards listing (reviews Feb and Apr 2026); RecycleFind Fairlawn listing",
+   "source_url": "https://www.j-jsalesandsalvage.com/services",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.130769,
+   "lon": -80.596316
+  },
+  {
+   "id": "REAL-NI0626",
+   "slug": "recycle-wv-princeton",
+   "name": "Recycle WV",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage"
+   ],
+   "tags": [
+    "scrap metal recycling",
+    "scrap yard",
+    "scrap metal buying",
+    "appliances",
+    "automobiles"
+   ],
+   "address": "951 Virginian Industrial Park Rd",
+   "town": "Princeton",
+   "zip": "24740",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 425-1788",
+   "website": "https://www.recyclewv.com/",
+   "hours_note": "Mon-Fri 8 am-4:30 pm",
+   "description": "Scrap metal recycling yard at 951 Virginian Industrial Park Road in Princeton, Mercer County, buying scrap iron, aluminum, radiators, tin, copper, brass and stainless steel, as well as appliances and automobiles.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "Business website (address and phone); USJunkYards listing (118 reviews, latest Feb 2026); Scrapyards.io Princeton listing; WV DEP materials recycling directory (2022)",
+   "source_url": "https://www.recyclewv.com/",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.37686,
+   "lon": -81.08521
+  },
+  {
+   "id": "REAL-NI0627",
+   "slug": "brushfork-recycling-bluefield-wv",
+   "name": "Brushfork Recycling",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage"
+   ],
+   "tags": [
+    "scrap metal recycling",
+    "scrap yard",
+    "scrap metal buying",
+    "aluminum cans",
+    "ferrous metals",
+    "non-ferrous metals"
+   ],
+   "address": "2509 Coal Heritage Rd",
+   "town": "Bluefield",
+   "zip": "24701",
+   "county": "Mercer",
+   "state": "WV",
+   "online_only": false,
+   "phone": "(304) 589-7377",
+   "website": "",
+   "hours_note": "",
+   "description": "Scrap metal recycling yard at 2509 Coal Heritage Road in Bluefield, Mercer County, West Virginia, buying aluminum cans, ferrous and non-ferrous metals and other scrap metal.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "USJunkYards listing (40 reviews, latest May 2026); ScrapMonster listing (materials accepted); WV DEP materials recycling directory (2022)",
+   "source_url": "https://www.scrapmonster.com/scrap-yard/brushfork-recycling/62985",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.292285,
+   "lon": -81.255462
+  },
+  {
+   "id": "REAL-NI0628",
+   "slug": "v-h-holmes-and-sons-richlands",
+   "name": "V H Holmes & Sons Inc",
+   "categories": [
+    "auto"
+   ],
+   "subcategories": [
+    "Scrap yards & salvage"
+   ],
+   "tags": [
+    "scrap metal recycling",
+    "scrap yard",
+    "scrap metal buying",
+    "tin",
+    "aluminum",
+    "steel"
+   ],
+   "address": "752 Big Creek Rd",
+   "town": "Richlands",
+   "zip": "24641",
+   "county": "Tazewell",
+   "state": "VA",
+   "online_only": false,
+   "phone": "(276) 964-5771",
+   "website": "",
+   "hours_note": "Mon-Fri 8 am-4:30 pm; closed Saturday and Sunday",
+   "description": "Scrap metal recycling yard at 752 Big Creek Road in Richlands, Tazewell County, buying tin, aluminum, steel and other scrap metal, from small household loads to demolition scrap.",
+   "photos": [],
+   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "schema_type": "LocalBusiness",
+   "source": "ScrapMonster company profile (member since Aug 2025; buys tin, aluminum, steel and scrap metal); USJunkYards listing (37 reviews, latest May 2026)",
+   "source_url": "https://www.scrapmonster.com/company/vh-holmes-and-sons-inc/183670",
+   "date_verified": "2026-12-31",
+   "status": "real",
+   "lat": 37.103503,
+   "lon": -81.79619
   }
  ]
 }
