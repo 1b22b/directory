@@ -84698,8 +84698,10 @@
    "website": "https://www.hefunblacksburgva.com/",
    "hours_note": "",
    "description": "Japanese restaurant serving sushi and ramen at 428 North Main Street in Blacksburg.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/hefun-blacksburg.webp"
+   ],
+   "photo": "images/listings/hefun-blacksburg-thumb.webp",
    "schema_type": "Restaurant",
    "source": "Hefun official site; Restaurantji; OpenStreetMap",
    "source_url": "https://www.hefunblacksburgva.com/",
@@ -88102,8 +88104,10 @@
    "website": "https://locations.wafflehouse.com/blacksburg-va-1959/",
    "hours_note": "",
    "description": "Breakfast restaurant at 610 N Main St in Blacksburg.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/waffle-house-blacksburg.webp"
+   ],
+   "photo": "images/listings/waffle-house-blacksburg-thumb.webp",
    "schema_type": "Restaurant",
    "source": "Waffle House official location page; OpenStreetMap",
    "source_url": "https://locations.wafflehouse.com/blacksburg-va-1959/",
@@ -93901,8 +93905,10 @@
    "website": "https://www.recyclewv.com/",
    "hours_note": "Mon-Fri 8 am-4:30 pm",
    "description": "Scrap metal recycling yard at 951 Virginian Industrial Park Road in Princeton, Mercer County, buying scrap iron, aluminum, radiators, tin, copper, brass and stainless steel, as well as appliances and automobiles.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/recycle-wv-princeton.webp"
+   ],
+   "photo": "images/listings/recycle-wv-princeton-thumb.webp",
    "schema_type": "LocalBusiness",
    "source": "Business website (address and phone); USJunkYards listing (118 reviews, latest Feb 2026); Scrapyards.io Princeton listing; WV DEP materials recycling directory (2022)",
    "source_url": "https://www.recyclewv.com/",
