@@ -2436,8 +2436,10 @@
    "website": "https://the-cellar.com/",
    "hours_note": "Monday-Sunday 11 AM-midnight",
    "description": "Italian, Mediterranean, and Greek restaurant in downtown Blacksburg with a large beer list and a bottle shop.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/the-cellar-restaurant.webp"
+   ],
+   "photo": "images/listings/the-cellar-restaurant-thumb.webp",
    "schema_type": "Restaurant",
    "source": "Business website; Visit NRV list; Montgomery County VA Regional Tourism Office restaurant list",
    "source_url": "https://the-cellar.com/",
@@ -47412,8 +47414,10 @@
    "website": "https://www.morphbodyarts.com/",
    "hours_note": "",
    "description": "Tattoo and piercing studio on North Main Street in Blacksburg. The studio is licensed as Blue Ridge Tattoo Company LLC, which holds tattoo parlor and body piercing salon licenses at this address.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/morph-body-arts-tattoo-piercing.webp"
+   ],
+   "photo": "images/listings/morph-body-arts-tattoo-piercing-thumb.webp",
    "schema_type": "HealthAndBeautyBusiness",
    "source": "Business website; Virginia DPOR tattoo parlor and body piercing salon regulant lists (Blue Ridge Tattoo Company LLC, 424 N Main St)",
    "source_url": "https://www.morphbodyarts.com/",
@@ -85167,8 +85171,10 @@
    "website": "https://namastekitchen.site/",
    "hours_note": "",
    "description": "Nepali restaurant at 239 North Main Street in Blacksburg.",
-   "photos": [],
-   "photo": "img/placeholder-nrv-business-thumb.svg",
+   "photos": [
+    "images/listings/namaste-kitchen-blacksburg.webp"
+   ],
+   "photo": "images/listings/namaste-kitchen-blacksburg-thumb.webp",
    "schema_type": "Restaurant",
    "source": "Namaste Kitchen official site; Restaurantji; OpenStreetMap",
    "source_url": "https://namastekitchen.site/",
